@@ -2,6 +2,10 @@
 
 Ultimo aggiornamento: 2026-12-02 (creazione del pacchetto pilota)
 
+## Esecuzione in corso
+
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 3 ore termina subito.)
+
 ## Fase corrente
 
 PILOTA, capitolo 3 (Energia). Nessun blocco ancora eseguito.
