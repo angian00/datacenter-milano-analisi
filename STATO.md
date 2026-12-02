@@ -41,4 +41,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 ## Note
 
-(nessuna)
+- 2026-12-02: creata l'attività pianificata "Data center Milano pilota", un lancio al giorno alle 20:34 (Europe/Rome). Primo lancio previsto la sera stessa, blocco P1. Il consumo va annotato a mano nella tabella sopra.
