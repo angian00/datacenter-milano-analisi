@@ -1,0 +1,11 @@
+{
+  "descrizione": "Parametri dello scenario del capitolo 3. Ogni valore deve avere una fonte (ID del registro). Valori null = ancora da compilare: lo script non parte finché mancano.",
+  "parametri": {
+    "carico_it_mw": {"min": null, "base": null, "max": null, "unita": "MW", "fonte": null, "note": "Potenza IT del sito considerato"},
+    "fattore_utilizzo": {"min": null, "base": null, "max": null, "unita": "frazione 0-1", "fonte": null, "note": "Quota media della potenza IT effettivamente usata nell'anno"},
+    "pue": {"min": null, "base": null, "max": null, "unita": "adimensionale", "fonte": null, "note": "Power Usage Effectiveness"},
+    "wue_l_per_kwh_it": {"min": null, "base": null, "max": null, "unita": "L/kWh IT", "fonte": null, "note": "Acqua per energia IT; 0 per raffreddamento a secco"},
+    "consumo_riferimento_gwh_anno": {"min": null, "base": null, "max": null, "unita": "GWh/anno", "fonte": null, "note": "Termine di confronto con denominatore (per esempio consumo elettrico dell'area considerata)"},
+    "frazione_calore_recuperabile": {"min": null, "base": null, "max": null, "unita": "frazione 0-1", "fonte": null, "note": "Quota del calore di scarto effettivamente recuperabile"}
+  }
+}

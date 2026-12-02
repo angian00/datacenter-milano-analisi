@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fonti/raw/*
+!fonti/raw/.gitkeep
+fonti/testo_completo/*
+!fonti/testo_completo/.gitkeep
