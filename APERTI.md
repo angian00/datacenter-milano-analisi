@@ -140,6 +140,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
 - Avanzamento (C1.2): chiusa in parte: potenza IT installata (F008, F073), disponibile/impegnata/prelevata (F067), connessione (F069, versione 2013), MWt (F068). Restano il TICA, la revisione vigente del Codice di rete e la potenza totale della struttura.
 
+### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
+- Capitoli: 1
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
+- Stato: agente
+- Serve: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in `report/capitolo_1/controllo_cifre.md`.
+- Perché: in C1.4 le richieste WebFetch del sotto-agente sono state respinte («permission request not answered in time»), senza aggiramenti; `fonti/raw/` era vuota.
+- Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
+- Tentativi: 1 di 3.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)

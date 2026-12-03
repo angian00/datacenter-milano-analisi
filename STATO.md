@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 (C1.3 completato)
+Ultimo aggiornamento: 2026-12-03 (C1.4 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 23:34 (C1.4). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -20,10 +20,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C1.1 (2026-12-03): domande e copertura in `report/capitolo_1/piano.md`; fonti F053-F058, F060-F062 (F059 non usato); voci A015-A017.
 - [x] C1.2 (2026-12-03): fonti F063-F065, F067-F073 (F066 non usato); confronto in `report/capitolo_1/definizioni.md`; ricontrolli su F062 (citazione completata), F008 (artt. 1-2: tre tipologie, nessuna definizione generale), F055 (art. 8 confermato solo da fonte secondaria).
 - [x] C1.3 (2026-12-03): bozza `report/capitolo_1/capitolo_1.md` (circa 3.400 parole, sezioni 1.1-1.8, sotto-agente `opus`); nessuna fonte nuova; marcatori A015-A017.
-- **Prossimo: capitolo 1, blocco C1.4**: controllo cifre e artifici retorici (sotto-agenti `opus`).
-  - Citazioni da riscontrare (rilettura in deroga mirata, come P6): F008/F073 («domanda di potenza nominale…», «è in grado di gestire», centro dati aziendale), F067 (tre definizioni di potenza), F069 (potenza di connessione), F068 («Watt termici»), F062 (potenza media standard, «assorbita in modo costante»), F043 (citazione che mescola MW e MWt), F054, F056, F057 («60 kilowatts…»), F019, F065, F061.
-  - Registrare in `scenari/` i due calcoli [S] (1 - 1/PUE; 1/0,5).
-  - Incongruenze da sistemare: tipo di F056 (scheda: primaria; registro: secondaria); F070 attribuisce al Reg. 2024/1364 una definizione generale che non contiene; in `definizioni.md` la definizione da F054 è [D] ma la fonte è secondaria; intestazione della scheda F008 non aggiornata; affidabilità di F058 e F062 diversa tra scheda e registro.
+- [x] C1.4 (2026-12-03): controllo cifre (`controllo_cifre.md`) e revisione (`revisione.md`) con due sotto-agenti `opus`; correzioni applicate al capitolo 1; incongruenze di schede, registro e definizioni sistemate; calcoli [S] in `scenari/capitolo_1_calcoli.json`. Riscontro delle citazioni sugli originali NON eseguito (accesso web respinto): voce A018.
+- **Prossimo: capitolo 1, blocco C1.5 (chiusura)**: ritentare A018 (secondo tentativo; se fallisce non fermarsi, il marcatore resta); rilettura finale delle correzioni applicate in blocco (coerenza, marcatori, lunghezza); riepilogo di fine capitolo all'utente (SendUserMessage e notifica, massimo 5 domande). Poi capitolo 2.
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -95,3 +93,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - Il modello principale dell'attività pianificata risulta fisso: claude-sonnet-5-5 (dalla configurazione dell'attività). Resta da verificare se i sotto-agenti possano usare modelli diversi.
 
 - 2026-12-02 20:50: WebFetch restituisce estratti già sintetizzati da un modello piccolo: i dati vanno controllati nelle schede come "da verificare" quando la pagina non mostra titolo/data.
+- [x] 2026-12-03 23:34 (C1.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus` (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 219k token, 36 chiamate strumento. Errore: le richieste WebFetch del controllo cifre sono state respinte per mancata approvazione in tempo (sei domini), non aggirate né ripetute (A018). 0 fonti nuove, nessun errore di limite.
