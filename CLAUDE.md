@@ -44,7 +44,7 @@ Aggettivi valutativi non supportati ("enorme", "devastante", "rivoluzionario"), 
 ## Punti aperti e interventi umani
 
 - `APERTI.md` è l'unico elenco dei punti aperti. Ogni voce ha ID, tipo (bloccante o non), chi (agente o umano), assunzione provvisoria e stato.
-- Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, misure sul suo account). Il caso Cederna si tratta solo con fonti pubbliche e stampa (l'utente non può chiedere accessi agli atti) va a stato `umano`.
+- Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, misure sul suo account) va a stato `umano`. Il caso Cederna si tratta solo con fonti pubbliche e stampa: l'utente non può chiedere accessi agli atti.
 - Non fermare mai il lavoro per un punto aperto. Prosegui con l'assunzione provvisoria scritta nella voce e marca nel testo ogni affermazione che ne dipende con `⟦DA CONFERMARE: Axxx⟧` (un marcatore per ID). Una voce bloccante ferma solo il capitolo che ne dipende: passa a un altro capitolo.
 - Apri subito, non a fine capitolo, le voci a lunga latenza (ricerche lunghe di documenti pubblici) e quelle che fissano parametri o convenzioni centrali (definizione di potenza, denominatore).
 - Prima di generare PDF o Artifacts esegui `python3 scripts/controlla_aperti.py --blocca`: se fallisce, non generare. Il controllo segnala anche marcatori con ID sconosciuto o già risolto.
