@@ -1,0 +1,171 @@
+# Capitolo 3. Energia: consumi e allacciamento alla rete
+
+*Bozza del 3 dicembre 2026 (pilota, blocco P5). Non ancora sottoposta al controllo delle cifre sulle fonti (P6).*
+
+**Come leggere le etichette.** [D] è un dato riportato da una fonte; [S] una stima o un calcolo nostro; [O] l'opinione o la previsione di un attore, a cui è attribuita. I codici [F001]-[F022] rimandano a `fonti/registro.csv`, i codici [C01]-[C19] ai calcoli in `dati/calcoli_capitolo3.csv`. Quando un dato [D] ci arriva dalla stampa o da un soggetto di parte, lo diciamo.
+
+## 3.1 Le domande del capitolo
+
+Un data center è un edificio che ospita apparecchiature di calcolo, memoria e rete, insieme agli impianti che le alimentano e le raffreddano. Dal punto di vista del sistema elettrico è un prelievo concentrato in un punto. Il capitolo affronta quattro domande: quanta elettricità consumano i data center; quanta potenza chiedono di poter prelevare; quanto potrebbe consumare un singolo grande sito; che cosa è incerto o conteso. Acqua, calore di scarto ed emissioni sono trattati nei capitoli 4 e 6.
+
+In sintesi: le richieste di allacciamento superano di molto, in potenza, quanto risulta connesso e si concentrano in Lombardia; quale quota si realizzerà non è noto; un sito ipotetico con 75 MW informatici consumerebbe nel caso base circa 427 GWh l'anno, lo 0,14% del fabbisogno italiano 2024 [S], con un intervallo tra circa 145 e 1.889 GWh; manca un dato primario sul consumo effettivo dei data center italiani; nelle fonti lette, gli effetti su prezzi, costi e rete locale non sono quantificati per l'Italia, salvo posizioni di parte.
+
+## 3.2 Potenza, energia ed efficienza
+
+Due grandezze vengono spesso confuse. La **potenza** (MW, GW) misura quanto si preleva in un istante; l'**energia** (MWh, GWh, TWh) quanto si consuma in un periodo. Un impianto che assorbisse 1 MW senza interruzione per un anno consumerebbe 8.760 MWh, cioè 8,76 GWh. Un GWh è un milione di kWh; un TWh è mille GWh.
+
+Anche «potenza» ha più significati. La **potenza IT** è quella delle apparecchiature informatiche. Il **prelievo** è quanto l'intero sito assorbe dalla rete, compresi raffreddamento, perdite e servizi. La potenza richiesta o contrattuale è un diritto di prelievo, che può non essere usato per intero. Infine la «potenza nominale» che compare in alcune fonti non sempre dichiara a quale di queste grandezze si riferisca.
+
+Il rapporto tra energia totale ed energia informatica si chiama **PUE** (*Power Usage Effectiveness*). La definizione è fissata anche dal Regolamento delegato (UE) 2024/1364: energia totale del data center divisa per energia delle apparecchiature IT [D, F008]. Un PUE di 1,3 significa che per ogni kWh usato dai server il sito ne preleva 1,3. Un PUE basso indica meno consumi ausiliari; non dice se il consumo totale sia grande o piccolo, né se il calcolo svolto sia utile.
+
+Il terzo elemento è il **fattore di utilizzo**: quanta parte della potenza installata viene in media usata. È il parametro che conosciamo peggio.
+
+Lo stesso regolamento obbliga i data center con almeno 500 kW di potenza IT installata a comunicare ogni anno, tra l'altro, consumi, acqua, calore riutilizzato e quota di rinnovabili [D, F008]. La banca dati europea pubblica valori aggregati per Stato, mentre i dati dei singoli impianti restano riservati [D, F008; F004]. Per questo capitolo non abbiamo consultato né trovato l'aggregato italiano.
+
+## 3.3 Il quadro generale
+
+L'Agenzia internazionale dell'energia (IEA) stima che nel 2024 i data center abbiano consumato nel mondo circa 415 TWh, circa l'1,5% dell'elettricità, e proietta nello scenario centrale circa 945 TWh nel 2030, meno del 3% del totale [D per la stima 2024, scenario IEA per il 2030, F001]. Gli scenari al 2035 vanno da circa 700 a oltre 1.700 TWh [F001]: l'ampiezza segnala quanto dipenda dalle ipotesi su domanda ed efficienza. Per l'Europa lo scenario centrale indica 45 TWh in più tra 2024 e 2030, pari a un aumento del 70% [scenario IEA, F001]. A livello mondiale, i data center spiegherebbero meno del 10% della crescita della domanda elettrica nello stesso periodo [F001]. Una quota globale contenuta non esclude effetti locali, che vanno misurati dove gli impianti si concentrano [S].
+
+In Italia il fabbisogno elettrico è stato di circa 312 TWh nel 2024 e Terna, il gestore della rete di trasmissione, prevedeva nel 2025 che salisse a 362 TWh nel 2030 [O, F003]. Nello stesso documento attribuisce ai data center 11 TWh nel 2030, il 3% del fabbisogno [O, F003]. Sono previsioni. Come ordine di grandezza, 11 TWh l'anno equivalgono a circa 1,26 GW prelevati in continuo [S, C01], e la crescita totale del fabbisogno attesa tra 2024 e 2030 è di circa 50 TWh [S, C14].
+
+E oggi? Non abbiamo trovato un dato primario. L'associazione di settore IDA scrive di valori tra 0,5 e 2-3 TWh al massimo, senza precisare la fonte [O, F009]. Un rapporto del centro studi I-Com riporta circa 3,91 TWh per il 2024, citando un'altra fonte, ma il testo non permette di capire se si riferisca a tutti i data center o alla sola intelligenza artificiale [F010]. Il consumo reale italiano è quindi **non verificato**, e non usiamo nessuna delle due cifre nei calcoli.
+
+Anche sulla potenza installata le cifre non sono omogenee: 287 MW nel 2024 secondo IDA, riportata da I-Com [F010]; circa 414 MW nominali attivi nella sola Città metropolitana di Milano secondo il Politecnico di Milano, pari al 68% del totale nazionale [D, F018], da cui si ricava un totale italiano di circa 609 MW [S, C07]; circa 800 MW nominali connessi in Lombardia secondo dati Terna riportati dalla stampa [F007]. Date e definizioni differiscono, e non è corretto sommare o confrontare direttamente questi numeri.
+
+## 3.4 Le richieste di allacciamento
+
+Chi vuole realizzare un grande impianto chiede a Terna una connessione per una certa potenza. La serie disponibile è questa.
+
+| Riferimento | Italia | Lombardia | Fonte |
+|---|---|---|---|
+| fine 2024 | circa 30 GW, 198 richieste | 18,59 GW | Terna [D, F012] |
+| marzo 2025 | circa 42 GW | non indicato | Terna [D, F003] |
+| maggio 2025 | circa 44 GW | 26,25 GW | Terna [D, F002] |
+| non datata | 95,38 GW | circa 49 GW | stampa di settore che cita Terna [D via stampa, F006] |
+| novembre 2026 | non indicato | 48,6 GW, 316 richieste | stampa su dati Terna [D via stampa, F007] |
+
+La cifra di 95 GW non è confermata da una fonte primaria tra quelle lette. Per la Lombardia, i circa 49 GW della stampa di settore sono vicini ai 48,6 GW di novembre 2026.
+
+**Dove.** A maggio 2025 la Lombardia raccoglieva circa il 60% della potenza richiesta in Italia [S, C03, su F002] e l'area di Milano 12,93 GW, circa il 29% [S, C04, su F002]; seguivano, tra le province, Lodi (2,94 GW) e Pavia (2,93 GW) [D, F002]. A fine 2024 la provincia di Milano contava circa 9,2 GW su 30, circa il 31% [S, C05, su F012].
+
+**Quanto grandi.** La taglia media delle richieste era di circa 140 MW a fine 2024 [D, F012]. A maggio 2025 la classe più frequente era quella tra 50 e 100 MW, con il 42% delle richieste; quattro superavano i 500 MW, una arrivava a 1.500 MW [D, F002].
+
+**Quanto avanzate.** A maggio 2025, dei circa 44 GW, 6,8 erano solo richiesti, 24,2 avevano una soluzione di connessione definita, 11,9 un progetto approvato e circa 0,8 un contratto firmato [D, F002]: quest'ultimo gruppo è meno del 2% del totale [S, C06]. A fine 2024 risultavano 0,6 GW in realizzazione e 170 MW in esercizio [D, F012]. Per la sola Lombardia, a novembre 2026 la stampa riporta, su dati Terna, 9 GW con il corrispettivo di progettazione accettato, 1,6 GW vicini alla connessione finale e 14 grandi data center in esercizio, sotto 1 GW complessivo; cita anche un «massimo garantito nei picchi» di 15 GW, grandezza che non siamo in grado di definire [D via stampa, F007].
+
+**Che cosa non sono.** Le richieste non sono consumi, né impianti autorizzati. Terna stessa definisce non realistico il totale [O, F002]. Un calcolo limite aiuta a vedere la distanza: 44 GW prelevati senza interruzione per un anno farebbero circa 385 TWh [S, C02], più dell'intero fabbisogno italiano del 2024. Non è uno scenario: mostra che potenza richiesta, potenza realizzata ed energia consumata vanno tenute separate.
+
+**Perché contano comunque.** La rete va dimensionata e programmata anche in base alle domande di connessione. Terna indica che ogni 10 GW di data center corrisponderebbero a circa il 20-25% in più del carico nazionale [O, F002]. Dagli estratti raccolti non risulta quale carico sia il riferimento: 10 GW sono circa il 17% del picco nazionale di 58,5 GW [S, C15; picco riportato solo da F009, fonte di parte, da confermare] e circa il 28% del carico medio del 2024 [S, C16]. Secondo la stampa, in audizione regionale Terna ha anche osservato che approvare tutte le richieste lombarde richiederebbe di quadruplicare la capacità, e che i data center non assorbono subito tutta la potenza richiesta [O, F007]; dagli estratti raccolti non risulta quale capacità.
+
+**Che cosa si vede sul territorio.** Il Politecnico conta 33 data center attivi nella Città metropolitana di Milano sui 49 della Lombardia, con potenze medie sotto i 10 MW; quelli in costruzione sono tra 20 e 60 MW e quelli in valutazione tra 24 e 300 MW. Indica altri 318 MW con apertura prevista nel 2028-2029 e circa 600 MW in valutazione con orizzonte 2030 [D, F018]. Si tratta di un comunicato universitario, non di uno studio sottoposto a revisione. Il passaggio a impianti più grandi è l'elemento che collega il dibattito di oggi allo scenario che segue.
+
+## 3.5 Quanto consumerebbe un grande sito
+
+### Il modello
+
+Usiamo un'identità contabile [S]:
+
+> energia annua (GWh) = carico IT (MW) × fattore di utilizzo × 8.760 × PUE / 1.000
+
+Il sito è ipotetico: non rappresenta alcun progetto, e in particolare non l'ex cotonificio Cederna, per il quale non abbiamo dati verificati.
+
+| Parametro | Minimo | Base | Massimo | Su che cosa si appoggia |
+|---|---|---|---|---|
+| Carico IT (MW) | 50 | 75 | 140 | scelta nostra, ancorata alle taglie richieste [F002, F012] |
+| Fattore di utilizzo | 30% | 50% | 100% | scelta nostra; il base coincide con un'ipotesi di LBNL [F019] |
+| PUE | 1,10 | 1,30 | 1,54 | hyperscale [F010], scelta nostra, media dell'indagine Uptime [F005] |
+
+Tre avvertenze. Primo, il **carico**: le taglie di Terna sono potenze in prelievo, non potenze IT. Leggerle come IT, come facciamo nel caso base, può gonfiare il risultato di un fattore pari al PUE; più sotto mostriamo la lettura alternativa. Secondo, il **fattore di utilizzo**: il Lawrence Berkeley National Laboratory (LBNL) *assume* un 50% medio per i data center statunitensi al 2028 [F019]; non è una misura, non è italiano e il rapporto non definisce con precisione il denominatore. L'estremo del 100% è un limite fisico di calcolo, non un'ipotesi di esercizio ordinario. Terzo, il **PUE**: la media di 1,54 viene da un'indagine su 681 operatori volontari, con valori autodichiarati; solo il 15% dei rispondenti dichiarava 1,3 o meno [F005]. Il nostro base di 1,3 è quindi migliore della media di quell'indagine: è una scelta per un impianto nuovo, non un dato misurato a Milano. Per Italia ed Europa I-Com riporta circa 1,5 [F010].
+
+### I risultati
+
+![Consumo annuo di un sito in tre scenari](../grafici/energia_scenari.png)
+
+| Scenario [S] | Energia annua | Quota del fabbisogno 2024 | Potenza media | Prelievo a pieno carico |
+|---|---|---|---|---|
+| Minimo | 145 GWh | 0,05% | 16,5 MW | 55 MW |
+| Base | 427 GWh | 0,14% | 49 MW | 98 MW |
+| Massimo | 1.889 GWh | 0,61% | 216 MW | 216 MW |
+
+Minimo e massimo combinano tutti gli estremi insieme: sono casi limite, senza una probabilità associata. Il grafico arrotonda il minimo a 144 GWh (il valore calcolato è 144,5).
+
+Con altri denominatori [S]:
+
+- il caso base vale lo 0,12% del fabbisogno previsto da Terna per il 2030 [F003];
+- vale circa il 3,9% degli 11 TWh previsti per tutti i data center italiani nel 2030 [C08]: circa 26 siti così esaurirebbero quella previsione [C09];
+- il suo prelievo a pieno carico, 98 MW, è lo 0,17% del picco nazionale (intervallo 0,09-0,37%) [S; picco da F009, da confermare].
+
+Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Non abbiamo un denominatore verificato per i consumi elettrici di Milano o della Lombardia, quindi non facciamo confronti a quella scala.
+
+### Che cosa sposta il risultato
+
+![Analisi di sensibilità](../grafici/energia_sensibilita.png)
+
+Cambiando un parametro per volta rispetto al base [S]:
+
+- il fattore di utilizzo porta il consumo tra 256 e 854 GWh;
+- il carico IT tra 285 e 797 GWh;
+- il PUE tra 361 e 506 GWh;
+- leggere i 75 MW come prelievo anziché come IT lo riduce a 328 GWh.
+
+L'ordine dipende dagli intervalli che abbiamo scelto. Con questi, sapere quanto è grande e quanto lavora un impianto conta più dell'efficienza degli ausiliari. Ne segue un'indicazione pratica: per valutare un progetto servono almeno potenza IT, prelievo massimo richiesto, profilo di utilizzo atteso e PUE di progetto, dichiarati separatamente.
+
+## 3.6 Regole e autorizzazioni
+
+In Lombardia la legge regionale 3 giugno 2026, n. 11 disciplina l'insediamento dei centri dati, nel quadro del procedimento unico previsto dal D.L. 21/2026 [D, F013]. L'autorizzazione integrata ambientale spetta alla Regione per generatori tra 50 e 300 MW termici e allo Stato oltre questa soglia o per i siti di interesse strategico nazionale [D, F013]. Sono soglie sulla potenza termica dei generatori, non sul prelievo elettrico.
+
+Le linee di indirizzo regionali, lette in bozza, prevedono una relazione energetica nell'istruttoria, la massimizzazione delle rinnovabili nel sito, uno studio sul recupero del calore e una durata massima di dieci mesi dalla verifica di completezza. L'autorizzazione unica comprende le reti di utenza, ma non le opere di rete indicate da Terna o dal distributore [D sul contenuto della bozza, F014].
+
+Il 30 novembre 2026 il Consiglio regionale ha approvato modifiche alla legge. Secondo la stampa includono: almeno il 60% del fabbisogno elettrico annuo da fonti rinnovabili, con autoproduzione o garanzie d'origine; connessione alla rete di trasmissione su stazioni esistenti o autorizzate; concertazione oltre i 10 MW [F021; F022 per il contesto precedente al voto]. **Il testo pubblicato sul Bollettino ufficiale non è stato verificato.**
+
+Va chiarito che cosa implica il requisito del 60% così come descritto. È una quota annuale e ammette le garanzie d'origine, cioè certificati sull'origine rinnovabile di una quantità di energia. Non richiede quindi, di per sé, che il consumo sia coperto da rinnovabili ora per ora, né che si costruiscano nuovi impianti [S, ragionamento sulla definizione]. Se lo faccia in pratica dipenderà dal testo e dall'attuazione.
+
+## 3.7 Le tesi a confronto
+
+Per ciascun gruppo presentiamo la tesi nella forma più solida che riusciamo a ricostruire dalle fonti, poi la valutazione. La ricostruzione è nostra; le frasi etichettate [O] sono le posizioni attribuite. Per i comitati dipendiamo dalla stampa, per l'associazione di settore da un suo documento: è un'asimmetria da tenere presente.
+
+### I proponenti
+
+**La tesi.** L'Italia, secondo IDA, ospita il 4% dei data center europei e sta recuperando un ritardo; alcune richieste di connessione sono speculative [O, F007]. IDA stima 2 GW di domanda in più in cinque anni [O, F007] e 12-15 TWh in più dopo dieci [O, F009]. Propone di localizzare gli impianti nel Mezzogiorno o dove ci sono rinnovabili, di accelerare gli iter per generazione e accumuli e di offrire a Terna flessibilità della domanda e accumuli; sostiene che il prezzo unico nazionale pagato dai residenti non cambierebbe [O, F009]. Assolombarda indica la vicinanza alle reti esistenti, per ridurre le opere di connessione, e l'uso del sito per fonti a impatto carbonico neutrale [O, F015]. Nella nostra ricostruzione, l'argomento complessivo è che con queste condizioni la nuova domanda sia gestibile.
+
+**La valutazione.** Il divario tra richieste e realizzazioni trova riscontro nel giudizio del gestore di rete [O, F002], che però non dice quale quota si realizzerà. Negli estratti raccolti le stime di crescita non sono accompagnate da un metodo. Per darne l'ordine di grandezza: 2 GW prelevati in continuo farebbero circa 17,5 TWh l'anno, mentre 12-15 TWh equivalgono a 1,4-1,7 GW medi [S, C17-C19]; le due cifre coincidono solo con ipotesi sull'utilizzo che non conosciamo. Rispetto agli 11 TWh di Terna al 2030, orizzonti e perimetri differiscono. La tesi sul prezzo non è verificata da fonti indipendenti. Un working paper di ricercatori della Dallas Fed e di UC Davis stima, con un modello, che negli Stati Uniti i data center esistenti abbiano alzato i prezzi all'ingrosso del 2-6% in media [stima accademica, F020]. Mercato e grandezza sono diversi da quelli di cui parla IDA, e la cifra non si trasferisce; il risultato mostra che un effetto sui prezzi è possibile e che serve un'analisi del mercato italiano. Sulla flessibilità non abbiamo fonti che misurino quanta sia disponibile o impegnata per contratto.
+
+### Istituzioni e gestore di rete
+
+**La tesi.** Gli insediamenti si possono accogliere se vengono programmati: la rete va pianificata tenendo conto delle richieste concentrate, distinguendo quelle mature, e le condizioni localizzative ed energetiche vanno fissate in un procedimento unico con tempi certi. In questa direzione vanno la legge lombarda, che la Giunta presenta come la prima di una Regione in materia [O, F022], le linee di indirizzo [F014] e le modifiche di novembre [F021]. Terna indica che approvare tutte le richieste lombarde richiederebbe di quadruplicare la capacità e che il prelievo non arriva tutto subito [O, F007].
+
+**La valutazione.** Un procedimento unico e criteri dichiarati rendono le decisioni più leggibili. Restano tre limiti. Le opere di rete a monte restano fuori dall'autorizzazione unica secondo la bozza [F014]. Il requisito sulle rinnovabili, per come è descritto, non garantisce copertura oraria né nuova capacità. A fine 2024 Terna osservava di non avere criteri di priorità specifici e che il settore mancava di un riconoscimento regolatorio proprio [O, F012]; la situazione può essere cambiata con le norme del 2026, ma non abbiamo letto atti di ARERA o del Ministero sui costi di rete. Infine una regola regionale non governa la rete nazionale, come osserva Legambiente [O, F022].
+
+### Comitati e associazioni critiche
+
+**La tesi.** Le autorizzazioni procedono progetto per progetto, mentre gli effetti si sommano. La rete indicata come «Stop Data Center» (altrove «No Data Center» [F007]) chiede di sospendere le autorizzazioni fino a un piano nazionale che stabilisca quanti impianti servono e dove, richiesta inviata il 9 ottobre 2026 a Governo e Ministero dell'Ambiente [O, F016]; i comitati pongono anche il tema delle garanzie e di chi paga le opere di rete [O, F011]. Nella nostra ricostruzione, la sospensione serve a decidere prima che le scelte diventino difficili da invertire. Il Comitato Salviamo il Suolo chiede di valutare gli effetti cumulativi [O, F007], come i comitati tra Milano e Pavia, che chiedono anche studi su inquinanti e calore [O, F017]. Legambiente Lombardia non chiede, nelle fonti lette, la moratoria: propone una norma nazionale, il contributo degli operatori a fotovoltaico e accumuli e di evitare il diesel di riserva [O, F022].
+
+**La valutazione.** La concentrazione territoriale che motiva la preoccupazione è documentata [D, F002, F018]. La richiesta di una valutazione cumulativa non dipende dall'esattezza delle cifre più contestate: gli impianti che condividono nodi di rete e territorio possono avere effetti che l'esame separato non coglie. Sono invece da dimostrare i singoli effetti quantitativi. Un comitato, citato dalla stampa, afferma che i 30 data center lombardi in valutazione ambientale consumerebbero il 10% del «fabbisogno energetico» italiano [O, F016], senza un calcolo. Se si intende il fabbisogno elettrico, sono circa 31 TWh [S, C10], cioè in media circa 1.040 GWh per sito, pari a 119 MW prelevati in continuo [S, C12, C13]: un valore compreso nell'intervallo del nostro sito ipotetico, ma ben sopra il caso base. Il totale è quasi tre volte la previsione Terna per tutti i data center italiani al 2030, riferita però a un orizzonte e a un perimetro che possono differire [S, C11]. È possibile in via aritmetica, non dimostrato. Sulla moratoria, la scelta dipende anche da come si pesano il rischio di decidere male e il costo di rinviare: le fonti lette non quantificano né l'uno né l'altro.
+
+### La ricerca
+
+La ricerca disponibile non forma un fronte unico e non arbitra la disputa. Il Politecnico di Milano descrive la distribuzione e la crescita delle potenze e osserva che gli impianti più grandi si collocano su aree ancora verdi [O, F018]. LBNL stima per gli Stati Uniti 176 TWh nel 2023, il 4,4% del consumo elettrico [D, F019], e per il 2028 un intervallo di 325-580 TWh [scenario, F019]: l'ampiezza dell'intervallo è essa stessa un'informazione. Il lavoro sui prezzi riguarda il mercato statunitense [F020]. L'IEA offre scenari globali [F001]. Tra le fonti raccolte non c'è uno studio italiano sottoposto a revisione su consumi o effetti sulla rete.
+
+### Dove stanno i disaccordi
+
+| Questione | Che cosa servirebbe per decidere |
+|---|---|
+| Quanta domanda si realizzerà | tasso di passaggio da richiesta ad allacciamento e profilo di prelievo |
+| Effetti su prezzi e bollette | un'analisi del mercato italiano |
+| Chi paga la rete | le regole sui contributi di connessione e sulle opere a monte |
+| Flessibilità | impegni contrattuali e dati di esercizio |
+| Effetti cumulativi | valutazione per nodo di rete e per area |
+| Contributo alle rinnovabili | distinzione tra certificati, copertura oraria e nuova capacità |
+
+## 3.8 Sotto quali ipotesi reggono le diverse letture [S]
+
+La lettura «l'effetto è gestibile» è più solida se si realizza una parte limitata delle richieste, il consumo resta vicino agli 11 TWh previsti per il 2030, i prelievi crescono gradualmente, le opere di rete sono programmate e pagate secondo regole chiare e la flessibilità promessa è verificabile.
+
+La lettura «il rischio è elevato» acquista forza se molti progetti grandi si concentrano sugli stessi nodi, entrano in esercizio più in fretta delle opere di rete e della nuova generazione, prelevano con continuità e i costi di adeguamento ricadono sulla generalità degli utenti.
+
+Le fonti raccolte non permettono di stabilire quale insieme di condizioni si stia verificando. Permettono di indicare che cosa controllare.
+
+## 3.9 Che cosa non sappiamo
+
+Mancano: il consumo effettivo dei data center in Italia e a Milano; il consumo elettrico di riferimento per Milano e Lombardia; fattore di utilizzo e PUE misurati in Italia; tempi e quota di trasformazione delle richieste in prelievi; la capacità dei singoli nodi di rete; la ripartizione dei costi di rete; la flessibilità disponibile; gli effetti sui prezzi; il testo definitivo delle modifiche regionali.
+
+Alcune di queste lacune potrebbero essere colmate con fonti pubbliche non ancora lette; altre richiedono dati che oggi, per quanto risulta dalle fonti raccolte, non sono pubblicati.

@@ -1,18 +1,20 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 07:38 (P4 completato)
+Ultimo aggiornamento: 2026-12-03 08:38 (P5 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 08:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
 
 ## Fase corrente
 
-PILOTA, capitolo 3 (Energia). P1-P4 completati. Prossimo: P5.
+PILOTA, capitolo 3 (Energia). P1-P5 completati. Prossimo: P6.
 
 ## Prossimo blocco
 
-**Blocco P5: bozza del capitolo 3** (2.500-3.500 parole, in `report/capitolo_3/`), con sezione "Le tesi a confronto" da `report/posizioni_energia.md`, dati e grafici di P3-P4 e schede F001-F022. Nessuna fonte nuova salvo lacune bloccanti; non rileggere fonti schedate (i controlli sulle fonti sono in P6).
+**Blocco P6: revisione** di `report/capitolo_3/capitolo_3.md`: controllo delle cifre sulle fonti (a partire dai punti aperti sotto) e controllo degli artifici retorici. Bozza P5: circa 3.500 parole di testo (3.730 con le tabelle), calcoli derivati in `dati/calcoli_capitolo3.csv` (`scripts/calcoli_capitolo.py`). Nessuna fonte nuova in P5.
+
+Punti aggiunti in P5: la scheda F012 dà la provincia di Milano al "~49% del totale", ma 9,2/18,59 fa pensare alla quota sulla Lombardia (il capitolo usa 31% su 30 GW): verificare e correggere la scheda; F002, riferimento del "+20-25% del carico"; F007, significato di "quadruplicare la capacità" e dei "15 GW"; F016, "fabbisogno energetico" o elettrico; grafico 1 mostra 144 GWh, testo 145 (valore 144,5); F006/F007, nome della rete di comitati.
 
 Risultati scenario (aggiornati in P4): base 427 GWh/anno (0,14% del fabbisogno 2024), intervallo 145-1.889 GWh/anno [S]; con lettura come prelievo il base scende a 328 GWh. Base del fattore di utilizzo 0,5 (era 0,6), allineato all'ipotesi LBNL [F019], che non è una misura.
 
@@ -26,7 +28,7 @@ Punti aperti per P6: ricontrollare sulla pagina le schede da sotto-agente (F013-
 - [x] P2 Compilazione parametri scenario con fonti in `scenari/pilota_energia.json` (2026-12-03)
 - [x] P3 Calcolo scenari e due grafici (`scripts/scenario_energia.py`, 2026-12-03)
 - [x] P4 Posizioni a confronto: `report/posizioni_energia.md`, fonti F013-F022 (2026-12-03)
-- [ ] P5 Bozza del capitolo
+- [x] P5 Bozza del capitolo: `report/capitolo_3/capitolo_3.md` (2026-12-03)
 - [ ] P6 Revisione: controllo cifre sulle fonti, controllo artifici retorici
 - [ ] P7 Rapporto finale del pilota
 
@@ -36,6 +38,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 | Blocco | Data e ora | Modello/i | Sessione prima | Sessione dopo | Settimana prima | Settimana dopo | Note |
 |---|---|---|---|---|---|---|---|
+| P5 | 2026-12-03 08:38 | coordinatore claude-sonnet-5-5; 1 sotto-agente revisore richiesto con modello opus | n.d. | n.d. | n.d. | n.d. | 0 fonti, 0 chiamate web; revisore ~67k token, 4 chiamate strumento |
 | P4 | 2026-12-03 07:38 | coordinatore claude-sonnet-5-5; 3 sotto-agenti richiesti con modello haiku | n.d. | n.d. | n.d. | n.d. | 10 fonti; sotto-agenti ~178k token, 33 chiamate strumento |
 | P3 | 2026-12-03 05:35-05:36 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | solo calcolo e grafici, 0 chiamate web |
 | P2 | 2026-12-03 02:35-02:45 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | solo lettura schede, 0 chiamate web |
@@ -57,6 +60,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 05:35 (P3): repo già nel workspace; `add_repo`/`register_repo_root` non necessari. Ramo `main` locale vecchio: primo push rifiutato (non fast-forward), riallineato a `origin/main`, push riuscito. Controllare sempre `git fetch` e `git checkout -B main origin/main` prima di lavorare. Nessun sotto-agente (scelta modello non verificata), nessun errore di limite.
 
 - [x] 2026-12-03 07:38 (P4): repo già nel workspace (HEAD staccato, riallineato con `git fetch` e `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` avviati con parametro modello `haiku`: parametro accettato, tutti conclusi; il modello effettivo non è verificabile dal coordinatore. Errori: studio Duke bloccato da anti-bot (non aggirato), pagine CEPR e StartupItalia non leggibili, Prealpina non letta (robots.txt non leggibile). Nessun errore di limite. Tetto di 10 fonti: 10 registrate, ma 11 pagine aperte come nuove (la raccolta Change.org è stata letta e scartata), più i tentativi falliti.
+
+- [x] 2026-12-03 08:38 (P5): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` con parametro modello `opus` (bilanciamento tesi e revisione): parametro accettato, concluso; modello effettivo non verificabile dal coordinatore. Nessun errore di limite.
 
 ## Note
 
