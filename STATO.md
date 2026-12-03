@@ -1,24 +1,25 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-02 23:50 (P1 completato, seconda esecuzione)
+Ultimo aggiornamento: 2026-12-03 02:45 (P2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 02:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 3 ore termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 3 ore termina subito.)
 
 ## Fase corrente
 
-PILOTA, capitolo 3 (Energia). P1 completato: 12 fonti schedate (F001-F012). Prossimo: P2.
+PILOTA, capitolo 3 (Energia). P1 e P2 completati. Prossimo: P3.
 
 ## Prossimo blocco
 
-**Blocco P2: compilare i parametri dello scenario in `scenari/pilota_energia.json`**, ognuno con ID fonte ed etichetta [D]/[S]/[O], leggendo solo le schede F001-F012.
-Punti aperti da P1: (1) F001 titolo/data; (2) confermare su EUR-Lex soglia 500 kW e scadenze del Reg. 2024/1364 (F008); (3) consumo reale italiano: nessun dato primario trovato (F009 e F010 sono di parte/secondari, F010 incoerente su 3,91 TWh): trattare come incertezza, intervallo; (4) definizioni diverse di potenza: 287 MW IDA (F010), 800 MW nominali connessi Terna (F007), 170 MW in esercizio al 31/12/2024 (F012); (5) conferma Terna primaria dei 95 GW (F006) non trovata: restano 30 GW a fine 2024 (F012) e 48,6 GW Lombardia (F007); (6) ARERA, documenti dei proponenti a Milano e rapporto Terna >100 GW (Teleborsa 14 ott 2026, pagina non leggibile) non schedati: eventuali fonti extra in P4.
+**Blocco P3: calcolo scenari e due grafici** con `scripts/scenario_energia.py` (esiste già uno scheletro: verificarlo e adattarlo al nuovo formato del JSON: `fonte` è una lista, `etichetta`, parametri con `"escluso": true` e valori null da saltare; `consumo_dc_italia_2024_twh` ha base null). Formule: energia IT = carico_it_mw × fattore_utilizzo × 8760 / 1000 [GWh]; totale = IT × PUE; quota = totale / consumo_riferimento. Output in `dati/` (CSV) e grafici in `report/` (leggere prima la skill dataviz). Scenari: min/base/max e sensibilità a un parametro per volta; confronto con denominatori (fabbisogno nazionale, picco 58,5 GW, 11 TWh Terna al 2030 = ~1,26 GW medi).
+Avvertenze da portare nel capitolo: fattore di utilizzo senza fonte (ipotesi [S]); carico IT derivato da richieste di prelievo Terna (sovrastima ~PUE); manca denominatore Milano/Lombardia; WUE e calore escluse (capitolo 4).
+Punti aperti da P1 ancora validi: F001 titolo/data; conferma EUR-Lex di soglia 500 kW; consumo reale italiano senza dato primario; definizioni di potenza (287 MW IDA, 800 MW Terna, 170 MW in esercizio); 95 GW (F006) non confermati.
 
 ## Piano dei blocchi del pilota
 
 - [x] P1 Ricerca e schedatura fonti (12/12, due esecuzioni)
-- [ ] P2 Compilazione parametri scenario con fonti in `scenari/pilota_energia.json`
+- [x] P2 Compilazione parametri scenario con fonti in `scenari/pilota_energia.json` (2026-12-03)
 - [ ] P3 Calcolo scenari e due grafici (`scripts/scenario_energia.py`)
 - [ ] P4 Posizioni a confronto: schede per attore (proponenti, istituzioni, comitati, accademici)
 - [ ] P5 Bozza del capitolo
@@ -31,6 +32,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 | Blocco | Data e ora | Modello/i | Sessione prima | Sessione dopo | Settimana prima | Settimana dopo | Note |
 |---|---|---|---|---|---|---|---|
+| P2 | 2026-12-03 02:35-02:45 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | solo lettura schede, 0 chiamate web |
 | P1 (2/2) | 2026-12-02 23:35-23:50 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | 5 fonti, ~11 chiamate web |
 | P1 (1/2) | 2026-12-02 20:35-20:50 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | 7 fonti, ~10 chiamate web |
 
@@ -43,6 +45,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [ ] Un'attività pianificata può essere collegata a un Project?
 - [ ] Quante esecuzioni pianificate consente il piano Pro?
 - [ ] Il consumo per fonte schedata (media) e per capitolo: base per stimare il libro intero.
+
+- [x] 2026-12-03 02:35: repo già nel workspace (HEAD staccato, ripristinato main), push del marcatore riuscito, nessun errore di limite, nessun sotto-agente (blocco di sola compilazione, non necessario).
 
 ## Note
 
