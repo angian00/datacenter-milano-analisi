@@ -3,9 +3,9 @@ min,fabbisogno nazionale 2024,311900,GWh/anno,0.046,F009 F003
 min,fabbisogno nazionale previsto 2030,362000,GWh/anno,0.04,F003
 min,consumo data center Italia previsto 2030 (Terna),11000,GWh/anno,1.31,F003
 min,picco di carico nazionale (prelievo max del sito),58500,MW,0.094,F009
-base,fabbisogno nazionale 2024,311900,GWh/anno,0.164,F009 F003
-base,fabbisogno nazionale previsto 2030,362000,GWh/anno,0.142,F003
-base,consumo data center Italia previsto 2030 (Terna),11000,GWh/anno,4.66,F003
+base,fabbisogno nazionale 2024,311900,GWh/anno,0.137,F009 F003
+base,fabbisogno nazionale previsto 2030,362000,GWh/anno,0.118,F003
+base,consumo data center Italia previsto 2030 (Terna),11000,GWh/anno,3.88,F003
 base,picco di carico nazionale (prelievo max del sito),58500,MW,0.167,F009
 max,fabbisogno nazionale 2024,311900,GWh/anno,0.606,F009 F003
 max,fabbisogno nazionale previsto 2030,362000,GWh/anno,0.522,F003

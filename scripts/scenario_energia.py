@@ -117,7 +117,7 @@ def grafici(par, scenari, sensibilita, cartella: Path):
     testi(fig, "Consumo elettrico annuo di un sito data center: tre scenari",
           f"Quota sul fabbisogno elettrico italiano 2024 ({numero(rif / 1000, 1)} TWh) [F009, F003]",
           "Stime proprie [S]. Carico IT ancorato alle richieste di connessione [F002, F012]; PUE [F005, F008, F010];\n"
-          "fattore di utilizzo: ipotesi senza fonte. Minimo e massimo combinano tutti gli estremi (casi limite).")
+          "fattore di utilizzo: ipotesi, base come in LBNL [F019]. Minimo e massimo combinano tutti gli estremi (casi limite).")
     fig.tight_layout(rect=(0, 0.09, 1, 0.84))
     fig.savefig(cartella / "energia_scenari.png", dpi=200)
     plt.close(fig)
@@ -153,7 +153,7 @@ def grafici(par, scenari, sensibilita, cartella: Path):
     testi(fig, "Quale ipotesi sposta di più il risultato",
           f"Un parametro per volta, gli altri al caso base. 1% del fabbisogno 2024 = {numero(rif / 100)} GWh [F009, F003]",
           "Stime proprie [S]. L'ampiezza di ogni barra dipende dall'intervallo scelto per quel parametro;\n"
-          "quello del fattore di utilizzo è un'ipotesi senza fonte.")
+          "quello del fattore di utilizzo è un'ipotesi (base come in LBNL [F019]).")
     fig.tight_layout(rect=(0, 0.09, 1, 0.84))
     fig.savefig(cartella / "energia_sensibilita.png", dpi=200)
     plt.close(fig)

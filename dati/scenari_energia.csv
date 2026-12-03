@@ -1,4 +1,4 @@
 scenario,carico_it_mw,fattore_utilizzo,pue,energia_it_GWh,energia_totale_GWh,quota_fabbisogno_nazionale_pct,potenza_media_MW,prelievo_max_MW
 min,50,0.3,1.1,131.4,144.5,0.046,16.5,55.0
-base,75,0.6,1.3,394.2,512.5,0.164,58.5,97.5
+base,75,0.5,1.3,328.5,427.1,0.137,48.8,97.5
 max,140,1.0,1.54,1226.4,1888.7,0.606,215.6,215.6

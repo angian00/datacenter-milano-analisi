@@ -1,5 +1,5 @@
 parametro,minimo,massimo,valore_basso_GWh,valore_base_GWh,valore_alto_GWh,ampiezza_GWh
-carico_it_mw,50,140,341.6,512.5,956.6,615.0
-fattore_utilizzo,0.3,1.0,256.2,512.5,854.1,597.9
-pue,1.1,1.54,433.6,512.5,607.1,173.5
-lettura_potenza,prelievo,IT,394.2,512.5,512.5,118.3
+carico_it_mw,50,140,284.7,427.1,797.2,512.5
+fattore_utilizzo,0.3,1.0,256.2,427.1,854.1,597.9
+pue,1.1,1.54,361.4,427.1,505.9,144.5
+lettura_potenza,prelievo,IT,328.5,427.1,427.1,98.6
