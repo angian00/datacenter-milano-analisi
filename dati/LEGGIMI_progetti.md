@@ -10,6 +10,10 @@ Ricerca web su procedimenti regionali e ministeriali, comunicati e stampa per Lo
 
 Resto d'Italia e Lombardia rimasta fuori: 10 pagine aperte (9 nuove, F034-F042, più il comunicato F025 già schedato), tre sotto-agenti con ricerche web. Nessun progetto trovato per l'area di Como né per Campania, Sicilia, Abruzzo; nessuna pagina letta per progetti nominati in Veneto, Emilia-Romagna, Lazio, Toscana. L'assenza di righe non indica assenza di progetti.
 
+## Criterio di ricerca (R3, 2026-12-03)
+
+Fonti primarie e stato per le righe lombarde, aggiornamenti su altre regioni: 10 fonti nuove (F043-F052), tre sotto-agenti. Aggiunte P024-P027. Adriatic DC non aggiornato (pagina non leggibile); Trino 2026 non coperto. P024 e P027 sono parti dei programmi P014 e P013: non sommare.
+
 ## Righe di programma
 
 P013-P016 sono programmi multi-sito: possono sovrapporsi alle righe dei singoli siti (per esempio P009, P010, P019). Gli investimenti non vanno sommati tra righe.

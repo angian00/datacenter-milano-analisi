@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 20:37 (R2 completato)
+Ultimo aggiornamento: 2026-12-03 (R3 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 21:05. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -15,8 +15,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 **Fase LIBRO, onda 0: rassegna dei progetti previsti (capitolo 10, voce A012), prima del capitolo 1.**
 - [x] R1 (2026-12-03): 12 righe in `dati/progetti_data_center.csv` (schema in `dati/LEGGIMI_progetti.md`), fonti F025-F033.
 - [x] R2 (2026-12-03): dataset a 23 righe (P013-P023), fonti F034-F042, integrazione alla scheda F025.
-- R3 (prossimo): stato di avanzamento e posizioni per ogni riga; altre fonti primarie per P002-P005 (pagine MASE non leggibili con WebFetch) e per i programmi P013-P016. Tracce non aperte: QuiBrescia 7/8/2026 su Travagliato (BS, 300 MW nel titolo); pagina regionale sui procedimenti autorizzatori; Moncalieri (576 MW in un titolo); Energy Vault Sardegna 100 MW (titolo Milano Finanza, da confrontare con 30 MW); aggiornamenti 2026 su Adriatic DC; sette impianti in altre regioni non coperte. Per il capitolo 8: proposta MIMIT di linee guida nazionali (Teleborsa 27/11/2026, non letta).
-- R4: controllo cifre con sotto-agente `opus` (le schede haiku non sono verificate; date di F032 e F033 da riscontrare; elenco programmi nell'integrazione a F025; sovrapposizioni tra programmi e siti), tabella di sintesi e note di completezza.
+- [x] R3 (2026-12-03): 10 fonti (F043-F052), dataset a 27 righe (P024-P027), posizioni e stato aggiornati dove trovati. Per il capitolo 8: F043 (procedimento unico, soglie 50-300 MWt) e F052 (proposta MIMIT di linee guida, solo stampa, testo non letto).
+- R4 (prossimo): controllo cifre con sotto-agente `opus` (le schede haiku non sono verificate), in particolare: elenco programmi nell'integrazione a F025; Tavazzano nel programma Vantage (assente nel decreto F044); date di F032, F033, F047 (dal nome del file), F050 (anno mancante); MXP2 = 32 MW IT (F049) e Settimo Milanese (F044); sovrapposizioni programmi/siti. Poi tabella di sintesi e note di completezza. Tracce non aperte, da dichiarare come lacune: Adriatic DC 2026, Trino 2026, EdgeConneX ed Equinix (atti), P002-P005 (stato).
 - Poi onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -75,6 +75,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 - [x] 2026-12-03 20:07 (R1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `haiku`: parametro accettato, tutti conclusi; modello effettivo non verificabile. Errori: WebFetch client_error su quattro pagine va.mite.gov.it e su QuiComo (non aggirati). `scripts/fonti_registro.py add` ha troncato il registro per una virgola non protetta nella riga F001 (presente da P6): ripristinato da git, riga corretta, scrittura resa atomica, controllo aggiunto in `check`. Nessun errore di limite.
 - [x] 2026-12-03 20:37 (R2): clone già nel workspace, riallineato con `git checkout -B main origin/main`, push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `haiku`: parametro accettato, tutti conclusi; modello effettivo non verificabile. 10 pagine aperte (9 fonti nuove). Un sotto-agente ha riaperto il comunicato F025, già schedato (deroga non prevista alla regola di non rilettura; ha però fatto emergere i programmi non riportati nella prima scheda). Nessun errore di limite.
+- [x] 2026-12-03 21:05 (R3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `haiku`: parametro accettato, tutti conclusi; modello effettivo non verificabile. 10 fonti nuove (al tetto). Un tentativo di lettura fallito (AccessNewswire, Adriatic DC). Nessun errore di limite.
 
 ## Note
 

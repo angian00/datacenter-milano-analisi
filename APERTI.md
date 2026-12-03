@@ -27,6 +27,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
 
 - Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
+- Avanzamento (R3): 27 righe (F043-F052); prime potenze IT, solo dichiarate dai proponenti (P023, P024). Nessuna potenza di prelievo. Restano non verificati lo stato di P002-P005 e la relazione P001-P002; Adriatic DC non aggiornato.
 - Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
@@ -42,6 +43,8 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
   - Regione Lombardia, procedimenti per data center e valutazione ambientale (pagina letta il 2026-12-03; rimanda a legge, DGR e guide, non elenca progetti): https://www.regione.lombardia.it/ambiente-e-territorio/red-procedimenti-autorizzatori-progetti-data-center
   - Regione Lombardia, procedimento unico centri dati (F013).
   - MASE, portale Valutazioni ambientali, https://va.mite.gov.it : una scheda per procedimento (F026-F029); non leggibile con WebFetch, "non verificato" come modalità di consultazione.
+
+- Avanzamento (R3): Regione Lombardia, pagina di presentazione del procedimento unico, con competenza regionale per 50-300 MWt (F043); decreti di nomina dei commissari su presidenza.governo.it, sezione Amministrazione trasparente (F044); documenti MASE raggiungibili come singolo file `va.mite.gov.it/File/Documento/<numero>` (F045) anche quando la scheda del procedimento non si legge; comunicati comunali (F047).
 
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
 - Capitoli: 3, 8, 9
@@ -99,6 +102,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: comunicati, osservazioni e petizioni dalle fonti dirette, non solo dalla stampa.
 - Perché: nel pilota le posizioni dei proponenti hanno fonti dirette, quelle dei comitati vengono da articoli: squilibrio da correggere.
 - Assunzione provvisoria: attribuire come [O] con la testata come fonte e dichiararlo.
+- Avanzamento (R3): un comunicato diretto di un ente locale (Zibido, F047); nessun documento diretto di comitati.
 
 ## Risolti
 
