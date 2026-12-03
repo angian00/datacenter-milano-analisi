@@ -1,26 +1,22 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 08:38 (P5 completato)
+Ultimo aggiornamento: 2026-12-03 09:41 (P6 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 09:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
 
 ## Fase corrente
 
-PILOTA, capitolo 3 (Energia). P1-P5 completati. Prossimo: P6.
+PILOTA, capitolo 3 (Energia). P1-P6 completati. Prossimo: P7.
 
 ## Prossimo blocco
 
-**Blocco P6: revisione** di `report/capitolo_3/capitolo_3.md`: controllo delle cifre sulle fonti (a partire dai punti aperti sotto) e controllo degli artifici retorici. Bozza P5: circa 3.500 parole di testo (3.730 con le tabelle), calcoli derivati in `dati/calcoli_capitolo3.csv` (`scripts/calcoli_capitolo.py`). Nessuna fonte nuova in P5.
+**Blocco P7: rapporto finale del pilota** (consumo di budget, problemi incontrati, esito delle verifiche aperte, stima per il libro intero). Si scrive dai rapporti in `report/avanzamento/` e da questo file, senza fonti nuove.
 
-Punti aggiunti in P5: la scheda F012 dà la provincia di Milano al "~49% del totale", ma 9,2/18,59 fa pensare alla quota sulla Lombardia (il capitolo usa 31% su 30 GW): verificare e correggere la scheda; F002, riferimento del "+20-25% del carico"; F007, significato di "quadruplicare la capacità" e dei "15 GW"; F016, "fabbisogno energetico" o elettrico; grafico 1 mostra 144 GWh, testo 145 (valore 144,5); F006/F007, nome della rete di comitati.
+Esito P6: capitolo rivisto (circa 4.000 parole con tabelle e note, sopra il tetto di 3.500: da accorciare in una revisione del libro). Fonti ora 24 (F023 punta Terna luglio 2026, F024 Il Sole 24 Ore). Caso base invariato: 427 GWh/anno, intervallo 145-1.889 [S].
 
-Risultati scenario (aggiornati in P4): base 427 GWh/anno (0,14% del fabbisogno 2024), intervallo 145-1.889 GWh/anno [S]; con lettura come prelievo il base scende a 328 GWh. Base del fattore di utilizzo 0,5 (era 0,6), allineato all'ipotesi LBNL [F019], che non è una misura.
-
-Avvertenze per il capitolo: carico IT derivato da richieste di prelievo Terna; manca denominatore elettrico Milano/Lombardia; WUE e calore esclusi (capitolo 4); modifiche del 30/11/2026 alla L.R. 11/2026 note solo da stampa [F021].
-
-Punti aperti per P6: ricontrollare sulla pagina le schede da sotto-agente (F013-F017, F020); testo delle modifiche sul BURL; picco 58,5 GW solo da F009; F001 titolo/data; soglia 500 kW su EUR-Lex; consumo reale italiano; definizioni di potenza (287 MW IDA, ~609 MW impliciti PoliMi, 800 MW Terna, 170 MW); 95 GW non confermati. Lacune: flessibilità (studio Duke non accessibile), atti ARERA/MASE sui costi di rete, documenti propri dei comitati, sito Cederna.
+Punti rimasti aperti (da riportare in P7, non bloccanti): testo delle modifiche del 30/11/2026 sul BURL non trovato; punta annuale 2026 (usata quella di luglio); Lombardia 46 o 49 GW ad agosto 2026; 95 GW senza fonte primaria; approvazione delle linee di indirizzo (F014) non verificata; consumo reale italiano e denominatore elettrico Milano/Lombardia mancanti; definizioni di potenza; flessibilità, atti ARERA/MASE, documenti dei comitati, sito Cederna. `report/posizioni_energia.md` non aggiornato: il capitolo lo supera (per esempio "residenti" invece di "utenti finali", "speculative" invece di "connessioni fantasma").
 
 ## Piano dei blocchi del pilota
 
@@ -29,7 +25,7 @@ Punti aperti per P6: ricontrollare sulla pagina le schede da sotto-agente (F013-
 - [x] P3 Calcolo scenari e due grafici (`scripts/scenario_energia.py`, 2026-12-03)
 - [x] P4 Posizioni a confronto: `report/posizioni_energia.md`, fonti F013-F022 (2026-12-03)
 - [x] P5 Bozza del capitolo: `report/capitolo_3/capitolo_3.md` (2026-12-03)
-- [ ] P6 Revisione: controllo cifre sulle fonti, controllo artifici retorici
+- [x] P6 Revisione: controllo cifre sulle fonti, controllo artifici retorici (2026-12-03)
 - [ ] P7 Rapporto finale del pilota
 
 ## Registro dei consumi (compilare a mano dopo ogni esecuzione)
@@ -38,6 +34,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 | Blocco | Data e ora | Modello/i | Sessione prima | Sessione dopo | Settimana prima | Settimana dopo | Note |
 |---|---|---|---|---|---|---|---|
+| P6 | 2026-12-03 09:41 | coordinatore claude-sonnet-5-5; 3 sotto-agenti sonnet (verifica cifre), 1 opus (artifici retorici) | n.d. | n.d. | n.d. | n.d. | 2 fonti nuove; sotto-agenti ~327k token, ~95 chiamate strumento |
 | P5 | 2026-12-03 08:38 | coordinatore claude-sonnet-5-5; 1 sotto-agente revisore richiesto con modello opus | n.d. | n.d. | n.d. | n.d. | 0 fonti, 0 chiamate web; revisore ~67k token, 4 chiamate strumento |
 | P4 | 2026-12-03 07:38 | coordinatore claude-sonnet-5-5; 3 sotto-agenti richiesti con modello haiku | n.d. | n.d. | n.d. | n.d. | 10 fonti; sotto-agenti ~178k token, 33 chiamate strumento |
 | P3 | 2026-12-03 05:35-05:36 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | solo calcolo e grafici, 0 chiamate web |
@@ -62,6 +59,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 07:38 (P4): repo già nel workspace (HEAD staccato, riallineato con `git fetch` e `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` avviati con parametro modello `haiku`: parametro accettato, tutti conclusi; il modello effettivo non è verificabile dal coordinatore. Errori: studio Duke bloccato da anti-bot (non aggirato), pagine CEPR e StartupItalia non leggibili, Prealpina non letta (robots.txt non leggibile). Nessun errore di limite. Tetto di 10 fonti: 10 registrate, ma 11 pagine aperte come nuove (la raccolta Change.org è stata letta e scartata), più i tentativi falliti.
 
 - [x] 2026-12-03 08:38 (P5): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` con parametro modello `opus` (bilanciamento tesi e revisione): parametro accettato, concluso; modello effettivo non verificabile dal coordinatore. Nessun errore di limite.
+
+- [x] 2026-12-03 09:41 (P6): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Sotto-agenti `general-purpose`: tre richiesti con modello `sonnet` e uno con `opus`, parametri accettati, tutti conclusi; modello effettivo non verificabile dal coordinatore. Errori: pagina IEA di F001 non leggibile (letto il PDF), EUR-Lex HTML solo metadati (letto il PDF). Nessun errore di limite. Nota: P6 richiede di rileggere fonti già schedate, in deroga mirata al tetto di CLAUDE.md.
 
 ## Note
 

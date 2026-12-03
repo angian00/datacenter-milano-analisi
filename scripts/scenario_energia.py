@@ -206,7 +206,7 @@ def main():
             {"scenario": s, "confronto": "consumo data center Italia previsto 2030 (Terna)", "denominatore": terna,
              "unita": "GWh/anno", "quota_pct": round(100 * r["energia_totale_GWh"] / terna, 2), "fonti": "F003"},
             {"scenario": s, "confronto": "picco di carico nazionale (prelievo max del sito)", "denominatore": picco,
-             "unita": "MW", "quota_pct": round(100 * r["prelievo_max_MW"] / picco, 3), "fonti": "F009"},
+             "unita": "MW", "quota_pct": round(100 * r["prelievo_max_MW"] / picco, 3), "fonti": "F023"},
         ]
 
     dati = RADICE / "dati"

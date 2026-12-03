@@ -28,11 +28,13 @@ CALCOLI = [
     ("C12", "Consumo medio per sito se 30 siti facessero il 10% del fabbisogno", "0.10*311.9/30*1000", "GWh/anno", "F003 F016"),
     ("C13", "Potenza media continua per sito nello stesso caso", "0.10*311.9/30*1000000/8760", "MW", "F003 F016"),
     ("C14", "Crescita del fabbisogno nazionale 2024-2030 prevista", "362-312", "TWh", "F003"),
-    ("C15", "10 GW rispetto al picco nazionale", "100*10/58.5", "%", "F002 F009"),
-    ("C16", "10 GW rispetto al carico medio 2024", "100*10/(311.9*1000/8760)", "%", "F002 F003 F009"),
+    ("C15", "10 GW rispetto al picco nazionale", "100*10/57.94", "%", "F002 F023"),
+    ("C16", "10 GW rispetto al carico medio 2024", "100*10/(311.9*1000/8760)", "%", "F002 F003"),
     ("C17", "Energia di 2 GW prelevati in continuo", "2*8760/1000", "TWh/anno", "F007"),
     ("C18", "Potenza media equivalente a 12 TWh/anno", "12000/8760", "GW", "F009"),
     ("C19", "Potenza media equivalente a 15 TWh/anno", "15000/8760", "GW", "F009"),
+    ("C20", "Richieste lombarde rispetto ai 15 GW citati dalla stampa", "48.6/15", "volte", "F007"),
+    ("C21", "Consumo medio per sito (C12) rispetto al sito base", f"0.10*311.9/30*1000/{e}", "volte", "F003 F016"),
 ]
 
 with open(R / "dati/calcoli_capitolo3.csv", "w", newline="", encoding="utf-8") as f:
