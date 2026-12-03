@@ -24,6 +24,7 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 - Estrazione, normalizzazione, schede di fonte: modello piccolo e veloce.
 - Sintesi di capitolo, confronto tra fonti, controllo delle cifre: modello intermedio.
 - Impostazione degli scenari quantitativi, bilanciamento delle tesi opposte, revisione finale: modello più forte, solo in questi punti.
+- Decisione dell'utente (2026-12-03): il budget non è un vincolo stretto; usare il modello Opus 5.5 (`opus`) dove dà valore aggiunto: sintesi di capitolo, confronto tra fonti con posizioni opposte, controllo delle cifre sui punti critici, scenari, revisione. Estrazione e schede restano sul modello piccolo. Il coordinatore dei lanci pianificati resta Sonnet 5.5.
 - Se un modello non è disponibile o rifiuta, scala al successivo disponibile e annotalo nel rapporto. Annota sempre il modello usato per ogni fase in `STATO.md`.
 
 ## Regole sulle prove
@@ -43,9 +44,9 @@ Aggettivi valutativi non supportati ("enorme", "devastante", "rivoluzionario"), 
 ## Punti aperti e interventi umani
 
 - `APERTI.md` è l'unico elenco dei punti aperti. Ogni voce ha ID, tipo (bloccante o non), chi (agente o umano), assunzione provvisoria e stato.
-- Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, dati del caso Cederna, misure sul suo account) va a stato `umano`.
+- Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, misure sul suo account). Il caso Cederna si tratta solo con fonti pubbliche e stampa (l'utente non può chiedere accessi agli atti) va a stato `umano`.
 - Non fermare mai il lavoro per un punto aperto. Prosegui con l'assunzione provvisoria scritta nella voce e marca nel testo ogni affermazione che ne dipende con `⟦DA CONFERMARE: Axxx⟧` (un marcatore per ID). Una voce bloccante ferma solo il capitolo che ne dipende: passa a un altro capitolo.
-- Apri subito, non a fine capitolo, le voci a lunga latenza (richieste di atti, documenti del caso Cederna) e quelle che fissano parametri o convenzioni centrali (definizione di potenza, denominatore).
+- Apri subito, non a fine capitolo, le voci a lunga latenza (ricerche lunghe di documenti pubblici) e quelle che fissano parametri o convenzioni centrali (definizione di potenza, denominatore).
 - Prima di generare PDF o Artifacts esegui `python3 scripts/controlla_aperti.py --blocca`: se fallisce, non generare. Il controllo segnala anche marcatori con ID sconosciuto o già risolto.
 - Notifiche all'utente (SendUserMessage): subito solo per voci bloccanti nuove; per il resto un riepilogo di una pagina a fine capitolo, con al massimo 5 domande in ordine di impatto.
 - I documenti forniti dall'utente stanno in `fonti/forniti/` (vedi `fonti/forniti/LEGGIMI.md`).

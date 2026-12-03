@@ -11,49 +11,29 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - **Stato**: `agente` o `umano` (in attesa di chi è indicato) → `risposto` (l'umano ha risposto, l'agente deve applicare) → `risolto`.
 - Risposte: scrivile sotto la voce, nel campo "Risposta", oppure dillo in chat. I documenti vanno in `fonti/forniti/` citando l'ID della voce.
 
-## Richiedono un umano (in ordine di priorità)
+## Richiedono un umano
 
-### A001 · Dati del sito ex cotonificio Cederna
-- Capitoli: 10, 11
-- Tipo: bloccante
-- Chi: umano
-- Stato: umano
-- Serve: proprietà, superficie, stato autorizzativo, eventuale progetto proposto (potenza, raffreddamento, allacciamento) e i documenti pubblici o gli atti disponibili.
-- Perché: il capitolo 10 e gli scenari del capitolo 11 dipendono da questi parametri. Alcuni atti hanno tempi lunghi (per esempio un accesso agli atti): conviene chiederli subito.
-- Assunzione provvisoria: il sito è trattato come caso ipotetico con intervalli di parametri dichiarati [S]; nessun dato attribuito al sito reale.
-- Risposta:
-
-### A002 · Convenzione di potenza per tutto il libro
-- Capitoli: 3, 4-11
-- Tipo: bloccante per il capitolo 11; non bloccante prima
-- Chi: umano
-- Stato: umano
-- Serve: scegliere quale grandezza usare come riferimento: potenza IT, potenza di prelievo (con PUE) o potenza richiesta in connessione.
-- Perché: il capitolo 3 cita cifre con definizioni diverse; senza una convenzione unica i capitoli non sono confrontabili.
-- Assunzione provvisoria: riportare sempre due grandezze etichettate (potenza IT e potenza di prelievo) e dichiarare la definizione usata da ciascuna fonte.
-- Risposta:
-
-### A003 · Denominatore di riferimento per le quote di consumo
-- Capitoli: 3, 6, 11
-- Tipo: non bloccante
-- Chi: umano (decisione); i dati li cerca l'agente in A009
-- Stato: umano
-- Serve: decidere se le quote si calcolano rispetto a Milano, alla Lombardia o all'Italia.
-- Perché: il capitolo 3 non ha un denominatore elettrico per Milano e Lombardia; la quota dipende dalla scelta.
-- Assunzione provvisoria: mostrare entrambe le quote (Lombardia e Italia) con la fonte del denominatore.
-- Risposta:
-
-### A004 · Misura del consumo di quota del piano
-- Capitoli: tutti (decide il ritmo del libro)
-- Tipo: non bloccante
-- Chi: umano
-- Stato: umano
-- Serve: leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana prima e dopo il prossimo capitolo.
-- Perché: nel pilota non è stato misurato; senza questo dato non si sa se il libro entra nel budget.
-- Assunzione provvisoria: stima [S] in `scenari/stima_libro.json` (63-103 esecuzioni e 4,4-9,9 milioni di token di sotto-agenti, base di un solo capitolo).
-- Risposta:
+(nessuno al momento)
 
 ## Chiudibili dall'agente
+
+### A012 · Stato di avanzamento del progetto Cederna dalla stampa
+- Capitoli: 10, 11
+- Tipo: bloccante per il capitolo 10
+- Chi: agente (nessun dato dall'utente: non può fare accesso agli atti)
+- Stato: agente
+- Serve: raccogliere le notizie di stampa e le comunicazioni pubbliche sullo stato del progetto (proponente, potenza dichiarata, autorizzazioni, posizioni di comuni e comitati), con data e testata, distinguendo fatti [D via stampa] da posizioni [O].
+- Perché: sostituisce la raccolta dei dati dal sito (A001, risolta con questa riformulazione). Il capitolo 10 diventa una cronologia documentata, non uno scenario sul sito reale.
+- Assunzione provvisoria: nessuna cifra sul sito reale se non attribuita a una testata; gli scenari del capitolo 11 restano su un sito ipotetico con intervalli [S].
+
+### A013 · Coordinate della documentazione pubblica sul caso Cederna
+- Capitoli: 10
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
+- Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico.
+- Assunzione provvisoria: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
 
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
 - Capitoli: 3, 8, 9
@@ -114,7 +94,22 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 
 ## Risolti
 
-(nessuno)
+### A001 · Dati del sito ex cotonificio Cederna (riformulata)
+- Risposta (2026-12-03): l'utente non può chiedere l'accesso agli atti; invece del caso d'uso con dati del sito, raccogliere le notizie di stampa sullo stato di avanzamento o indicare coordinate di altra documentazione.
+- Applicata: sostituita da A012 (stampa) e A013 (coordinate); il capitolo 10 diventa una cronologia documentata.
+- Stato: risolto
+
+### A002 · Convenzione di potenza per tutto il libro
+- Risposta (2026-12-03): confermata l'assunzione provvisoria. Riportare sempre due grandezze etichettate (potenza IT e potenza di prelievo) e dichiarare la definizione usata da ciascuna fonte.
+- Stato: risolto
+
+### A003 · Denominatore di riferimento per le quote di consumo
+- Risposta (2026-12-03): rispetto alla Lombardia. Il dato primario è cercato in A009; l'Italia resta come termine di confronto secondario.
+- Stato: risolto
+
+### A004 · Misura del consumo di quota del piano
+- Risposta (2026-12-03): non necessaria; consumo di quota molto basso finora. Si aumenta la frequenza dei lanci (ogni 30 minuti) e si usa il modello Opus 5.5 dove dà valore aggiunto (vedi CLAUDE.md). Continuare ad annotare il modello usato.
+- Stato: risolto
 
 ## Verifiche di piattaforma (non sono punti del libro)
 

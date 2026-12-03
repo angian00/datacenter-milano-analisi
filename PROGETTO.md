@@ -4,7 +4,7 @@
 
 Quali sono i benefici e i costi documentabili della costruzione di data center in Italia, con
 attenzione a Milano e all'area lombarda? Cosa dicono i dati, cosa è incerto, e come cambiano le
-conclusioni al variare delle ipotesi? Caso di studio: sito dell'ex cotonificio Cederna.
+conclusioni al variare delle ipotesi? Caso di studio: ex cotonificio Cederna, trattato con fonti pubbliche e stampa (cronologia documentata dello stato del progetto); gli scenari quantitativi usano un sito ipotetico con intervalli dichiarati.
 
 ## Prodotti finali
 
@@ -29,7 +29,7 @@ conclusioni al variare delle ipotesi? Caso di studio: sito dell'ex cotonificio C
 7. Economia e lavoro: investimenti, occupazione, gettito
 8. Quadro normativo e autorizzativo italiano ed europeo
 9. Milano e Lombardia: progetti, attori, posizioni
-10. Caso di studio: ex cotonificio Cederna
+10. Caso di studio: ex cotonificio Cederna (cronologia documentata da stampa e fonti pubbliche, nessun dato riservato; vedi A012, A013)
 11. Scenari alternativi e analisi di sensibilità
 12. Sintesi: cosa dicono le prove
 
@@ -49,3 +49,8 @@ Prodotti attesi:
 
 Il capitolo e i dati dei grafici sono scritti in formati strutturati (Markdown e CSV/JSON in `report/` e `dati/`)
 da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non si fa due volte.
+
+## Piano a ondate (2026-12-03)
+
+- Onda 1: capitoli 1, 2, 8. Onda 2: 4, 6, 7, 5. Onda 3: 9, 10, 11, 12. Onda 4: assemblaggio (accorciare il capitolo 3, revisione complessiva, PDF, Artifacts).
+- Ogni capitolo: 5-8 blocchi (ricerca e schede; confronto posizioni; bozza; controllo cifre e artifici; chiusura). Un blocco per lancio.

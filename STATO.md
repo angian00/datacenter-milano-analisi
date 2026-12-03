@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 (pilota concluso; gestione dei punti aperti implementata)
+Ultimo aggiornamento: 2026-12-03 16:50 (risposte A001-A004 applicate; attività da riattivare ogni 30 minuti)
 
 ## Esecuzione in corso
 
-Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -12,7 +12,12 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 
 ## Prossimo blocco
 
-**Nessun blocco in esecuzione.** Il pilota è concluso e l'attività pianificata è disattivata (si è spenta da sola il 2026-12-03 alle 11:35). In attesa di: (1) piano a blocchi dei capitoli 1-12, da approvare; (2) risposte ai punti `umano` di `APERTI.md` (A001-A004). Prima di riattivare i lanci, aggiornare il prompt con la lettura di `APERTI.md` (vedi `CLAUDE.md`).
+**Fase LIBRO, onda 1.** Piano a ondate in `PROGETTO.md` (avvio confermato dall'utente il 2026-12-03 con le risposte ai punti aperti):
+- Onda 1: capitoli 1, 2, 8. Onda 2: 4, 6, 7, 5. Onda 3: 9, 10, 11, 12. Onda 4: assemblaggio (accorciare il cap. 3, revisione complessiva, PDF, Artifacts).
+- **Prossimo blocco: capitolo 1 (Che cos'è un data center), blocco 1 di 5-8: ricerca e schedatura fonti** (tetto 10 fonti).
+- Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = cronologia da stampa e fonti pubbliche [A001 -> A012, A013].
+- Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: un lancio ogni 30 minuti (4 e 34) nelle ore 0-13 e 20-23 (Roma).
+- Punti da chiudere in parallelo quando c'è spazio (agente): A005-A013 (vedi `APERTI.md`).
 
 Esito P6: capitolo rivisto (circa 4.000 parole con tabelle e note, sopra il tetto di 3.500: da accorciare in una revisione del libro). Fonti ora 24 (F023 punta Terna luglio 2026, F024 Il Sole 24 Ore). Caso base invariato: 427 GWh/anno, intervallo 145-1.889 [S].
 

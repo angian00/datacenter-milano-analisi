@@ -30,7 +30,7 @@ In Italia il fabbisogno elettrico è stato di circa 312 TWh nel 2024 [D, F003]; 
 
 E oggi? Non abbiamo trovato un dato primario. L'associazione di settore IDA scrive di valori tra 0,5 e 2-3 TWh al massimo, senza precisare la fonte [O, F009]. Un rapporto del centro studi I-Com riporta circa 3,91 TWh per il 2024, citando un'altra fonte, ma il testo non permette di capire se si riferisca a tutti i data center o alla sola intelligenza artificiale [D via I-Com, perimetro non chiaro, F010]. Il consumo reale italiano è quindi **non verificato** ⟦DA CONFERMARE: A009⟧, e non usiamo nessuna delle due cifre nei calcoli.
 
-Anche sulla potenza installata le cifre non sono omogenee: 287 MW nel 2024 secondo IDA, riportata da I-Com [O, F010]; circa 414 MW nominali attivi nella sola Città metropolitana di Milano secondo il Politecnico di Milano, pari al 68% del totale nazionale [D, F018], da cui si ricava un totale italiano di circa 609 MW [S, C07]; circa 800 MW nominali connessi in Lombardia secondo dati Terna riportati dalla stampa [D via stampa, F007]. Date e definizioni differiscono, e non è corretto sommare o confrontare direttamente questi numeri ⟦DA CONFERMARE: A002⟧.
+Anche sulla potenza installata le cifre non sono omogenee: 287 MW nel 2024 secondo IDA, riportata da I-Com [O, F010]; circa 414 MW nominali attivi nella sola Città metropolitana di Milano secondo il Politecnico di Milano, pari al 68% del totale nazionale [D, F018], da cui si ricava un totale italiano di circa 609 MW [S, C07]; circa 800 MW nominali connessi in Lombardia secondo dati Terna riportati dalla stampa [D via stampa, F007]. Date e definizioni differiscono, e non è corretto sommare o confrontare direttamente questi numeri.
 
 ## 3.4 Le richieste di allacciamento
 
@@ -66,7 +66,7 @@ Usiamo un'identità contabile [S]:
 
 > energia annua (GWh) = carico IT (MW) × fattore di utilizzo × 8.760 × PUE / 1.000
 
-Il sito è ipotetico: non rappresenta alcun progetto, e in particolare non l'ex cotonificio Cederna, per il quale non abbiamo dati verificati ⟦DA CONFERMARE: A001⟧.
+Il sito è ipotetico: non rappresenta alcun progetto, e in particolare non l'ex cotonificio Cederna, per il quale questo capitolo non usa dati (lo stato pubblico del progetto è trattato nel capitolo 10).
 
 | Parametro | Minimo | Base | Massimo | Su che cosa si appoggia |
 |---|---|---|---|---|
@@ -94,7 +94,7 @@ Con altri denominatori [S]:
 - vale circa il 3,9% degli 11 TWh previsti per tutti i data center italiani nel 2030 [C08]: circa 26 siti così esaurirebbero quella previsione [C09];
 - il suo prelievo a pieno carico, 98 MW, è lo 0,17% della punta di domanda di luglio 2026 (intervallo 0,09-0,37%), usando la punta di luglio 2026 [S, su F023].
 
-Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Non abbiamo un denominatore verificato per i consumi elettrici di Milano o della Lombardia, quindi non facciamo confronti a quella scala ⟦DA CONFERMARE: A003⟧.
+Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Non abbiamo un denominatore verificato per i consumi elettrici di Milano o della Lombardia, quindi non facciamo confronti a quella scala; il denominatore scelto per il libro è la Lombardia, e il dato primario è ancora da trovare ⟦DA CONFERMARE: A009⟧.
 
 ### Che cosa sposta il risultato
 
