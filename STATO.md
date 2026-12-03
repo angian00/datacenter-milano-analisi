@@ -1,12 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 16:50 (risposte A001-A004 applicate; attività da riattivare ogni 30 minuti)
+Ultimo aggiornamento: 2026-12-03 20:07 (R1 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 20:05
-
-(Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -15,8 +13,9 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 ## Prossimo blocco
 
 **Fase LIBRO, onda 0: rassegna dei progetti previsti (capitolo 10, voce A012), prima del capitolo 1.**
-- R1 (prossimo): ricerca dei progetti in Lombardia e Milano; schede delle fonti (tetto 10 fonti); creare `dati/progetti_data_center.csv` con le colonne di A012 (scrivere lo schema in `dati/LEGGIMI_progetti.md`).
-- R2: progetti nel resto d'Italia (elenchi di procedimenti, comunicati dei gestori, stampa); R3: stato di avanzamento e posizioni (enti locali, comitati) per ogni riga; R4: controllo cifre con sotto-agente `opus`, tabella di sintesi e note di completezza (criterio di ricerca, data).
+- [x] R1 (2026-12-03): 12 righe in `dati/progetti_data_center.csv` (schema in `dati/LEGGIMI_progetti.md`), fonti F025-F033.
+- R2 (prossimo): progetti nel resto d'Italia (elenchi di procedimenti, comunicati dei gestori, stampa) e, in Lombardia, quelli rimasti fuori: sette impianti citati da QuiBrescia (luglio 2026, non letto), Montirone (BS), area di Como, Opera, procedimenti in F013.
+- R3: stato di avanzamento e posizioni per ogni riga; cercare altre fonti primarie per P002-P005 (pagine MASE non leggibili con WebFetch); R4: controllo cifre con sotto-agente `opus` (le schede haiku non sono verificate; date di F032 e F033 da riscontrare), tabella di sintesi e note di completezza.
 - Poi onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -72,6 +71,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 09:41 (P6): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Sotto-agenti `general-purpose`: tre richiesti con modello `sonnet` e uno con `opus`, parametri accettati, tutti conclusi; modello effettivo non verificabile dal coordinatore. Errori: pagina IEA di F001 non leggibile (letto il PDF), EUR-Lex HTML solo metadati (letto il PDF). Nessun errore di limite. Nota: P6 richiede di rileggere fonti già schedate, in deroga mirata al tetto di CLAUDE.md.
 
 - [x] 2026-12-03 10:35 (P7): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Nessun sotto-agente, nessun errore. Configurazione dell'attività letta: modello claude-sonnet-5-5, cron ai minuti 34 delle ore 0-13 e 20-23 (Europe/Rome). Osservate 8 esecuzioni pianificate in circa 14 ore senza rifiuti (massimo del piano non verificato). Esito riepilogativo delle domande qui sopra nel rapporto finale.
+
+- [x] 2026-12-03 20:07 (R1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `haiku`: parametro accettato, tutti conclusi; modello effettivo non verificabile. Errori: WebFetch client_error su quattro pagine va.mite.gov.it e su QuiComo (non aggirati). `scripts/fonti_registro.py add` ha troncato il registro per una virgola non protetta nella riga F001 (presente da P6): ripristinato da git, riga corretta, scrittura resa atomica, controllo aggiunto in `check`. Nessun errore di limite.
 
 ## Note
 

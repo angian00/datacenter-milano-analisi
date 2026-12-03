@@ -32,10 +32,12 @@ def leggi():
 
 def scrivi(righe):
     REGISTRO.parent.mkdir(parents=True, exist_ok=True)
-    with REGISTRO.open("w", newline="", encoding="utf-8") as f:
+    tmp = REGISTRO.with_suffix(".tmp")  # scrittura atomica: un errore non tronca il registro
+    with tmp.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=CAMPI)
         w.writeheader()
         w.writerows(righe)
+    tmp.replace(REGISTRO)
 
 
 def prossimo_id(righe):
@@ -76,7 +78,7 @@ def cmd_list(a):
 
 def cmd_check(_):
     righe = leggi()
-    errori = []
+    errori = [f"{r['id']}: riga con campi in eccesso (virgola non protetta)" for r in righe if None in r]
     visti_url, visti_id = set(), set()
     for r in righe:
         for campo in ("id", "titolo", "url", "tipo", "data_accesso", "affidabilita"):

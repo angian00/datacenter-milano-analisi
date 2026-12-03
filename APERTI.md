@@ -26,6 +26,8 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Perché: sostituisce il caso singolo Cederna (A001, risolta). L'utente non può chiedere accessi agli atti; si usano elenchi pubblici dei procedimenti (per esempio F013), albi, comunicati e stampa.
 - Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
 
+- Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
+
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10
 - Tipo: non bloccante
@@ -34,6 +36,11 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
 - Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico (vale per tutta la rassegna dei progetti, non solo per Cederna).
 - Assunzione provvisoria: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
+
+- Avanzamento (R1), coordinate:
+  - Regione Lombardia, procedimenti per data center e valutazione ambientale (pagina letta il 2026-12-03; rimanda a legge, DGR e guide, non elenca progetti): https://www.regione.lombardia.it/ambiente-e-territorio/red-procedimenti-autorizzatori-progetti-data-center
+  - Regione Lombardia, procedimento unico centri dati (F013).
+  - MASE, portale Valutazioni ambientali, https://va.mite.gov.it : una scheda per procedimento (F026-F029); non leggibile con WebFetch, "non verificato" come modalità di consultazione.
 
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
 - Capitoli: 3, 8, 9
