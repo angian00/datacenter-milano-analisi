@@ -16,7 +16,7 @@ angian00/datacenter-milano-analisi.
    update_trigger (trigger_id trig_018ULXcNs12vGztsKSr8hCh4, enabled false), invia un solo messaggio breve con
    SendUserMessage ("pilota concluso, attività pianificata disattivata") e termina. Il salvataggio del consumo e
    le conclusioni sono già nei rapporti.
-4. Blocco di sicurezza: se la sezione "Esecuzione in corso" di STATO.md indica un'esecuzione iniziata meno di 3 ore
+4. Blocco di sicurezza: se la sezione "Esecuzione in corso" di STATO.md indica un'esecuzione iniziata meno di 90 minuti
    fa (ora italiana: TZ=Europe/Rome date), termina subito, senza altro lavoro e senza messaggi. Altrimenti scrivi
    lì "dal AAAA-MM-GG HH:MM", fai commit e push subito.
 5. Esegui UN SOLO blocco: quello indicato in "Prossimo blocco" di STATO.md, rispettando tetti e regole di CLAUDE.md
@@ -31,5 +31,5 @@ angian00/datacenter-milano-analisi.
    blocco. Poi termina.
 ```
 
-Frequenza: un lancio ogni 3 ore fuori dalle ore di punta italiane (20:34, 23:34, 02:34, 05:34, 08:34, 11:34).
+Frequenza: un lancio ogni ora fuori dalle ore di punta italiane (minuto 34, dalle 20:34 alle 13:34).
 Ogni lancio fa un solo blocco, così il contesto resta piccolo e un'interruzione per limiti perde poco lavoro.
