@@ -27,6 +27,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
 
 - Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
+- Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10

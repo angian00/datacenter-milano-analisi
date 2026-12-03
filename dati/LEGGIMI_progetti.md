@@ -6,6 +6,14 @@ Una riga per progetto o procedimento (voce A012, capitolo 10). La rassegna non �
 
 Ricerca web su procedimenti regionali e ministeriali, comunicati e stampa per Lombardia e Milano, con tetto di 10 fonti nuove (F025-F033 registrate; una decima pagina, QuiComo, non leggibile e non registrata).
 
+## Criterio di ricerca (R2, 2026-12-03)
+
+Resto d'Italia e Lombardia rimasta fuori: 10 pagine aperte (9 nuove, F034-F042, più il comunicato F025 già schedato), tre sotto-agenti con ricerche web. Nessun progetto trovato per l'area di Como né per Campania, Sicilia, Abruzzo; nessuna pagina letta per progetti nominati in Veneto, Emilia-Romagna, Lazio, Toscana. L'assenza di righe non indica assenza di progetti.
+
+## Righe di programma
+
+P013-P016 sono programmi multi-sito: possono sovrapporsi alle righe dei singoli siti (per esempio P009, P010, P019). Gli investimenti non vanno sommati tra righe.
+
 ## Colonne
 
 - `id_progetto` (P001...), `nome`, `proponente`, `comune`, `provincia`, `regione`.
@@ -16,7 +24,7 @@ Ricerca web su procedimenti regionali e ministeriali, comunicati e stampa per Lo
 - `data_stato`: AAAA-MM-GG a cui lo stato è attestato dalla fonte.
 - `posizioni_enti_locali`, `posizioni_comitati_e_altri`: opinioni attribuite [O].
 - `fonti`: ID di `fonti/registro.csv`, separati da `;`. `tipo_fonte`.
-- `prova`: `D` (fonte primaria letta), `D (solo titolo)` (primaria non letta, solo titolo), `D via stampa`.
+- `prova`: `D` (fonte primaria letta), `D (solo titolo)` (primaria non letta, solo titolo), `D via stampa`, `non verificato (lettera)`.
 - `note`.
 
 Valore mancante: `non verificato`.
