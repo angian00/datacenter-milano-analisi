@@ -29,6 +29,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
 - Avanzamento (R3): 27 righe (F043-F052); prime potenze IT, solo dichiarate dai proponenti (P023, P024). Nessuna potenza di prelievo. Restano non verificati lo stato di P002-P005 e la relazione P001-P002; Adriatic DC non aggiornato.
 - Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
+- Avanzamento (R4): controllo cifre eseguito (sotto-agenti opus), correzioni applicate; sintesi in `report/capitolo_10/sintesi_progetti.md` con le lacune dichiarate. La rassegna resta aperta per aggiornamenti in sede di scrittura del capitolo 10.
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10
@@ -103,6 +104,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Perché: nel pilota le posizioni dei proponenti hanno fonti dirette, quelle dei comitati vengono da articoli: squilibrio da correggere.
 - Assunzione provvisoria: attribuire come [O] con la testata come fonte e dichiararlo.
 - Avanzamento (R3): un comunicato diretto di un ente locale (Zibido, F047); nessun documento diretto di comitati.
+
+### A014 · Atti sui programmi strategici (Vantage e altri)
+- Capitoli: 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
+- Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
 
 ## Risolti
 
