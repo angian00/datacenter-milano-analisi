@@ -1,0 +1,8 @@
+{
+  "descrizione": "Stima [S] dell'impegno per il resto del libro, compilata in P7 (2026-12-03) dai rapporti di avanzamento e dalla storia git. Non è una misura: base di un solo capitolo.",
+  "capitoli_restanti": {"valore": 11, "nota": "indice provvisorio di PROGETTO.md (12 capitoli) meno il pilota"},
+  "esecuzioni_per_capitolo": {"min": 5, "base": 7, "max": 8, "nota": "pilota: 7 (P1 in due, P2-P6), P7 escluso; il minimo e il massimo sono scelte proprie"},
+  "esecuzioni_assemblaggio_e_revisione": {"min": 8, "base": 11, "max": 15, "nota": "PDF, Artifacts, revisione d'insieme, accorciamenti: scelta propria senza dati"},
+  "token_sottoagenti_per_capitolo": {"min": 400000, "base": 570000, "max": 900000, "nota": "pilota: ~178k (P4) + ~67k (P5) + ~327k (P6) = ~572k; coordinatore NON misurato; minimo e massimo scelte proprie"},
+  "formule": {"esecuzioni_totali": "capitoli_restanti * esecuzioni_per_capitolo + esecuzioni_assemblaggio_e_revisione", "token_sottoagenti_capitoli": "capitoli_restanti * token_sottoagenti_per_capitolo"}
+}

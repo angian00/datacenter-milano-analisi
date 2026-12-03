@@ -1,22 +1,22 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 09:41 (P6 completato)
+Ultimo aggiornamento: 2026-12-03 10:35 (P7 completato, pilota concluso)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 10:34 (P7). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 90 minuti termina subito.)
 
 ## Fase corrente
 
-PILOTA, capitolo 3 (Energia). P1-P6 completati. Prossimo: P7.
+PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapporto_finale_pilota.md`.
 
 ## Prossimo blocco
 
-**Blocco P7: rapporto finale del pilota** (consumo di budget, problemi incontrati, esito delle verifiche aperte, stima per il libro intero). Si scrive dai rapporti in `report/avanzamento/` e da questo file, senza fonti nuove.
+**Nessuno. Tutti i blocchi del pilota sono completati**: il prossimo lancio disattiva l\'attività pianificata (punto 3 del prompt).
 
 Esito P6: capitolo rivisto (circa 4.000 parole con tabelle e note, sopra il tetto di 3.500: da accorciare in una revisione del libro). Fonti ora 24 (F023 punta Terna luglio 2026, F024 Il Sole 24 Ore). Caso base invariato: 427 GWh/anno, intervallo 145-1.889 [S].
 
-Punti rimasti aperti (da riportare in P7, non bloccanti): testo delle modifiche del 30/11/2026 sul BURL non trovato; punta annuale 2026 (usata quella di luglio); Lombardia 46 o 49 GW ad agosto 2026; 95 GW senza fonte primaria; approvazione delle linee di indirizzo (F014) non verificata; consumo reale italiano e denominatore elettrico Milano/Lombardia mancanti; definizioni di potenza; flessibilità, atti ARERA/MASE, documenti dei comitati, sito Cederna. `report/posizioni_energia.md` non aggiornato: il capitolo lo supera (per esempio "residenti" invece di "utenti finali", "speculative" invece di "connessioni fantasma").
+Punti rimasti aperti (riportati nel rapporto finale, non bloccanti): testo delle modifiche del 30/11/2026 sul BURL non trovato; punta annuale 2026 (usata quella di luglio); Lombardia 46 o 49 GW ad agosto 2026; 95 GW senza fonte primaria; approvazione delle linee di indirizzo (F014) non verificata; consumo reale italiano e denominatore elettrico Milano/Lombardia mancanti; definizioni di potenza; flessibilità, atti ARERA/MASE, documenti dei comitati, sito Cederna. `report/posizioni_energia.md` non aggiornato: il capitolo lo supera (per esempio "residenti" invece di "utenti finali", "speculative" invece di "connessioni fantasma").
 
 ## Piano dei blocchi del pilota
 
@@ -26,7 +26,7 @@ Punti rimasti aperti (da riportare in P7, non bloccanti): testo delle modifiche 
 - [x] P4 Posizioni a confronto: `report/posizioni_energia.md`, fonti F013-F022 (2026-12-03)
 - [x] P5 Bozza del capitolo: `report/capitolo_3/capitolo_3.md` (2026-12-03)
 - [x] P6 Revisione: controllo cifre sulle fonti, controllo artifici retorici (2026-12-03)
-- [ ] P7 Rapporto finale del pilota
+- [x] P7 Rapporto finale del pilota (2026-12-03)
 
 ## Registro dei consumi (compilare a mano dopo ogni esecuzione)
 
@@ -34,6 +34,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 | Blocco | Data e ora | Modello/i | Sessione prima | Sessione dopo | Settimana prima | Settimana dopo | Note |
 |---|---|---|---|---|---|---|---|
+| P7 | 2026-12-03 10:35 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | 0 fonti, 0 chiamate web |
 | P6 | 2026-12-03 09:41 | coordinatore claude-sonnet-5-5; 3 sotto-agenti sonnet (verifica cifre), 1 opus (artifici retorici) | n.d. | n.d. | n.d. | n.d. | 2 fonti nuove; sotto-agenti ~327k token, ~95 chiamate strumento |
 | P5 | 2026-12-03 08:38 | coordinatore claude-sonnet-5-5; 1 sotto-agente revisore richiesto con modello opus | n.d. | n.d. | n.d. | n.d. | 0 fonti, 0 chiamate web; revisore ~67k token, 4 chiamate strumento |
 | P4 | 2026-12-03 07:38 | coordinatore claude-sonnet-5-5; 3 sotto-agenti richiesti con modello haiku | n.d. | n.d. | n.d. | n.d. | 10 fonti; sotto-agenti ~178k token, 33 chiamate strumento |
@@ -61,6 +62,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 08:38 (P5): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` con parametro modello `opus` (bilanciamento tesi e revisione): parametro accettato, concluso; modello effettivo non verificabile dal coordinatore. Nessun errore di limite.
 
 - [x] 2026-12-03 09:41 (P6): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Sotto-agenti `general-purpose`: tre richiesti con modello `sonnet` e uno con `opus`, parametri accettati, tutti conclusi; modello effettivo non verificabile dal coordinatore. Errori: pagina IEA di F001 non leggibile (letto il PDF), EUR-Lex HTML solo metadati (letto il PDF). Nessun errore di limite. Nota: P6 richiede di rileggere fonti già schedate, in deroga mirata al tetto di CLAUDE.md.
+
+- [x] 2026-12-03 10:35 (P7): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Nessun sotto-agente, nessun errore. Configurazione dell'attività letta: modello claude-sonnet-5-5, cron ai minuti 34 delle ore 0-13 e 20-23 (Europe/Rome). Osservate 8 esecuzioni pianificate in circa 14 ore senza rifiuti (massimo del piano non verificato). Esito riepilogativo delle domande qui sopra nel rapporto finale.
 
 ## Note
 
