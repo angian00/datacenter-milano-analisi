@@ -64,3 +64,16 @@ Legenda: **C** = coerente con la scheda; **DC** = da correggere; **NR** = non ri
 - Da correggere nella bozza (parafrasi, etichette, conteggi): punti 2, 3, 7, 8, 10, 12, 19, 25, 26; facoltativi 4, 5, 11, 17.
 - Nessuna cifra della bozza contraddice le schede.
 - Riscontro sugli originali: **non eseguito** per blocco dei permessi; tutte le citazioni restano «da estrazione automatica».
+
+## 5. Secondo tentativo di riscontro (A018, 2026-12-04)
+
+Eseguito da sotto-agente (modello: Opus 5.5, `claude-opus-5-5`), solo con WebFetch. Tre domini diversi respinti dal sistema di permessi; per regola il tentativo si è fermato al terzo rifiuto. Nessun nuovo tentativo sugli stessi URL, nessun aggiramento. `fonti/raw/`, `fonti/testo_completo/` e `fonti/forniti/` non contengono copie locali.
+
+| Fonte | Esito | Differenze trovate | Correzione proposta |
+|---|---|---|---|
+| F073 (data.consilium.europa.eu) | NR: «permission request not answered in time» | nessuna verificabile | nessuna nuova; restano i punti 1-5 del §1 |
+| F067 (arera.it) | NR: richiesta non inoltrata (permesso precedente non risposto) | nessuna verificabile | nessuna nuova; restano i punti 6-8 |
+| F069 (download.terna.it) | NR: come sopra | nessuna verificabile | nessuna nuova; resta il punto 9 |
+| F008, F068, F062, F043, F057, F056, F065, F061, F063, F054, F071, F005, F001, F019 | non tentate (arresto dopo 3 domini respinti) | — | restano le correzioni dei §1-2 (coerenza con le schede) |
+
+Esito: 0 citazioni riscontrate sull'originale. Il riscontro richiede che l'utente approvi le richieste WebFetch durante l'esecuzione (o pre-autorizzi i domini), oppure che fornisca i PDF in `fonti/forniti/`. A018 resta aperta; assunzione provvisoria invariata («citazioni come da schede»).

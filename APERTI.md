@@ -148,7 +148,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in `report/capitolo_1/controllo_cifre.md`.
 - Perché: in C1.4 le richieste WebFetch del sotto-agente sono state respinte («permission request not answered in time»), senza aggiramenti; `fonti/raw/` era vuota.
 - Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
-- Tentativi: 1 di 3.
+- Tentativi: 2 di 3. Secondo tentativo (C1.5, 2026-12-04): tre domini richiesti (F073, F067, F069), tutti respinti dal sistema di permessi (nessuno ha approvato la richiesta); fermato senza aggiramenti. Dettaglio in `report/capitolo_1/controllo_cifre.md`, §5. Per chiudere serve che l'utente approvi l'accesso web dell'attività o fornisca i PDF.
 
 ## Risolti
 
