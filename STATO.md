@@ -1,6 +1,6 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 10:35 (P7 completato, pilota concluso)
+Ultimo aggiornamento: 2026-12-03 (pilota concluso; gestione dei punti aperti implementata)
 
 ## Esecuzione in corso
 
@@ -12,11 +12,11 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 
 ## Prossimo blocco
 
-**Nessuno. Tutti i blocchi del pilota sono completati**: il prossimo lancio disattiva l\'attività pianificata (punto 3 del prompt).
+**Nessun blocco in esecuzione.** Il pilota è concluso e l'attività pianificata è disattivata (si è spenta da sola il 2026-12-03 alle 11:35). In attesa di: (1) piano a blocchi dei capitoli 1-12, da approvare; (2) risposte ai punti `umano` di `APERTI.md` (A001-A004). Prima di riattivare i lanci, aggiornare il prompt con la lettura di `APERTI.md` (vedi `CLAUDE.md`).
 
 Esito P6: capitolo rivisto (circa 4.000 parole con tabelle e note, sopra il tetto di 3.500: da accorciare in una revisione del libro). Fonti ora 24 (F023 punta Terna luglio 2026, F024 Il Sole 24 Ore). Caso base invariato: 427 GWh/anno, intervallo 145-1.889 [S].
 
-Punti rimasti aperti (riportati nel rapporto finale, non bloccanti): testo delle modifiche del 30/11/2026 sul BURL non trovato; punta annuale 2026 (usata quella di luglio); Lombardia 46 o 49 GW ad agosto 2026; 95 GW senza fonte primaria; approvazione delle linee di indirizzo (F014) non verificata; consumo reale italiano e denominatore elettrico Milano/Lombardia mancanti; definizioni di potenza; flessibilità, atti ARERA/MASE, documenti dei comitati, sito Cederna. `report/posizioni_energia.md` non aggiornato: il capitolo lo supera (per esempio "residenti" invece di "utenti finali", "speculative" invece di "connessioni fantasma").
+Punti rimasti aperti (riportati nel rapporto finale, non bloccanti): testo delle modifiche del 30/11/2026 sul BURL non trovato; punta annuale 2026 (usata quella di luglio); Lombardia 46 o 49 GW ad agosto 2026; 95 GW senza fonte primaria; approvazione delle linee di indirizzo (F014) non verificata; consumo reale italiano e denominatore elettrico Milano/Lombardia mancanti; definizioni di potenza; flessibilità, atti ARERA/MASE, documenti dei comitati, sito Cederna. Ora tracciati in `APERTI.md` (A001-A011). `report/posizioni_energia.md` non aggiornato: il capitolo lo supera (per esempio "residenti" invece di "utenti finali", "speculative" invece di "connessioni fantasma").
 
 ## Piano dei blocchi del pilota
 

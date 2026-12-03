@@ -14,3 +14,5 @@ derivati e lo stato di avanzamento del lavoro.
 - `scenari/`  parametri degli scenari quantitativi
 - `report/`   capitoli e output del libro
 - `STATO.md`  checkpoint del lavoro (fasi fatte, da fare, ultimo aggiornamento)
+- `APERTI.md` punti aperti, con chi li deve chiudere (agente o umano)
+- `fonti/forniti/` documenti forniti dall'utente (versionati)

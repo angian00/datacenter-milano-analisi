@@ -5,7 +5,7 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 
 ## Protocollo di ogni esecuzione
 
-1. Leggi `STATO.md`. Esegui **un solo blocco** di lavoro: quello indicato in "Prossimo blocco".
+1. Leggi `STATO.md` e `APERTI.md`: applica le voci con stato `risposto` (poi portale a `risolto`) e leggi i file nuovi in `fonti/forniti/`. Esegui **un solo blocco** di lavoro: quello indicato in "Prossimo blocco".
 2. Rispetta i tetti: al massimo 10 fonti nuove per esecuzione, al massimo 3 sotto-agenti in parallelo, nessuna rilettura di fonti già schedate.
 3. Prima di terminare (o se il budget sta finendo): aggiorna `STATO.md`, scrivi un rapporto breve in `report/avanzamento/AAAA-MM-GG-HHMM.md`, fai commit e push su `main`.
 4. Se un blocco resta a metà, salva un checkpoint esplicito in `STATO.md` (cosa è fatto, cosa manca). L'esecuzione successiva riparte da lì.
@@ -39,6 +39,16 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 ## Artifici retorici da evitare
 
 Aggettivi valutativi non supportati ("enorme", "devastante", "rivoluzionario"), appelli all'emozione, falsi dilemmi, selezione di dati favorevoli, cifre senza denominatore, "fino a" e "oltre" senza base, attribuzione di intenzioni, analogie al posto di prove, autorità citata senza contenuto verificabile.
+
+## Punti aperti e interventi umani
+
+- `APERTI.md` è l'unico elenco dei punti aperti. Ogni voce ha ID, tipo (bloccante o non), chi (agente o umano), assunzione provvisoria e stato.
+- Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, dati del caso Cederna, misure sul suo account) va a stato `umano`.
+- Non fermare mai il lavoro per un punto aperto. Prosegui con l'assunzione provvisoria scritta nella voce e marca nel testo ogni affermazione che ne dipende con `⟦DA CONFERMARE: Axxx⟧` (un marcatore per ID). Una voce bloccante ferma solo il capitolo che ne dipende: passa a un altro capitolo.
+- Apri subito, non a fine capitolo, le voci a lunga latenza (richieste di atti, documenti del caso Cederna) e quelle che fissano parametri o convenzioni centrali (definizione di potenza, denominatore).
+- Prima di generare PDF o Artifacts esegui `python3 scripts/controlla_aperti.py --blocca`: se fallisce, non generare. Il controllo segnala anche marcatori con ID sconosciuto o già risolto.
+- Notifiche all'utente (SendUserMessage): subito solo per voci bloccanti nuove; per il resto un riepilogo di una pagina a fine capitolo, con al massimo 5 domande in ordine di impatto.
+- I documenti forniti dall'utente stanno in `fonti/forniti/` (vedi `fonti/forniti/LEGGIMI.md`).
 
 ## Git
 
