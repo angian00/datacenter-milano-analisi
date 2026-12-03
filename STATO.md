@@ -12,11 +12,12 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 
 ## Prossimo blocco
 
-**Fase LIBRO, onda 1.** Piano a ondate in `PROGETTO.md` (avvio confermato dall'utente il 2026-12-03 con le risposte ai punti aperti):
-- Onda 1: capitoli 1, 2, 8. Onda 2: 4, 6, 7, 5. Onda 3: 9, 10, 11, 12. Onda 4: assemblaggio (accorciare il cap. 3, revisione complessiva, PDF, Artifacts).
-- **Prossimo blocco: capitolo 1 (Che cos'è un data center), blocco 1 di 5-8: ricerca e schedatura fonti** (tetto 10 fonti).
-- Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = cronologia da stampa e fonti pubbliche [A001 -> A012, A013].
-- Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: un lancio ogni 30 minuti (4 e 34) nelle ore 0-13 e 20-23 (Roma).
+**Fase LIBRO, onda 0: rassegna dei progetti previsti (capitolo 10, voce A012), prima del capitolo 1.**
+- R1 (prossimo): ricerca dei progetti in Lombardia e Milano; schede delle fonti (tetto 10 fonti); creare `dati/progetti_data_center.csv` con le colonne di A012 (scrivere lo schema in `dati/LEGGIMI_progetti.md`).
+- R2: progetti nel resto d'Italia (elenchi di procedimenti, comunicati dei gestori, stampa); R3: stato di avanzamento e posizioni (enti locali, comitati) per ogni riga; R4: controllo cifre con sotto-agente `opus`, tabella di sintesi e note di completezza (criterio di ricerca, data).
+- Poi onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
+- Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
+- Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
 - Punti da chiudere in parallelo quando c'è spazio (agente): A005-A013 (vedi `APERTI.md`).
 
 Esito P6: capitolo rivisto (circa 4.000 parole con tabelle e note, sopra il tetto di 3.500: da accorciare in una revisione del libro). Fonti ora 24 (F023 punta Terna luglio 2026, F024 Il Sole 24 Ore). Caso base invariato: 427 GWh/anno, intervallo 145-1.889 [S].

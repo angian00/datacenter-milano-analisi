@@ -17,14 +17,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 
 ## Chiudibili dall'agente
 
-### A012 · Stato di avanzamento del progetto Cederna dalla stampa
-- Capitoli: 10, 11
+### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
+- Capitoli: 9, 10, 11
 - Tipo: bloccante per il capitolo 10
-- Chi: agente (nessun dato dall'utente: non può fare accesso agli atti)
+- Chi: agente
 - Stato: agente
-- Serve: raccogliere le notizie di stampa e le comunicazioni pubbliche sullo stato del progetto (proponente, potenza dichiarata, autorizzazioni, posizioni di comuni e comitati), con data e testata, distinguendo fatti [D via stampa] da posizioni [O].
-- Perché: sostituisce la raccolta dei dati dal sito (A001, risolta con questa riformulazione). Il capitolo 10 diventa una cronologia documentata, non uno scenario sul sito reale.
-- Assunzione provvisoria: nessuna cifra sul sito reale se non attribuita a una testata; gli scenari del capitolo 11 restano su un sito ipotetico con intervalli [S].
+- Serve: dataset `dati/progetti_data_center.csv` con una riga per progetto (Italia; priorità Lombardia e Milano; Cederna inclusa): proponente, località, potenza dichiarata con definizione (IT, prelievo o connessione) e unità, investimento dichiarato, stato (annuncio, istanza, autorizzato, in costruzione, operativo, sospeso, ritirato), data dello stato, posizioni di enti locali e comitati, fonte con ID e tipo (primaria o stampa). Fatti [D] solo da fonte primaria; il resto è [D via stampa] o [O].
+- Perché: sostituisce il caso singolo Cederna (A001, risolta). L'utente non può chiedere accessi agli atti; si usano elenchi pubblici dei procedimenti (per esempio F013), albi, comunicati e stampa.
+- Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10
@@ -32,7 +32,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Chi: agente
 - Stato: agente
 - Serve: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
-- Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico.
+- Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico (vale per tutta la rassegna dei progetti, non solo per Cederna).
 - Assunzione provvisoria: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
 
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
@@ -95,8 +95,8 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
-- Risposta (2026-12-03): l'utente non può chiedere l'accesso agli atti; invece del caso d'uso con dati del sito, raccogliere le notizie di stampa sullo stato di avanzamento o indicare coordinate di altra documentazione.
-- Applicata: sostituita da A012 (stampa) e A013 (coordinate); il capitolo 10 diventa una cronologia documentata.
+- Risposta (2026-12-03): l'utente non può chiedere l'accesso agli atti; invece del caso d'uso con dati del sito, raccogliere le notizie di stampa sullo stato di avanzamento o indicare coordinate di altra documentazione. Poi: invece di Cederna, una rassegna dei progetti previsti con stato di avanzamento.
+- Applicata: sostituita da A012 (rassegna dei progetti) e A013 (coordinate); il capitolo 10 diventa la rassegna.
 - Stato: risolto
 
 ### A002 · Convenzione di potenza per tutto il libro

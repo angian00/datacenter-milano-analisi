@@ -4,7 +4,7 @@
 
 Quali sono i benefici e i costi documentabili della costruzione di data center in Italia, con
 attenzione a Milano e all'area lombarda? Cosa dicono i dati, cosa è incerto, e come cambiano le
-conclusioni al variare delle ipotesi? Caso di studio: ex cotonificio Cederna, trattato con fonti pubbliche e stampa (cronologia documentata dello stato del progetto); gli scenari quantitativi usano un sito ipotetico con intervalli dichiarati.
+conclusioni al variare delle ipotesi? Caso di studio: rassegna dei progetti previsti (tra cui l'ex cotonificio Cederna) con stato di avanzamento da fonti pubbliche e stampa; gli scenari quantitativi usano un sito ipotetico con intervalli dichiarati.
 
 ## Prodotti finali
 
@@ -29,7 +29,7 @@ conclusioni al variare delle ipotesi? Caso di studio: ex cotonificio Cederna, tr
 7. Economia e lavoro: investimenti, occupazione, gettito
 8. Quadro normativo e autorizzativo italiano ed europeo
 9. Milano e Lombardia: progetti, attori, posizioni
-10. Caso di studio: ex cotonificio Cederna (cronologia documentata da stampa e fonti pubbliche, nessun dato riservato; vedi A012, A013)
+10. Rassegna dei progetti di data center previsti (Italia, con focus Lombardia e Milano): proponente, località, potenza (IT e prelievo), stato autorizzativo e di avanzamento, posizioni; l'ex cotonificio Cederna è una riga della rassegna. Base: `dati/progetti_data_center.csv` (vedi A012, A013)
 11. Scenari alternativi e analisi di sensibilità
 12. Sintesi: cosa dicono le prove
 
@@ -54,3 +54,5 @@ da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non
 
 - Onda 1: capitoli 1, 2, 8. Onda 2: 4, 6, 7, 5. Onda 3: 9, 10, 11, 12. Onda 4: assemblaggio (accorciare il capitolo 3, revisione complessiva, PDF, Artifacts).
 - Ogni capitolo: 5-8 blocchi (ricerca e schede; confronto posizioni; bozza; controllo cifre e artifici; chiusura). Un blocco per lancio.
+
+- Modifica 2026-12-03: il capitolo 10 non è più un caso singolo ma una rassegna dei progetti previsti. La rassegna (dataset + schede) parte subito, in blocchi R1-R4 prima del capitolo 1, perché alimenta i capitoli 9, 10 e 11.
