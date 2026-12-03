@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 (R4 completato, onda 0 conclusa)
+Ultimo aggiornamento: 2026-12-03 (C1.1 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 22:04 (C1.1). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -17,7 +17,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] R2 (2026-12-03): dataset a 23 righe (P013-P023), fonti F034-F042, integrazione alla scheda F025.
 - [x] R3 (2026-12-03): 10 fonti (F043-F052), dataset a 27 righe (P024-P027), posizioni e stato aggiornati dove trovati. Per il capitolo 8: F043 (procedimento unico, soglie 50-300 MWt) e F052 (proposta MIMIT di linee guida, solo stampa, testo non letto).
 - [x] R4 (2026-12-03): controllo cifre (3 sotto-agenti `opus`), correzioni a dataset e registro, sintesi in `report/capitolo_10/sintesi_progetti.md`. ONDA 0 CONCLUSA.
-- **Prossimo: capitolo 1 (onda 1), blocco C1.1**: definire dal piano in `PROGETTO.md` le domande del capitolo 1, riusare le schede esistenti e raccogliere e schedare le fonti mancanti (massimo 10, schede `haiku`); aprire subito le voci a lunga latenza. Nessuna bozza in C1.1.
+- [x] C1.1 (2026-12-03): domande e copertura in `report/capitolo_1/piano.md`; fonti F053-F058, F060-F062 (F059 non usato); voci A015-A017.
+- **Prossimo: capitolo 1, blocco C1.2**: colmare componenti (Q3), definizioni di potenza (Q4, A017) e definizioni giuridiche (Q1, A015, A016), massimo 10 fonti (schede `haiku`); poi confronto delle definizioni e ricontrollo di F062 (p. 48) e F055 (art. 8) con `opus`. Nessuna bozza (C1.3).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -79,6 +80,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 21:05 (R3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `haiku`: parametro accettato, tutti conclusi; modello effettivo non verificabile. 10 fonti nuove (al tetto). Un tentativo di lettura fallito (AccessNewswire, Adriatic DC). Nessun errore di limite.
 
 - [x] 2026-12-03 21:34 (R4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `opus` per il controllo cifre: parametro accettato, tutti conclusi (uno dichiara Opus 5.5; non verificabile dal coordinatore); circa 195k token, 37 chiamate strumento. Rilettura di fonti già schedate in deroga mirata al tetto (come P6). Non leggibili: quattro pagine va.mite.gov.it e DatacenterDynamics (F050). Nessuna fonte nuova, nessun errore di limite.
+- [x] 2026-12-03 22:04 (C1.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Quattro sotto-agenti `general-purpose` richiesti con modello `haiku` (tre in parallelo, poi uno): parametro accettato, tutti conclusi; modello effettivo non verificabile; circa 307k token, 68 chiamate strumento. 9 fonti registrate (una decima scheda, solo metadati e superata, eliminata). Non leggibili: EUR-Lex direttiva 2023/1791 (limite di richieste, poi solo metadati), PDF JRC (rifiutato), pagina Tier di Uptime (bloccata dal sistema di permessi, non aggirata). Nessun errore di limite di utilizzo del piano.
 
 ## Note
 

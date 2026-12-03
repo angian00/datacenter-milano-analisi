@@ -113,6 +113,30 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
 - Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
 
+### A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026
+- Capitoli: 1, 8, 9
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
+- Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
+
+### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
+- Capitoli: 1, 4, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
+- Assunzione provvisoria: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
+
+### A017 · Definizioni di potenza da fonte primaria
+- Capitoli: 1, 3, 10, 11
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
+- Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
