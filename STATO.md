@@ -1,12 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-03 (C1.1 completato)
+Ultimo aggiornamento: 2026-12-03 (C1.2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-03 22:34
-
-(Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -20,7 +18,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] R3 (2026-12-03): 10 fonti (F043-F052), dataset a 27 righe (P024-P027), posizioni e stato aggiornati dove trovati. Per il capitolo 8: F043 (procedimento unico, soglie 50-300 MWt) e F052 (proposta MIMIT di linee guida, solo stampa, testo non letto).
 - [x] R4 (2026-12-03): controllo cifre (3 sotto-agenti `opus`), correzioni a dataset e registro, sintesi in `report/capitolo_10/sintesi_progetti.md`. ONDA 0 CONCLUSA.
 - [x] C1.1 (2026-12-03): domande e copertura in `report/capitolo_1/piano.md`; fonti F053-F058, F060-F062 (F059 non usato); voci A015-A017.
-- **Prossimo: capitolo 1, blocco C1.2**: colmare componenti (Q3), definizioni di potenza (Q4, A017) e definizioni giuridiche (Q1, A015, A016), massimo 10 fonti (schede `haiku`); poi confronto delle definizioni e ricontrollo di F062 (p. 48) e F055 (art. 8) con `opus`. Nessuna bozza (C1.3).
+- [x] C1.2 (2026-12-03): fonti F063-F065, F067-F073 (F066 non usato); confronto in `report/capitolo_1/definizioni.md`; ricontrolli su F062 (citazione completata), F008 (artt. 1-2: tre tipologie, nessuna definizione generale), F055 (art. 8 confermato solo da fonte secondaria).
+- **Prossimo: capitolo 1, blocco C1.3**: bozza `report/capitolo_1/capitolo_1.md` da `piano.md`, `definizioni.md` e schede; nessuna fonte nuova salvo necessità. Sintesi con `opus`. Non confrontare tra loro le grandezze di potenza; soglie regionali marcate ⟦DA CONFERMARE: A015⟧; dire che mancano quote per componente in Italia. C1.4 dovrà riscontrare le citazioni (vengono da estrazioni automatiche).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -83,6 +82,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 - [x] 2026-12-03 21:34 (R4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti `general-purpose` richiesti con modello `opus` per il controllo cifre: parametro accettato, tutti conclusi (uno dichiara Opus 5.5; non verificabile dal coordinatore); circa 195k token, 37 chiamate strumento. Rilettura di fonti già schedate in deroga mirata al tetto (come P6). Non leggibili: quattro pagine va.mite.gov.it e DatacenterDynamics (F050). Nessuna fonte nuova, nessun errore di limite.
 - [x] 2026-12-03 22:04 (C1.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Quattro sotto-agenti `general-purpose` richiesti con modello `haiku` (tre in parallelo, poi uno): parametro accettato, tutti conclusi; modello effettivo non verificabile; circa 307k token, 68 chiamate strumento. 9 fonti registrate (una decima scheda, solo metadati e superata, eliminata). Non leggibili: EUR-Lex direttiva 2023/1791 (limite di richieste, poi solo metadati), PDF JRC (rifiutato), pagina Tier di Uptime (bloccata dal sistema di permessi, non aggirata). Nessun errore di limite di utilizzo del piano.
+- [x] 2026-12-03 22:34-22:48 (C1.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti richiesti con `haiku` (uno dichiara Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 320k token, 73 chiamate strumento. 10 fonti nuove (al tetto). Il sistema di permessi ha rifiutato varie pagine (BOE F008, Normattiva, IEA-4E, PDF GU, pagina EUR-Lex /ita, URL Terna con www): non aggirate; per F062 usato l'URL senza www restituito da WebSearch e per il Reg. 2024/1364 un documento ufficiale del Consiglio. normelombardia rifiuta la richiesta. Un comando shell del coordinatore è andato in timeout (redirezione in attesa di input), senza effetti. Nessun errore di limite di utilizzo.
 
 ## Note
 

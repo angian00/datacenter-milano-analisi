@@ -120,6 +120,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
 - Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
+- Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -128,6 +129,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
 - Assunzione provvisoria: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
+- Avanzamento (C1.2): Direttiva 2023/1791: letti solo i considerando (F070); art. 2 e 12 non letti. Linee guida JRC ancora non lette. Il Reg. delegato 2024/1364, artt. 1-2, ora letto (F073).
 
 ### A017 · Definizioni di potenza da fonte primaria
 - Capitoli: 1, 3, 10, 11
@@ -136,6 +138,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
 - Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
+- Avanzamento (C1.2): chiusa in parte: potenza IT installata (F008, F073), disponibile/impegnata/prelevata (F067), connessione (F069, versione 2013), MWt (F068). Restano il TICA, la revisione vigente del Codice di rete e la potenza totale della struttura.
 
 ## Risolti
 
