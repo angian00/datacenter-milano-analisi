@@ -150,6 +150,22 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
 - Tentativi: 2 di 3. Secondo tentativo (C1.5, 2026-12-04): tre domini richiesti (F073, F067, F069), tutti respinti dal sistema di permessi (nessuno ha approvato la richiesta); fermato senza aggiramenti. Dettaglio in `report/capitolo_1/controllo_cifre.md`, §5. Per chiudere serve che l'utente approvi l'accesso web dell'attività o fornisca i PDF.
 
+### A019 · Dati primari su adozione del cloud e dell'IA, e previsioni italiane oltre il comunicato
+- Capitoli: 2, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: tabella Eurostat sul cloud 2025 (oggi solo F074, secondaria; la pagina Eurostat rimanda a un indirizzo di cortesia, non seguito); valore italiano sull'IA nella base Eurostat; rapporto BCG completo (F079) e proiezioni dell'Osservatorio Data Center del Politecnico di Milano come fonte diretta.
+- Assunzione provvisoria: citare F074 come dato riportato da terzi; presentare le cifre F079 come [O] di BCG.
+
+### A020 · Testi su sovranità e localizzazione dei dati
+- Capitoli: 2, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: testo della proposta COM(2026) 502 (F083, letta solo la pagina di sintesi), regolamento ACN sul cloud della PA (pagina AgID non leggibile, non aggirata), GDPR capo V, data della Strategia Cloud Italia (F082).
+- Assunzione provvisoria: non attribuire contenuti ai testi non letti; F081 vale solo per i dati non personali.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
