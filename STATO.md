@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C9.4 completato: capitolo 9 chiuso)
+Ultimo aggiornamento: 2026-12-04 (NOTE-2 completato: note del capitolo 2)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 20:34 (NOTE-2). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -54,7 +54,9 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - **Strumento e consegna (2026-12-04, utente):** PDF in Typst (base `scripts/prova_typst.py`, variante T3: IBM Plex Serif e Plex Sans); l'utente farà revisione editoriale e fine-tuning a mano sul suo PC dopo l'assemblaggio schedulato. Vedi `CLAUDE.md` e `PROGETTO.md` ("Assemblaggio"); voce A064 per il PDF di bozza con marcatori aperti.
 - In parallelo, quando c'è spazio: A062 (date e testate mancanti nel registro: 38 fonti).
 - [x] C9.4 (2026-12-04): controllo cifre (`report/capitolo_9/controllo_cifre.md`: corretti stato di P007, nota di P014, soglie senza unità termica, quota nazionale 48,6-51,0%) e revisione (`revisione.md`, 3.953 parole), due sotto-agenti `opus` in sequenza; riepilogo di fine capitolo inviato. CAPITOLO 9 CHIUSO, con marcatori aperti (non bloccanti). Non verificati nelle schede: definizione dei 60 MW di Opera (F041), parere di Terna sul Cederna (F030).
-- **Prossimo: blocco NOTE-2** (voce A024, capitolo 2), secondo le regole del blocco NOTE qui sopra; poi NOTE-8, NOTE-4, NOTE-6, NOTE-7, NOTE-5, NOTE-1, NOTE-3, NOTE-9, poi i blocchi VIS.
+- [x] NOTE-2 (2026-12-04): avvertenze del capitolo 2 spostate in 40 note (sotto-agente `opus`), A024 risolta, piano del capitolo 2 allineato; 27 marcatori nel corpo invariati, nessuna cifra persa o aggiunta, nessuna nota annidata.
+- **Prossimo: blocco NOTE-8** (voce A028, capitolo 8), secondo le regole del blocco NOTE qui sopra; poi NOTE-4, NOTE-6, NOTE-7, NOTE-5, NOTE-1, NOTE-3, NOTE-9, poi i blocchi VIS.
+- Da fare in NOTE-3 (da A024, punto 1): in `report/capitolo_3/capitolo_3.md` le cifre Terna (95-96 GW; 46 o 49 GW in Lombardia), oggi [D via stampa], passano a [O] con nota come nel capitolo 2 (A006, A007).
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -133,6 +135,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 11:10 (C5.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` e uno con `opus` (dichiara Opus 5.5; modelli non verificabili dal coordinatore); circa 324k token, 54 chiamate strumento. Nessun WebFetch respinto per permessi; `client_error` sul portale VIA va.mite.gov.it (annotato in `fonti/domini_da_approvare.md`). `controlla_aperti.py` eseguito senza `--blocca` (nessun PDF o Artifacts).
 - [x] 2026-12-04 12:04 (C5.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 301k token, 73 chiamate strumento. Tre WebFetch su fonti già schedate (F173, F180, F192), riusciti. 0 fonti nuove, nessun errore di limite.
 - [x] 2026-12-04 20:05 (C9.4): clone già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 245k token, 45 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifacts).
+
+- [x] 2026-12-04 20:34 (NOTE-2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 102k token, 20 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 ## Note
 

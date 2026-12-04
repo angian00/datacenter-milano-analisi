@@ -17,12 +17,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 2
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) cifre Terna da stampa (95-96 GW; 46 o 49 GW in Lombardia): [O], come nel capitolo 2, o [D via stampa], come nel capitolo 1; (2) previsione BCG, letta solo nel comunicato: nel testo o in nota; (3) articolo di QualEnergia senza autore né data, unica voce critica italiana con cifre: nel testo o in nota; (4) §2.6, circa 450 parole di valutazioni: tenerle o ridurle con una tabella delle previsioni; (5) ordine Milano/sovranità: allineare piano e capitolo.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
 - Decisioni voce per voce: (1) etichetta [O] come nel capitolo 2; nota che le cifre sono riferite da stampa a Terna, senza fonte primaria (A006, A007), e allineare nel capitolo 1 la stessa cifra; (2) previsione BCG: in nota il limite «letta solo nel comunicato»; (3) QualEnergia: la cifra resta, in nota «articolo senza autore né data, non verificato su fonti primarie»; (5) ordine Milano/sovranità: si lascia l'ordine del capitolo e si allinea il piano. Il punto (4) sulla lunghezza di §2.6 passa ad A063.
 - Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+- Applicata (2026-12-04, NOTE-2): 40 note nel capitolo 2, piano allineato. Le cifre Terna di (1) non compaiono nel capitolo 1 ma nel capitolo 3 (etichetta [D via stampa]): si allineano nel blocco NOTE-3.
+
 
 ### A028 · Scelte editoriali del capitolo 8
 - Capitoli: 8

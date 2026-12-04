@@ -1,6 +1,6 @@
 # Capitolo 2: perché si costruiscono. Piano di lavoro (blocco C2.1, 2026-12-04)
 
-Nessuna bozza in questo blocco. Le coperture si basano sulle schede, in vari casi su letture parziali (pagine di sintesi, comunicati, articoli su rapporti non letti).
+Nessuna bozza in questo blocco. Ordine delle domande allineato al capitolo (Milano Q5, sovranità Q6) nel blocco NOTE-2, su decisione dell'utente (A024, punto 5). Le coperture si basano sulle schede, in vari casi su letture parziali (pagine di sintesi, comunicati, articoli su rapporti non letti).
 
 | Domanda | Fonti disponibili | Copertura | Cosa manca |
 |---|---|---|---|
@@ -8,8 +8,8 @@ Nessuna bozza in questo blocco. Le coperture si basano sulle schede, in vari cas
 | Q2. Quanto si usano cloud e IA in UE e in Italia? | F074, F075, F084 | parziale | Eurostat cloud primaria e valore Italia IA su Eurostat (A019); intensità d'uso |
 | Q3. Domanda di calcolo contro guadagni di efficienza | F076, F001, F063, F064 | parziale | efficienza algoritmica; ponte tra FLOP e MW; effetto rimbalzo |
 | Q4. Cosa dicono le previsioni, e perché divergono? | favorevoli: F001 (scenari), F077, F079; critiche: F078, F080; richieste di rete: F002, F003, F006, F012, F020, F035 | parziale | fonte accademica sulle previsioni (per esempio su ricalibrazione delle stime); voce critica sull'Italia; Osservatorio PoliMi come fonte diretta |
-| Q5. Sovranità e localizzazione dei dati: cosa impongono le norme? | F081, F082, F083, F072 | parziale | GDPR capo V; regolamento ACN; testo CADA; argomento sul controllo estero degli operatori (US CLOUD Act) (A020) |
-| Q6. Perché in Italia e a Milano (latenza, interconnessione, rete, suolo, prezzi)? | F018, F079, F009, F025, F056 | scarsa | punti di interscambio (MIX), requisiti di latenza, confronto con altri poli europei |
+| Q5. Perché in Italia e a Milano (latenza, interconnessione, rete, suolo, prezzi)? | F018, F079, F009, F025, F056 | scarsa | punti di interscambio (MIX), requisiti di latenza, confronto con altri poli europei |
+| Q6. Sovranità e localizzazione dei dati: cosa impongono le norme? | F081, F082, F083, F072 | parziale | GDPR capo V; regolamento ACN; testo CADA; argomento sul controllo estero degli operatori (US CLOUD Act) (A020) |
 
 ## Posizioni a confronto sulle previsioni
 
@@ -27,7 +27,7 @@ Nessuna bozza in questo blocco. Le coperture si basano sulle schede, in vari cas
 
 ## Blocchi successivi
 
-- C2.2: colmare Q6, Q4 (fonte accademica, voce italiana critica, PoliMi) e Q5 (testo CADA, GDPR, regolamento ACN, CLOUD Act); massimo 10 fonti; confronto delle posizioni in `confronto.md`.
+- C2.2: colmare Q5 (Milano), Q4 (fonte accademica, voce italiana critica, PoliMi) e Q6 (sovranità: testo CADA, GDPR, regolamento ACN, CLOUD Act); massimo 10 fonti; confronto delle posizioni in `confronto.md`.
 - C2.3: bozza.
 - C2.4: controllo cifre e artifici retorici.
 - C2.5: chiusura e riepilogo all'utente.
