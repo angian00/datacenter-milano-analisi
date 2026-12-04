@@ -30,12 +30,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 8
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) leggi e delibere lombarde note solo da fonti secondarie e stampa: nel testo con avvertenze (oggi) o in un riquadro; (2) Tassonomia UE e NIS2: fuori perimetro o da aggiungere; (3) lunghezza (circa 4.260 parole): accettarla o ridurre a 3.500 in assemblaggio.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
 - Decisioni voce per voce: (1) leggi e delibere lombarde note da fonti secondarie e stampa: avvertenze in nota, nessun riquadro; (2) Tassonomia UE e NIS2: fuori perimetro, con chiarimento in nota; non si aggiungono. Il punto (3) sulla lunghezza passa ad A063.
 - Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+- Applicata (2026-12-04, NOTE-8): 42 note nel capitolo 8; Tassonomia UE e NIS2 dichiarate fuori perimetro in nota (§8.1). La lunghezza resta in A063.
 
 ### A036 · Scelte editoriali del capitolo 4
 - Capitoli: 4

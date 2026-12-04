@@ -1,12 +1,12 @@
 # Capitolo 8. Quadro normativo e autorizzativo italiano ed europeo
 
-*Bozza del 4 dicembre 2026 (blocco C8.3, rivista in C8.4). Stato di riferimento: le schede in `fonti/schede/` a dicembre 2026. Quasi tutti i testi normativi sono stati letti in parte, spesso con estrazione automatica e senza confronto visivo sull'originale; alcuni solo attraverso commenti di studi legali, associazioni o stampa. Il limite è indicato dove pesa. Formule e parametri dei calcoli [S] sono in `scenari/capitolo_8_calcoli.json`.*
+*Bozza del 4 dicembre 2026 (blocco C8.3, rivista in C8.4); avvertenze spostate in nota nel blocco NOTE-8. Stato di riferimento: le schede in `fonti/schede/` a dicembre 2026.[^c8-letture] Formule e parametri dei calcoli [S] sono in `scenari/capitolo_8_calcoli.json`.*
 
 Le etichette sono quelle dei capitoli precedenti: [D] dato su fonte primaria, con le varianti [D via fonte secondaria] e [D via stampa]; [S] calcolo o lettura nostra; [O] posizione di un attore, a cui è attribuita. I codici [Fxxx] rimandano a `fonti/registro.csv`; il marcatore ⟦DA CONFERMARE: Axxx⟧ segnala un punto aperto in `APERTI.md`.
 
 ## 8.1 Le domande del capitolo e lo stato delle regole
 
-Il capitolo chiede quali obblighi europei valgono e quali arrivano; come si autorizza un data center in Italia; quando servono l'autorizzazione integrata ambientale (AIA) e la valutazione d'impatto ambientale (VIA); che cosa disciplina la Lombardia; come si regola la connessione; che cosa è in discussione; come si confrontano semplificazione e regole più strette.
+Il capitolo chiede quali obblighi europei valgono e quali arrivano;[^c8-perimetro] come si autorizza un data center in Italia; quando servono l'autorizzazione integrata ambientale (AIA) e la valutazione d'impatto ambientale (VIA); che cosa disciplina la Lombardia; come si regola la connessione; che cosa è in discussione; come si confrontano semplificazione e regole più strette.
 
 Ogni regola citata porta uno di quattro stati:
 
@@ -19,13 +19,13 @@ Ogni regola citata porta uno di quattro stati:
 |---|---|---|---|
 | Direttiva (UE) 2023/1791, art. 12: pubblicazione dei dati dei centri dati | UE | in vigore | F097 |
 | Reg. delegato (UE) 2024/1364: indicatori e comunicazione | UE | in vigore | F008, F073 |
-| DL 131/2024, art. 16: obblighi di pubblicità | Italia | in vigore (testo dopo la conversione non letto) | F111, F109 |
-| Schema UE di rating dei data center | UE | proposta (esito del controllo non verificato) | F095, F096 |
+| DL 131/2024, art. 16: obblighi di pubblicità | Italia | in vigore[^c8-tab-dl131] | F111, F109 |
+| Schema UE di rating dei data center | UE | proposta[^c8-tab-rating] | F095, F096 |
 | Standard minimi di prestazione | UE | in preparazione, non ancora proposti | F095, F004 |
 | Cloud and AI Development Act (CADA), COM(2026) 502 | UE | proposta | F094 |
 | DL 21/2026, art. 8: procedimento unico | Italia | in vigore | F055, F108, F013 |
-| Linee guida MASE sulla valutazione ambientale (agosto 2024) | Italia | documento di indirizzo, vigenza attuale non verificata | F099 |
-| L.R. Lombardia 11/2026 | Lombardia | in vigore (testo ufficiale non letto) | F013, F054, F071 |
+| Linee guida MASE sulla valutazione ambientale (agosto 2024) | Italia | documento di indirizzo[^c8-tab-mase] | F099 |
+| L.R. Lombardia 11/2026 | Lombardia | in vigore[^c8-tab-lr11] | F013, F054, F071 |
 | DGR XII/6645 e XII/6646 del 3/8/2026 | Lombardia | approvate ma non riscontrate | F102, F103 |
 | Modifiche alla L.R. 11/2026 votate dal Consiglio regionale | Lombardia | approvate ma non riscontrate | F104, F021 |
 | ARERA, delibera 12/2026/R/eel (modulazione dei prelievi) | Italia | in vigore, sperimentale | F107 |
@@ -39,61 +39,61 @@ Le soglie che decidono quale regola si applica sono espresse in grandezze divers
 
 | Grandezza | Soglie trovate | Che cosa attivano | Fonti |
 |---|---|---|---|
-| Domanda di potenza delle tecnologie dell'informazione installate (kW IT) | almeno 500 kW | comunicazione dei dati (UE e Italia) | F008, F097, F111 |
+| Domanda di potenza delle tecnologie dell'informazione installate (kW IT) | almeno 500 kW[^c8-500kw] | comunicazione dei dati (UE e Italia) | F008, F097, F111 |
 | | almeno 1 MW | incentivi a seguire il codice di condotta UE | F097 |
 | | «capacità superiore a 500 kW» | proposta di rating UE | F096 |
-| Potenza termica nominale dei gruppi elettrogeni (MWt) | oltre 50 MWt | AIA | F099 |
+| Potenza termica nominale dei gruppi elettrogeni (MWt) | oltre 50 MWt[^c8-aia-50] | AIA | F099 |
 | | da 50 a 300 MWt | AIA di competenza regionale | F013, F043 |
 | | oltre 300 MWt | competenza statale | F013 |
 | | da 50 a 150 MWt | verifica di assoggettabilità a VIA, di competenza statale | F099 |
 | | oltre 150 MWt | VIA statale | F099 |
-| Potenza di connessione (MW, elettrici o termici non specificato) | oltre 5 MW | variante al piano di governo del territorio se la destinazione è incompatibile (modifiche votate, solo stampa) | F104 |
-| Grandezza controversa (MW) | 5, 10, 50 MW | regole urbanistiche e ruolo della Regione nella L.R. 11/2026 | F054, F071; 5 e 10 MW anche F021, 5 MW F015 (grandezza non indicata) |
-| Tensione di connessione (kV) | oltre 220 kV | autorità competente regionale (estrazione frammentaria) | F055 |
+| Potenza di connessione (MW)[^c8-tab-connessione] | oltre 5 MW | variante al piano di governo del territorio se la destinazione è incompatibile (modifiche votate) | F104 |
+| Grandezza controversa (MW) | 5, 10, 50 MW | regole urbanistiche e ruolo della Regione nella L.R. 11/2026 | F054, F071, F021, F015[^c8-tab-controversa] |
+| Tensione di connessione (kV) | oltre 220 kV | autorità competente regionale | F055[^c8-tab-220kv] |
 
-Tre avvertenze [S]. L'atto UE scrive «pari ad almeno 500 kW» [D, F008], il comunicato sul rating «superiore a 500 kW» [D, F096]: qui si usa la formulazione dell'atto. Per l'AIA la pagina regionale scrive «pari o superiore a 50 MW» [D, F043], la copia delle linee guida MASE «superiore a 50 MW» [D, F099]: differenza non verificata sui testi di legge. Le soglie 5, 10 e 50 MW della legge lombarda sono riferite alla potenza termica dei gruppi elettrogeni da un commento legale [F054] e alla «potenza di connessione» da un altro [F071] ⟦DA CONFERMARE: A015⟧: per questo stanno in una riga a sé.
+Le soglie di 5, 10 e 50 MW della legge lombarda stanno in una riga a sé perché i commenti legali le riferiscono a grandezze diverse [S] ⟦DA CONFERMARE: A015⟧.[^c8-soglie-lr11]
 
 ## 8.3 Regole europee in vigore e recepimento italiano
 
-**La direttiva.** L'art. 12 della direttiva (UE) 2023/1791 sull'efficienza energetica obbliga gli Stati membri a far pubblicare ogni anno, da titolari e gestori di centri dati con potenza IT installata di almeno 500 kW, le informazioni dell'allegato VII, esclusi i dati coperti da segreto commerciale o riservatezza [D, F097]. L'allegato VII elenca dati identificativi, dati tecnici e indicatori di prestazione su energia, calore di scarto, acqua e rinnovabili; sono esclusi i centri usati solo per difesa e protezione civile [D, F097]. Per i gestori con almeno 1 MW di potenza IT gli Stati prevedono incentivi a seguire il codice di condotta europeo [D, F097]. Il termine di recepimento per l'art. 12, paragrafi 2-5, e l'allegato VII è l'11 ottobre 2025 (art. 36) [D, F097]. La definizione di centro dati della direttiva (art. 2) non è stata letta ⟦DA CONFERMARE: A016⟧.
+**La direttiva.** L'art. 12 della direttiva (UE) 2023/1791 sull'efficienza energetica obbliga gli Stati membri a far pubblicare ogni anno, da titolari e gestori di centri dati con potenza IT installata di almeno 500 kW, le informazioni dell'allegato VII, esclusi i dati coperti da segreto commerciale o riservatezza [D, F097]. L'allegato VII elenca dati identificativi, dati tecnici e indicatori di prestazione su energia, calore di scarto, acqua e rinnovabili; sono esclusi i centri usati solo per difesa e protezione civile [D, F097]. Per i gestori con almeno 1 MW di potenza IT gli Stati prevedono incentivi a seguire il codice di condotta europeo [D, F097]. Il termine di recepimento per l'art. 12, paragrafi 2-5, e l'allegato VII è l'11 ottobre 2025 (art. 36) [D, F097]. La definizione di centro dati della direttiva sta nell'art. 2 ⟦DA CONFERMARE: A016⟧.[^c8-dir-art2]
 
-**Il regolamento delegato.** Il Reg. delegato (UE) 2024/1364, in vigore dal 6 giugno 2024 [D, F004, F008], fissa la soglia («domanda di potenza delle tecnologie dell'informazione installate pari ad almeno 500 kW», art. 1), definisce tre tipologie di centro dati (aziendale, in coubicazione, in co-hosting: art. 2, punti 1-3) e non contiene, negli artt. 1-2 letti, una definizione generale di centro dati [D, F008, F073]. Gli indicatori dell'allegato III comprendono PUE, WUE, FRE e REF (capitolo 1) [D, F008]. I dati dei singoli centri restano riservati; si pubblicano aggregati per Stato (art. 5) [D, F008]. Le citazioni vengono da estrazione automatica, in parte da un testo trasmesso al Consiglio [F073].
+**Il regolamento delegato.** Il Reg. delegato (UE) 2024/1364, in vigore dal 6 giugno 2024 [D, F004, F008], fissa la soglia («domanda di potenza delle tecnologie dell'informazione installate pari ad almeno 500 kW», art. 1), definisce tre tipologie di centro dati (aziendale, in coubicazione, in co-hosting: art. 2, punti 1-3) e non contiene, negli artt. 1-2, una definizione generale di centro dati [D, F008, F073].[^c8-reg-estrazione] Gli indicatori dell'allegato III comprendono PUE, WUE, FRE e REF (capitolo 1) [D, F008]. I dati dei singoli centri restano riservati; si pubblicano aggregati per Stato (art. 5) [D, F008].
 
-**Il recepimento italiano.** Secondo la FAQ del ministero dell'Ambiente e della sicurezza energetica (MASE), l'art. 12 è recepito dall'art. 16 del decreto-legge 131/2024, «obblighi di pubblicità dei centri dati» [D, F109]. Nella parte letta del decreto l'obbligo riguarda i gestori di centri dati con domanda di potenza IT installata di almeno 500 kW e chiede dati identificativi, tecnici e di prestazione secondo il Reg. 2024/1364 [D, F111]. La FAQ aggiunge la pubblicazione sul sito del gestore, il caricamento nella banca dati europea e il controllo del MASE [D, F109]; la scheda del decreto non trova i destinatari nel testo letto [F111]. Sui soggetti obbligati le fonti divergono: «titolari e gestori» nella direttiva e nella FAQ [F097, F109], solo «gestori» nella parte letta del decreto [F111]. Il testo coordinato con la legge di conversione non è stato letto ⟦DA CONFERMARE: A025⟧.
+**Il recepimento italiano.** Secondo la FAQ del ministero dell'Ambiente e della sicurezza energetica (MASE), l'art. 12 è recepito dall'art. 16 del decreto-legge 131/2024, «obblighi di pubblicità dei centri dati» [D, F109]. Nel decreto l'obbligo riguarda i gestori di centri dati con domanda di potenza IT installata di almeno 500 kW e chiede dati identificativi, tecnici e di prestazione secondo il Reg. 2024/1364 [D, F111] ⟦DA CONFERMARE: A025⟧.[^c8-dl131-letto] La FAQ aggiunge la pubblicazione sul sito del gestore, il caricamento nella banca dati europea e il controllo del MASE [D, F109].[^c8-dl131-soggetti]
 
 **Tre scadenze distinte.** Le fonti indicano tre termini che non vanno fusi:
 
-1. direttiva: entro il 15 maggio 2024 e poi ogni anno [D, F097; data da verificare sul testo];
+1. direttiva: entro il 15 maggio 2024 e poi ogni anno [D, F097];[^c8-scad-direttiva]
 2. regolamento: prima comunicazione entro il 15 settembre 2024, poi il 15 maggio 2025 e ogni anno [D, F008, F004];
 3. DL 131/2024: entro 60 giorni dall'entrata in vigore, poi entro il 15 maggio di ogni anno [D, F111]. Se l'entrata in vigore è il 17 settembre 2024, come si ricava dall'art. 18 [F111], il primo termine cade il 16 novembre 2024 [S, calcolo C8-DL131-prima-scadenza].
 
-Nessuna fonte letta dice quanti gestori italiani abbiano comunicato i dati né se la banca dati europea pubblichi un aggregato italiano: gli obblighi sono documentati, il loro rispetto no.
+Gli obblighi sono documentati, il loro rispetto no: nessuna fonte letta dice quanti gestori italiani abbiano comunicato i dati né se la banca dati europea pubblichi un aggregato italiano.
 
 ## 8.4 Regole europee in arrivo
 
 Tre iniziative sono in corso; nessuna risulta in vigore dalle schede.
 
-**Rating dei data center (proposta).** La Commissione ha proposto il 21 settembre 2026 uno schema comune di valutazione, sotto forma di regolamento delegato soggetto a un controllo di due mesi da parte di Parlamento europeo e Consiglio [D, F095, F096]. Riguarda i singoli centri sopra 500 kW (§8.2) e chiede dati su energia e acqua, contributo alla rete e flessibilità del consumo [D, F096]. Le prime etichette sono previste per il 2027 [D, F096]. Contando due mesi dal 21 settembre, il controllo si chiuderebbe intorno al 21 novembre 2026 [S, calcolo C8-rating-fine-controllo]; data di trasmissione ed esito non sono verificati, quindi qui lo schema resta una proposta.
+**Rating dei data center (proposta).** La Commissione ha proposto il 21 settembre 2026 uno schema comune di valutazione, sotto forma di regolamento delegato soggetto a un controllo di due mesi da parte di Parlamento europeo e Consiglio [D, F095, F096]. Riguarda i singoli centri sopra 500 kW (§8.2) e chiede dati su energia e acqua, contributo alla rete e flessibilità del consumo [D, F096]. Le prime etichette sono previste per il 2027 [D, F096]. Contando due mesi dal 21 settembre, il controllo si chiuderebbe intorno al 21 novembre 2026 [S, calcolo C8-rating-fine-controllo]; qui lo schema resta una proposta.[^c8-rating-esito]
 
 **Standard minimi di prestazione (in preparazione).** Non sono ancora proposti. La consultazione pubblica è aperta fino al 14 dicembre 2026 e la proposta legislativa è prevista nel secondo trimestre 2027 [D, F095, F004]. Nessun valore è noto.
 
-**Cloud and AI Development Act (proposta).** La proposta COM(2026) 502 prevede almeno una «zona di accelerazione» per i data center in ogni Stato membro e un'autorizzazione entro 12 mesi all'interno delle zone [D, F094]. Triplicare la capacità europea dei data center e rilasciare permessi in meno di 18 mesi sono obiettivi politici della relazione, non norme; la stessa proposta indica due orizzonti diversi per la triplicazione [D, F094]. La numerazione degli articoli e lo stato dell'iter non sono verificati, e una parte del testo non è stata letta ⟦DA CONFERMARE: A020⟧.
+**Cloud and AI Development Act (proposta).** La proposta COM(2026) 502 prevede almeno una «zona di accelerazione» per i data center in ogni Stato membro e un'autorizzazione entro 12 mesi all'interno delle zone [D, F094]. Triplicare la capacità europea dei data center e rilasciare permessi in meno di 18 mesi sono obiettivi politici della relazione, non norme; la stessa proposta indica due orizzonti diversi per la triplicazione [D, F094] ⟦DA CONFERMARE: A020⟧.[^c8-cada-letto]
 
 ## 8.5 Il procedimento unico nazionale e le valutazioni ambientali
 
-**Il procedimento unico (in vigore).** L'art. 8 del decreto-legge 21/2026, convertito dalla legge 49/2026, stabilisce che l'autorizzazione per realizzazione, ampliamento ed esercizio dei centri dati è rilasciata «nell'ambito di un procedimento unico» dall'autorità competente per l'AIA [D, F055]. Il procedimento dura al massimo dieci mesi (comma 4); la funzione non può essere delegata a enti sotto il livello provinciale nei casi previsti dal Codice dell'ambiente (comma 2); per connessioni oltre 220 kV l'autorità è la Regione interessata (comma 8) [D, F055; estrazione frammentaria, contenuto del comma da riscontrare sul testo]. Il titolo del decreto richiama anche la «risoluzione della saturazione virtuale delle reti elettriche» e l'«integrazione dei centri di elaborazione dati nel sistema elettrico» [D, F108], ma gli articoli corrispondenti non sono stati letti ⟦DA CONFERMARE: A010⟧. L'appartenenza dell'art. 8 al DL 21/2026 è indicata dalla pagina regionale sul procedimento unico [D, F013], ma non è stata confermata nell'estrazione del testo in Gazzetta [F055] ⟦DA CONFERMARE: A015⟧.
+**Il procedimento unico (in vigore).** L'art. 8 del decreto-legge 21/2026, convertito dalla legge 49/2026, stabilisce che l'autorizzazione per realizzazione, ampliamento ed esercizio dei centri dati è rilasciata «nell'ambito di un procedimento unico» dall'autorità competente per l'AIA [D, F055]. Il procedimento dura al massimo dieci mesi (comma 4); la funzione non può essere delegata a enti sotto il livello provinciale nei casi previsti dal Codice dell'ambiente (comma 2); per connessioni oltre 220 kV l'autorità è la Regione interessata (comma 8) [D, F055].[^c8-comma8] Il titolo del decreto richiama anche la «risoluzione della saturazione virtuale delle reti elettriche» e l'«integrazione dei centri di elaborazione dati nel sistema elettrico» [D, F108] ⟦DA CONFERMARE: A010⟧.[^c8-dl21-rete] L'appartenenza dell'art. 8 al DL 21/2026 è indicata dalla pagina regionale sul procedimento unico [D, F013] ⟦DA CONFERMARE: A015⟧.[^c8-art8-gu]
 
 **A chi si applica.** L'art. 8 non contiene una soglia di potenza propria né una definizione di centro dati [D, F055]. Rinvia alle tre tipologie dell'art. 2, punti 1-3, del Reg. 2024/1364 (aziendale, in coubicazione, in co-hosting) [D, F055]. Leggendo insieme i due testi, il rinvio non porta con sé la soglia di 500 kW, che sta nell'art. 1 del regolamento e riguarda l'obbligo di comunicazione [S, F055, F008]. Se questa lettura è corretta, il procedimento unico non ha una soglia d'ingresso in kW IT; la competenza dipende invece dalle soglie dell'AIA.
 
-**AIA e VIA.** Le linee guida del MASE sulla valutazione ambientale dei data center, dell'agosto 2024, lette su una copia ospitata da un sito terzo, usano come grandezza la potenza termica nominale dei gruppi elettrogeni di emergenza [D, F099]:
+**AIA e VIA.** Le linee guida del MASE sulla valutazione ambientale dei data center, dell'agosto 2024, usano come grandezza la potenza termica nominale dei gruppi elettrogeni di emergenza [D, F099] ⟦DA CONFERMARE: A025⟧:[^c8-mase-copia]
 
 - oltre 50 MWt: attività soggetta ad AIA;
 - da 50 a 150 MWt: verifica di assoggettabilità a VIA (art. 19 del Codice dell'ambiente);
 - oltre 150 MWt: VIA;
 - la competenza è statale sia per la verifica sia per la VIA (allegati II e II-bis del Codice);
-- nel calcolo si sommano anche i gruppi di riserva, con un dimezzamento indicato da una risposta ministeriale del dicembre 2023 non letta [D, F099].
+- nel calcolo si sommano anche i gruppi di riserva, con un dimezzamento indicato da una risposta ministeriale del dicembre 2023 [D, F099].[^c8-risposta-2023]
 
-La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una valutazione d'impatto sanitario [D, F099]; l'unità è scritta «MW» senza indicare se termici, e la soglia non va confusa con i 300 MWt della competenza AIA. Non è verificato se le linee guida siano state aggiornate né quale sia la versione ufficiale vigente ⟦DA CONFERMARE: A025⟧. Per l'AIA la Regione Lombardia è competente tra 50 e 300 MWt; sopra 300 MWt e nei siti di interesse strategico nazionale la competenza è statale [D, F013, F043].
+La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una valutazione d'impatto sanitario [D, F099].[^c8-vis-300] Per l'AIA la Regione Lombardia è competente tra 50 e 300 MWt; sopra 300 MWt e nei siti di interesse strategico nazionale la competenza è statale [D, F013, F043].
 
 **Il nodo tra 150 e 300 MWt.** Per un centro con gruppi elettrogeni tra 150 e 300 MWt le fonti indicano due livelli: VIA statale [F099] e AIA regionale, quindi procedimento unico regionale [F013, F055]. Lo stesso doppio livello vale tra 50 e 150 MWt, dove la verifica di assoggettabilità è statale [F099]. Nessuna fonte letta spiega se l'art. 8 assorba la valutazione ambientale, la affianchi o la sostituisca [S] ⟦DA CONFERMARE: A026⟧.
 
@@ -101,35 +101,33 @@ La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una val
 
 ## 8.6 Lombardia: una legge, due delibere, una modifica
 
-**La legge regionale (in vigore, testo non letto).** La Lombardia ha approvato la L.R. 3 giugno 2026, n. 11, sull'insediamento dei centri dati [D, F013]; il numero del bollettino (BURL n. 23 del 5 giugno 2026) è riportato da fonti secondarie [D via fonte secondaria, F054, F071]. Una riproduzione parziale e troncata dell'art. 1 riporta una definizione propria di «centro dati» e un rinvio alle definizioni del Reg. 2024/1364, senza indicare quali punti [D via fonte secondaria, F054]. Le soglie urbanistiche di 5, 10 e 50 MW (insediamento produttivo, rilevanza sovracomunale, ruolo diretto della Regione) sono note da due commenti legali che ne danno grandezze diverse (§8.2), e in parte da Assolombarda (5 MW) e dalla stampa (5 e 10 MW) senza indicazione della grandezza [F015, F021] ⟦DA CONFERMARE: A015⟧. Secondo Assolombarda, prima delle modifiche il contributo di costruzione era aumentato del 100% su suolo agricolo e del 200% in aree protette [F015]: descrizione di una fonte di parte, non confermata sul testo di legge.
+**La legge regionale (in vigore).** La Lombardia ha approvato la L.R. 3 giugno 2026, n. 11, sull'insediamento dei centri dati [D, F013], pubblicata sul BURL n. 23 del 5 giugno 2026 [D via fonte secondaria, F054, F071].[^c8-lr11-testo] L'art. 1 riporta una definizione propria di «centro dati» e un rinvio alle definizioni del Reg. 2024/1364 [D via fonte secondaria, F054].[^c8-lr11-art1] Nelle fonti lette, la legge prevede soglie urbanistiche di 5, 10 e 50 MW (insediamento produttivo, rilevanza sovracomunale, ruolo diretto della Regione) [F054, F071, F015, F021] ⟦DA CONFERMARE: A015⟧.[^c8-lr11-soglie] Secondo Assolombarda, prima delle modifiche il contributo di costruzione era aumentato del 100% su suolo agricolo e del 200% in aree protette [F015].[^c8-assolombarda-contributo]
 
-**Le delibere attuative (approvate ma non riscontrate).** Secondo l'associazione dei costruttori ANCE, la Giunta ha approvato il 3 agosto 2026 due delibere: la XII/6645 su priorità insediative, misure premiali e contenuti della relazione energetica, e la XII/6646 con le linee di indirizzo per i procedimenti unici, pubblicate sul BURL, Serie Ordinaria n. 35, del 28 agosto 2026 [D via fonte secondaria, F102, F103] ⟦DA CONFERMARE: A008⟧. Le istanze presentate da quella data ricadono nella nuova disciplina [D via fonte secondaria, F103]. Il contenuto noto viene dalla bozza delle linee di indirizzo [D, F014]: relazione energetica nell'istruttoria, massima produzione rinnovabile nel sito, studio di fattibilità sul recupero del calore; l'autorizzazione comprende l'impianto e le reti di utenza, non le opere di rete indicate da Terna o dal distributore. Le differenze dal testo approvato non sono verificate.
+**Le delibere attuative (approvate ma non riscontrate).** Secondo l'associazione dei costruttori ANCE, la Giunta ha approvato il 3 agosto 2026 due delibere: la XII/6645 su priorità insediative, misure premiali e contenuti della relazione energetica, e la XII/6646 con le linee di indirizzo per i procedimenti unici, pubblicate sul BURL, Serie Ordinaria n. 35, del 28 agosto 2026 [D via fonte secondaria, F102, F103] ⟦DA CONFERMARE: A008⟧.[^c8-dgr-fonti] Le istanze presentate da quella data ricadono nella nuova disciplina [D via fonte secondaria, F103]. La bozza delle linee di indirizzo prevede [D, F014]: relazione energetica nell'istruttoria, massima produzione rinnovabile nel sito, studio di fattibilità sul recupero del calore; l'autorizzazione comprende l'impianto e le reti di utenza, non le opere di rete indicate da Terna o dal distributore.[^c8-dgr-bozza]
 
-**Le modifiche votate dal Consiglio (approvate ma non riscontrate).** La stampa riferisce che il Consiglio regionale ha approvato modifiche con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021]; una testata indica la seduta del 30 novembre 2026 [F021], l'altra non indica la data [F104]. Secondo gli articoli [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧:
+**Le modifiche votate dal Consiglio (approvate ma non riscontrate).** Il Consiglio regionale ha approvato modifiche con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021], nella seduta del 30 novembre 2026 [F021].[^c8-modifiche-stampa] Le modifiche prevedono [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧:
 
-- contributo di costruzione al 300% su terreni agricoli e al 500% in aree protette;
-- almeno il 60% del fabbisogno elettrico annuo da rinnovabili, prodotte in sito o coperte da garanzie d'origine [F021]; «quota di riferimento» del 60% [F104];
+- contributo di costruzione al 300% su terreni agricoli e al 500% in aree protette;[^c8-contributo-confronto]
+- almeno il 60% del fabbisogno elettrico annuo da rinnovabili, prodotte in sito o coperte da garanzie d'origine [F021];[^c8-rinnovabili-60]
 - raffreddamento a circuito chiuso e recupero del calore [F104]; limiti all'acqua di raffreddamento, con eccezioni [F021];
 - richiesta di connessione con soluzione di collegamento a stazioni esistenti o autorizzate;
-- variante al piano di governo del territorio oltre 5 MW di potenza di connessione, se la destinazione è incompatibile, e piano attuativo sui terreni agricoli [F104, F022]; F021 riporta invece destinazione produttiva oltre 5 MW e conferenza di concertazione oltre 10 MW, senza indicare la grandezza.
-
-Il confronto con i valori precedenti (100% e 200%) non è possibile con le fonti lette: un aumento del 100% [F015] e un contributo al 300% [F104, F021] possono indicare basi diverse [S]. Il testo approvato non è stato letto.
+- variante al piano di governo del territorio oltre 5 MW di potenza di connessione, se la destinazione è incompatibile, e piano attuativo sui terreni agricoli [F104, F022].[^c8-variante-f021]
 
 ## 8.7 Connessione alla rete: una regola sperimentale, due proposte
 
 Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 
-**In vigore.** La delibera ARERA 12/2026/R/eel del 3 febbraio 2026 approva il regolamento per la modulazione dei prelievi, in riduzione e in aumento, da parte di raggruppamenti di carichi, con validità sperimentale per i contratti fino al 28 febbraio 2027 [D, F107]. È una regola sulla flessibilità del carico, non sulle domande di connessione, e i data center non sono nominati nella parte letta [D, F107]. Le norme del DL 21/2026 sulla saturazione virtuale non sono state lette (§8.5) ⟦DA CONFERMARE: A010⟧.
+**In vigore.** La delibera ARERA 12/2026/R/eel del 3 febbraio 2026 approva il regolamento per la modulazione dei prelievi, in riduzione e in aumento, da parte di raggruppamenti di carichi, con validità sperimentale per i contratti fino al 28 febbraio 2027 [D, F107]. È una regola sulla flessibilità del carico, non sulle domande di connessione, e i data center non sono nominati [D, F107].[^c8-arera-letto] Il DL 21/2026 richiama nel titolo anche la saturazione virtuale delle reti (§8.5) ⟦DA CONFERMARE: A010⟧.[^c8-dl21-rete-2]
 
 **Proposte.** In un'audizione presso ARERA, Terna propone di poter rilasciare soluzioni di connessione «in overbooking», riservando la capacità ai progetti con maturità dimostrabile, e chiede di rivedere le regole di connessione in linea con il DL 21/2026 [O, Terna, F105]. L'associazione di settore IDA propone di sostituire la quota fissa di 2.500 euro per la richiesta di connessione con circa 500 euro per MW, garanzie pari ad almeno metà del costo dello stallo, priorità ai progetti più maturi nel rispetto dell'ordine cronologico e decadenza dopo 90 giorni senza garanzia; oltre 100 MW chiede un progetto di fattibilità e una garanzia piena [O, IDA, F106]. Con la proposta IDA una richiesta da 5 MW pagherebbe quanto oggi, circa 2.500 euro, e una da 100 MW circa 50.000 euro, venti volte la quota attuale [S, calcolo C8-IDA-corrispettivo-richiesta]. Nessuna delle due proposte risulta adottata.
 
-**Il contesto: i volumi richiesti.** Terna indicava circa 42 GW di richieste in alta tensione per data center a marzo 2025 [D, F003] e circa 44 GW a maggio 2025, un totale che lo stesso gestore giudicava «non realistico» [D, F002; giudizio: O, Terna]. Nell'audizione ARERA, di data non esplicita, indica circa 100 GW «ad oggi» [D, F105] ⟦DA CONFERMARE: A007⟧. Date e perimetri sono diversi: le tre cifre non formano una serie [S].
+**Il contesto: i volumi richiesti.** Terna indicava circa 42 GW di richieste in alta tensione per data center a marzo 2025 [D, F003] e circa 44 GW a maggio 2025, un totale che lo stesso gestore giudicava «non realistico» [D, F002; giudizio: O, Terna]. Nell'audizione ARERA indica circa 100 GW «ad oggi» [D, F105] ⟦DA CONFERMARE: A007⟧.[^c8-volumi-serie]
 
 ## 8.8 Cantieri aperti in Italia
 
-**La delega al Governo (proposta).** Il testo unificato AC 1928-A/R, che riunisce cinque proposte, è stato approvato dalla Camera il 24 febbraio 2026 e trasmesso al Senato il 26 febbraio come S. 1821 [D, F098, F110]. I criteri di delega dell'art. 3 comprendono procedure semplificate con termini massimi, qualificazione come opera di pubblica utilità, semplificazione di VIA e AIA, priorità di accesso alla rete, priorità alle aree industriali dismesse, backup e autoproduzione a basso impatto, disciplina uniforme dei gruppi elettrogeni a gasolio e priorità al pieno utilizzo dei centri esistenti più efficienti [D, F110]. Lo stato al Senato è noto solo a febbraio 2026; l'esito a dicembre 2026 non è verificato ⟦DA CONFERMARE: A025⟧. La proposta iniziale C. 1928 del 2024 [F072] è superata dal testo unificato.
+**La delega al Governo (proposta).** Il testo unificato AC 1928-A/R, che riunisce cinque proposte, è stato approvato dalla Camera il 24 febbraio 2026 e trasmesso al Senato il 26 febbraio come S. 1821 [D, F098, F110] ⟦DA CONFERMARE: A025⟧.[^c8-senato] I criteri di delega dell'art. 3 comprendono procedure semplificate con termini massimi, qualificazione come opera di pubblica utilità, semplificazione di VIA e AIA, priorità di accesso alla rete, priorità alle aree industriali dismesse, backup e autoproduzione a basso impatto, disciplina uniforme dei gruppi elettrogeni a gasolio e priorità al pieno utilizzo dei centri esistenti più efficienti [D, F110]. La proposta iniziale C. 1928 del 2024 [F072] è superata dal testo unificato.
 
-**Le linee guida del MIMIT (annuncio).** Secondo un'agenzia di stampa, il 27 novembre 2026 il ministero delle Imprese ha inviato a Regioni, Comuni e all'associazione IDA una proposta di linee guida nazionali per pianificare, realizzare e gestire i data center, da valutare in conferenza dei servizi, con principi tra cui contenimento del consumo di suolo e trasparenza e un approccio proporzionato alla dimensione [D via stampa, F052]. Testo non letto; nessuna soglia nota.
+**Le linee guida del MIMIT (annuncio).** Secondo un'agenzia di stampa, il 27 novembre 2026 il ministero delle Imprese ha inviato a Regioni, Comuni e all'associazione IDA una proposta di linee guida nazionali per pianificare, realizzare e gestire i data center, da valutare in conferenza dei servizi, con principi tra cui contenimento del consumo di suolo e trasparenza e un approccio proporzionato alla dimensione [D via stampa, F052].[^c8-mimit]
 
 ## 8.9 Le posizioni a confronto: semplificazione o regole più strette
 
@@ -143,15 +141,14 @@ Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 - *Allacci nel procedimento.* IDA descrive un procedimento che coordina anche gli allacci [F112]; la bozza lombarda esclude dall'autorizzazione le opere di rete indicate da Terna o dal distributore [F014]. Se il testo approvato lo conferma, in Lombardia il tetto dei dieci mesi non copre i tempi di quelle opere.
 - *«Assenza di VIA» nella legge nazionale.* L'affermazione dei comitati [F017] non è confermata né smentita: le linee guida MASE prevedono la verifica di assoggettabilità tra 50 e 150 MWt e la VIA oltre 150 MWt [F099], e non è verificato se l'art. 8 la mantenga; la delega propone di semplificarla [F110].
 - *Una cifra da non usare.* La quota del «10% del fabbisogno» energetico italiano attribuita a un comitato non ha base nella fonte [F016].
-- *Punto di contatto.* Industria, ambientalisti, Comuni e comitati chiedono tutti un quadro nazionale coordinato [F112, F113, F114, F016]: il disaccordo riguarda il contenuto (accelerare o programmare), non la necessità del quadro. I criteri della delega contengono elementi di entrambe le tesi: semplificazione e priorità di rete accanto ad aree dismesse e uso dei centri esistenti [F110]. Lo stesso vale per le modifiche lombarde, per quanto riferito dalla stampa: contributi maggiorati e requisiti su rinnovabili e acqua [F104, F021] dentro una procedura che Legambiente e Cgil criticano per tempi e partecipazione [F113, F104].
+- *Punto di contatto.* Industria, ambientalisti, Comuni e comitati chiedono tutti un quadro nazionale coordinato [F112, F113, F114, F016]: il disaccordo riguarda il contenuto (accelerare o programmare), non la necessità del quadro. I criteri della delega contengono elementi di entrambe le tesi: semplificazione e priorità di rete accanto ad aree dismesse e uso dei centri esistenti [F110]. Lo stesso vale per le modifiche lombarde: contributi maggiorati e requisiti su rinnovabili e acqua [F104, F021] dentro una procedura che Legambiente e Cgil criticano per tempi e partecipazione [F113, F104].[^c8-modifiche-contatto]
 
-**Squilibrio delle fonti.** Le associazioni d'impresa hanno fonti dirette (F106, F112, F015); tra le voci critiche solo Legambiente Lombardia ne ha una (F113). Comitati e Cgil sono noti solo dalla stampa ⟦DA CONFERMARE: A011⟧. La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla legge regionale e al DL 21/2026 [F114]. Mancano singoli operatori e la Regione come attore politico (solo una dichiarazione in F022).
+**Squilibrio delle fonti.** Le associazioni d'impresa hanno fonti dirette (F106, F112, F015); tra le voci critiche solo Legambiente Lombardia ne ha una (F113), mentre comitati e Cgil sono documentati dalla stampa ⟦DA CONFERMARE: A011⟧.[^c8-squilibrio]
 
 ## 8.10 Che cosa non è stato possibile verificare
 
 - **Testi ufficiali.** BURL della L.R. 11/2026 e grandezza delle sue soglie ⟦DA CONFERMARE: A015⟧; modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; DGR XII/6645 e XII/6646 su BURL ⟦DA CONFERMARE: A008⟧; articoli del DL 21/2026 su connessione e saturazione virtuale ⟦DA CONFERMARE: A010⟧; testo coordinato del DL 131/2024, versione vigente delle linee guida MASE, stato al Senato della delega ⟦DA CONFERMARE: A025⟧; art. 2 della direttiva 2023/1791 ⟦DA CONFERMARE: A016⟧; parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
 - **Documenti citati e non letti.** Nota MASE 155457 del 21 luglio 2026 sulle opere di rete [F014]; risposta MASE del 20 dicembre 2023 sul calcolo dei gruppi di riserva [F099]; DGR XII/6332 sullo sportello regionale [F103].
-- **Non cercato.** Tassonomia UE e direttiva NIS2, indicate nel piano come temi del quadro europeo.
 - **Applicazione.** Durate effettive dei procedimenti unici; numero di gestori italiani che hanno comunicato i dati; esito del controllo sul rating europeo.
 - **Letture indirette**: F054, F071, F102, F103 (fonti secondarie); F021, F052, F104 (stampa).
 
@@ -160,3 +157,46 @@ Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 - In vigore: obbligo europeo di pubblicare dati da 500 kW di potenza IT, recepito dal DL 131/2024 (rispetto dell'obbligo non documentato); procedimento unico nazionale di al massimo dieci mesi presso l'autorità competente per l'AIA, con competenza decisa dalla potenza termica dei gruppi elettrogeni.
 - Proposte o non riscontrate: rating e standard minimi UE, CADA, delega al Senato, linee guida MIMIT, modifiche e delibere lombarde, regole di connessione proposte da Terna e IDA.
 - Le due tesi concordano sulla necessità di un quadro nazionale e divergono sul contenuto; mancano durate effettive dei procedimenti e fonti dirette dei comitati.
+
+[^c8-letture]: Quasi tutti i testi normativi sono stati letti in parte, spesso con estrazione automatica e senza confronto visivo sull'originale; alcuni solo attraverso commenti di studi legali, associazioni o stampa. Il limite è indicato in nota dove pesa; l'elenco è al §8.10.
+[^c8-perimetro]: La tassonomia UE e la direttiva NIS2, indicate nel piano come temi del quadro europeo, sono fuori dal perimetro di questo capitolo per scelta editoriale (A028): non sono state cercate né trattate.
+[^c8-tab-dl131]: Il testo del decreto dopo la legge di conversione non è stato letto (A025).
+[^c8-tab-rating]: L'esito del controllo di Parlamento europeo e Consiglio non è verificato (§8.4).
+[^c8-tab-mase]: La vigenza attuale delle linee guida non è verificata (A025); il testo è letto su una copia non ufficiale (§8.5).
+[^c8-tab-lr11]: Il testo ufficiale della legge non è stato letto: contenuti noti da fonti secondarie e stampa (§8.6).
+[^c8-500kw]: [S] L'atto UE scrive «pari ad almeno 500 kW» [D, F008], il comunicato sul rating «superiore a 500 kW» [D, F096]: qui si usa la formulazione dell'atto.
+[^c8-aia-50]: [S] La pagina regionale scrive «pari o superiore a 50 MW» [D, F043], la copia delle linee guida MASE «superiore a 50 MW» [D, F099]: la differenza non è verificata sui testi di legge.
+[^c8-tab-connessione]: La fonte non specifica se si tratti di MW elettrici o termici. La soglia viene dalle modifiche votate dal Consiglio regionale, note solo dalla stampa [F104].
+[^c8-tab-controversa]: Le soglie 5, 10 e 50 MW sono in F054 e F071; F021 riporta 5 e 10 MW, F015 riporta 5 MW, entrambe senza indicare la grandezza.
+[^c8-tab-220kv]: Soglia letta in un'estrazione frammentaria del testo, da riscontrare sull'originale.
+[^c8-soglie-lr11]: Un commento legale riferisce le soglie alla potenza termica dei gruppi elettrogeni [F054], un altro alla «potenza di connessione» [F071].
+[^c8-dir-art2]: L'art. 2 della direttiva (definizioni) non è stato letto.
+[^c8-reg-estrazione]: Gli artt. 1-2 sono gli unici letti per questo punto. Le citazioni vengono da estrazione automatica, in parte da un testo trasmesso al Consiglio [F073].
+[^c8-dl131-letto]: È stata letta solo una parte del decreto [F111]; il testo coordinato con la legge di conversione non è stato letto (A025). La scheda del decreto non trova nel testo letto i destinatari della pubblicazione indicati dalla FAQ [F111].
+[^c8-dl131-soggetti]: Sui soggetti obbligati le fonti divergono: «titolari e gestori» nella direttiva e nella FAQ [F097, F109], solo «gestori» nella parte letta del decreto [F111].
+[^c8-scad-direttiva]: La data è da verificare sul testo della direttiva.
+[^c8-rating-esito]: Data di trasmissione ed esito del controllo non sono verificati: per questo lo schema è trattato come proposta.
+[^c8-cada-letto]: La numerazione degli articoli e lo stato dell'iter non sono verificati, e una parte del testo non è stata letta (A020).
+[^c8-comma8]: Estrazione frammentaria: il contenuto del comma 8 è da riscontrare sul testo.
+[^c8-dl21-rete]: Gli articoli del decreto corrispondenti a questi temi non sono stati letti (A010).
+[^c8-art8-gu]: L'appartenenza dell'art. 8 al DL 21/2026 non è stata confermata nell'estrazione del testo in Gazzetta [F055] (A015).
+[^c8-mase-copia]: Le linee guida sono lette su una copia ospitata da un sito terzo, non sulla versione ufficiale; non è verificato se siano state aggiornate né quale sia la versione vigente (A025).
+[^c8-risposta-2023]: La risposta ministeriale del dicembre 2023 non è stata letta: il dimezzamento è riferito dalla copia delle linee guida [F099].
+[^c8-vis-300]: L'unità è scritta «MW» senza indicare se termici; la soglia non va confusa con i 300 MWt della competenza AIA.
+[^c8-lr11-testo]: Il testo ufficiale della legge non è stato letto; il numero del bollettino è riportato da fonti secondarie [F054, F071] (A015).
+[^c8-lr11-art1]: La fonte è una riproduzione parziale e troncata dell'art. 1, che non indica quali punti del regolamento siano richiamati [F054].
+[^c8-lr11-soglie]: Le soglie sono note da due commenti legali che ne danno grandezze diverse (§8.2) [F054, F071], e in parte da Assolombarda (5 MW) [F015] e dalla stampa (5 e 10 MW) [F021], senza indicazione della grandezza.
+[^c8-assolombarda-contributo]: Descrizione di una fonte di parte, non confermata sul testo di legge.
+[^c8-dgr-fonti]: Le delibere sono note da fonti secondarie [F102, F103]; il testo pubblicato sul BURL non è stato letto (A008).
+[^c8-dgr-bozza]: Il contenuto noto viene dalla bozza [F014]: le differenze dal testo approvato non sono verificate.
+[^c8-modifiche-stampa]: Il voto è riferito dalla stampa; F021 indica la seduta del 30 novembre 2026, F104 non indica la data. Il testo approvato non è stato letto (A005).
+[^c8-contributo-confronto]: [S] Il confronto con i valori precedenti (100% e 200%) non è possibile con le fonti lette: un aumento del 100% [F015] e un contributo al 300% [F104, F021] possono indicare basi diverse.
+[^c8-rinnovabili-60]: F104 parla invece di «quota di riferimento» del 60% [F104].
+[^c8-variante-f021]: F021 riporta invece destinazione produttiva oltre 5 MW e conferenza di concertazione oltre 10 MW, senza indicare la grandezza.
+[^c8-arera-letto]: La delibera è stata letta solo in parte: i data center non sono nominati nella parte letta [F107].
+[^c8-dl21-rete-2]: Le norme del DL 21/2026 sulla saturazione virtuale non sono state lette (A010).
+[^c8-volumi-serie]: [S] L'audizione non ha una data esplicita [F105]. Date e perimetri delle tre cifre (42, 44 e 100 GW) sono diversi: non formano una serie.
+[^c8-senato]: Lo stato al Senato è noto solo a febbraio 2026; l'esito a dicembre 2026 non è verificato (A025).
+[^c8-mimit]: Notizia di agenzia: il testo della proposta non è stato letto e nessuna soglia è nota.
+[^c8-modifiche-contatto]: Contenuto delle modifiche lombarde per quanto riferito dalla stampa [F104, F021].
+[^c8-squilibrio]: Comitati e Cgil sono noti solo dalla stampa (A011). La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla legge regionale e al DL 21/2026 [F114]. Mancano singoli operatori e la Regione come attore politico (solo una dichiarazione in F022).
