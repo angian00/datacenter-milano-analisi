@@ -39,5 +39,6 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | documenti.camera.it / temi.camera.it | `client_error` e `SERVER_ERROR` (2026-12-04) | dossier DL 21/2026; capitoli 7, 8 | da verificare |
 | biblus.acca.it | `PROVENANCE_REQUIRED` (2026-12-04, C7.4) | F162; A053 | da approvare |
 | www.fondazioneifel.it | `PROVENANCE_REQUIRED` (2026-12-04, C7.4) | imbullonati, IMU; A053 | da approvare |
+| www.snpambiente.it (PDF del rapporto completo) | `client_error` (2026-12-04, C5.1); la sintesi sullo stesso sito è stata letta | rapporto consumo di suolo 2025; A055 | da verificare |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.

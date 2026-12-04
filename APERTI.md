@@ -354,6 +354,51 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
 - Risposta:
 
+### A055 · Consumo di suolo dell'area milanese e dato sui data center
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
+- Assunzione provvisoria: usare Lombardia e Italia; dire che il dato milanese non è verificato.
+- Risposta:
+
+### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: per i progetti della rassegna, superficie di lotto, coperta e impermeabilizzata, MW IT o di prelievo, uso precedente dell'area (agricolo o dismesso), da studi ambientali, VIA o atti comunali.
+- Assunzione provvisoria: nessun valore medio di superficie per MW; solo casi singoli con definizioni.
+- Risposta:
+
+### A057 · Stato della variante STTM 3 e delle regole sulla localizzazione
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: data di adozione e approvazione della variante (F178), tavola «aree idonee», coordinamento con la L.R. 11/2026 (F173, vedi A005), norme del Parco Agricolo Sud.
+- Assunzione provvisoria: descrivere la variante come adottata, approvazione non verificata.
+- Risposta:
+
+### A058 · Rumore e calore locale: norme ed evidenze
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: norma italiana sui limiti acustici citati in F183 (testo primario), un secondo caso di valutazione acustica, studi sul calore locale con misure dell'aria in climi temperati.
+- Assunzione provvisoria: presentare F183 e F184 come casi singoli, non generalizzabili.
+- Risposta:
+
+### A059 · Posizioni dirette su suolo e localizzazione
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
+- Assunzione provvisoria: attribuire le posizioni riportate dalla stampa come tali.
+- Risposta:
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
