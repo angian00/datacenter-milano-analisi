@@ -40,6 +40,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta:
 
+### A045 · Scelte editoriali del capitolo 6
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) cifre del preprint Google (F143): [O], come ora, o [D, dati di prima parte]; (2) scenario di mercato con copertura al 60% (72.000 t), basato su un solo articolo di stampa (F021): tenerlo o sospenderlo; (3) quote sui gas serra lombardi e sull'obiettivo PREAC (CO2 contro CO2eq): tenerle come approssimazioni o toglierle finché A038 è aperta; (4) somma "più di 452 MWt" di gruppi elettrogeni: tenerla o lasciare le tre potenze separate; (5) scala mondiale dei PPA (270 TWh): reinserirla solo con un denominatore con fonte.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento

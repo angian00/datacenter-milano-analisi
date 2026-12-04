@@ -1,12 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C6.3 completato)
+Ultimo aggiornamento: 2026-12-04 (C6.4 completato, capitolo 6 chiuso)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 08:04 (blocco C6.4).
-
-Nota: (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -39,7 +37,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C6.1 (2026-12-04): domande e copertura in `report/capitolo_6/piano.md`; fonti F135-F144 (10, al tetto); voci A038-A042, aggiornata A009.
 - [x] C6.2 (2026-12-04): 10 fonti (F145-F154, al tetto); confronto in `report/capitolo_6/confronto.md` (sotto-agente `opus`); voce nuova A043, aggiornate A009, A038-A041; corretto un disallineamento registro/schede.
 - [x] C6.3 (2026-12-04): bozza `report/capitolo_6/capitolo_6.md` (circa 3.600 parole di testo, sezioni 6.1-6.11, sotto-agente `opus`); scenari [S] in `scripts/calcoli_emissioni.py` e `scenari/capitolo_6_calcoli.json`; voce nuova A044, note ad A038 e A039; nessuna fonte nuova.
-- **Prossimo: blocco C6.4** (capitolo 6): controllo cifre (`controllo_cifre.md`) e revisione (`revisione.md`) con due sotto-agenti `opus` in sequenza, poi riepilogo di fine capitolo. Da controllare: arrotondamenti della tabella 6.8; il 60% di copertura (solo stampa, F021) come parametro; ipotesi che i MW di F154 siano MW IT; la somma "oltre 450 MWt"; l'uso del fattore 192,6 -> 199,6 nella valutazione delle tesi; etichetta delle cifre dei proponenti ([D] nel confronto, [O] nella bozza: unificare); in `confronto.md` §4 l'affermazione sul valore di mercato che "tende a zero" non ha scheda; F143 classificata "accademica" ma è un preprint di autori Google; lunghezza (tetto 3.500).
+- [x] C6.4 (2026-12-04): controllo cifre (`report/capitolo_6/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; testo senza tabelle e titoli circa 3.520 parole; scelte editoriali in A045; riepilogo di fine capitolo inviato. CAPITOLO 6 CHIUSO, con marcatori aperti (non bloccanti).
+- **Prossimo: blocco C7.1** (capitolo 7, economia e lavoro: investimenti, occupazione, gettito): domande e copertura in `report/capitolo_7/piano.md`, prime fonti (al massimo 10), voci in `APERTI.md`.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -131,3 +130,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 05:04 (C4.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile; circa 346k token, 62 chiamate strumento. Non letti, non aggirati: parte acqua di F019 (permesso non concesso), JRC136986 (rifiutato dal server), brocardi.it art. 104 D.lgs. 152/2006 (PROVENANCE_REQUIRED), archivio PTUA (ZIP non scaricato). Un duplicato (F135 = F017) rimosso. Nessun errore di limite.
 - [x] 2026-12-04 06:35 (C6.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (uno dichiara Haiku 5.5; non verificabile dal coordinatore); circa 220k token, 48 chiamate strumento. 10 fonti nuove (al tetto). Non letti, non aggirati: EUR-Lex Reg. 2024/573 (permesso non concesso), documento MASE 1170476 e PDF del PNIEC (client_error). Anomalia: un sotto-agente ha inviato per errore una WebFetch a un indirizzo segnaposto non pertinente, respinta dai permessi; nulla è stato letto. Nessun errore di limite. `opus` non usato (blocco di raccolta).
 - [x] 2026-12-04 07:34 (C6.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 178k token, 35 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-04 08:17 (C6.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 245k token, 41 chiamate strumento. WebFetch respinto con PROVENANCE_REQUIRED su due domini (F021, F151), non aggirato, aggiunti a `fonti/domini_da_approvare.md`. 0 fonti nuove, nessun errore di limite.

@@ -142,7 +142,7 @@
         "F154"
       ],
       "etichetta": "D",
-      "note": "Tesi di laurea non revisionata, caso unico di 50 MW (USA), edificio e raffreddamento senza server; incoerenze interne di unita' e perimetro. Solo ordine di grandezza."
+      "note": "Tesi di laurea non revisionata, caso unico di 50 MW (USA), edificio e raffreddamento senza server; incoerenze interne di unita' e perimetro. Solo ordine di grandezza. Se i MW della tesi fossero MW complessivi del sito, i valori per MW IT salirebbero del fattore PUE della tesi (1,04-1,09)."
     },
     "F143_TPU_v6e_kgCO2e": {
       "incorporate": 692,
@@ -152,8 +152,8 @@
       "fonte": [
         "F143"
       ],
-      "etichetta": "D",
-      "note": "Dati di prima parte (Google), solo TPU; preprint."
+      "etichetta": "O",
+      "note": "Dati di prima parte (Google), solo TPU; preprint non revisionato di autori Google (tipo 'altro' nel registro). Etichetta O (cifre dichiarate da un'impresa su se stessa, non verificate da terzi): revisione C6.4, 2026-12-04."
     },
     "MIL03_gruppi": {
       "potenza_elettrica_MWe": 25.26,
@@ -162,8 +162,8 @@
       "fonte": [
         "F142"
       ],
-      "etichetta": "D",
-      "note": "Dichiarazioni del proponente in bozza 2023; potenze termiche incoerenti nel testo. La CO2 (L x densita' x 3,155 tCO2/t [F152]) NON si calcola: densita' senza fonte (A039)."
+      "etichetta": "O",
+      "note": "Dichiarazioni del proponente in bozza 2023; potenze termiche incoerenti nel testo. La CO2 (L x densita' x 3,155 tCO2/t [F152]) NON si calcola: densita' senza fonte (A039). Etichetta O (dichiarazione del proponente, non verificata da terzi): controllo cifre 2026-12-04."
     },
     "ML9_gruppi": {
       "NOx_t_anno_senza_SCR": 7.25,
@@ -172,8 +172,8 @@
       "fonte": [
         "F153"
       ],
-      "etichetta": "D",
-      "note": "Dichiarazioni del proponente (Tabella 9), 16 gruppi su 35 del sito; CO2 assente nel documento."
+      "etichetta": "O",
+      "note": "Dichiarazioni del proponente (Tabella 9), 16 gruppi su 35 del sito; CO2 assente nel documento. Etichetta O (dichiarazione del proponente, non verificata da terzi): controllo cifre 2026-12-04."
     }
   },
   "calcoli": [
@@ -319,6 +319,8 @@
       "risultati": {
         "elettricita_Italia_2024": {
           "min": 0.049,
+          "min_a": 0.051,
+          "max_da": 0.645,
           "base_da": 0.146,
           "base_a": 0.151,
           "max": 0.668,
@@ -327,6 +329,8 @@
         },
         "gas_serra_Lombardia_2023_CO2eq": {
           "min": 0.046,
+          "min_a": 0.048,
+          "max_da": 0.601,
           "base_da": 0.136,
           "base_a": 0.141,
           "max": 0.623,
@@ -335,6 +339,8 @@
         },
         "gas_serra_Italia_2024_limite_superiore": {
           "min": 0.008,
+          "min_a": 0.008,
+          "max_da": 0.101,
           "base_da": 0.023,
           "base_a": 0.024,
           "max": 0.105,

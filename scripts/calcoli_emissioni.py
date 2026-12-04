@@ -95,6 +95,8 @@ for nome, den in (("elettricita_Italia_2024", EL_IT), ("gas_serra_Lombardia_2023
                   ("gas_serra_Italia_2024_limite_superiore", GHG_IT_MIN)):
     q[nome] = {
         "min": quota(loc["min"]["FE_2024"], den),
+        "min_a": quota(loc["min"]["FE_2025_prel"], den),
+        "max_da": quota(loc["max"]["FE_2024"], den),
         "base_da": quota(loc["base"]["FE_2024"], den),
         "base_a": quota(loc["base"]["FE_2025_prel"], den),
         "max": quota(loc["max"]["FE_2025_prel"], den),

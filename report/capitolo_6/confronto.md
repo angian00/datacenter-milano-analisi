@@ -13,13 +13,13 @@ Base: solo schede (F017, F026, F028, F029, F068, F113, F135-F154), quasi tutte l
 **Q3. Location-based, market-based, certificati, PPA.** Residual mix Italia 2025: 420,2 gCO2/kWh (Tabella 2, AIB) [D] [F151]. Due letture accademiche con conclusioni diverse e un'analisi di parte (§ 2). Nessun dato Scope 2 di operatori attivi in Lombardia (F141 non ne contiene). Copertura: **parziale** (prima scarsa) ⟦DA CONFERMARE: A041⟧.
 
 **Q4. Gruppi di emergenza.**
-- MIL03 (Microsoft, Settimo Milanese, bozza 2023): 10 gruppi, circa 25,26 MWe, 64 MWt; circa 37.000 litri di gasolio l'anno; NOx 64,65 g/s senza SCR e 2,03 g/s con SCR; PM 0,40 g/s; nessuna CO2, nessuna t/anno [D, dichiarazione del proponente] [F142].
-- ML9 (Equinix, Settimo Milanese): 16 gruppi su 35 del sito; 226 h di manutenzione; NOx 7,25 t/anno senza SCR, 0,976 con SCR; PM 0,004 t/anno; CO 0,089 t/anno; nessuna CO2; limite di 500 h/anno dichiarato dal proponente, non autorizzato [D, dichiarazione del proponente] [F153].
+- MIL03 (Microsoft, Settimo Milanese, bozza 2023): 10 gruppi, circa 25,26 MWe, 64 MWt; circa 37.000 litri di gasolio l'anno; NOx 64,65 g/s senza SCR e 2,03 g/s con SCR; PM 0,40 g/s; nessuna CO2, nessuna t/anno [O, dichiarazione del proponente] [F142].
+- ML9 (Equinix, Settimo Milanese): 16 gruppi su 35 del sito; 226 h di manutenzione; NOx 7,25 t/anno senza SCR, 0,976 con SCR; PM 0,004 t/anno; CO 0,089 t/anno; nessuna CO2; limite di 500 h/anno dichiarato dal proponente, non autorizzato [O, dichiarazione del proponente] [F153].
 - Segrate 132 MWt, Rozzano 270 MWt, Bornasco oltre 50 MWt: solo titoli di procedimento, potenza termica [D] [F026, F028, F029]; definizione di MWt in F068.
 - Fattore del gasolio: 73,578 tCO2/TJ, 3,155 tCO2/t (voce "gasolio riscaldamento", media 2013-2015) [D] [F152]. Densità non disponibile.
 - Copertura: **parziale** (prima scarsa) ⟦DA CONFERMARE: A039⟧.
 
-**Q5. Incorporate e gas fluorurati.** TPU Google: incorporate circa 30% del ciclo di vita con market-based, circa 10% con location-based; costruzione del data center sotto il 5% [D, dati di prima parte] [F143]. Tesi Harvard, edificio e raffreddamento senza server, 50 MW: A1-A3 circa 154 tCO2e/MW (evaporativo) e 62 (immersione), circa 0,7% del ciclo di vita a 60 anni [D, tesi non revisionata] [F154]. Reg. 2024/573: azzeramento degli HFC entro il 2050, diritti di produzione dal 60% al 15% entro il 2036 [D] [F144]; obblighi per i refrigeratori non verificati. Copertura: **scarsa** ⟦DA CONFERMARE: A042⟧.
+**Q5. Incorporate e gas fluorurati.** TPU Google: incorporate circa 30% del ciclo di vita con market-based, circa 10% con location-based; costruzione del data center sotto il 5% [O, dati di prima parte dichiarati da Google, preprint non revisionato; etichetta rivista in C6.4] [F143]. Tesi Harvard, edificio e raffreddamento senza server, 50 MW: A1-A3 circa 154 tCO2e/MW (evaporativo) e 62 (immersione), [D, tesi non revisionata] [F154]; circa 0,6-0,7% del ciclo di vita a 60 anni [S, calcolo della scheda, non dell'autore]. Reg. 2024/573: azzeramento degli HFC entro il 2050, diritti di produzione dal 60% al 15% entro il 2036 [D] [F144]; obblighi per i refrigeratori non verificati. Copertura: **scarsa** ⟦DA CONFERMARE: A042⟧.
 
 **Q6. Denominatori.**
 - Lombardia 2023: 60,5 Mt CO2eq senza LULUCF, 57,3 con LULUCF; obiettivo PREAC -43,8% rispetto al 2005 (86,5 Mt) [D] [F145].
@@ -56,7 +56,7 @@ Base: solo schede (F017, F026, F028, F029, F068, F113, F135-F154), quasi tutte l
 
 **Possibili:**
 - **Emissioni elettriche per localizzazione:** E = carico_IT × fu × 8.760 × PUE × FE. Parametri del capitolo 3 (`scenari/pilota_energia.json`) e FE 192,6-199,6 gCO2/kWh [F135]. Controllo: 144,5-1.888,7 GWh/anno, base 427,1, quindi circa 28-377 kt CO2/anno, base circa 82 kt [S]. Il carico del pilota deriva da potenze di prelievo usate come IT (nota del capitolo 3): l'estremo alto è sovrastimato.
-- **Valore di mercato senza certificati:** stesso E con 420,2 gCO2/kWh [F151], solo come estremo; con copertura totale di garanzie d'origine il valore dichiarato tende a zero. Riportare i due valori senza sottrarli ⟦DA CONFERMARE: A041⟧.
+- **Valore di mercato senza certificati:** stesso E con 420,2 gCO2/kWh [F151], solo come estremo; con copertura totale il valore dipende dal fattore attribuito allo strumento, che le schede non riportano (non verificato). Riportare i due valori senza sottrarli ⟦DA CONFERMARE: A041⟧.
 - **Quote sui denominatori:** E / 60,5 Mt CO2eq (Lombardia 2023, avvertenza CO2/CO2eq e anni diversi) ⟦DA CONFERMARE: A038⟧; E / 56,4 Mt CO2 (elettricità italiana 2024) [F135].
 - **Gruppi ML9:** 7,25 t NOx/anno a 226 h [F153], solo come dato del proponente; nessuna quota regionale (manca il totale NOx lombardo).
 
@@ -66,6 +66,8 @@ Base: solo schede (F017, F026, F028, F029, F068, F113, F135-F154), quasi tutte l
 - **NOx di ML9 a 500 h:** la composizione (manutenzione o emergenza) non è nota.
 - **Effetto marginale** di un nuovo carico: nessun fattore marginale.
 - Incorporate per il caso Cederna: nessuno studio su server non TPU o su edifici italiani.
+
+*Etichette unificate nel controllo cifre del 4/12/2026: le cifre dei proponenti (F142, F153) sono [O], come nella bozza.*
 
 ## 5. Incongruenze nelle schede
 
