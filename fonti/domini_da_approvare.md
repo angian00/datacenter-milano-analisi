@@ -41,5 +41,8 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | www.fondazioneifel.it | `PROVENANCE_REQUIRED` (2026-12-04, C7.4) | imbullonati, IMU; A053 | da approvare |
 | www.snpambiente.it (PDF del rapporto completo) | `client_error` (2026-12-04, C5.1); la sintesi sullo stesso sito è stata letta | rapporto consumo di suolo 2025; A055 | da verificare |
 | va.mite.gov.it (pagine e file del portale VIA) | `client_error` (2026-12-04, C5.2); in blocchi precedenti alcuni file erano leggibili (F182) | fascicoli MASE 8791, 10977, 11503, 11715; A056 | da verificare (non è un permesso) |
+| pubblicazioniweb.consiglio.regione.lombardia.it | «Request Rejected» (2026-12-04, C9.1) | modifiche alla legge regionale; A005, A015 | da verificare (non aggirare) |
+| www.consiglio.regione.lombardia.it | `robots_disallowed` (2026-12-04, C9.1) | PDL 150; A005 | da verificare (non è un permesso; non aggirare) |
+| startupitalia.eu | `client_error` (2026-12-04, C9.1) | caso Cederna; A061 | da verificare |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.

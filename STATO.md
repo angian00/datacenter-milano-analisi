@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C5.4 completato: capitolo 5 chiuso, onda 2 conclusa)
+Ultimo aggiornamento: 2026-12-04 (C9.1 completato: piano del capitolo 9, fonti F195-F200)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 12:35 (C9.1). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -46,7 +46,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C5.2 (2026-12-04): fonti F185-F194 (10, al tetto); confronto in `report/capitolo_5/confronto.md` (sotto-agente `opus`, circa 2.450 parole); note in A005, A055-A059.
 - [x] C5.3 (2026-12-04): bozza `report/capitolo_5/capitolo_5.md` (sezioni 5.1-5.9, circa 3.870 parole con tabelle, sotto-agente `opus`); 5 calcoli [S] in `scenari/capitolo_5_calcoli.json`; nessuna fonte né voce nuova.
 - [x] C5.4 (2026-12-04): controllo cifre (`report/capitolo_5/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; testo senza tabelle e titoli circa 3.500 parole; scelte editoriali in A060; riepilogo di fine capitolo inviato. CAPITOLO 5 CHIUSO, con marcatori aperti (non bloccanti). ONDA 2 CONCLUSA.
-- **Prossimo: blocco C9.1** (capitolo 9, Milano e Lombardia: progetti, attori, posizioni; apre l'onda 3): domande e copertura in `report/capitolo_9/piano.md` a partire da `dati/progetti_data_center.csv`, `report/capitolo_10/sintesi_progetti.md` e dalle schede esistenti; prime fonti nuove (tetto 10), con priorità ai documenti diretti di comitati ed enti locali (A011).
+- [x] C9.1 (2026-12-04): domande e copertura in `report/capitolo_9/piano.md`; fonti F195-F200 (6 su 10); voce nuova A061, nota in A011.
+- **Prossimo: blocco C9.2** (capitolo 9): fino a 10 fonti (Comune di Milano, documenti diretti dei comitati, atti dei comuni, testo regionale sulle modifiche), poi `report/capitolo_9/confronto.md` con sotto-agente `opus`. Vedi «Blocchi successivi» nel piano.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -149,3 +150,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 09:05 (C7.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 370k token, 70 chiamate strumento. 10 fonti nuove (al tetto). Non letti, non aggirati: Turner & Townsend, PDF NBER, Fisco Oggi, dossier e tema Camera (errori del client o del server, in `fonti/domini_da_approvare.md`). Nessun errore di limite.
 - [x] 2026-12-04 09:34 (C7.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 133k token, 12 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 11:34 (C5.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 118k token, 15 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-04 12:35 (C9.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 235k token alla prima consegna, 56 chiamate strumento. 6 fonti nuove. Non letti, non aggirati: due pagine del Consiglio regionale (rifiuto del server e robots), startupitalia.eu (client_error). `opus` non usato (blocco di raccolta). Nessun errore di limite.

@@ -167,6 +167,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: attribuire come [O] con la testata come fonte e dichiararlo.
 - Avanzamento (R3): un comunicato diretto di un ente locale (Zibido, F047); nessun documento diretto di comitati.
 - Avanzamento (C8.2): documenti diretti di Legambiente Lombardia (F113) e ANCI Lombardia (F114); comitati e Cgil ancora solo via stampa.
+- Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 
 ### A014 · Atti sui programmi strategici (Vantage e altri)
 - Capitoli: 10
@@ -565,3 +566,12 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
 - Assunzione provvisoria: non confrontare le tre quote.
+
+### A061 · Posizione del Comune di Milano sui data center
+- Capitoli: 9, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
+- Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
+- Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
