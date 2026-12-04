@@ -88,6 +88,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna riduzione ora; la decisione resta all'utente e si prende all'assemblaggio (onda 4). Le note a piè pagina previste dalla decisione del 2026-12-04 non contano nel tetto.
 - Risposta: (in attesa)
 
+### A064 · Controllo dei marcatori prima del PDF di bozza
+- Capitoli: tutti (assemblaggio)
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: confermare che il PDF di bozza per la revisione manuale può essere generato anche con marcatori `⟦DA CONFERMARE⟧` ancora aperti (la regola di `CLAUDE.md` oggi vieta ogni PDF finché `controlla_aperti.py --blocca` fallisce, e alcuni punti, come A029, aspettano documenti che solo tu puoi fornire).
+- Perché: senza una bozza, la revisione che farai sul tuo PC non ha materiale; con la regola attuale l'assemblaggio si fermerebbe.
+- Assunzione provvisoria: il blocco di assemblaggio genera il PDF di bozza con marcatori visibili e scritta «BOZZA PER REVISIONE», dichiarandolo nel rapporto; l'edizione pulita resta vincolata al controllo. Se non confermi, si fa così.
+- Risposta: (in attesa)
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento

@@ -57,6 +57,11 @@ da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non
 
 - Modifica 2026-12-03: il capitolo 10 non è più un caso singolo ma una rassegna dei progetti previsti. La rassegna (dataset + schede) parte subito, in blocchi R1-R4 prima del capitolo 1, perché alimenta i capitoli 9, 10 e 11.
 
+## Assemblaggio (onda 4): consegna all'utente
+
+- Uscite: `libro/` con i sorgenti Typst e markdown, `libro/LEGGIMI.md` (font, compilazione, struttura), PDF di bozza per revisione (marcatori `⟦DA CONFERMARE⟧` visibili, scritta «BOZZA PER REVISIONE» in copertina, elenco dei punti aperti in appendice) e, solo a controllo superato (`controlla_aperti.py --blocca`), l'edizione pulita. Le versioni Artifacts seguono dopo la revisione dell'utente.
+- La revisione editoriale e il fine-tuning li fa l'utente sul suo PC; le lunghezze (A063) si decidono lì.
+
 ## Decisioni editoriali e visualizzazioni (2026-12-04)
 
 - Impaginazione scelta: V2 (note a piè pagina, riferimenti espansi, bibliografia per capitolo). Vedi `CLAUDE.md`.
