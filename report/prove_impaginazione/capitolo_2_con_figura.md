@@ -26,7 +26,7 @@ La terza grandezza conta domande, non impianti, e molte non arrivano a un contra
 
 **Stati Uniti.** Il laboratorio pubblico LBNL stima 176 TWh nel 2023, il 4,4% del consumo elettrico nazionale [D, F019], e 192 TWh nel 2024, il 4,7% [D, F063]. I due valori vengono da due edizioni diverse del rapporto (dicembre 2024 e giugno 2026) e la scheda della seconda non riporta il valore 2023 rivisto: la differenza tra 176 e 192 TWh non va letta come crescita annua [S]. La quota statunitense è circa tre volte quella mondiale [S, 4,4-4,7% contro 1,5%].
 
-**Italia.** Manca un dato di consumo da fonte primaria ⟦DA CONFERMARE: A009⟧. Le due stime disponibili vengono da fonti non primarie con interessi nel settore e non concordano: l'associazione di settore IDA indica da 0,5 a «2-3 TWh max», senza fonte [O, F009]; Boston Consulting Group (BCG) indica circa 4 TWh l'anno, circa l'1,3% della domanda nazionale, senza anno esplicito [O, F079; letto solo il comunicato]. Rispetto ai 312 TWh di domanda elettrica italiana del 2024 [D, F003], l'intervallo complessivo va da circa lo 0,2% a circa l'1,3% [S, 0,5/312 e 4/312]. La potenza IT installata è invece rilevata: 609 MW IT a fine 2025 secondo l'Osservatorio Data Center del Politecnico di Milano [D, F091, presentazione].
+**Italia.**[^qe] Manca un dato di consumo da fonte primaria ⟦DA CONFERMARE: A009⟧. Le due stime disponibili vengono da fonti non primarie con interessi nel settore e non concordano: l'associazione di settore IDA indica da 0,5 a «2-3 TWh max», senza fonte [O, F009]; Boston Consulting Group (BCG) indica circa 4 TWh l'anno, circa l'1,3% della domanda nazionale, senza anno esplicito [O, F079; letto solo il comunicato]. Rispetto ai 312 TWh di domanda elettrica italiana del 2024 [D, F003], l'intervallo complessivo va da circa lo 0,2% a circa l'1,3% [S, 0,5/312 e 4/312]. La potenza IT installata è invece rilevata: 609 MW IT a fine 2025 secondo l'Osservatorio Data Center del Politecnico di Milano [D, F091, presentazione].
 
 ## 2.4 Cloud e IA: che cosa misura l'adozione
 
@@ -152,3 +152,6 @@ Che cosa le prove sostengono [S]:
 - **Documenti.** Rapporto BCG, nota metodologica del Politecnico, tabella Eurostat sul cloud ⟦DA CONFERMARE: A019⟧. Per gli investimenti 2023-2025 l'Osservatorio indica 10,5 miliardi di euro nella presentazione e 7 miliardi in un comunicato precedente, secondo un articolo secondario [F091]: non usiamo nessuna delle due cifre. Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
 - **Norme.** Regolamento dell'Agenzia per la cybersicurezza nazionale, capo V del GDPR per intero, parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧; capacità del Polo Strategico Nazionale e CLOUD Act per la colocation ⟦DA CONFERMARE: A022⟧.
 - **Letture parziali**: F019, F063, F077, F079, F080, F086, F087, F089, F091, F092, F094; F074 è un dato Eurostat letto su un sito di notizie.
+
+
+[^qe]: Nota editoriale di prova. L'articolo di QualEnergia citato più avanti non ha autore né data e resta l'unica voce critica italiana con cifre [O, F090]; le sue cifre non sono state verificate su fonti primarie (A021). Vedi anche [F091].

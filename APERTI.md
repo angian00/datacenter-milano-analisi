@@ -17,55 +17,76 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 2
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) cifre Terna da stampa (95-96 GW; 46 o 49 GW in Lombardia): [O], come nel capitolo 2, o [D via stampa], come nel capitolo 1; (2) previsione BCG, letta solo nel comunicato: nel testo o in nota; (3) articolo di QualEnergia senza autore né data, unica voce critica italiana con cifre: nel testo o in nota; (4) §2.6, circa 450 parole di valutazioni: tenerle o ridurle con una tabella delle previsioni; (5) ordine Milano/sovranità: allineare piano e capitolo.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) etichetta [O] come nel capitolo 2; nota che le cifre sono riferite da stampa a Terna, senza fonte primaria (A006, A007), e allineare nel capitolo 1 la stessa cifra; (2) previsione BCG: in nota il limite «letta solo nel comunicato»; (3) QualEnergia: la cifra resta, in nota «articolo senza autore né data, non verificato su fonti primarie»; (5) ordine Milano/sovranità: si lascia l'ordine del capitolo e si allinea il piano. Il punto (4) sulla lunghezza di §2.6 passa ad A063.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
 
 ### A028 · Scelte editoriali del capitolo 8
 - Capitoli: 8
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) leggi e delibere lombarde note solo da fonti secondarie e stampa: nel testo con avvertenze (oggi) o in un riquadro; (2) Tassonomia UE e NIS2: fuori perimetro o da aggiungere; (3) lunghezza (circa 4.260 parole): accettarla o ridurre a 3.500 in assemblaggio.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) leggi e delibere lombarde note da fonti secondarie e stampa: avvertenze in nota, nessun riquadro; (2) Tassonomia UE e NIS2: fuori perimetro, con chiarimento in nota; non si aggiungono. Il punto (3) sulla lunghezza passa ad A063.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
 
 ### A036 · Scelte editoriali del capitolo 4
 - Capitoli: 4
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) quote sui prelievi potabili lombardi e abitanti equivalenti, o solo confronto con la soglia di 100 l/s; (2) rapporto di circa cinque volte tra acqua indiretta e diretta, benché non si sappia se l'EWIF di F117 misuri consumo o prelievo; (3) aggiungere la classe «economizzatore lato aria» (0,50-1,80 L/kWh IT, F129); (4) ore equivalenti di Avalon 3, che presuppongono annui i 15 GWh; (5) reinserire il dato sul Po con il riferimento di F120.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) le quote sui prelievi potabili restano come sono, con nota sulle ipotesi (abitanti equivalenti) e sulla soglia di 100 l/s; (2) il rapporto di circa cinque volte tra acqua indiretta e diretta resta, con nota che non è noto se l'EWIF di F117 misuri consumo o prelievo; (3) la classe «economizzatore lato aria» (0,50-1,80 L/kWh IT, F129) si aggiunge solo in nota; (4) ore equivalenti di Avalon 3: restano, con nota che i 15 GWh sono assunti annui; (5) il dato sul Po si reinserisce solo in nota, con il riferimento di F120.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
 
 ### A045 · Scelte editoriali del capitolo 6
 - Capitoli: 6
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) cifre del preprint Google (F143): [O], come ora, o [D, dati di prima parte]; (2) scenario di mercato con copertura al 60% (72.000 t), basato su un solo articolo di stampa (F021): tenerlo o sospenderlo; (3) quote sui gas serra lombardi e sull'obiettivo PREAC (CO2 contro CO2eq): tenerle come approssimazioni o toglierle finché A038 è aperta; (4) somma "più di 452 MWt" di gruppi elettrogeni: tenerla o lasciare le tre potenze separate; (5) scala mondiale dei PPA (270 TWh): reinserirla solo con un denominatore con fonte.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) cifre del preprint Google (F143): [O], con nota che sono dati di prima parte; (2) scenario con copertura al 60% (72.000 t): resta, con nota che si basa su un solo articolo di stampa (F021); (3) quote sui gas serra lombardi e sull'obiettivo PREAC: restano come approssimazioni, con nota su CO2 contro CO2eq e su A038; (4) somma «più di 452 MWt» di gruppi elettrogeni: resta, con nota su che cosa somma; (5) scala mondiale dei PPA (270 TWh): solo in nota, con l'avvertenza che manca un denominatore con fonte.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
 
 ### A054 · Scelte editoriali del capitolo 7
 - Capitoli: 7
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) cifre dei proponenti e stime PwC, IDA, TEHA, BCG: [O], come ora, o [D, dichiarato da]; (2) circa 26,5 mln EUR di investimento per addetto (K2, da cifre del proponente) come argomento della tesi critica: tenerlo o no; (3) «oltre 25 mld» e sette programmi strategici (A014): tenerli o sospenderli; (4) cifre della Virginia (89% dei posti in costruzione; costo netto 0,52 o 0,26 USD), con ripartizione e denominatore non chiariti: tenerle o toglierle; (5) lavoro Luiss (F167), che gli autori chiedono di non citare: indicazione qualitativa o rimozione.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) cifre dei proponenti e stime PwC, IDA, TEHA, BCG: [O], con nota che sono cifre dichiarate; (2) circa 26,5 mln EUR di investimento per addetto: resta, con nota che deriva da cifre del proponente [S] e su che cosa è calcolato; (3) «oltre 25 mld» e sette programmi strategici: restano, con nota su A014; (4) cifre della Virginia: restano, con nota che ripartizione e denominatore non sono chiariti; (5) lavoro Luiss (F167): solo indicazione qualitativa senza cifre, con nota che gli autori chiedono di non citarlo.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
 
 ### A060 · Scelte editoriali del capitolo 5
 - Capitoli: 5
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: (1) L.R. 11/2026 letta su copia non ufficiale (F173): [D] con marcatore A015, come ora, o [D via copia non ufficiale] con meno dettaglio sugli articoli fino al BURL; (2) modifiche di novembre note solo dalla stampa («300%», «500%»): nel corpo, come ora, o in un riquadro «in attesa del testo»; (3) rapporto di Settimo Milanese (circa 1.930 m² di lotto per MWe): caso singolo in §5.3, come ora, o rimozione; (4) tesi delle procedure per progetto rafforzata dalla revisione con strumenti normativi (rilevanza sovracomunale oltre 10 MW, criteri STTM), che è una nostra ricostruzione: tenerla o ridurla alle posizioni dichiarate; (5) studio di Phoenix sul calore di superficie: nel testo come ipotesi, come ora, o in nota fino a studi in clima temperato. Dettagli in `report/capitolo_5/revisione.md`.
 - Assunzione provvisoria: il testo resta com'è oggi.
-- Risposta:
+- Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
+- Decisioni voce per voce: (1) L.R. 11/2026 su copia non ufficiale (F173): [D] con marcatore A015, e nota che il testo è una copia non ufficiale fino al BURL; (2) modifiche di novembre note solo dalla stampa: in nota («in attesa del testo»), non nel corpo; (3) Settimo Milanese (circa 1.930 m² di lotto per MWe): resta caso singolo in §5.3, con nota sul limite; (4) tesi delle procedure per progetto: resta, con nota che è una nostra ricostruzione sugli strumenti normativi e va distinta dalle posizioni dichiarate; (5) studio di Phoenix sul calore di superficie: solo in nota, come ipotesi fino a studi in clima temperato.
+- Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+
+### A063 · Lunghezza dei capitoli
+- Capitoli: tutti
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: decidere se accettare le lunghezze attuali o ridurre i capitoli al tetto di 3.500 parole in assemblaggio. Parole oggi (conteggio `wc -w` dei file, con tabelle, titoli e codici): cap. 1 circa 4.060; cap. 2 circa 3.860 (di cui §2.6 circa 450 di valutazioni: tenerle o ridurle con una tabella); cap. 3 circa 4.040 (da accorciare); cap. 4 circa 3.750; cap. 5 circa 3.910; cap. 6 circa 3.940; cap. 7 circa 3.790; cap. 8 circa 4.260; cap. 9 circa 3.660. Il tetto di 3.500 si riferisce al testo senza tabelle e codici; il conteggio qui è più alto.
+- Assunzione provvisoria: nessuna riduzione ora; la decisione resta all'utente e si prende all'assemblaggio (onda 4). Le note a piè pagina previste dalla decisione del 2026-12-04 non contano nel tetto.
+- Risposta: (in attesa)
 
 ## Chiudibili dall'agente
 

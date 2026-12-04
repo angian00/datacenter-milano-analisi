@@ -43,6 +43,13 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 - Le etichette [D], [S], [O] restano nel testo; le fonti vanno in nota a piè pagina e non come codici nel testo.
 - Nelle note i codici Fxxx sono espansi in riferimenti leggibili (ente, «titolo», data), costruiti dal registro con `scripts/riferimenti.py`; a fine capitolo c'è l'elenco completo (con indirizzo e tipo di fonte). Per questo `fonti/registro.csv` deve avere sempre ente, titolo e data corretti (A062). Nei capitoli (markdown) si continua a scrivere il codice `[D, F091]`.
 
+## Note, avvertenze e chiarimenti (decisione dell'utente, 2026-12-04)
+
+- Tutte le avvertenze su dati imprecisi o incerti, i limiti di lettura delle fonti («letta solo nel comunicato», copia non ufficiale, articolo senza data) e i chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo del testo e non in riquadri. Il corpo dice ciò che la fonte sostiene, con l'etichetta [D]/[S]/[O].
+- Il contenuto dubbio non si elimina: resta con la nota. Non si inserisce solo ciò che manca di fonte o di denominatore (neppure in nota come cifra senza avvertenza).
+- Sintassi nei capitoli: riferimento `[^nome]` e, a fine capitolo, definizione su una sola riga `[^nome]: testo`; dentro la nota si possono usare le etichette e i codici `[O, F090]` (il build li espande). Non annidare note.
+- Restano aperte, per scelta dell'utente, le decisioni sulle lunghezze eccessive (A063): non accorciare capitoli per decisione propria.
+
 ## Visualizzazioni
 
 - Ogni capitolo ha almeno due elementi visuali (grafici, diagrammi o tabelle impaginate di sintesi). Non nascono dai blocchi di testo: li produce il blocco VIS di quel capitolo (vedi `STATO.md`).

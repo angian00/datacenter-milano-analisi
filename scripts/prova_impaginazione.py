@@ -28,11 +28,14 @@ def trasforma(testo, modo):
     righe = []
     for riga in testo.split("\n"):
         tab = riga.lstrip().startswith("|")
+        defnota = bool(re.match(r"\[\^[^\]]+\]:", riga))  # definizione di nota in markdown: niente note annidate
         if riga.startswith("!["):
             righe.append(riga); continue
         def sost(m):
             lett, via, resto = m.group(1), m.group(2).strip(), (m.group(3) or "").strip()
             chip = r"\chip{%s}" % lett + (r"\chipvia{%s}" % esc(via) if via else "")
+            if defnota:
+                return chip + (r"\srcinline{%s}" % esc(riferimenti.espandi(resto, REG)) if resto else "")
             if tab or modo == "testo":
                 return chip + (r"\srcinline{%s}" % esc(resto) if resto else "")
             if not resto:
@@ -40,7 +43,9 @@ def trasforma(testo, modo):
             nota = {"piede": "footnote", "margine": "sidenote", "fine": "endnote"}[modo]
             return chip + r"\%s{%s}" % (nota, esc(riferimenti.espandi(resto, REG)))
         riga = ETICHETTA.sub(sost, riga)
-        if not tab and modo != "testo":
+        if defnota and modo != "testo":
+            riga = NUDO.sub(lambda m: riferimenti.espandi(m.group(1), REG), riga)
+        elif not tab and modo != "testo":
             riga = NUDO.sub(lambda m: r"\%s{%s}" % ({"piede": "footnote", "margine": "sidenote", "fine": "endnote"}[modo],
                                                    esc(riferimenti.espandi(m.group(1), REG))), riga)
         riga = re.sub(r"⟦DA CONFERMARE:\s*([^⟧]*)⟧", lambda m: r"\daconf{%s}" % esc(m.group(1).strip()), riga)
