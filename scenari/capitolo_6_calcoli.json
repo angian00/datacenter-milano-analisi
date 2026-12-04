@@ -1,0 +1,450 @@
+{
+  "descrizione": "Calcoli [S] del capitolo 6 (emissioni e bilancio climatico), bozza C6.3 del 2026-12-04. I parametri di consumo NON sono ripetuti qui: lo script scripts/calcoli_emissioni.py legge carico IT, utilizzo e PUE da scenari/pilota_energia.json (capitolo 3) e riscrive solo i campi 'risultati' di ogni calcolo. Unita': GWh/anno per l'energia, t CO2/anno per le emissioni (1 GWh x 1 gCO2/kWh = 1 t CO2).",
+  "avvertenze_generali": [
+    "Gas: i fattori elettrici ISPRA [F135] e il residual mix AIB [F151] sono in gCO2/kWh, cioe' sola CO2, non CO2 equivalente (CH4 e N2O esclusi). I risultati sono t CO2, non t CO2eq.",
+    "Il fattore usato e' medio annuo nazionale sull'energia consumata [F135]: attribuisce al sito la media del sistema, non misura l'effetto marginale di un carico nuovo (quali impianti si accendono o si costruiscono per servirlo). Nessun fattore marginale e' nelle fonti lette.",
+    "Il fattore sull'energia consumata (192,6; 199,6) include perdite di rete e quota importata; non va mescolato con quelli sulla produzione lorda (209,4; 213,8) o netta (215,6; 220,1) [F135].",
+    "Il carico IT del capitolo 3 deriva da potenze di prelievo richieste alla rete lette come potenza IT: l'estremo alto sovrastima; la variante 'prelievo' e' riportata a parte.",
+    "Grandezza per localizzazione e grandezza di mercato sono riportate separatamente: non si sottraggono e la differenza non e' una riduzione di emissioni (convenzione provvisoria A040).",
+    "Nessuna CO2 dei gruppi elettrogeni: manca la densita' del gasolio con fonte (A039).",
+    "Anni diversi tra numeratore e denominatori: ogni quota dichiara l'anno di entrambi."
+  ],
+  "parametri": {
+    "parametri_consumo": {
+      "file": "scenari/pilota_energia.json",
+      "chiavi": [
+        "carico_it_mw",
+        "fattore_utilizzo",
+        "pue"
+      ],
+      "fonte": [
+        "F002",
+        "F012",
+        "F019",
+        "F005",
+        "F010",
+        "F008"
+      ],
+      "etichetta": "S",
+      "note": "Caso base e intervallo del capitolo 3, letti dallo script e non ricopiati: carico 50-75-140 MW, utilizzo 0,3-0,5-1,0, PUE 1,10-1,30-1,54. Nessun nuovo parametro di consumo."
+    },
+    "ore_anno": {
+      "valore": 8760,
+      "unita": "h",
+      "etichetta": "S",
+      "fonte": null,
+      "note": "Anno non bisestile, come nel capitolo 3."
+    },
+    "fattore_consumato_gCO2_kWh": {
+      "2024": 192.6,
+      "2025_preliminare": 199.6,
+      "unita": "gCO2/kWh di energia elettrica consumata",
+      "gas": "CO2 (non CO2eq)",
+      "fonte": [
+        "F135"
+      ],
+      "etichetta": "D",
+      "note": "ISPRA, Rapporti 430/2026, p. 28. Include perdite di rete e quota importata. Il 2025 e' preliminare. Fattore medio annuo, non marginale."
+    },
+    "fattori_produzione_non_usati_gCO2_kWh": {
+      "lorda_2024": 209.4,
+      "lorda_2025_preliminare": 213.8,
+      "netta_2024": 215.6,
+      "netta_2025_preliminare": 220.1,
+      "fonte": [
+        "F135"
+      ],
+      "etichetta": "D",
+      "note": "Solo riferimento: non usati nei calcoli per non mescolare basi diverse."
+    },
+    "residual_mix_Italia_2025_gCO2_kWh": {
+      "valore": 420.2,
+      "unita": "gCO2/kWh",
+      "gas": "CO2",
+      "fonte": [
+        "F151"
+      ],
+      "etichetta": "D",
+      "note": "AIB, European Residual Mixes 2025, Tabella 2 (la nota 6 indica la Tabella 2 come corretta per l'Italia). Fattore dell'energia NON coperta da garanzie d'origine; non e' un fattore medio ne' marginale. Valore 2024 non trovato. Metodo: 'issuance-based' nel documento, 'Shifted Issuing Based' nella pagina (da verificare)."
+    },
+    "quota_coperta_da_strumenti_contrattuali": {
+      "valori": [
+        0.0,
+        0.6
+      ],
+      "unita": "frazione dell'energia annua del sito",
+      "fonte": [
+        "F021"
+      ],
+      "etichetta": "S",
+      "note": "0 = nessuna garanzia d'origine o contratto (estremo). 0,6 = soglia di almeno il 60% del fabbisogno annuo da rinnovabili, con autoproduzione o garanzie d'origine, nelle modifiche regionali del 30/11/2026 riportate dalla stampa [F021]; testo BURL non verificato (A005). La soglia puo' essere rispettata anche con autoproduzione: 0,6 e' un'ipotesi di scenario, non un obbligo verificato sulle garanzie d'origine."
+    },
+    "emissioni_elettricita_Italia_2024_Mt_CO2": {
+      "valore": 56.4,
+      "unita": "Mt CO2",
+      "fonte": [
+        "F135"
+      ],
+      "etichetta": "D",
+      "note": "Sola elettricita' del settore elettrico (il totale di 67,8 Mt include 11,5 Mt di calore). Perimetro: produzione nazionale (importazioni attribuite al Paese produttore), mentre il fattore sul consumato include l'import: confronto approssimato."
+    },
+    "emissioni_gas_serra_Lombardia_2023_Mt_CO2eq": {
+      "valore": 60.5,
+      "unita": "Mt CO2eq, escluso LULUCF",
+      "fonte": [
+        "F145"
+      ],
+      "etichetta": "D",
+      "note": "Report di monitoraggio PREAC, tabella 1; dato di origine ARPA, inventario INEMAR non letto (A038). 57,3 Mt incluso LULUCF. Numeratore CO2, denominatore CO2eq: rapporto approssimato."
+    },
+    "Lombardia_2005_e_obiettivo_PREAC": {
+      "emissioni_2005_Mt_CO2eq": 86.5,
+      "riduzione_obiettivo_2030": 0.438,
+      "unita": "Mt CO2eq escluso LULUCF; frazione",
+      "fonte": [
+        "F145"
+      ],
+      "etichetta": "D",
+      "note": "Obiettivo PREAC al 2030: -43,8% rispetto al 2005 (p. 6). Non verificato se l'obiettivo sia riferito allo stesso perimetro (escluso LULUCF) ne' se l'inventario regionale attribuisca le emissioni elettriche al luogo di produzione o di consumo."
+    },
+    "emissioni_gas_serra_Italia_2024_Mt_CO2eq": {
+      "limite_inferiore": 360,
+      "unita": "Mt CO2eq",
+      "fonte": [
+        "F146"
+      ],
+      "etichetta": "D",
+      "note": "'Poco piu' di 360' nel comunicato ISPRA; valore esatto e perimetro non verificati (A038). Usato solo come limite inferiore del denominatore: la quota calcolata e' un limite superiore."
+    },
+    "consumo_elettrico_Lombardia_2023_GWh": {
+      "valore": 63123.9,
+      "unita": "GWh",
+      "fonte": [
+        "F147"
+      ],
+      "etichetta": "D via stampa",
+      "note": "Dato attribuito a Terna da Il Giorno; perimetro (lordo o netto) non specificato; fonte primaria non letta (A009)."
+    },
+    "consumo_dc_Italia_2030_Terna_TWh": {
+      "valore": 11,
+      "unita": "TWh/anno",
+      "fonte": [
+        "F003"
+      ],
+      "etichetta": "O",
+      "note": "Previsione Terna (Piano di Sviluppo 2025). Il fattore 2030 sara' diverso da quello 2024: il calcolo e' solo un ordine di grandezza a fattore invariato."
+    },
+    "incorporate_edificio_A1A3_tCO2e_per_MW": {
+      "immersione": 62,
+      "evaporativo": 154,
+      "unita": "t CO2eq per MW di capacita' di calcolo, fasi A1-A3",
+      "fonte": [
+        "F154"
+      ],
+      "etichetta": "D",
+      "note": "Tesi di laurea non revisionata, caso unico di 50 MW (USA), edificio e raffreddamento senza server; incoerenze interne di unita' e perimetro. Solo ordine di grandezza."
+    },
+    "F143_TPU_v6e_kgCO2e": {
+      "incorporate": 692,
+      "operative_market_based": 2141,
+      "operative_location_based": 5759,
+      "unita": "kg CO2eq per macchina in 6 anni",
+      "fonte": [
+        "F143"
+      ],
+      "etichetta": "D",
+      "note": "Dati di prima parte (Google), solo TPU; preprint."
+    },
+    "MIL03_gruppi": {
+      "potenza_elettrica_MWe": 25.26,
+      "potenza_termica_MWt": 64,
+      "gasolio_L_anno": 37000,
+      "fonte": [
+        "F142"
+      ],
+      "etichetta": "D",
+      "note": "Dichiarazioni del proponente in bozza 2023; potenze termiche incoerenti nel testo. La CO2 (L x densita' x 3,155 tCO2/t [F152]) NON si calcola: densita' senza fonte (A039)."
+    },
+    "ML9_gruppi": {
+      "NOx_t_anno_senza_SCR": 7.25,
+      "NOx_t_anno_con_SCR": 0.976,
+      "ore_manutenzione": 226,
+      "fonte": [
+        "F153"
+      ],
+      "etichetta": "D",
+      "note": "Dichiarazioni del proponente (Tabella 9), 16 gruppi su 35 del sito; CO2 assente nel documento."
+    }
+  },
+  "calcoli": [
+    {
+      "id": "C6-energia",
+      "descrizione": "Energia annua del sito ipotetico del capitolo 3 (ricalcolata dagli stessi parametri)",
+      "formula": "E [GWh/anno] = carico_IT [MW] x u x 8.760 x PUE / 1.000; variante 'prelievo': carico letto come prelievo, E = carico x u x 8.760 / 1.000",
+      "fonti": [
+        "F002",
+        "F012",
+        "F019",
+        "F005"
+      ],
+      "avvertenze": "Minimo e massimo combinano tutti gli estremi: casi limite, senza probabilita'.",
+      "risultati": {
+        "min": 144.5,
+        "base": 427.1,
+        "max": 1888.7,
+        "base_lettura_prelievo": 328.5,
+        "unita": "GWh/anno"
+      }
+    },
+    {
+      "id": "C6-localizzazione",
+      "descrizione": "Emissioni elettriche per localizzazione (fattore medio nazionale sul consumato)",
+      "formula": "CO2 [t/anno] = E [GWh/anno] x FE [gCO2/kWh]",
+      "fonti": [
+        "F135"
+      ],
+      "avvertenze": "Sola CO2. Fattore medio, non marginale. Intervallo da citare: minimo con FE 2024, massimo con FE 2025 preliminare.",
+      "risultati": {
+        "min": {
+          "FE_2024": 27838,
+          "FE_2025_prel": 28850
+        },
+        "base": {
+          "FE_2024": 82250,
+          "FE_2025_prel": 85239
+        },
+        "max": {
+          "FE_2024": 363755,
+          "FE_2025_prel": 376976
+        },
+        "base_lettura_prelievo": {
+          "FE_2024": 63269,
+          "FE_2025_prel": 65569
+        },
+        "intervallo_citato_t": [
+          27838,
+          376976
+        ],
+        "base_t": [
+          82250,
+          85239
+        ],
+        "unita": "t CO2/anno"
+      }
+    },
+    {
+      "id": "C6-sensibilita",
+      "descrizione": "Emissioni per localizzazione variando un parametro per volta rispetto al base (intervalli del capitolo 3)",
+      "formula": "come C6-localizzazione, con un solo parametro all'estremo",
+      "fonti": [
+        "F135"
+      ],
+      "avvertenze": "FE 2024 e 2025 preliminare come intervallo.",
+      "risultati": {
+        "carico_it_mw": {
+          "min": {
+            "GWh": 284.7,
+            "t_FE_2024": 54833,
+            "t_FE_2025_prel": 56826
+          },
+          "max": {
+            "GWh": 797.2,
+            "t_FE_2024": 153533,
+            "t_FE_2025_prel": 159113
+          }
+        },
+        "fattore_utilizzo": {
+          "min": {
+            "GWh": 256.2,
+            "t_FE_2024": 49350,
+            "t_FE_2025_prel": 51144
+          },
+          "max": {
+            "GWh": 854.1,
+            "t_FE_2024": 164500,
+            "t_FE_2025_prel": 170478
+          }
+        },
+        "pue": {
+          "min": {
+            "GWh": 361.4,
+            "t_FE_2024": 69596,
+            "t_FE_2025_prel": 72125
+          },
+          "max": {
+            "GWh": 505.9,
+            "t_FE_2024": 97434,
+            "t_FE_2025_prel": 100976
+          }
+        },
+        "unita": "GWh/anno e t CO2/anno"
+      }
+    },
+    {
+      "id": "C6-mercato-quota-non-coperta",
+      "descrizione": "Grandezza di mercato, solo per l'energia NON coperta da garanzie d'origine o contratti: emissioni attribuite al residual mix",
+      "formula": "CO2_non_coperta [t/anno] = E x (1 - c) x RM, con RM = 420,2 gCO2/kWh",
+      "fonti": [
+        "F151",
+        "F021"
+      ],
+      "avvertenze": "Non e' il totale di mercato: la parte coperta prende il fattore dello strumento acquistato, che le schede non danno (per le garanzie d'origine rinnovabili non verificato). Non si sottrae dalla grandezza per localizzazione. Residual mix 2025 applicato anche al caso del capitolo 3, senza anno di esercizio definito.",
+      "risultati": {
+        "copertura_0.0": {
+          "min": 60736,
+          "base": 179446,
+          "max": 793613,
+          "base_lettura_prelievo": 138036
+        },
+        "copertura_0.6": {
+          "min": 24294,
+          "base": 71779,
+          "max": 317445,
+          "base_lettura_prelievo": 55214
+        },
+        "unita": "t CO2/anno attribuite alla sola energia non coperta",
+        "nota": "la parte coperta non e' calcolata (fattore dello strumento non nelle schede)"
+      }
+    },
+    {
+      "id": "C6-quote",
+      "descrizione": "Emissioni per localizzazione rispetto ai denominatori",
+      "formula": "quota [%] = CO2_sito [t] / denominatore [t] x 100",
+      "fonti": [
+        "F135",
+        "F145",
+        "F146"
+      ],
+      "avvertenze": "Elettricita' Italia 2024 (CO2 su CO2, perimetri diversi per l'import); Lombardia 2023 (CO2 su CO2eq, anni diversi); Italia 2024 (limite superiore, denominatore approssimato).",
+      "risultati": {
+        "elettricita_Italia_2024": {
+          "min": 0.049,
+          "base_da": 0.146,
+          "base_a": 0.151,
+          "max": 0.668,
+          "base_prelievo_da": 0.112,
+          "base_prelievo_a": 0.116
+        },
+        "gas_serra_Lombardia_2023_CO2eq": {
+          "min": 0.046,
+          "base_da": 0.136,
+          "base_a": 0.141,
+          "max": 0.623,
+          "base_prelievo_da": 0.105,
+          "base_prelievo_a": 0.108
+        },
+        "gas_serra_Italia_2024_limite_superiore": {
+          "min": 0.008,
+          "base_da": 0.023,
+          "base_a": 0.024,
+          "max": 0.105,
+          "base_prelievo_da": 0.018,
+          "base_prelievo_a": 0.018
+        },
+        "unita": "% del denominatore"
+      }
+    },
+    {
+      "id": "C6-PREAC",
+      "descrizione": "Distanza della Lombardia dall'obiettivo PREAC 2030 e confronto con le emissioni per localizzazione del caso base",
+      "formula": "livello_obiettivo = E2005 x (1 - 0,438); distanza = E2023 - livello_obiettivo; quota = CO2_base / distanza",
+      "fonti": [
+        "F145",
+        "F135"
+      ],
+      "avvertenze": "CO2 su CO2eq; perimetro dell'obiettivo e criterio di attribuzione delle emissioni elettriche non verificati (A038). Solo ordine di grandezza.",
+      "risultati": {
+        "variazione_2023_su_2005_pct": -30.1,
+        "livello_obiettivo_2030_Mt_CO2eq": 48.6,
+        "distanza_2023_obiettivo_Mt_CO2eq": 11.9,
+        "quota_base_sulla_distanza_pct": [
+          0.69,
+          0.72
+        ]
+      }
+    },
+    {
+      "id": "C6-energia-Lombardia",
+      "descrizione": "Energia del sito rispetto al consumo elettrico lombardo 2023 (dato di stampa)",
+      "formula": "quota [%] = E [GWh] / 63.123,9 GWh x 100",
+      "fonti": [
+        "F147"
+      ],
+      "avvertenze": "Denominatore da stampa, perimetro non specificato (A009).",
+      "risultati": {
+        "min": 0.23,
+        "base": 0.68,
+        "max": 2.99,
+        "base_lettura_prelievo": 0.52,
+        "unita": "% del consumo elettrico lombardo 2023 (stampa)"
+      }
+    },
+    {
+      "id": "C6-Terna-2030",
+      "descrizione": "Ordine di grandezza: CO2 dei consumi previsti da Terna per i data center al 2030, a fattore 2024-2025 invariato",
+      "formula": "CO2 [Mt] = 11 TWh x FE [gCO2/kWh] / 1.000",
+      "fonti": [
+        "F003",
+        "F135"
+      ],
+      "avvertenze": "Il fattore al 2030 sara' diverso; nessuna fonte letta lo stima. Solo ordine di grandezza.",
+      "risultati": {
+        "Mt_CO2": [
+          2.12,
+          2.2
+        ],
+        "percento_elettricita_Italia_2024": [
+          3.8,
+          3.9
+        ],
+        "siti_base_equivalenti": 25.8
+      }
+    },
+    {
+      "id": "C6-incorporate-edificio",
+      "descrizione": "Incorporate dell'edificio (A1-A3, F154) espresse in anni di emissioni elettriche per localizzazione del caso base",
+      "formula": "anni = A1A3 [tCO2e/MW] / (CO2_base [t/anno] / carico_IT_base [MW])",
+      "fonti": [
+        "F154",
+        "F135"
+      ],
+      "avvertenze": "Tesi non revisionata; MW di 'capacita' di calcolo' assimilati al MW IT del capitolo 3 (ipotesi); CO2eq contro CO2; server esclusi.",
+      "risultati": {
+        "CO2_base_per_MW_IT_t_anno": [
+          1097,
+          1137
+        ],
+        "anni_equivalenti_immersione": [
+          0.05,
+          0.06
+        ],
+        "anni_equivalenti_evaporativo": [
+          0.14,
+          0.14
+        ],
+        "A1A3_sito_base_t_CO2eq": [
+          4650,
+          11550
+        ]
+      }
+    },
+    {
+      "id": "C6-controlli",
+      "descrizione": "Controlli sulle cifre delle fonti",
+      "formula": "F143: incorporate/(incorporate+operative); MIL03: MWt/MWe; ML9: NOx/ore",
+      "fonti": [
+        "F143",
+        "F142",
+        "F153"
+      ],
+      "avvertenze": "Calcoli sulle dichiarazioni delle fonti, non nuove stime.",
+      "risultati": {
+        "F143_quota_incorporate_MB_pct": 24.4,
+        "F143_quota_incorporate_LB_pct": 10.7,
+        "MIL03_MWt_su_MWe": 2.53,
+        "ML9_NOx_kg_per_ora_manutenzione_senza_SCR": 32.1,
+        "ML9_riduzione_SCR_pct": 86.5
+      }
+    }
+  ]
+}

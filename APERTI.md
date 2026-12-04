@@ -254,6 +254,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: dati su tempi effettivi di autorizzazione, da confrontare con i termini di legge.
 - Assunzione provvisoria: riportare solo i termini normativi, dichiarando che le durate effettive non sono note.
 
+### A044 · Fattore di emissione marginale per l'Italia
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
+- Assunzione provvisoria: scenari solo con il fattore medio, dichiarato come non marginale.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
@@ -355,6 +363,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
 - Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
+- Nota (C6.3): serve anche il criterio con cui l'inventario lombardo attribuisce le emissioni dell'elettricità.
 - Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
 
 ### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
@@ -364,6 +373,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
 - Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
+- Nota (C6.3): manca anche il fattore di emissione dell'HVO.
 - Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
 
 ### A040 · Convenzione di contabilità delle emissioni elettriche
