@@ -132,9 +132,9 @@ def cover_v2():
  \fill[sfondo] (current page.south west) rectangle (current page.north east);
  \fill[accento] ([xshift=2.2cm]current page.south west) rectangle ([xshift=2.45cm]current page.north west);
  \node[anchor=south west,text width=11cm,align=left,xshift=3.3cm,yshift=11.2cm] at (current page.south west)
-   {\fontsize{34}{38}\selectfont\bfseries\color{inchiostro} Data center\\ in Italia\\ e a Milano};
+   {\fontsize{34}{38}\selectfont\bfseries\color{inchiostro} Data center\\ in Italia\\ e a Milano\par};
  \node[anchor=north west,text width=11cm,align=left,xshift=3.3cm,yshift=-1.2cm] at (current page.west)
-   {\large\itshape\color{inchiostro!80} %s};
+   {\large\itshape\color{inchiostro!80} %s\par};
  \node[anchor=south west,text width=11cm,align=left,xshift=3.3cm,yshift=1.8cm] at (current page.south west)
    {\footnotesize\color{inchiostro!70} %s\\[2pt] \color{inchiostro!50} %s};
 \end{tikzpicture}
@@ -153,7 +153,7 @@ def cover_v3():
  \fill[accento!55] ([xshift=5.3cm,yshift=-1.5cm]current page.north west) rectangle ++(1.7cm,3.6cm);
  \fill[accento!25] ([xshift=7.2cm,yshift=-1.5cm]current page.north west) rectangle ++(0.8cm,3.6cm);
  \node[anchor=north west,text width=16cm,align=left,xshift=1.5cm,yshift=-9cm] at (current page.north west)
-   {\sffamily\fontsize{40}{44}\selectfont\bfseries\color{inchiostro} Data center\\ in Italia e\\ a Milano};
+   {\sffamily\fontsize{40}{44}\selectfont\bfseries\color{inchiostro} Data center\\ in Italia e\\ a Milano\par};
  \node[anchor=north west,text width=14cm,align=left,xshift=1.5cm,yshift=-16.8cm] at (current page.north west)
    {\sffamily\Large\color{inchiostro!70} %s};
  \draw[inchiostro,line width=0.6pt] ([xshift=1.5cm,yshift=3cm]current page.south west) -- ++(18cm,0);
@@ -174,7 +174,7 @@ def cover_v4():
  \node[anchor=north west,text width=15cm,align=left,xshift=2cm,yshift=-6.5cm] at (current page.north west)
    {\sffamily\small\bfseries\color{accento} ANALISI BASATA SULLE PROVE};
  \node[anchor=north west,text width=16cm,align=left,xshift=2cm,yshift=-7.6cm] at (current page.north west)
-   {\sffamily\fontsize{36}{40}\selectfont\bfseries\color{white} Data center\\ in Italia e\\ a Milano};
+   {\sffamily\fontsize{36}{40}\selectfont\bfseries\color{white} Data center\\ in Italia e\\ a Milano\par};
  \node[anchor=north west,text width=15cm,align=left,xshift=2cm,yshift=-16cm] at (current page.north west)
    {\sffamily\large\color{white!80} %s};
  \fill[accento] ([xshift=2cm,yshift=-15.1cm]current page.north west) rectangle ++(2.4cm,0.12cm);
