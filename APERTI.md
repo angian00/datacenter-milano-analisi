@@ -58,6 +58,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta:
 
+### A060 · Scelte editoriali del capitolo 5
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) L.R. 11/2026 letta su copia non ufficiale (F173): [D] con marcatore A015, come ora, o [D via copia non ufficiale] con meno dettaglio sugli articoli fino al BURL; (2) modifiche di novembre note solo dalla stampa («300%», «500%»): nel corpo, come ora, o in un riquadro «in attesa del testo»; (3) rapporto di Settimo Milanese (circa 1.930 m² di lotto per MWe): caso singolo in §5.3, come ora, o rimozione; (4) tesi delle procedure per progetto rafforzata dalla revisione con strumenti normativi (rilevanza sovracomunale oltre 10 MW, criteri STTM), che è una nostra ricostruzione: tenerla o ridurla alle posizioni dichiarate; (5) studio di Phoenix sul calore di superficie: nel testo come ipotesi, come ora, o in nota fino a studi in clima temperato. Dettagli in `report/capitolo_5/revisione.md`.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
@@ -179,6 +188,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
 - Aggiornamento (C8.4): l'attribuzione dell'art. 8 al DL 21/2026 è confermata anche da F013, oltre che dal commento legale; il testo di legge resta non letto. Restano aperti BURL e grandezza delle soglie.
 - Avanzamento (C7.2): copia non ufficiale della L.R. 11/2026 [F173]: numerazione delle maggiorazioni e della soglia di 10 MW diversa da un commento di terzi; confermare sul BURL.
+- Nota (C5.4): la «DGR 6332/2026» della scheda F173 non compare nella copia della legge (riscontro mirato); le delibere attuative sono note solo da ANCE [F102]: DGR XII/6645 e XII/6646 del 3/8/2026, BURL n. 35 del 28/8/2026, da verificare sul BURL. La copia indica in calce la deliberazione consiliare n. XII/1532 del 26/05/2026; il voto era annunciato per il 12/05 [F180]: causa dello slittamento non indicata.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -363,6 +373,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
 - Assunzione provvisoria: usare Lombardia e Italia; dire che il dato milanese non è verificato.
 - Note: C5.2: dato di Città metropolitana e comune di Milano non trovato (F185 non lo contiene). La differenza «nel 2024» / «2023-2024» sembra di dicitura (F177 etichetta allo stesso modo il consumo lombardo): da confermare.
+- Tentativi (C5.4): per il dato milanese 1 tentativo (F185, pp. 44-45, esito negativo).
 - Risposta:
 
 ### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
@@ -373,6 +384,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: per i progetti della rassegna, superficie di lotto, coperta e impermeabilizzata, MW IT o di prelievo, uso precedente dell'area (agricolo o dismesso), da studi ambientali, VIA o atti comunali.
 - Assunzione provvisoria: nessun valore medio di superficie per MW; solo casi singoli con definizioni.
 - Note: C5.2: casi parziali da stampa o fonti di parte (F188-F191); fascicoli VIA MASE 8791, 10977, 11503, 11715 in `client_error`. Nessuna superficie per MW utilizzabile.
+- Note (C5.4): il dato IDA dell'80% di superfici su aree urbanizzate o dismesse [F194] non ha campione né denominatore. F191 (stampa) collega il procedimento MASE 11503 al campus Apto di Lacchiarella, distinto da K2: indizio sulla relazione P001-P002 della rassegna, da confermare sul fascicolo. Il rapporto di F182 (circa 1.930 m² di lotto per MWe) resta caso singolo, fuori dalla sintesi.
 - Risposta:
 
 ### A057 · Stato della variante STTM 3 e delle regole sulla localizzazione
@@ -403,6 +415,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
 - Assunzione provvisoria: attribuire le posizioni riportate dalla stampa come tali.
 - Note: C5.2: trovati CIA Lombardia (F192), Legambiente (F193), IDA 2026 (F194), Parco Sud (F187), in parte via stampa. Coldiretti non trovato; originali di CIA e Legambiente non letti.
+- Note (C5.4): restano da leggere gli originali di Legambiente, CGIL (dichiarazione all'Ansa riportata da F104) e CIA.
 - Risposta:
 
 ## Risolti

@@ -1,5 +1,5 @@
 {
- "descrizione": "Calcoli [S] del capitolo 5 (territorio, suolo e urbanistica), bozza C5.3 del 2026-12-04. Risultati eseguiti con python dai parametri nelle formule. Nessuna fonte nuova.",
+ "descrizione": "Calcoli [S] del capitolo 5 (territorio, suolo e urbanistica), bozza C5.3 del 2026-12-04, rivisti nel controllo cifre C5.4 (ricalcolati con python). Nessuna fonte nuova.",
  "avvertenze_generali": [
   "Nessun rapporto medio di superficie per MW: i casi disponibili hanno definizioni diverse di superficie e di potenza (A056).",
   "Le superfici di fonti di stampa o di parte non entrano nei calcoli."
@@ -18,6 +18,20 @@
    "risultati": {
     "valore": 0.44,
     "unita": "% del consumo lordo nazionale 2024"
+   }
+  },
+  {
+   "id": "C5-ripristini-nazionali",
+   "descrizione": "Ripristini nazionali 2024 come differenza tra consumo lordo e netto, confronto con i 'circa 5 km2' della sintesi",
+   "formula": "r [ha] = 8370 - 7850",
+   "fonti": [
+    "F175"
+   ],
+   "avvertenze": "La sintesi dice 'circa 5 km2' (500 ha); la differenza tra i valori arrotondati e' 520 ha (5,2 km2): coerente entro l'arrotondamento.",
+   "risultati": {
+    "valore": 520,
+    "unita": "ha",
+    "valore_nel_testo_della_fonte": "circa 5 km2"
    }
   },
   {
@@ -46,7 +60,7 @@
    "risultati": {
     "valore": 1931.0,
     "unita": "m2 di lotto per MWe dichiarato",
-    "con_riserva_50MWe": 966.0
+    "nota_C5_4": "Rimosso il valore con la linea di riserva (circa 966 m2/MWe): la riserva non e' potenza aggiuntiva e non va sommata al denominatore. Valore riportato nel capitolo solo come caso singolo, non nella sintesi."
    }
   },
   {

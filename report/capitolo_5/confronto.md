@@ -2,16 +2,16 @@
 
 Base: schede F173-F194; per contesto F014, F015, F021, F025, F043, F046, F054, F104 e `dati/progetti_data_center.csv`. Nessuna fonte grezza letta e nessuna ricerca nuova. Etichette: [D] dato su fonte, [S] calcolo proprio, [O] posizione attribuita.
 
-**Fonti di parte o di stampa (valgono per le posizioni, non per i dati):** F188 (IrpiMedia, stampa), F189 (Segrate Libera, advocacy contro), F190 (Noovle, comunicazione del proponente: in registro è «altro», di fatto è di parte), F191 (Il Sud Milano, stampa), F193 (Legambiente via stampa locale). Valgono allo stesso modo F179 e F194 (IDA, advocacy a favore), F180 e F192 (stampa che riporta associazioni), F187 (stampa), F104 e F021 (stampa). Le cifre di queste fonti si possono citare solo come «riferite da», in attesa di conferma su atti.
+**Fonti di parte o di stampa (valgono per le posizioni, non per i dati):** F188 (IrpiMedia, stampa), F189 (Segrate Libera, advocacy contro), F190 (Noovle, comunicazione del proponente: advocacy a favore nel registro e, dal controllo C5.4, nella scheda), F191 (Il Sud Milano, stampa), F193 (Legambiente via stampa locale). Valgono allo stesso modo F179 e F194 (IDA, advocacy a favore), F180 e F192 (stampa che riporta associazioni), F187 (stampa), F104 e F021 (stampa). Le cifre di queste fonti si possono citare solo come «riferite da», in attesa di conferma su atti.
 
 ## Cronologia normativa e il problema di F194
 
 Cosa dicono le schede, in ordine di data:
 
 1. 11/05/2026: Legambiente, CGIL e Ambiente e Lavoro chiedono emendamenti prima del voto, «previsto per il 12 maggio» [F180].
-2. 26/05/2026: approvazione in Consiglio regionale, secondo la stampa che riporta CIA [F192]. La differenza con il 12 maggio di F180 (rinvio della seduta?) non è verificata.
+2. 26/05/2026: approvazione in Consiglio regionale, secondo la stampa che riporta CIA [F192] e la nota in calce alla copia della legge (deliberazione consiliare n. XII/1532) [F173]. Controllo C5.4: entrambe le date (12 e 26 maggio) confermate sugli articoli; la causa dello slittamento non è indicata.
 3. 03/06/2026: L.R. 11/2026 [F173, copia non ufficiale]; BURL n. 23 del 5/06/2026 secondo una fonte secondaria [F054].
-4. 03/08/2026: delibere attuative DGR XII/6645 e XII/6646 secondo ANCE [F102]. La scheda F173 cita invece una «DGR 6332/2026»: numero non coerente, da controllare.
+4. 03/08/2026: delibere attuative DGR XII/6645 e XII/6646 secondo ANCE [F102]. Controllo C5.4: la «DGR 6332/2026» della scheda F173 non compare nella copia della legge (riscontro mirato): era un errore della scheda.
 5. 27/10/2026: IDA commenta «modifiche appena approvate» [F194]; il comunicato non elenca articoli.
 6. 30/11/2026: il Consiglio approva modifiche alla L.R. 11/2026 (41 sì, 24 no, 2 astenuti), secondo F021 (stampa); F104 (stampa, 1/12) riporta lo stesso voto senza data e parla di «proposta della Giunta».
 
@@ -51,7 +51,7 @@ Conclusione: F194 precede di oltre un mese l'approvazione consiliare riferita da
 
 ## Q3. Aree agricole o dismesse
 
-**Fonti.** ISPRA non indica il suolo di origine [F175, F176, F177]. Casi: Arcene su terreno agricolo; secondo progetto di Bornasco in «zona verde coltivata»; area Microsoft di Bornasco classificata «polifunzionale» dal PGT 2012 [F188, stampa]. Apto e K2 su area «greenfield» [F191, stampa]. A Zibido il Comune chiede chiarimenti su 8,5 ha di aree da bonificare (P001, dalla rassegna). IDA: l'80% delle superfici dei progetti analizzati è su aree già urbanizzate o dismesse [O/cifra di parte, F194], senza campione né denominatore.
+**Fonti.** ISPRA non indica il suolo di origine [F175, F176, F177]. Casi: Arcene su terreno agricolo; secondo progetto di Bornasco in «zona verde coltivata»; area Microsoft di Bornasco classificata «polifunzionale» dal PGT 2012 [F188, stampa]. Apto e K2 su area «greenfield» [F191, stampa]. A Zibido il Comune chiede di individuare 8,5 ha di aree edificate o dismesse da bonificare [O, F047]; due documenti comunali non deliberativi danno all'area di K2 destinazione urbanistica agricola [F047, F171]. IDA: l'80% delle superfici dei progetti analizzati è su aree già urbanizzate o dismesse [O/cifra di parte, F194], senza campione né denominatore.
 
 **Divergenze.** Il dato IDA (80% su base nazionale, campione ignoto) e i casi di stampa (pochi siti lombardi, scelti perché controversi) non si contraddicono necessariamente: misurano insiemi diversi. Nessuno dei due è un censimento.
 
@@ -104,7 +104,7 @@ Mancano ancora i testi originali di Legambiente, CGIL e CIA ⟦DA CONFERMARE: A0
 5. Q5-Q7 brevi, come casi singoli e rinvii.
 6. Calcoli da versionare in `scenari/capitolo_5_calcoli.json`: 37/8.370; margine differenziale 3 − 2,4 dBA. Il calcolo di F182 solo se si decide di tenerlo.
 
-## Proposte per APERTI.md (non applicate)
+## Proposte per APERTI.md (applicate nel controllo C5.4)
 
 - **A005:** aggiungere data 30/11 da F021 (stampa); F194 del 27/10 commenta «modifiche appena approvate» con passaggio non identificato; base del «300%/500%» non chiara. Il titolo resta valido.
 - **A015:** segnalare che la scheda F173 cita la DGR 6332/2026 mentre F102 dà le DGR XII/6645 e 6646.
