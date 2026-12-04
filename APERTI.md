@@ -271,6 +271,38 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
 - Assunzione provvisoria: scenari solo con il fattore medio, dichiarato come non marginale.
 
+### A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni
+- Capitoli: 7, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: rapporto dell'Osservatorio PoliMi (non slide o stampa) con definizione di investimento, perimetro e metodo; confronto con la potenza IT di IDA (F161).
+- Assunzione provvisoria: riportare le cifre come dell'Osservatorio via stampa o slide [F155, F156], distinguendo realizzati e annunciati, senza costruire serie.
+
+### A047 · Occupazione per MW o per sito (cantiere ed esercizio)
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: addetti con denominatore per siti italiani o lombardi (relazioni dei proponenti, atti VIA, convenzioni) e fonte primaria sui sussidi per posto.
+- Assunzione provvisoria: nessun parametro di addetti per MW; riportare i totali delle fonti con il loro perimetro.
+
+### A048 · Gettito locale: IMU, imbullonati, oneri
+- Capitoli: 7, 5
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: testo della circolare 2/E del 2016 e trattamento degli impianti di un data center; atti comunali con oneri e compensazioni; testo delle maggiorazioni nella legge regionale.
+- Assunzione provvisoria: nessuna stima del gettito IMU; riportare solo la regola generale come da fonte secondaria.
+
+### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
+- Assunzione provvisoria: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)

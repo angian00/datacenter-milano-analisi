@@ -30,5 +30,8 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | publications.jrc.ec.europa.eu | rifiutato dal server (JRC136986) | capitolo 4 | da verificare (può essere il server) |
 | www.sbircialanotizia.it | `PROVENANCE_REQUIRED` (2026-12-04) | F021; A005, capitolo 6 | da approvare |
 | www.aib-net.org | `PROVENANCE_REQUIRED` (2026-12-04) | F151 (mix residuo); capitolo 6 | da approvare |
+| www.legislazionetecnica.it | `robots_disallowed` (2026-12-04) | circolare 2/E (F162); A048 | da verificare (non è un permesso; non aggirare) |
+| www.agenziaentrate.gov.it | `client_error` (2026-12-04) | circolare 2/E (F162); A048 | da verificare |
+| goodjobsfirst.org | `client_error` (2026-12-04) | F160; A047 | da verificare |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.

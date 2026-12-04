@@ -1,12 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C6.4 completato, capitolo 6 chiuso)
+Ultimo aggiornamento: 2026-12-04 (C7.1 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 08:35
-
-(Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -40,7 +38,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C6.2 (2026-12-04): 10 fonti (F145-F154, al tetto); confronto in `report/capitolo_6/confronto.md` (sotto-agente `opus`); voce nuova A043, aggiornate A009, A038-A041; corretto un disallineamento registro/schede.
 - [x] C6.3 (2026-12-04): bozza `report/capitolo_6/capitolo_6.md` (circa 3.600 parole di testo, sezioni 6.1-6.11, sotto-agente `opus`); scenari [S] in `scripts/calcoli_emissioni.py` e `scenari/capitolo_6_calcoli.json`; voce nuova A044, note ad A038 e A039; nessuna fonte nuova.
 - [x] C6.4 (2026-12-04): controllo cifre (`report/capitolo_6/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; testo senza tabelle e titoli circa 3.520 parole; scelte editoriali in A045; riepilogo di fine capitolo inviato. CAPITOLO 6 CHIUSO, con marcatori aperti (non bloccanti).
-- **Prossimo: blocco C7.1** (capitolo 7, economia e lavoro: investimenti, occupazione, gettito): domande e copertura in `report/capitolo_7/piano.md`, prime fonti (al massimo 10), voci in `APERTI.md`.
+- [x] C7.1 (2026-12-04): domande e copertura in `report/capitolo_7/piano.md`; fonti F155-F164 (10, al tetto); voci A046-A049.
+- **Prossimo: blocco C7.2** (capitolo 7): al massimo 10 fonti secondo le priorità del piano (contenuto locale della spesa, addetti per sito, atti e norme sul gettito, prove causali, agevolazioni italiane) e confronto in `report/capitolo_7/confronto.md` (sotto-agente `opus`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -112,6 +111,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 05:34 (C4.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 149k token, 22 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 06:05 (C4.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 213k token, 27 chiamate strumento. Errore: WebFetch su arxiv.org respinto dal sistema di permessi (A037), non aggirato. 0 fonti nuove, nessun errore di limite.
 - [x] 2026-12-04 07:05 (C6.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 351k token, 61 chiamate strumento. 10 fonti nuove (al tetto). Nessuna pagina respinta dai permessi. Errore del coordinatore: righe F148-F154 del registro inserite in ordine diverso dalle schede, corretto prima del commit. Nessun errore di limite.
+- [x] 2026-12-04 08:35 (C7.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 244k token, 48 chiamate strumento. 10 fonti nuove. Non letti, non aggirati: legislazionetecnica.it (robots), agenziaentrate.gov.it, goodjobsfirst.org (client_error). Nessun errore di limite.
 
 ## Note
 
