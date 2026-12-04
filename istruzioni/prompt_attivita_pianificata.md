@@ -21,6 +21,9 @@ angian00/datacenter-milano-analisi.
    artifici retorici). Sotto-agenti: modello opus per sintesi, confronto di posizioni, controllo cifre, scenari e
    revisione; haiku per estrazione e schede. Prima di generare PDF o Artifacts esegui scripts/controlla_aperti.py --blocca.
 6. Se una voce di APERTI.md è bloccante per il capitolo in corso, passa al capitolo successivo del piano.
+6b. Se un WebFetch viene respinto dal sistema di permessi, non aggirarlo e non ritentarlo: aggiungi il dominio a
+   fonti/domini_da_approvare.md (se manca; stato "da approvare"). Prima di un WebFetch controlla quel file: salta i domini
+   "da approvare" e usa WebSearch o fonti alternative; riprova i domini "approvato".
 7. Annota in STATO.md (Verifiche aperte) l'esito di ciò che hai potuto verificare (push, modelli dei sotto-agenti, errori).
 8. Se incontri un errore di limite di utilizzo o di capacità: salva un checkpoint in STATO.md, rimetti "Esecuzione in
    corso: Nessuna", commit e push se puoi, e termina. Non riprovare in loop.
