@@ -4,7 +4,7 @@ Ultimo aggiornamento: 2026-12-04 (C9.2 completato: fonti F201-F203, confronto de
 
 ## Esecuzione in corso
 
-Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+dal 2026-12-04 13:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
