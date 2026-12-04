@@ -332,6 +332,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: testo del DI 7/5/2026 e allegato dei beni [F170]; regime di accise ed energivori per i data center.
 - Assunzione provvisoria: descrivere la misura generale senza affermare che si applichi ai data center.
 
+### A053 · Denominatori economici del capitolo 7
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
+- Assunzione provvisoria: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
+- Risposta:
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)

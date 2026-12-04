@@ -1,0 +1,331 @@
+{
+ "descrizione": "Calcoli [S] del capitolo 7 (economia e lavoro), bozza C7.3 del 2026-12-04. Risultati generati ed eseguiti con python dai parametri riportati nelle formule. Nessuna fonte nuova.",
+ "avvertenze_generali": [
+  "Le cifre di progetto (K2, Opera) sono dichiarazioni di proponenti o di parti; i rapporti derivati ne ereditano l'incertezza.",
+  "I MW delle fonti non sono definiti in modo omogeneo (A017): i rapporti per MW sono controlli di ordine di grandezza, non parametri.",
+  "Valute diverse (EUR, USD) non convertite: nessun tasso di cambio nel registro.",
+  "Posti di lavoro, FTE e ULA non si sommano ne' si confrontano senza conversione."
+ ],
+ "parametri": {},
+ "calcoli": [
+  {
+   "id": "C7-pot-implicita",
+   "descrizione": "Potenza IT nazionale implicita nella quota di Milano riportata da F156",
+   "formula": "P_Italia [MW] = 414 / 0,68",
+   "fonti": [
+    "F156"
+   ],
+   "avvertenze": "Perimetro 'Milano' di F156 esteso ai comuni limitrofi; anni diversi tra le fonti di confronto.",
+   "risultati": {
+    "valore": 609.0,
+    "unita": "MW IT",
+    "confronti": {
+     "F155_2024": 513,
+     "F161_fine_2024": 600,
+     "F161_fine_2025": 760,
+     "F079_GW": 0.6
+    }
+   }
+  },
+  {
+   "id": "C7-quota-milano-F155",
+   "descrizione": "Quota della citta' metropolitana di Milano sulla potenza IT italiana nel 2024 (slide PoliMi)",
+   "formula": "quota = 238 / 513",
+   "fonti": [
+    "F155"
+   ],
+   "avvertenze": "Perimetri diversi da F156 (area milanese estesa, 2025).",
+   "risultati": {
+    "valore": 46.4,
+    "unita": "%",
+    "confronto_F157": 46,
+    "confronto_F156": 68
+   }
+  },
+  {
+   "id": "C7-invest-2025-implicito",
+   "descrizione": "Investimenti realizzati nel 2025 impliciti nella differenza tra due edizioni dell'Osservatorio",
+   "formula": "I_2025 [mld EUR] = 7 (2023-2025) - 5 (2023-2024)",
+   "fonti": [
+    "F156",
+    "F155"
+   ],
+   "avvertenze": "Valido solo se le due edizioni hanno lo stesso perimetro e la stessa definizione (A046).",
+   "risultati": {
+    "valore": 2,
+    "unita": "mld EUR"
+   }
+  },
+  {
+   "id": "C7-incremento-F155",
+   "descrizione": "Controllo dell'incremento dichiarato tra investimenti realizzati 2023-2024 e previsti 2025-2026",
+   "formula": "incremento = 10,1 / 5 - 1",
+   "fonti": [
+    "F155"
+   ],
+   "avvertenze": "",
+   "risultati": {
+    "valore": 102.0,
+    "unita": "%",
+    "dichiarato_fonte": 102
+   }
+  },
+  {
+   "id": "C7-annunci-su-realizzati",
+   "descrizione": "Media annua degli importi annunciati 2026-2028 rispetto alla media annua dei realizzati 2023-2025",
+   "formula": "rapporto = (25,4 / 3) / (7 / 3)",
+   "fonti": [
+    "F156"
+   ],
+   "avvertenze": "Gli annunci sono 'valore potenziale', non investimenti deliberati: il rapporto misura la distanza tra annunci e spesa passata, non una previsione.",
+   "risultati": {
+    "media_annua_annunciati": 8.47,
+    "media_annua_realizzati": 2.33,
+    "rapporto": 3.6,
+    "unita": "mld EUR/anno; rapporto adimensionale"
+   }
+  },
+  {
+   "id": "C7-programmi-strategici",
+   "descrizione": "Somma degli importi dei sette programmi strategici elencati (controllo)",
+   "formula": "somma = 5,3 + 1,49 + 1,2 + 8 + 3 + 4 + 4",
+   "fonti": [
+    "F025"
+   ],
+   "avvertenze": "Elenco da integrazione non riscontrata (A014); importi dichiarati dai proponenti.",
+   "risultati": {
+    "valore": 27.0,
+    "unita": "mld EUR",
+    "dichiarato_fonte": "oltre 25"
+   }
+  },
+  {
+   "id": "C7-K2-costo-MW",
+   "descrizione": "Investimento dichiarato del campus K2 per MW",
+   "formula": "c = 5,3 mld EUR / P, con P = 400 MW (F025) e 300 MW (F169)",
+   "fonti": [
+    "F025",
+    "F169"
+   ],
+   "avvertenze": "MW non definiti (A017); perimetro dell'investimento (apparati IT, terreno) non noto.",
+   "risultati": {
+    "min": 13.25,
+    "max": 17.67,
+    "unita": "mln EUR/MW"
+   }
+  },
+  {
+   "id": "C7-BCG-capex-MW",
+   "descrizione": "Capex aggiuntivo BCG per MW IT aggiuntivo tra scenario tendenziale e di pieno potenziale",
+   "formula": "c = (5..7 mld EUR) / ((1,7..1,9 - 1,2) GW x 1.000)",
+   "fonti": [
+    "F079"
+   ],
+   "avvertenze": "Ipotesi: capex riferito alla sola differenza tra scenari; non dichiarato nel comunicato.",
+   "risultati": {
+    "min": 7.14,
+    "max": 14.0,
+    "unita": "mln EUR/MW IT"
+   }
+  },
+  {
+   "id": "C7-TT-media-europea",
+   "descrizione": "Costo di costruzione medio europeo implicito (Turner & Townsend via stampa) e conversione di unita'",
+   "formula": "media_UE = 9,79 / (1 - 0,11); 1 USD/W = 1 mln USD/MW",
+   "fonti": [
+    "F165"
+   ],
+   "avvertenze": "Anno e perimetro non indicati; valuta diversa da K2, nessun cambio nel registro: non confrontare con C7-K2-costo-MW.",
+   "risultati": {
+    "media_europea_USD_W": 11.0,
+    "milano_mln_USD_MW": 9.79
+   }
+  },
+  {
+   "id": "C7-K2-diretti-MW",
+   "descrizione": "Addetti diretti di esercizio del campus K2 per MW",
+   "formula": "a = 200 / P, P = 400 o 300 MW",
+   "fonti": [
+    "F025",
+    "F169"
+   ],
+   "avvertenze": "Cifre del proponente; MW non definiti.",
+   "risultati": {
+    "min": 0.5,
+    "max": 0.67,
+    "unita": "addetti/MW"
+   }
+  },
+  {
+   "id": "C7-K2-capitale-per-addetto",
+   "descrizione": "Investimento dichiarato per addetto diretto di esercizio (K2)",
+   "formula": "k = 5.300 mln EUR / 200",
+   "fonti": [
+    "F025",
+    "F169"
+   ],
+   "avvertenze": "Include l'intero investimento, non solo la quota di esercizio.",
+   "risultati": {
+    "valore": 26.5,
+    "unita": "mln EUR per addetto diretto"
+   }
+  },
+  {
+   "id": "C7-K2-cantiere-ULA",
+   "descrizione": "Cantiere K2 espresso in ULA-anno (ipotesi di conciliazione tra F025 e F169)",
+   "formula": "ULA-anno = 2.000 ULA x 4 anni",
+   "fonti": [
+    "F025",
+    "F169"
+   ],
+   "avvertenze": "Conciliazione non verificata (A050).",
+   "risultati": {
+    "valore": 8000,
+    "unita": "ULA-anno",
+    "confronto_F169": "fino a 8.000 occupati a tempo pieno"
+   }
+  },
+  {
+   "id": "C7-K2-cantiere-esercizio",
+   "descrizione": "Rapporto tra ULA annue di cantiere e addetti diretti di esercizio (K2)",
+   "formula": "r = 2.000 / 200",
+   "fonti": [
+    "F025"
+   ],
+   "avvertenze": "Grandezze non omogenee: ULA contro addetti.",
+   "risultati": {
+    "valore": 10.0,
+    "unita": "adimensionale"
+   }
+  },
+  {
+   "id": "C7-K2-indotto",
+   "descrizione": "Addetti di indotto per addetto diretto di esercizio (K2)",
+   "formula": "m = 1.300 / 200",
+   "fonti": [
+    "F025"
+   ],
+   "avvertenze": "Metodo di stima dell'indotto non pubblicato.",
+   "risultati": {
+    "valore": 6.5,
+    "unita": "addetti per addetto diretto"
+   }
+  },
+  {
+   "id": "C7-IDA-FTE-MW",
+   "descrizione": "Controllo di ordine di grandezza: FTE diretti IDA al 2036 per MW",
+   "formula": "f = 11.900 / P, P = 3.400 MW (totale potenziale) o 2.299 MW (visibile al 2031); rapporto con K2 = f / (0,5..0,67)",
+   "fonti": [
+    "F161",
+    "F025",
+    "F169"
+   ],
+   "avvertenze": "La fonte non fissa la potenza al 2036; non e' un parametro (A047).",
+   "risultati": {
+    "min": 3.5,
+    "max": 5.2,
+    "unita": "FTE diretti/MW",
+    "rapporto_con_K2_min": 5.2,
+    "rapporto_con_K2_max": 10.4
+   }
+  },
+  {
+   "id": "C7-PwC-moltiplicatore",
+   "descrizione": "Posti indiretti e indotti per posto diretto (USA 2024, PwC per DCC)",
+   "formula": "m = 4.490.020 / 1.005.080",
+   "fonti": [
+    "F159"
+   ],
+   "avvertenze": "Posti, non FTE; definizione funzionale del settore; misura attivita' sostenuta, non effetto aggiuntivo.",
+   "risultati": {
+    "valore": 4.47,
+    "unita": "posti per posto diretto"
+   }
+  },
+  {
+   "id": "C7-Virginia-costo-netto",
+   "descrizione": "Costo netto per lo Stato della Virginia per dollaro di esenzione e quota statale",
+   "formula": "costo_netto = 1 - 0,48; quota_statale = 683 / 928,6",
+   "fonti": [
+    "F164"
+   ],
+   "avvertenze": "Il ritorno di 0,48 e' sul solo gettito statale.",
+   "risultati": {
+    "costo_netto_USD_per_USD": 0.52,
+    "quota_statale_pct": 73.6
+   }
+  },
+  {
+   "id": "C7-Virginia-costruzione-esercizio",
+   "descrizione": "Posti diretti di costruzione per posto diretto di esercizio (Virginia FY23)",
+   "formula": "r = 35.000 / 4.400; quota_costruzione = 35.000 / 39.400",
+   "fonti": [
+    "F164"
+   ],
+   "avvertenze": "Ripartizione non coerente con 'oltre 8.000' posti di esercizio nella stessa scheda: da controllare sul PDF.",
+   "risultati": {
+    "rapporto": 8.0,
+    "quota_costruzione_pct": 89.0
+   }
+  },
+  {
+   "id": "C7-F168-IC",
+   "descrizione": "Controllo dell'intervallo di confidenza al 95% dell'effetto sull'occupazione (F168)",
+   "formula": "IC = 0,0345 +/- 1,96 x 0,0100",
+   "fonti": [
+    "F168"
+   ],
+   "avvertenze": "",
+   "risultati": {
+    "min": 0.0149,
+    "max": 0.0541,
+    "dichiarato_fonte": [
+     0.015,
+     0.054
+    ]
+   }
+  },
+  {
+   "id": "C7-Rho-monetizzazione",
+   "descrizione": "Controllo della monetizzazione di Rho ATU4 e del differenziale stimato dai promotori",
+   "formula": "M = 23.027,5 m2 x 90,40 EUR/m2; D = 23.027,5 x (333..428 - 90,40); maggiorazione = 0,22 x 2.500.000",
+   "fonti": [
+    "F163"
+   ],
+   "avvertenze": "Cifre riportate in un articolo su un esposto di parte; atti non letti.",
+   "risultati": {
+    "monetizzazione_EUR": 2081686.0,
+    "differenziale_min_EUR": 5586472.0,
+    "differenziale_max_EUR": 7774084.0,
+    "maggiorazione_22pct_EUR": 550000.0,
+    "totale_monetizzazione_piu_contributo_EUR": 4581686.0
+   }
+  },
+  {
+   "id": "C7-Opera-compensazioni",
+   "descrizione": "Opere compensative di Opera rispetto all'investimento riportato",
+   "formula": "q = 2,1 mln / 2.000 mln",
+   "fonti": [
+    "F041"
+   ],
+   "avvertenze": "L'importo di 2 mld e' attribuito a un oppositore locale, non al proponente.",
+   "risultati": {
+    "valore_pct": 0.105
+   }
+  },
+  {
+   "id": "C7-Terna-quote",
+   "descrizione": "Quota dell'area milanese sulle richieste di connessione e rapporto richieste/picco",
+   "formula": "q = 31,1 / 68,5; r = 95,9 / 60",
+   "fonti": [
+    "F156",
+    "F079"
+   ],
+   "avvertenze": "Date diverse (30/11/2025 e 31/07/2026); richieste non sono progetti (A007).",
+   "risultati": {
+    "quota_milano_pct": 45.4,
+    "richieste_su_picco": 1.6
+   }
+  }
+ ]
+}
