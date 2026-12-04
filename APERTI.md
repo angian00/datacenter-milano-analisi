@@ -116,6 +116,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
 - Assunzione provvisoria: nessuna quota senza denominatore con fonte.
+- Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
@@ -345,3 +346,43 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
 - Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
 - Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
+
+### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
+- Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
+
+### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
+- Capitoli: 6, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
+- Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
+
+### A040 · Convenzione di contabilità delle emissioni elettriche
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
+- Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
+
+### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
+- Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
+
+### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
+- Capitoli: 6, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
+- Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].

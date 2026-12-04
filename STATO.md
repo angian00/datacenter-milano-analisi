@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C4.4 completato)
+Ultimo aggiornamento: 2026-12-04 (C6.1 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 06:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -34,7 +34,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C4.2 (2026-12-04): 9 fonti nuove (F126-F134; F135 era un duplicato di F017, eliminato); confronto in `report/capitolo_4/confronto.md` (sotto-agente `opus`); aggiornate A029-A034 (A029 passata a `umano`, non bloccante).
 - [x] C4.3 (2026-12-04): bozza `report/capitolo_4/capitolo_4.md` (circa 3.500 parole di testo, 3.950 con tabelle; sezioni 4.1-4.11, sotto-agente `opus`); scenari [S] sull'acqua diretta in `scripts/scenario_acqua.py` e `scenari/capitolo_4_calcoli.json`; acqua indiretta sospesa; voce nuova A035; nessuna fonte nuova.
 - [x] C4.4 (2026-12-04): controllo cifre (`report/capitolo_4/controllo_cifre.md`) e revisione (`revisione.md`, 3.747 parole con tabelle), due sotto-agenti `opus` in sequenza; riscontro sugli originali non riuscito (A037); scelte editoriali in A036; riepilogo di fine capitolo inviato. CAPITOLO 4 CHIUSO, con marcatori aperti (non bloccanti).
-- **Prossimo: blocco C6.1** (capitolo 6, emissioni e bilancio climatico): domande e copertura in `report/capitolo_6/piano.md`, prime schede (massimo 10 fonti, sotto-agenti `haiku`); considerare A009 (denominatore elettrico).
+- [x] C6.1 (2026-12-04): domande e copertura in `report/capitolo_6/piano.md`; fonti F135-F144 (10, al tetto); voci A038-A042, aggiornata A009.
+- **Prossimo: blocco C6.2** (capitolo 6): al massimo 10 fonti secondo `report/capitolo_6/piano.md` (denominatori, PPA e Scope 2 2026, gruppi di emergenza, emissioni incorporate) e confronto in `report/capitolo_6/confronto.md` (sotto-agente `opus`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -123,3 +124,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 04:10 (C8.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 233k token, 30 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 04:35 (C4.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 237k token, 62 chiamate strumento; coordinatore: 1 ricerca e 2 letture Istat. 9 fonti nuove. Non letti: pagina ISO 30134-9 (PROVENANCE_REQUIRED, non aggirata), un allegato regionale su un data center (403 del proxy, non aggirato). LBNL non riletto (già F019). Un sotto-agente ha riletto un articolo già schedato (F017) sotto il nuovo ID F124: eliminato, contenuto accodato a F017. `opus` non usato (blocco di raccolta). Nessun errore di limite.
 - [x] 2026-12-04 05:04 (C4.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile; circa 346k token, 62 chiamate strumento. Non letti, non aggirati: parte acqua di F019 (permesso non concesso), JRC136986 (rifiutato dal server), brocardi.it art. 104 D.lgs. 152/2006 (PROVENANCE_REQUIRED), archivio PTUA (ZIP non scaricato). Un duplicato (F135 = F017) rimosso. Nessun errore di limite.
+- [x] 2026-12-04 06:35 (C6.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (uno dichiara Haiku 5.5; non verificabile dal coordinatore); circa 220k token, 48 chiamate strumento. 10 fonti nuove (al tetto). Non letti, non aggirati: EUR-Lex Reg. 2024/573 (permesso non concesso), documento MASE 1170476 e PDF del PNIEC (client_error). Anomalia: un sotto-agente ha inviato per errore una WebFetch a un indirizzo segnaposto non pertinente, respinta dai permessi; nulla è stato letto. Nessun errore di limite. `opus` non usato (blocco di raccolta).
