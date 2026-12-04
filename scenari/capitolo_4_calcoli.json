@@ -1,0 +1,527 @@
+{
+  "descrizione": "Calcoli [S] del capitolo 4 (acqua, raffreddamento, calore di scarto), bozza C4.3 del 2026-12-04. I parametri sono letti da scripts/scenario_acqua.py, che riscrive solo i campi 'risultati' di ogni calcolo. Unita': m3/anno per i volumi, L/kWh IT per il WUE, l/s per le portate medie. Moduli di potenza IT ipotetici: non sono dati di progetto (A031).",
+  "avvertenze_generali": [
+    "Acqua DIRETTA in sito soltanto. L'acqua indiretta (produzione elettrica, W_ind = P_IT x h x u x PUE x EWIF) resta sospesa: nelle fonti lette manca un EWIF per il mix elettrico italiano; F117 da' solo intervalli generali (consumo da 0 a meno di 5 L/kWh) e mostra che l'idroelettrico vale 84 o 4,32 L/kWh secondo la convenzione contabile.",
+    "Le classi di WUE vengono da fonti con perimetri diversi: F128 e' una simulazione del solo raffreddamento per un modulo da 10 kW IT; F129 e' una tabella di sintesi da fonti diverse, prevalentemente USA. Nessun valore e' misurato in clima padano (A030). Applicare un WUE annuo medio a un modulo da 10 o 100 MW e' un'ipotesi di scala lineare.",
+    "Il WUE e' riferito all'energia IT; il fattore di utilizzo u riduce l'energia IT annua. Non si tiene conto della variazione del WUE con il carico parziale ne' della stagionalita' (F129: 1,3-2,5 L/kWh nello stesso impianto).",
+    "Il WUE di consumo (F115, F117) e' diverso dal WUE in ingresso del Reg. 2024/1364 (WIN/EIT, F008): i risultati qui sono consumi, non acqua in ingresso.",
+    "Gli scenari non dicono quanta acqua consumera' un progetto lombardo: nessun fabbisogno dichiarato e' stato letto (A031)."
+  ],
+  "parametri": {
+    "ore_anno": {
+      "valore": 8760,
+      "unita": "h",
+      "etichetta": "S",
+      "fonte": null,
+      "note": "Anno non bisestile."
+    },
+    "secondi_anno": {
+      "valore": 31536000,
+      "unita": "s",
+      "etichetta": "S",
+      "fonte": null,
+      "note": "8.760 x 3.600."
+    },
+    "potenza_IT_MW": {
+      "valori": [
+        10,
+        100
+      ],
+      "unita": "MW IT",
+      "etichetta": "S",
+      "fonte": null,
+      "note": "Moduli ipotetici, scelti come ordini di grandezza (10 e 100 MW IT); non sono potenze di progetti lombardi (A031). Le taglie dei progetti nelle fonti sono spesso potenze di connessione o non definite (capitolo 1)."
+    },
+    "utilizzo": {
+      "min": 0.3,
+      "centrale": 0.5,
+      "max": 1.0,
+      "unita": "frazione dell'energia IT massima",
+      "etichetta": "S",
+      "fonte": [
+        "F019"
+      ],
+      "note": "Stesso intervallo del capitolo 3 (scenari/pilota_energia.json), per coerenza del libro. Il valore centrale 0,5 coincide con un'ipotesi di LBNL per i data center USA al 2028 (F019): non e' una misura, non e' italiano e il suo denominatore non e' definito (dai numeri: capacita' totale). 0,3 e' una scelta propria per impianti in riempimento; 1,0 e' un limite fisico di calcolo, non un esercizio ordinario. Il 60% citato da una testata (F090, capitolo 2) cade nell'intervallo."
+    },
+    "WUE_classi_L_per_kWh_IT": {
+      "secco": {
+        "min": 0.0,
+        "max": 0.0,
+        "fonte": [
+          "F128",
+          "F129"
+        ],
+        "etichetta": "D",
+        "note": "F128: liquido con dry cooler, nessun consumo per evaporazione (simulazione, solo raffreddamento). F129: aria a secco, WUE diretto circa 0, con PUE 1,25-1,40 e piu' acqua indiretta. Esclusi servizi igienici e altri usi minori: 'circa 0', non zero."
+      },
+      "ibrido": {
+        "min": 0.3,
+        "max": 1.5,
+        "fonte": [
+          "F129"
+        ],
+        "etichetta": "D",
+        "note": "Ibrido assistito da evaporazione; tabella di sintesi, dati prevalentemente USA."
+      },
+      "liquido_torre_circuito_chiuso": {
+        "min": 0.38,
+        "max": 2.63,
+        "fonte": [
+          "F128"
+        ],
+        "etichetta": "D",
+        "note": "Simulazione, 57 citta' in 19 zone climatiche ASHRAE, perimetro del solo raffreddamento, cold plate monofase, modulo 10 kW IT."
+      },
+      "evaporativo_torre": {
+        "min": 1.99,
+        "max": 4.0,
+        "fonte": [
+          "F129"
+        ],
+        "etichetta": "D",
+        "note": "Torre evaporativa, 15 zone climatiche USA (fonte originale Lei e Masanet, non letta)."
+      }
+    },
+    "WUE_controllo_F117": {
+      "basso": 0.22,
+      "alto": 2.5,
+      "unita": "L/kWh IT",
+      "fonte": [
+        "F117"
+      ],
+      "etichetta": "D",
+      "note": "Esempi illustrativi USA 2030 costruiti dagli autori: alto = aria con rigetto evaporativo (PUE 1,75); basso = rack a liquido (PUE 1,04). Usati solo come controllo dell'intervallo."
+    },
+    "rapporto_consumo": {
+      "evaporativo_torre": {
+        "min": 0.7,
+        "max": 0.9,
+        "fonte": [
+          "F129"
+        ],
+        "etichetta": "D"
+      },
+      "ibrido": {
+        "min": 0.4,
+        "max": 0.7,
+        "fonte": [
+          "F129"
+        ],
+        "etichetta": "D"
+      },
+      "note": "Consumo / prelievo (F129, 'consumption ratio', costante nella tabella, variabile nella realta'). Non disponibile per la classe a liquido con torre a circuito chiuso: per quella classe il prelievo non si calcola."
+    },
+    "prelievi_potabili_Lombardia_2024_m3": {
+      "valore": 1420000000,
+      "unita": "m3/anno",
+      "fonte": [
+        "F125"
+      ],
+      "etichetta": "D",
+      "note": "Solo uso potabile; prelievo, non consumo. Prelievi per tutti gli usi non letti (A032)."
+    },
+    "prelievi_potabili_Italia_2024_m3": {
+      "valore": 8870000000,
+      "unita": "m3/anno",
+      "fonte": [
+        "F125"
+      ],
+      "etichetta": "D"
+    },
+    "prelievi_potabili_pro_capite_Italia_m3": {
+      "valore": 150,
+      "unita": "m3/abitante/anno",
+      "fonte": [
+        "F125"
+      ],
+      "etichetta": "D",
+      "note": "Media nazionale; il valore lombardo non e' nella scheda."
+    },
+    "soglia_grande_derivazione_altri_usi_l_s": {
+      "valore": 100,
+      "unita": "l/s",
+      "fonte": [
+        "F121"
+      ],
+      "etichetta": "D",
+      "note": "Soglia per 'tutti gli altri usi'. La scheda non dice se si riferisce alla portata media o massima: non verificato."
+    },
+    "riempimento_iniziale_100MW_L": {
+      "min": 468000,
+      "max": 1500000,
+      "unita": "L una tantum per 100 MW IT",
+      "fonte": [
+        "F117"
+      ],
+      "etichetta": "S",
+      "note": "Stima degli autori di F117; non e' un flusso annuo."
+    },
+    "F117_PUE_per_EWIF": {
+      "alto": 13.3,
+      "basso": 1.15,
+      "unita": "L/kWh IT (unita' presunta nella scheda)",
+      "fonte": [
+        "F117"
+      ],
+      "etichetta": "D",
+      "note": "Prodotti PUE x EWIF degli esempi USA 2030 (EWIF 7,6 e 1,11)."
+    },
+    "F122_Avalon3": {
+      "potenza_termica_MWt": 2.5,
+      "energia_aggiuntiva_GWh": 15,
+      "fonte": [
+        "F122"
+      ],
+      "etichetta": "O",
+      "note": "Previsioni del proponente (2024). '+15 GWh' e' un incremento senza anno di riferimento."
+    }
+  },
+  "calcoli": [
+    {
+      "id": "C4-energia-IT",
+      "descrizione": "Energia IT annua dei moduli ipotetici",
+      "formula": "E_IT [GWh/anno] = P_IT [MW] x 8.760 x u / 1.000",
+      "fonti": [
+        "F019"
+      ],
+      "avvertenze": "u e' un parametro di scenario, non una misura.",
+      "risultati": {
+        "10_MW": {
+          "min": 26.28,
+          "centrale": 43.8,
+          "max": 87.6,
+          "unita": "GWh/anno"
+        },
+        "100_MW": {
+          "min": 262.8,
+          "centrale": 438.0,
+          "max": 876.0,
+          "unita": "GWh/anno"
+        }
+      }
+    },
+    {
+      "id": "C4-acqua-diretta",
+      "descrizione": "Consumo idrico diretto in sito per classe di raffreddamento",
+      "formula": "W_dir [m3/anno] = E_IT [GWh/anno] x WUE [L/kWh IT] x 1.000 (1 L/kWh x 1 GWh = 1.000 m3)",
+      "fonti": [
+        "F128",
+        "F129",
+        "F019"
+      ],
+      "avvertenze": "minimo = u_min x WUE_min; centrale_da/a = u_centrale x WUE_min/WUE_max; massimo = u_max x WUE_max. L'intervallo centrale e' quello da citare; minimo e massimo sono estremi di calcolo.",
+      "risultati": {
+        "10_MW": {
+          "secco": {
+            "minimo": 0,
+            "centrale_da": 0,
+            "centrale_a": 0,
+            "massimo": 0,
+            "unita": "m3/anno"
+          },
+          "ibrido": {
+            "minimo": 7884,
+            "centrale_da": 13140,
+            "centrale_a": 65700,
+            "massimo": 131400,
+            "unita": "m3/anno"
+          },
+          "liquido_torre_circuito_chiuso": {
+            "minimo": 9986,
+            "centrale_da": 16644,
+            "centrale_a": 115194,
+            "massimo": 230388,
+            "unita": "m3/anno"
+          },
+          "evaporativo_torre": {
+            "minimo": 52297,
+            "centrale_da": 87162,
+            "centrale_a": 175200,
+            "massimo": 350400,
+            "unita": "m3/anno"
+          }
+        },
+        "100_MW": {
+          "secco": {
+            "minimo": 0,
+            "centrale_da": 0,
+            "centrale_a": 0,
+            "massimo": 0,
+            "unita": "m3/anno"
+          },
+          "ibrido": {
+            "minimo": 78840,
+            "centrale_da": 131400,
+            "centrale_a": 657000,
+            "massimo": 1314000,
+            "unita": "m3/anno"
+          },
+          "liquido_torre_circuito_chiuso": {
+            "minimo": 99864,
+            "centrale_da": 166440,
+            "centrale_a": 1151940,
+            "massimo": 2303880,
+            "unita": "m3/anno"
+          },
+          "evaporativo_torre": {
+            "minimo": 522972,
+            "centrale_da": 871620,
+            "centrale_a": 1752000,
+            "massimo": 3504000,
+            "unita": "m3/anno"
+          }
+        }
+      }
+    },
+    {
+      "id": "C4-controllo-F117",
+      "descrizione": "Consumo diretto con i WUE illustrativi di F117, u centrale",
+      "formula": "W = P_IT x 8.760 x u_centrale x WUE_F117",
+      "fonti": [
+        "F117",
+        "F019"
+      ],
+      "avvertenze": "Esempi USA 2030, solo controllo.",
+      "risultati": {
+        "10_MW": {
+          "basso": 9636,
+          "alto": 109500,
+          "unita": "m3/anno"
+        },
+        "100_MW": {
+          "basso": 96360,
+          "alto": 1095000,
+          "unita": "m3/anno"
+        }
+      }
+    },
+    {
+      "id": "C4-prelievo-diretto",
+      "descrizione": "Prelievo stimato per le classi con rapporto di consumo noto (evaporativo, ibrido)",
+      "formula": "W_prel = W_dir / r; centrale_da = u_c x WUE_min / r_max; centrale_a = u_c x WUE_max / r_min; massimo = u_max x WUE_max / r_min",
+      "fonti": [
+        "F129",
+        "F019"
+      ],
+      "avvertenze": "r costante e di fonte USA; per la classe a liquido con torre a circuito chiuso e per il secco non si calcola.",
+      "risultati": {
+        "10_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 96847,
+            "centrale_a": 250286,
+            "massimo": 500571,
+            "unita": "m3/anno"
+          },
+          "ibrido": {
+            "centrale_da": 18771,
+            "centrale_a": 164250,
+            "massimo": 328500,
+            "unita": "m3/anno"
+          }
+        },
+        "100_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 968467,
+            "centrale_a": 2502857,
+            "massimo": 5005714,
+            "unita": "m3/anno"
+          },
+          "ibrido": {
+            "centrale_da": 187714,
+            "centrale_a": 1642500,
+            "massimo": 3285000,
+            "unita": "m3/anno"
+          }
+        }
+      }
+    },
+    {
+      "id": "C4-quota-potabile-Lombardia",
+      "descrizione": "Prelievo stimato del modulo rispetto ai prelievi per uso potabile della Lombardia 2024",
+      "formula": "100 x W_prel / 1,42 miliardi di m3",
+      "fonti": [
+        "F125",
+        "F129",
+        "F019"
+      ],
+      "avvertenze": "Stessa grandezza (prelievo), base diversa: il denominatore e' il solo uso potabile, non tutti gli usi (A032); il data center puo' prelevare da acquedotto (allora il suo prelievo e' gia' dentro il denominatore) o da pozzi propri. Confronto valido solo come ordine di grandezza.",
+      "risultati": {
+        "10_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 0.007,
+            "centrale_a": 0.018,
+            "massimo": 0.035,
+            "unita": "% dei prelievi potabili lombardi 2024"
+          },
+          "ibrido": {
+            "centrale_da": 0.001,
+            "centrale_a": 0.012,
+            "massimo": 0.023,
+            "unita": "% dei prelievi potabili lombardi 2024"
+          }
+        },
+        "100_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 0.068,
+            "centrale_a": 0.176,
+            "massimo": 0.353,
+            "unita": "% dei prelievi potabili lombardi 2024"
+          },
+          "ibrido": {
+            "centrale_da": 0.013,
+            "centrale_a": 0.116,
+            "massimo": 0.231,
+            "unita": "% dei prelievi potabili lombardi 2024"
+          }
+        }
+      }
+    },
+    {
+      "id": "C4-abitanti-equivalenti",
+      "descrizione": "Prelievo stimato espresso in prelievi potabili pro capite medi italiani",
+      "formula": "W_prel / 150 m3 per abitante",
+      "fonti": [
+        "F125",
+        "F129",
+        "F019"
+      ],
+      "avvertenze": "150 m3/ab e' un prelievo (comprese le perdite di rete), non un consumo domestico; media nazionale, non lombarda.",
+      "risultati": {
+        "10_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 646,
+            "centrale_a": 1669,
+            "massimo": 3337,
+            "unita": "abitanti equivalenti (150 m3/ab)"
+          },
+          "ibrido": {
+            "centrale_da": 125,
+            "centrale_a": 1095,
+            "massimo": 2190,
+            "unita": "abitanti equivalenti (150 m3/ab)"
+          }
+        },
+        "100_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 6456,
+            "centrale_a": 16686,
+            "massimo": 33371,
+            "unita": "abitanti equivalenti (150 m3/ab)"
+          },
+          "ibrido": {
+            "centrale_da": 1251,
+            "centrale_a": 10950,
+            "massimo": 21900,
+            "unita": "abitanti equivalenti (150 m3/ab)"
+          }
+        }
+      }
+    },
+    {
+      "id": "C4-portata-media",
+      "descrizione": "Portata media equivalente del prelievo stimato, confrontata con la soglia di grande derivazione",
+      "formula": "W_prel [m3/anno] / 31.536.000 s x 1.000 = l/s",
+      "fonti": [
+        "F121",
+        "F129",
+        "F019"
+      ],
+      "avvertenze": "Rilevante solo se l'acqua e' derivata da un corpo idrico (falda o superficiale), non da acquedotto. Portata media annua: nei mesi caldi il prelievo e' piu' alto (F129). Base della soglia (media o massima) non verificata.",
+      "risultati": {
+        "10_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 3.07,
+            "centrale_a": 7.94,
+            "massimo": 15.87,
+            "unita": "l/s medi annui",
+            "soglia_l_s": 100
+          },
+          "ibrido": {
+            "centrale_da": 0.6,
+            "centrale_a": 5.21,
+            "massimo": 10.42,
+            "unita": "l/s medi annui",
+            "soglia_l_s": 100
+          }
+        },
+        "100_MW": {
+          "evaporativo_torre": {
+            "centrale_da": 30.71,
+            "centrale_a": 79.37,
+            "massimo": 158.73,
+            "unita": "l/s medi annui",
+            "soglia_l_s": 100
+          },
+          "ibrido": {
+            "centrale_da": 5.95,
+            "centrale_a": 52.08,
+            "massimo": 104.17,
+            "unita": "l/s medi annui",
+            "soglia_l_s": 100
+          }
+        }
+      }
+    },
+    {
+      "id": "C4-riempimento",
+      "descrizione": "Riempimento iniziale dei circuiti per 100 MW IT, in m3 e rispetto al consumo annuo centrale",
+      "formula": "L / 1.000 = m3; rapporto con W_dir centrale della classe ibrida e evaporativa (100 MW)",
+      "fonti": [
+        "F117",
+        "F129"
+      ],
+      "avvertenze": "Una tantum, tenuto separato dai flussi annui.",
+      "risultati": {
+        "m3_min": 468.0,
+        "m3_max": 1500.0,
+        "percento_del_consumo_annuo_centrale_ibrido_da_a": [
+          0.07,
+          1.14
+        ],
+        "percento_del_consumo_annuo_centrale_evaporativo_da_a": [
+          0.03,
+          0.17
+        ]
+      }
+    },
+    {
+      "id": "C4-F117-indiretta-su-diretta",
+      "descrizione": "Rapporto tra acqua indiretta (PUE x EWIF) e diretta (WUE) negli esempi USA 2030 di F117",
+      "formula": "(PUE x EWIF) / WUE",
+      "fonti": [
+        "F117"
+      ],
+      "avvertenze": "Esempi illustrativi USA; unita' di EWIF presunta nella scheda; non trasferibile al mix italiano.",
+      "risultati": {
+        "alto": 5.32,
+        "basso": 5.23,
+        "unita": "volte"
+      }
+    },
+    {
+      "id": "C4-F122-ore-equivalenti",
+      "descrizione": "Ore equivalenti a piena potenza implicite nelle previsioni di Avalon 3",
+      "formula": "15 GWh / 2,5 MWt x 1.000 = ore; / 8.760",
+      "fonti": [
+        "F122"
+      ],
+      "avvertenze": "Coerenza interna di previsioni del proponente; '+15 GWh' senza anno. Non e' un rapporto MWt/MW elettrici.",
+      "risultati": {
+        "ore": 6000,
+        "frazione_anno": 0.68
+      }
+    },
+    {
+      "id": "C4-quota-Lombardia-Italia",
+      "descrizione": "Controllo della quota lombarda sui prelievi potabili italiani 2024",
+      "formula": "100 x 1,42 / 8,87",
+      "fonti": [
+        "F125"
+      ],
+      "avvertenze": "Controllo del 16,0% riportato da F125.",
+      "risultati": {
+        "percento": 16.0
+      }
+    }
+  ]
+}

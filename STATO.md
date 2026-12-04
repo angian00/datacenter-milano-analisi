@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C4.2 completato)
+Ultimo aggiornamento: 2026-12-04 (C4.3 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 05:34 (C4.3). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -32,7 +32,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C8.4 (2026-12-04): controllo cifre (`report/capitolo_8/controllo_cifre.md`) e revisione (`revisione.md`, circa 4.260 parole con tabelle), due sotto-agenti `opus` in sequenza; voce A028; riepilogo di fine capitolo inviato. CAPITOLO 8 CHIUSO, con marcatori aperti (non bloccanti). ONDA 1 CONCLUSA.
 - [x] C4.1 (2026-12-04): domande e copertura in `report/capitolo_4/piano.md`; fonti F115, F117-F123, F125 (9 nuove; F116 e F124 non usati; F017 riletta per errore e integrata); voci A029-A034.
 - [x] C4.2 (2026-12-04): 9 fonti nuove (F126-F134; F135 era un duplicato di F017, eliminato); confronto in `report/capitolo_4/confronto.md` (sotto-agente `opus`); aggiornate A029-A034 (A029 passata a `umano`, non bloccante).
-- **Prossimo: blocco C4.3** (capitolo 4): bozza `report/capitolo_4/capitolo_4.md` (sotto-agente `opus`) sulla base di `confronto.md`; scenari [S] sull'acqua diretta in `scenari/capitolo_4_calcoli.json` (con script), acqua indiretta sospesa se manca l'EWIF italiano; nessuna fonte nuova. Poi C4.4: controllo cifre e revisione.
+- [x] C4.3 (2026-12-04): bozza `report/capitolo_4/capitolo_4.md` (circa 3.500 parole di testo, 3.950 con tabelle; sezioni 4.1-4.11, sotto-agente `opus`); scenari [S] sull'acqua diretta in `scripts/scenario_acqua.py` e `scenari/capitolo_4_calcoli.json`; acqua indiretta sospesa; voce nuova A035; nessuna fonte nuova.
+- **Prossimo: blocco C4.4** (capitolo 4): controllo cifre (`controllo_cifre.md`) e revisione (`revisione.md`) con sotto-agenti `opus` in sequenza; poi chiusura e riepilogo di fine capitolo. Da verificare: unità dell'EWIF di F117 e rapporto indiretta/diretta; rapporto di consumo di F129 (consumo su prelievo?); base della soglia di 100 l/s di F121; ore equivalenti di Avalon 3 (F122); 150 m³ per abitante (F125); frasi sul risparmio elettrico dell'evaporativo (F128: il secco ha PUE più basso nel 75,6% dei casi); la scheda F133 contiene ancora il rapporto 225/15 GWh, da non usare.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -101,6 +102,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 23:06 (C1.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` per la bozza (dichiara Opus 5.5; non verificabile dal coordinatore); circa 106k token, 8 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 - [x] 2026-12-04 (C8.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile; circa 321k token, 57 chiamate strumento. 10 fonti nuove (al tetto). Non accessibile: dossier Camera sul DL 21/2026 (ROBOTS_UNREACHABLE, non aggirato). Nessun errore di limite.
+- [x] 2026-12-04 05:34 (C4.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 149k token, 22 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 ## Note
 
