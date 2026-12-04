@@ -1,5 +1,5 @@
 {
- "descrizione": "Calcoli [S] del capitolo 9 (Milano e Lombardia: progetti, attori, posizioni), bozza C9.3 del 2026-12-04, ricalcolati con python. Nessuna fonte nuova.",
+ "descrizione": "Calcoli [S] del capitolo 9 (Milano e Lombardia: progetti, attori, posizioni), bozza C9.3 del 2026-12-04, controllati e ricalcolati in C9.4, con python. Nessuna fonte nuova.",
  "avvertenze_generali": [
   "Nessuna somma tra grandezze di potenza diverse (IT, nominale non definita, richiesta di connessione, connessa, termica).",
   "Le serie F155, F091, F018 e F007 non sono riconciliabili: i calcoli che le mettono a confronto servono a dichiararlo, non a stimare crescite."
@@ -28,7 +28,7 @@
    "fonti": [
     "F155"
    ],
-   "avvertenze": "Il 47% della slide non ha denominatore; la coincidenza con 46% non prova che si riferisca alla Citta' metropolitana.",
+   "avvertenze": "Il 47% compare nelle slide accanto alla Lombardia (scheda F155), senza denominatore; 46,4% e' vicino ma non uguale a 47%: la vicinanza non prova che si riferisca alla Citta' metropolitana.",
    "risultati": {
     "valore": 46.4,
     "unita": "% della potenza IT nazionale 2024"
@@ -69,7 +69,7 @@
    "fonti": [
     "F018"
    ],
-   "avvertenze": "Se i 414 MW si riferissero ai soli 33 attivi, la media sarebbe superiore a 10 MW: incoerenza interna del comunicato o perimetri diversi (414 MW forse comprensivi di impianti non attivi). Non verificato.",
+   "avvertenze": "Se i 414 MW si riferissero ai soli 33 attivi, la media sarebbe superiore a 10 MW. Tre letture possibili, nessuna verificata: 414 MW comprensivi di impianti non attivi; media calcolata su un altro perimetro (la scheda F018 non dice se la media sotto 10 MW riguarda la Citta' metropolitana, la Lombardia o l'Italia); incoerenza del comunicato.",
    "risultati": {
     "valore": 12.5,
     "unita": "MW per impianto"
@@ -135,18 +135,18 @@
   },
   {
    "id": "C9-richieste-lombardia-su-nazionale",
-   "descrizione": "Quota lombarda sulle richieste nazionali, con totale nazionale di circa 95-100 GW",
-   "formula": "q [%] = 100 * 48,6 / T, T in [95; 100]",
+   "descrizione": "Quota lombarda sulle richieste nazionali, con totale nazionale tra 95,38 GW (F006) e circa 100 GW (F105)",
+   "formula": "q [%] = 100 * 48,6 / T, T in [95,38; 100]",
    "fonti": [
     "F007",
     "F006",
     "F105"
    ],
-   "avvertenze": "Date diverse tra numeratore e denominatore; 95 GW da stampa, circa 100 GW da documento Terna senza data esplicita (A007).",
+   "avvertenze": "Date diverse tra numeratore e denominatore; 95,38 GW da stampa (F006; C9.4: prima si usava 95 arrotondato, che dava 51,2%), circa 100 GW da documento Terna senza data esplicita (A007).",
    "risultati": {
     "intervallo_pct": [
      48.6,
-     51.2
+     51.0
     ]
    }
   },

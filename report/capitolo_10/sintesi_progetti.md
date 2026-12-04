@@ -35,7 +35,7 @@ Righe totali: 27, di cui 4 programmi multi-sito.
 | P004 | Ampliamento data center Noovle (procedimento MASE 11715) | Rozzano | non verificato | non verificato | D (solo titolo) | [F028] [F043] |
 | P005 | Data center Bornasco (procedimento MASE 8791) | Bornasco | non verificato | non verificato | D (solo titolo) | [F029] |
 | P006 | Ex cotonificio Cederna | Milano (Gratosoglio) | ipotesi | 2026-11-01 | D via stampa | [F030] [ F031] |
-| P007 | Casalpusterlengo (area tra Unilever e ferrovia) | Casalpusterlengo | istanza | 2026-11-02 | D via stampa | [F032] |
+| P007 | Casalpusterlengo (area tra Unilever e ferrovia) | Casalpusterlengo | istanza | 2026-11-16 | D via stampa | [F032] [F203] [F195] |
 | P008 | Tavazzano 5.0 | Tavazzano con Villavesco | non verificato | non verificato | D via stampa | [F032] |
 | P009 | Campus Vantage (centrale EP) | Tavazzano con Villavesco; Montanaso Lombardo | annuncio | non verificato | D via stampa | [F032] |
 | P010 | Ex raffineria Gulf | Bertonico; Turano Lodigiano | in costruzione | 2026-11-16 | D via stampa | [F032] |
