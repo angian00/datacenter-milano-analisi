@@ -1,0 +1,48 @@
+{
+  "descrizione": "Calcoli [S] del capitolo 8 (bozza C8.3, 2026-12-04). Solo operazioni su date e su importi dichiarati nelle schede; nessuna conversione tra grandezze di potenza diverse (MWt, MW di connessione, kW IT).",
+  "calcoli": [
+    {
+      "id": "C8-DL131-prima-scadenza",
+      "formula": "entrata_in_vigore + 60 giorni",
+      "parametri": {
+        "entrata_in_vigore": "2024-09-17",
+        "nota_entrata_in_vigore": "giorno successivo alla pubblicazione in GU del 16/9/2024 (art. 18, comma 1), da verificare (F111)",
+        "giorni": 60
+      },
+      "fonte": "F111",
+      "risultati": {
+        "prima_scadenza_italiana": "2024-11-16"
+      },
+      "avvertenze": "Testo coordinato con la legge di conversione non letto: il termine potrebbe essere stato modificato (A025)."
+    },
+    {
+      "id": "C8-rating-fine-controllo",
+      "formula": "data_proposta + 2 mesi",
+      "parametri": {
+        "data_proposta": "2026-09-21",
+        "periodo_controllo_mesi": 2
+      },
+      "fonte": "F095, F096",
+      "risultati": {
+        "fine_controllo_teorica": "2026-11-21"
+      },
+      "avvertenze": "Data di trasmissione formale a Parlamento e Consiglio non verificata; il periodo puo' decorrere da una data diversa e puo' essere prorogato. Entrata in vigore non verificata."
+    },
+    {
+      "id": "C8-IDA-corrispettivo-richiesta",
+      "formula": "corrispettivo_proposto_EUR_per_MW * MW_richiesti, confronto con quota fissa attuale",
+      "parametri": {
+        "corrispettivo_proposto_EUR_per_MW": 500,
+        "quota_fissa_attuale_EUR": 2500,
+        "MW_richiesti_esempio": [5, 100]
+      },
+      "fonte": "F106",
+      "risultati": {
+        "corrispettivo_5_MW_EUR": 2500,
+        "corrispettivo_100_MW_EUR": 50000,
+        "rapporto_100_MW_su_quota_fissa": 20
+      },
+      "avvertenze": "Proposta di un'associazione di settore (advocacy_pro), non adottata; 100 MW e' la soglia citata dalla stessa proposta, 5 MW un valore illustrativo. Le cifre non sono verificate su fonte primaria."
+    }
+  ]
+}

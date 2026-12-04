@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C8.2 completato)
+Ultimo aggiornamento: 2026-12-04 (C8.3 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 03:35. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -28,7 +28,12 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C2.4 (2026-12-04): controllo cifre (`report/capitolo_2/controllo_cifre.md`: 13 calcoli [S] corretti, corrette etichette, attribuzioni e un confronto tra grandezze diverse) e revisione (`revisione.md`, circa 3.860 parole), due sotto-agenti `opus`; riepilogo di fine capitolo inviato. CAPITOLO 2 CHIUSO, con marcatori aperti (non bloccanti) e scelte editoriali in A024.
 - [x] C8.1 (2026-12-04): domande e copertura in `report/capitolo_8/piano.md`; fonti F095-F100, F102-F104 (9; F101 non usato); voce A025, aggiornate A005, A008, A010, A016.
 - [x] C8.2 (2026-12-04): 10 fonti (F105-F114) su connessione, recepimento, delega e posizioni dirette; confronto in `report/capitolo_8/confronto.md` (sotto-agente `opus`); aggiornate A007, A010, A011, A015, A025.
-- **Prossimo: blocco C8.3** (capitolo 8): bozza `report/capitolo_8/capitolo_8.md` (sotto-agente `opus`) sulla base di `confronto.md` e delle schede; nessuna fonte nuova.
+- [x] C8.3 (2026-12-04): bozza `report/capitolo_8/capitolo_8.md` (circa 3.700 parole di testo, 4.019 con tabelle e ID; sezioni 8.1-8.11, sotto-agente `opus`); calcoli [S] in `scenari/capitolo_8_calcoli.json`; voci nuove A026-A027; nessuna fonte nuova.
+- **Prossimo: blocco C8.4** (capitolo 8): controllo cifre (`controllo_cifre.md`) e revisione (`revisione.md`) con due sotto-agenti `opus` in sequenza; nessuna fonte nuova. Punti da controllare:
+  - art. 8 DL 21/2026 comma 8 (220 kV, estrazione frammentaria); attribuzione al DL 21/2026 confermata anche da F013 (`confronto.md` dice "solo commento legale": correggere);
+  - rapporto tra 150 e 300 MWt (A026); valutazione d'impatto sanitario a "300 MW" (F099, unità ambigua); soglia AIA "pari o superiore a" (F043) o "superiore a" 50 MW (F099);
+  - Lombardia: contributo di costruzione F015 contro F104/F021 (basi forse diverse); regole su acqua e rinnovabili F021 contro F104; data del 30/11 (solo F021); F104 riporta solo i 5 MW, non 5/10/50;
+  - data di trasmissione del rating UE; art. 36 direttiva (scadenza riferita ai parr. 2-5 dell'art. 12, F097); etichetta sostitutiva per F015 "[D via fonte secondaria]".
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -111,3 +116,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 01:39 (C2.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 150k token, 19 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 02:04 (C2.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 231k token, 31 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. Il modello del coordinatore configurato è claude-sonnet-5-5.
 - [x] 2026-12-04 02:34 (C8.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (modello effettivo non verificabile); circa 202k token, 40 chiamate strumento. 9 fonti nuove. Nessuna pagina rifiutata, nessun errore di limite. `opus` non usato (blocco di raccolta).
+- [x] 2026-12-04 03:35 (C8.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 142k token, 20 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.

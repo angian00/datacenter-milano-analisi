@@ -215,6 +215,22 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
 - Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
 
+### A026 · VIA statale e procedimento unico regionale tra 150 e 300 MWt
+- Capitoli: 8
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: come si coordinano la VIA statale (oltre 150 MWt, F099) e il procedimento unico con AIA regionale (50-300 MWt, F013, F043).
+- Assunzione provvisoria: segnalare il punto come non chiarito dalle fonti lette.
+
+### A027 · Durate effettive dei procedimenti unici
+- Capitoli: 8, 10
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: dati su tempi effettivi di autorizzazione, da confrontare con i termini di legge.
+- Assunzione provvisoria: riportare solo i termini normativi, dichiarando che le durate effettive non sono note.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
