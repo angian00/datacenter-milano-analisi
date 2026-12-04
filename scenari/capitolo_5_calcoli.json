@@ -1,0 +1,83 @@
+{
+ "descrizione": "Calcoli [S] del capitolo 5 (territorio, suolo e urbanistica), bozza C5.3 del 2026-12-04. Risultati eseguiti con python dai parametri nelle formule. Nessuna fonte nuova.",
+ "avvertenze_generali": [
+  "Nessun rapporto medio di superficie per MW: i casi disponibili hanno definizioni diverse di superficie e di potenza (A056).",
+  "Le superfici di fonti di stampa o di parte non entrano nei calcoli."
+ ],
+ "parametri": {},
+ "calcoli": [
+  {
+   "id": "C5-dc-su-consumo-nazionale",
+   "descrizione": "Superficie dei data center negli interventi piu' significativi rispetto al consumo di suolo lordo nazionale 2024",
+   "formula": "q [%] = 100 * 37 / 8370",
+   "fonti": [
+    "F175",
+    "F176"
+   ],
+   "avvertenze": "Il numeratore e' un minimo ('oltre 37 ha', 'interventi piu' significativi'), non un censimento; metodo di stima non letto; periodo 2024 o 2023-2024 (A055). Il risultato e' quindi un limite inferiore di una quota non nota.",
+   "risultati": {
+    "valore": 0.44,
+    "unita": "% del consumo lordo nazionale 2024"
+   }
+  },
+  {
+   "id": "C5-lombardia-su-nazionale",
+   "descrizione": "Quota della Lombardia sul consumo di suolo lordo nazionale 2024, con controllo del ripristino lombardo",
+   "formula": "q [%] = 100 * 834 / 8370; ripristino [ha] = 834 - 768",
+   "fonti": [
+    "F175",
+    "F177"
+   ],
+   "avvertenze": "Stesso anno e stessa definizione (lordo) per numeratore e denominatore secondo F175.",
+   "risultati": {
+    "quota_lombardia_pct": 10.0,
+    "ripristino_ha": 66,
+    "ripristino_dichiarato_F175_ha": 66
+   }
+  },
+  {
+   "id": "C5-F182-lotto-per-MWe",
+   "descrizione": "Superficie del lotto per MW elettrico dichiarato, sito MIL03 di Settimo Milanese (caso singolo)",
+   "formula": "s [m2/MWe] = 48281 / 25",
+   "fonti": [
+    "F182"
+   ],
+   "avvertenze": "Documento del proponente con incongruenze; superficie di lotto, non coperta ne' impermeabilizzata; 25 MWe descritti come 'energia acquistata', esclusa la linea di riserva da 25 MWe; non e' un rapporto per MW IT. Non generalizzabile (A056).",
+   "risultati": {
+    "valore": 1931.0,
+    "unita": "m2 di lotto per MWe dichiarato",
+    "con_riserva_50MWe": 966.0
+   }
+  },
+  {
+   "id": "C5-margini-acustici-Brescia",
+   "descrizione": "Margini tra valori previsti al ricettore piu' vicino e limiti di classe IV, con gruppi elettrogeni (caso singolo)",
+   "formula": "m_imm_diurno = 65 - 50,1; m_imm_notturno = 55 - 44,7; m_diff_notturno = 3 - 2,4; m_diff_diurno = 5 - 0,5",
+   "fonti": [
+    "F183"
+   ],
+   "avvertenze": "Valutazione previsionale per il proponente; norma dei limiti non letta; distanza 85 o 87 m; potenza del sito non nota (A058).",
+   "risultati": {
+    "immissione_diurno_dBA": 14.9,
+    "immissione_notturno_dBA": 10.3,
+    "differenziale_notturno_dBA": 0.6,
+    "differenziale_diurno_dBA": 4.5,
+    "unita": "dB(A)"
+   }
+  },
+  {
+   "id": "C5-Phoenix-differenza-LST",
+   "descrizione": "Differenza di temperatura superficiale tra fascia 0-1 km dai data center e media dell'area di studio (Phoenix)",
+   "formula": "dT [gradi C] = 39,74 - 39,26",
+   "fonti": [
+    "F184"
+   ],
+   "avvertenze": "Temperatura di superficie da satellite, un'unica immagine serale, clima desertico; riferimento = media urbana, non area di controllo; nessuna causalita' (A058).",
+   "risultati": {
+    "valore": 0.48,
+    "unita": "gradi C",
+    "valore_nel_testo_della_fonte": "circa 0,5"
+   }
+  }
+ ]
+}
