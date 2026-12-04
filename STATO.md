@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (NOTE-6 completato: note del capitolo 6)
+Ultimo aggiornamento: 2026-12-04 (NOTE-7 completato: note del capitolo 7)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 22:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -60,7 +60,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] NOTE-8 (2026-12-04): avvertenze del capitolo 8 spostate in 42 note (sotto-agente `opus`), A028 risolta; 25 marcatori nel corpo, stessi ID (alcuni spostati alla frase vicina), nessuna cifra o ID fonte perso, nessuna nota annidata.
 - [x] NOTE-4 (2026-12-04): avvertenze del capitolo 4 spostate in 37 note (sotto-agente `opus`), A036 risolta (cinque decisioni applicate; dato sul Po da F120 solo in nota); marcatori invariati (ID e numero), nessuna nota annidata.
 - [x] NOTE-6 (2026-12-04): avvertenze del capitolo 6 spostate in 42 note (sotto-agente `opus`), A045 risolta (cinque decisioni applicate; PPA mondiali da F140 solo in nota, con etichetta [O]); marcatori invariati (ID e numero), nessuna nota annidata.
-- **Prossimo: blocco NOTE-7** (voce A054, capitolo 7), secondo le regole del blocco NOTE qui sopra; poi NOTE-5, NOTE-1, NOTE-3, NOTE-9, poi i blocchi VIS.
+- [x] NOTE-7 (2026-12-04): avvertenze del capitolo 7 spostate in 46 note (sotto-agente `opus`), A054 risolta (cinque decisioni applicate); 21 marcatori nel corpo invariati, etichette invariate, nessuna cifra o ID fonte perso, nessuna nota annidata.
+- **Prossimo: blocco NOTE-5** (voce A060, capitolo 5), secondo le regole del blocco NOTE qui sopra; poi NOTE-1, NOTE-3, NOTE-9, poi i blocchi VIS.
 - Da fare in NOTE-3 (da A024, punto 1): in `report/capitolo_3/capitolo_3.md` le cifre Terna (95-96 GW; 46 o 49 GW in Lombardia), oggi [D via stampa], passano a [O] con nota come nel capitolo 2 (A006, A007).
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
@@ -146,6 +147,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 21:05 (NOTE-8): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 87k token, 10 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 21:35 (NOTE-4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 86k token, 7 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 22:07 (NOTE-6): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 88k token, 8 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-04 22:37 (NOTE-7): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 81k token, 6 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 ## Note
 

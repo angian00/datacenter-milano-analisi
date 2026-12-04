@@ -65,12 +65,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 7
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) cifre dei proponenti e stime PwC, IDA, TEHA, BCG: [O], come ora, o [D, dichiarato da]; (2) circa 26,5 mln EUR di investimento per addetto (K2, da cifre del proponente) come argomento della tesi critica: tenerlo o no; (3) «oltre 25 mld» e sette programmi strategici (A014): tenerli o sospenderli; (4) cifre della Virginia (89% dei posti in costruzione; costo netto 0,52 o 0,26 USD), con ripartizione e denominatore non chiariti: tenerle o toglierle; (5) lavoro Luiss (F167), che gli autori chiedono di non citare: indicazione qualitativa o rimozione.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
 - Decisioni voce per voce: (1) cifre dei proponenti e stime PwC, IDA, TEHA, BCG: [O], con nota che sono cifre dichiarate; (2) circa 26,5 mln EUR di investimento per addetto: resta, con nota che deriva da cifre del proponente [S] e su che cosa è calcolato; (3) «oltre 25 mld» e sette programmi strategici: restano, con nota su A014; (4) cifre della Virginia: restano, con nota che ripartizione e denominatore non sono chiariti; (5) lavoro Luiss (F167): solo indicazione qualitativa senza cifre, con nota che gli autori chiedono di non citarlo.
 - Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+- Esito (2026-12-04, NOTE-7): applicate le cinque decisioni; 46 note in `report/capitolo_7/capitolo_7.md`.
 
 ### A060 · Scelte editoriali del capitolo 5
 - Capitoli: 5
