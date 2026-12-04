@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (NOTE-1 completato: note del capitolo 1)
+Ultimo aggiornamento: 2026-12-05 (NOTE-3 completato: note del capitolo 3)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 00:04
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -63,8 +63,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] NOTE-7 (2026-12-04): avvertenze del capitolo 7 spostate in 46 note (sotto-agente `opus`), A054 risolta (cinque decisioni applicate); 21 marcatori nel corpo invariati, etichette invariate, nessuna cifra o ID fonte perso, nessuna nota annidata.
 - [x] NOTE-5 (2026-12-04): avvertenze del capitolo 5 spostate in 48 note (sotto-agente `opus`), A060 risolta (cinque decisioni applicate); 20 marcatori nel corpo invariati, nessuna cifra o ID fonte perso o aggiunto, nessuna nota annidata. Alcune note sono richiamate dentro celle di tabella: da provare nell'assemblaggio Typst.
 - [x] NOTE-1 (2026-12-04): avvertenze del capitolo 1 spostate in 44 note (sotto-agente `opus`); 19 marcatori nel corpo invariati, nessuna cifra o ID fonte perso, nessuna nota annidata. Per la revisione del libro: due coppie di note quasi uguali (c1-c1928-iter/-bis, c1-codice2013/-bis); intestazione e legenda ([F001]-[F073], blocchi C1.x) da aggiornare; §1.2 e §1.3 ripetono il punto sul rinvio della legge lombarda.
-- **Prossimo: blocco NOTE-3** (capitolo 3: spostare in nota le avvertenze inline, con il passaggio delle cifre Terna a [O] della riga seguente); poi NOTE-9, poi i blocchi VIS.
-- Da fare in NOTE-3 (da A024, punto 1): in `report/capitolo_3/capitolo_3.md` le cifre Terna (95-96 GW; 46 o 49 GW in Lombardia), oggi [D via stampa], passano a [O] con nota come nel capitolo 2 (A006, A007).
+- [x] NOTE-3 (2026-12-05): avvertenze del capitolo 3 spostate in 23 note (sotto-agente `opus`); cifre Terna di agosto 2026 passate a [O] con nota (A024, punto 1); marcatori invariati, nessuna cifra o codice perso, nessuna nota annidata. Per la revisione: le cifre di novembre 2026 riferite dalla stampa su dati Terna (F007: circa 800 MW connessi, 9 GW, 1,6 GW) conservano le etichette precedenti ([D via stampa] o [stampa]), perché la decisione citava solo quelle di agosto.
+- **Prossimo: blocco NOTE-9** (capitolo 9: spostare in nota le avvertenze inline); poi i blocchi VIS, da VIS-3.
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -182,3 +182,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 12:35 (C9.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 235k token alla prima consegna, 56 chiamate strumento. 6 fonti nuove. Non letti, non aggirati: due pagine del Consiglio regionale (rifiuto del server e robots), startupitalia.eu (client_error). `opus` non usato (blocco di raccolta). Nessun errore di limite.
 - [x] 2026-12-04 13:11 (C9.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Quattro sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 436k token, 75 chiamate strumento. 3 fonti nuove. Due schede doppie di fonti già registrate eliminate (stessi URL di F013 e F104: riaperte per errore da un sotto-agente; integrazione accodata a F013). `client_error` su due pagine del Comune di Milano e un errore del proxy su una ricerca, non aggirati. Nessun errore di limite.
 - [x] 2026-12-04 13:35 (C9.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 176k token, 36 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-05 00:07 (NOTE-3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 80k token, 31 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
