@@ -70,6 +70,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: una fonte primaria; il valore viene da stampa (F006).
 - Assunzione provvisoria: non usarla come dato; riportarla solo come [O] attribuita.
+- Aggiornamento (C2.2): valori vicini ma diversi per le richieste totali (95,38, 95,9, 96 GW a date diverse; vedi `report/capitolo_2/confronto.md`). Serve la serie primaria di Terna, con le richieste ritirate.
 
 ### A008 · Approvazione delle linee di indirizzo regionali (F014)
 - Capitoli: 8, 9
@@ -165,6 +166,30 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: testo della proposta COM(2026) 502 (F083, letta solo la pagina di sintesi), regolamento ACN sul cloud della PA (pagina AgID non leggibile, non aggirata), GDPR capo V, data della Strategia Cloud Italia (F082).
 - Assunzione provvisoria: non attribuire contenuti ai testi non letti; F081 vale solo per i dati non personali.
+
+### A021 · Fattori di localizzazione a Milano e in Italia
+- Capitoli: 2, 9
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: dati su latenza, prezzi zonali, nodi di rete, costo del suolo e confronto con gli altri poli europei (report CBRE completo, oggi solo pagina F087).
+- Assunzione provvisoria: descrivere concentrazione e interconnessione senza affermare nessi causali non documentati.
+
+### A022 · Sovranità: dati della PA e CLOUD Act
+- Capitoli: 2, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: capacità richiesta dai dati della PA (Polo Strategico Nazionale); applicabilità del CLOUD Act ai diversi tipi di operatore, compresa la colocation; testo integrale di GDPR artt. 44-49 e parti non lette della proposta CADA.
+- Assunzione provvisoria: limitarsi a F081, F082, F092-F094 con i limiti dichiarati nelle schede.
+
+### A023 · Articolo integrale di Masanet e coautori (F089)
+- Capitoli: 2, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: testo dell'articolo su Science (oggi solo la pagina di sintesi LBNL).
+- Assunzione provvisoria: riportare l'argomento qualitativo, senza cifre.
 
 ## Risolti
 

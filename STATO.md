@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C2.1 completato)
+Ultimo aggiornamento: 2026-12-04 (C2.2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 01:05. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -23,7 +23,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C1.4 (2026-12-03): controllo cifre (`controllo_cifre.md`) e revisione (`revisione.md`) con due sotto-agenti `opus`; correzioni applicate al capitolo 1; incongruenze di schede, registro e definizioni sistemate; calcoli [S] in `scenari/capitolo_1_calcoli.json`. Riscontro delle citazioni sugli originali NON eseguito (accesso web respinto): voce A018.
 - [x] C1.5 (2026-12-04): secondo tentativo su A018 fallito (permessi); rilettura finale con sotto-agente `opus`, cinque ritocchi minimi (circa 4.060 parole); riepilogo di fine capitolo inviato. CAPITOLO 1 CHIUSO, con marcatori A015-A018 aperti (non bloccanti).
 - [x] C2.1 (2026-12-04): domande e copertura in `report/capitolo_2/piano.md`; fonti F074-F084 (11, una oltre il tetto di 10: il comunicato Istat letto insieme a quello Eurostat); voci A019-A020.
-- **Prossimo: blocco C2.2** (capitolo 2): colmare Q6 (perché Italia e Milano: latenza, interconnessione, rete), Q4 (fonte accademica sulle previsioni, voce critica sull'Italia, Osservatorio PoliMi) e Q5 (testo CADA, GDPR capo V, CLOUD Act; A020), massimo 10 fonti con schede `haiku`; confronto delle posizioni in `report/capitolo_2/confronto.md` con sotto-agente `opus`.
+- [x] C2.2 (2026-12-04): fonti F085-F094 (10, al tetto); confronto in `report/capitolo_2/confronto.md` (sotto-agente `opus`); voci A021-A023, aggiornata A007.
+- **Prossimo: blocco C2.3** (capitolo 2): bozza `report/capitolo_2/capitolo_2.md` (2.500-3.500 parole, con sezione "Le tesi a confronto") seguendo la scaletta in `confronto.md`, con sotto-agente `opus`; nessuna fonte nuova; marcatori per le voci aperte; non usare il rapporto "160 volte" di F088 (grandezze non omogenee).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -98,3 +99,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 23:34 (C1.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus` (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 219k token, 36 chiamate strumento. Errore: le richieste WebFetch del controllo cifre sono state respinte per mancata approvazione in tempo (sei domini), non aggirate né ripetute (A018). 0 fonti nuove, nessun errore di limite.
 - [x] 2026-12-04 00:05 (C1.5): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus` (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 151k token, 18 chiamate strumento. Errore: tre richieste WebFetch respinte dal sistema di permessi (A018, tentativo 2 di 3), non aggirate. 0 fonti nuove, nessun errore di limite.
 - [x] 2026-12-04 00:35 (C2.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (due dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 229k token, 43 chiamate strumento. 11 fonti nuove (tetto 10 superato di una). Non lette: pagina Eurostat sul cloud (redirect non seguito), pagina AgID sul regolamento cloud (PROVENANCE_REQUIRED, non aggirata). `opus` non usato (blocco di raccolta). Nessun errore di limite.
+- [x] 2026-12-04 01:16 (C2.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 340k token, 60 chiamate strumento. Non letto: EUR-Lex GDPR (rifiuto del permesso, PROVENANCE_REQUIRED, non aggirato; usata la copia del Garante privacy); osservatori.net non trovato. Nessun errore di limite.
