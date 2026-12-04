@@ -59,7 +59,7 @@ da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non
 
 ## Assemblaggio (onda 4): consegna all'utente
 
-- Uscite: `libro/` con i sorgenti Typst e markdown, `libro/LEGGIMI.md` (font, compilazione, struttura), PDF di bozza per revisione (marcatori `⟦DA CONFERMARE⟧` visibili, scritta «BOZZA PER REVISIONE» in copertina, elenco dei punti aperti in appendice) e, solo a controllo superato (`controlla_aperti.py --blocca`), l'edizione pulita. Le versioni Artifacts seguono dopo la revisione dell'utente.
+- Uscite: `libro/` con i sorgenti Typst e markdown, `libro/LEGGIMI.md` (font, compilazione, struttura), PDF di bozza per revisione (variante Typst T3) (marcatori `⟦DA CONFERMARE⟧` visibili, scritta «BOZZA PER REVISIONE» in copertina, elenco dei punti aperti in appendice) e, solo a controllo superato (`controlla_aperti.py --blocca`), l'edizione pulita. Le versioni Artifacts seguono dopo la revisione dell'utente.
 - La revisione editoriale e il fine-tuning li fa l'utente sul suo PC; le lunghezze (A063) si decidono lì.
 
 ## Decisioni editoriali e visualizzazioni (2026-12-04)
