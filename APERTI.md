@@ -117,6 +117,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
 - Assunzione provvisoria: nessuna quota senza denominatore con fonte.
 - Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
+- Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
@@ -354,6 +355,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
 - Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
+- Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
 
 ### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
 - Capitoli: 6, 10
@@ -362,6 +364,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
 - Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
+- Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
 
 ### A040 · Convenzione di contabilità delle emissioni elettriche
 - Capitoli: 6, 11
@@ -370,6 +373,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
 - Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
+- Avanzamento (C6.2): revisione Scope 2 ancora aperta; consultazione prevista nel secondo trimestre 2027 (F148). Non letti gli esiti del workshop del 30/10/2026.
 
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6
@@ -378,6 +382,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
+- Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
 
 ### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
 - Capitoli: 6, 8
@@ -386,3 +391,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
 - Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].
+
+### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
+- Assunzione provvisoria: non confrontare le tre quote.

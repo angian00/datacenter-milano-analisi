@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C6.1 completato)
+Ultimo aggiornamento: 2026-12-04 (C6.2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 07:05. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -35,7 +35,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C4.3 (2026-12-04): bozza `report/capitolo_4/capitolo_4.md` (circa 3.500 parole di testo, 3.950 con tabelle; sezioni 4.1-4.11, sotto-agente `opus`); scenari [S] sull'acqua diretta in `scripts/scenario_acqua.py` e `scenari/capitolo_4_calcoli.json`; acqua indiretta sospesa; voce nuova A035; nessuna fonte nuova.
 - [x] C4.4 (2026-12-04): controllo cifre (`report/capitolo_4/controllo_cifre.md`) e revisione (`revisione.md`, 3.747 parole con tabelle), due sotto-agenti `opus` in sequenza; riscontro sugli originali non riuscito (A037); scelte editoriali in A036; riepilogo di fine capitolo inviato. CAPITOLO 4 CHIUSO, con marcatori aperti (non bloccanti).
 - [x] C6.1 (2026-12-04): domande e copertura in `report/capitolo_6/piano.md`; fonti F135-F144 (10, al tetto); voci A038-A042, aggiornata A009.
-- **Prossimo: blocco C6.2** (capitolo 6): al massimo 10 fonti secondo `report/capitolo_6/piano.md` (denominatori, PPA e Scope 2 2026, gruppi di emergenza, emissioni incorporate) e confronto in `report/capitolo_6/confronto.md` (sotto-agente `opus`).
+- [x] C6.2 (2026-12-04): 10 fonti (F145-F154, al tetto); confronto in `report/capitolo_6/confronto.md` (sotto-agente `opus`); voce nuova A043, aggiornate A009, A038-A041; corretto un disallineamento registro/schede.
+- **Prossimo: blocco C6.3** (capitolo 6): bozza `report/capitolo_6/capitolo_6.md` (sotto-agente `opus`) da `confronto.md` e `piano.md`; scenari [S] per localizzazione in `scripts/` e `scenari/capitolo_6_calcoli.json`; nessuna CO2 dei gruppi elettrogeni (manca la densità); nessuna fonte nuova.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -106,6 +107,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 (C8.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile; circa 321k token, 57 chiamate strumento. 10 fonti nuove (al tetto). Non accessibile: dossier Camera sul DL 21/2026 (ROBOTS_UNREACHABLE, non aggirato). Nessun errore di limite.
 - [x] 2026-12-04 05:34 (C4.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 149k token, 22 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-04 06:05 (C4.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 213k token, 27 chiamate strumento. Errore: WebFetch su arxiv.org respinto dal sistema di permessi (A037), non aggirato. 0 fonti nuove, nessun errore di limite.
+- [x] 2026-12-04 07:05 (C6.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 351k token, 61 chiamate strumento. 10 fonti nuove (al tetto). Nessuna pagina respinta dai permessi. Errore del coordinatore: righe F148-F154 del registro inserite in ordine diverso dalle schede, corretto prima del commit. Nessun errore di limite.
 
 ## Note
 
