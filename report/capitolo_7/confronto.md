@@ -1,13 +1,13 @@
 # Capitolo 7: confronto tra fonti (blocco C7.2)
 
-Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte originale letta in questo passaggio. Quasi tutte le schede sono letture parziali (slide, comunicati, articoli, pagine web): le cifre sono "come riportate dalla scheda". Etichette: [D] dato su fonte, [S] calcolo proprio, [O] posizione attribuita.
+Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte originale letta in questo passaggio. Quasi tutte le schede sono letture parziali (slide, comunicati, articoli, pagine web): le cifre sono "come riportate dalla scheda". Etichette: [D] dato su fonte, [S] calcolo proprio, [O] posizione attribuita. Correzione del controllo cifre C7.4: le cifre dichiarate dal proponente K2 e le stime di PwC per DCC sono ora [O], come nella bozza (regola sulle fonti di parte in CLAUDE.md).
 
 ## Q1. Investimenti realizzati e annunciati (Italia, Lombardia)
 
 **Cosa dicono le fonti.**
 - Osservatorio Data Center PoliMi, slide ANCI (dati 2024): 5 mld EUR realizzati in Italia nel 2023-2024; 10,1 mld EUR previsti nel 2025-2026; 8-12 mld EUR previsti in Lombardia nel 2023-2026 [D] [F155]. Perimetro: 186 infrastrutture, nuove aperture sotto 0,5 MW escluse. Definizione di investimento non dichiarata. ⟦DA CONFERMARE: A046⟧
 - Stesso Osservatorio via stampa (gennaio 2026): 7 mld EUR realizzati nel 2023-2025; 25,4 mld EUR "previsti" nel 2026-2028 da 83 progetti annunciati da 30 aziende [D, via stampa] [F156]. L'articolo stesso tratta la cifra come "valore potenziale" da annunci.
-- MIMIT: 7 programmi dichiarati di preminente interesse strategico, "oltre 25 mld EUR"; il solo campus K2 circa 5,3 mld EUR [D] [F025]. L'elenco degli altri sei programmi viene da un'integrazione non ancora riscontrata ⟦DA CONFERMARE: A014⟧.
+- MIMIT: K2 dichiarato di preminente interesse strategico, circa 5,3 mld EUR indicati dal proponente [D per l'atto, O per l'importo] [F025]; 7 programmi per "oltre 25 mld EUR" e l'elenco degli altri sei vengono da un'integrazione non ancora riscontrata ⟦DA CONFERMARE: A014⟧.
 - BCG (comunicato): 5-7 mld EUR di capex aggiuntivo nello scenario di pieno potenziale al 2030 [O] [F079].
 
 **Dove divergono e perché.** Le fonti misurano tre oggetti diversi: spesa realizzata (stima dell'Osservatorio, metodo non noto), annunci aggregati (F156), importi dichiarati dai proponenti in atti di strategicità (F025). I 25,4 mld di F156 e gli "oltre 25 mld" di F025 hanno ordine di grandezza simile, ma il perimetro è diverso (83 progetti contro 7 programmi; triennio contro nessun orizzonte): non vanno né sommati né considerati conferme reciproche. Denominatore assente in tutte: nessuna fonte rapporta gli investimenti al PIL, agli investimenti fissi lordi o alla potenza.
@@ -28,15 +28,15 @@ Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte original
 ## Q3. Posti di lavoro: quanti, di che durata, con quale perimetro
 
 **Cosa dicono le fonti (Italia).**
-- K2, comunicato MIMIT di giugno 2026: cantiere "fino a 8.000 occupati a tempo pieno"; esercizio "circa 200 addetti diretti"; potenza "circa 300 MW" [D, dichiarazione del proponente riportata dal ministero] [F169].
-- K2, comunicato MIMIT di agosto 2026: cantiere "circa 2.000 unità lavorative annue" per quattro anni; esercizio circa 200 diretti e circa 1.300 nell'indotto; potenza "fino a circa 400 MW" [D, stessa natura] [F025].
+- K2, comunicato MIMIT di giugno 2026: cantiere "fino a 8.000 occupati a tempo pieno"; esercizio "circa 200 addetti diretti"; potenza "circa 300 MW" [O, dichiarazione del proponente riportata dal ministero] [F169].
+- K2, comunicato MIMIT di agosto 2026: cantiere "circa 2.000 unità lavorative annue" per quattro anni; esercizio circa 200 diretti e circa 1.300 nell'indotto; potenza "fino a circa 400 MW" [O, stessa natura] [F025; cifre sugli addetti registrate nella scheda F169, non nella scheda F025].
 - Opera (EdgeConneX): "400 posti" nel titolo di un articolo, base non indicata, 60 MW non definiti [D, stampa] [F041].
 - IDA: al 2036 circa 26.000 FTE ricorrenti (11.900 diretti, circa 11.000 indiretti, circa 3.000 indotti) più circa 20.000 FTE annui medi di progettazione e costruzione [O, associazione di categoria; metodo non letto] [F161] ⟦DA CONFERMARE: A049⟧.
 - TEHA-A2A: 77.000 addetti al 2035 nello scenario base, 150.000 nel "full potential", diretti, indiretti e indotti insieme [O] [F157] ⟦DA CONFERMARE: A049⟧.
 
 **Cosa dicono le fonti (fuori Italia).**
 - Virginia, JLARC (FY23): circa 39.400 posti diretti (35.000 in costruzione, 4.400 in esercizio), circa 74.000 con indiretti e indotti, modello IMPLAN [D] [F164]; la ripartizione non è coerente con "oltre 8.000 posti a tempo pieno" in esercizio citati nella stessa scheda.
-- USA, PwC per DCC (2024): 1.005.080 posti diretti e 4.490.020 indiretti e indotti, definizione funzionale del settore, posti e non FTE [D, studio di parte] [F159].
+- USA, PwC per DCC (2024): 1.005.080 posti diretti e 4.490.020 indiretti e indotti, definizione funzionale del settore, posti e non FTE [O, studio di parte] [F159].
 
 **Versione migliore delle posizioni.** Industria [O]: un campus richiede per anni migliaia di addetti di cantiere e sostiene in esercizio lavoro qualificato e una filiera di manutenzione, energia e servizi [F161, F157]. Critici [O]: in esercizio il rapporto tra addetti e capitale è basso, il cantiere è temporaneo e i moltiplicatori includono attività che esisterebbe comunque [F160]. Le due tesi possono essere vere insieme: dipende dalla fase e dal perimetro.
 
@@ -62,7 +62,7 @@ Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte original
 ## Q5. Gettito locale: IMU, oneri, monetizzazioni, compensazioni
 
 **Cosa dicono le fonti.**
-- IMU: dal 2016 la rendita dei fabbricati D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo"; restano inclusi gli elementi che caratterizzano il fabbricato (esempio: grandi trasformatori) [D, secondarie] [F162, F172]. Nessuna delle due tratta i data center; la classificazione di UPS, gruppi elettrogeni e raffreddamento non è verificata ⟦DA CONFERMARE: A048⟧.
+- IMU: dal 2016 la rendita dei fabbricati D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo"; restano inclusi gli elementi che caratterizzano il fabbricato [D, secondarie] [F162, F172]. Sui grandi trasformatori le schede divergono: inclusi per F172, tra gli esempi di esclusione per F162, che indica come inclusi gli impianti elettrici e di climatizzazione (correzione C7.4; vedi A053). Nessuna delle due tratta i data center; la classificazione di UPS, gruppi elettrogeni e raffreddamento non è verificata ⟦DA CONFERMARE: A048⟧.
 - Contributo di costruzione: la L.R. 11/2026 assimila i centri dati agli insediamenti produttivi; maggiorazione del 100% (o 200%) fuori dalle aree prioritarie con consumo di suolo agricolo; riduzioni della componente rifiuti (10-30%) e dei parcheggi pertinenziali (50-75%) [D, copia non ufficiale] [F173] ⟦DA CONFERMARE: A015⟧. La legge non contiene importi in euro.
 - Casi: Rho ATU4, monetizzazione di standard per 2.081.686 EUR (23.027,50 m2 a 90,40 EUR/m2) e contributo compensativo di 2,5 mln EUR, cifre del Comune riportate in un articolo su un esposto [D, da verificare] [F163]; Opera, 2,1 mln EUR di opere compensative [D, stampa] [F041]; K2, bonifica di un'area a Lacchiarella stimata circa 775.000 EUR come parte del bilanciamento del suolo [D, stima comunale] [F171]. Il Comune di Rho, nella risposta a un'interpellanza, non riporta importi [F174].
 
@@ -76,7 +76,7 @@ Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte original
 
 **Cosa dicono le fonti.**
 - Italia: l'iperammortamento 2026 vale per tutte le imprese residenti, con maggiorazioni sui beni materiali del 180% fino a 2,5 mln EUR, 100% tra 2,5 e 10 mln, 50% tra 10 e 20 mln [D] [F170]. L'applicabilità ai beni di un data center non è verificata; l'esclusione del software cloud è riferita solo da stampa non schedata. Agevolazioni di tipo procedurale: dichiarazione di preminente interesse strategico e commissari [D] [F025]; riduzioni di parte del contributo di costruzione [F173].
-- Virginia: esenzione su vendite e uso pari a circa 928,6 mln USD nel FY23 (683 mln quota statale); ritorno di 0,48 USD di gettito statale per dollaro di esenzione [D] [F164]. Calcolo: costo netto per lo Stato circa 0,52 USD per dollaro esentato [S].
+- Virginia: esenzione su vendite e uso pari a circa 928,6 mln USD nel FY23 (683 mln quota statale); ritorno di 0,48 USD di gettito statale per dollaro di esenzione [D] [F164]. Calcolo: costo netto per lo Stato circa 0,52 USD per dollaro esentato se il denominatore è la quota statale, circa 0,26 se è l'esenzione totale [S] (denominatore non chiarito dalla scheda; correzione C7.4).
 - Good Jobs First via intervista: 1,95 mln USD di sussidi per posto permanente in 11 progetti del 2016 [O, cifra non verificata] [F160].
 
 **Versione migliore delle posizioni.** A favore degli incentivi [O]: la localizzazione è contendibile tra Paesi e la finestra temporale è breve [F079]. Contro [O]: in un settore a bassa intensità di lavoro gli incentivi trasferiscono risorse dai contribuenti agli azionisti; meglio accordi sui benefici e garanzie su acqua, rumore e aria [F160]. Il caso Virginia mostra che il bilancio fiscale di un'esenzione si può misurare; in Italia non risulta un'esenzione specifica analoga nelle fonti lette.
@@ -86,8 +86,8 @@ Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte original
 ## Q7. Costi e usi alternativi
 
 **Cosa dicono le fonti.**
-- Rete: richieste di connessione a Terna di 68,5 GW al 30/11/2025, di cui 31,1 GW nell'area milanese (circa 45% [S]), definite "ben distanti dai valori reali" [D, via stampa] [F156]; 95,9 GW al 31/07/2026, contro un picco nazionale di circa 60 GW [D, comunicato] [F079] ⟦DA CONFERMARE: A007⟧. Una sottostazione Terna a Zibido servirebbe sei richieste di nuovi data center [D] [F171].
-- Suolo: aree K2 in ambito agricolo; la Regione chiede di restituire almeno la stessa superficie [O] [F171]. A Rho manca un impegno alla demolizione dopo tre anni di inutilizzo [D, dall'esposto] [F163].
+- Rete: richieste di connessione a Terna di 68,5 GW al 30/11/2025, di cui 31,1 GW nell'area milanese (circa 45% [S]), definite "ben distanti dai valori reali" [D, via stampa] [F156]; 95,9 GW al 31/07/2026, contro un picco nazionale di circa 60 GW [O, comunicato BCG] [F079] ⟦DA CONFERMARE: A007⟧. Una sottostazione Terna, senza MW né posizione indicati, servirebbe sei richieste di nuovi data center, tra cui K2 [D] [F171] (correzione C7.4).
+- Suolo: aree K2 in ambito agricolo; la Regione chiede di restituire almeno la stessa superficie [O] [F171]. A Rho manca un impegno alla demolizione dopo tre anni di inutilizzo [O, secondo l'esposto] [F163].
 - Sovracapacità (USA): richieste e previsioni delle utility sovrastimate [O] [F078]; previsioni incompatibili con la produzione di chip [O] [F080].
 
 **Divergenze.** Le fonti pro-sviluppo [F079] leggono le richieste come domanda da intercettare; le fonti critiche [F078, F080] come segnale di sovrastima con rischio di costi non recuperati a carico degli utenti. La versione migliore di entrambe concorda su un punto: le richieste non sono progetti. Nessuna fonte stima per l'Italia chi paga gli attivi di rete non utilizzati.
@@ -125,7 +125,7 @@ Base: schede F155-F174, più F025, F041, F014, F078-F080. Nessuna fonte original
 - Investimenti 2025 impliciti: 7 mld (2023-2025) - 5 mld (2023-2024) = circa 2 mld [F156, F155], solo se le due edizioni hanno lo stesso perimetro; non confrontare con i 10,1 mld previsti per il 2025-2026 senza A046.
 - BCG: 5-7 mld EUR per 0,5-0,7 GW IT aggiuntivi (1,7-1,9 contro 1,2 GW) = circa 7-14 mln EUR/MW [S] [F079], se il capex è riferito alla sola differenza tra scenari.
 - K2: 13,3-17,7 mln EUR/MW; 0,5-0,67 diretti per MW; 6,5 indotto per diretto; cantiere/esercizio circa 10:1.
-- Virginia: costo netto 0,52 USD per dollaro esentato; costruzione/esercizio circa 8:1.
+- Virginia: costo netto 0,52 o 0,26 USD per dollaro esentato secondo il denominatore (correzione C7.4); costruzione/esercizio circa 8:1.
 - Opera: compensazioni circa 0,1% dell'investimento (cifra di investimento di parte).
 
 ## Punti aperti da aggiornare o aprire (proposte)

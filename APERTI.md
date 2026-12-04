@@ -49,6 +49,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta:
 
+### A054 · Scelte editoriali del capitolo 7
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) cifre dei proponenti e stime PwC, IDA, TEHA, BCG: [O], come ora, o [D, dichiarato da]; (2) circa 26,5 mln EUR di investimento per addetto (K2, da cifre del proponente) come argomento della tesi critica: tenerlo o no; (3) «oltre 25 mld» e sette programmi strategici (A014): tenerli o sospenderli; (4) cifre della Virginia (89% dei posti in costruzione; costo netto 0,52 o 0,26 USD), con ripartizione e denominatore non chiariti: tenerle o toglierle; (5) lavoro Luiss (F167), che gli autori chiedono di non citare: indicazione qualitativa o rimozione.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
@@ -156,6 +165,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
 - Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
+- Nota (C7.4): anche il conteggio dei sette programmi e «oltre 25 mld» dipendono da un'aggiunta alla scheda F025 non riscontrata.
 
 ### A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026
 - Capitoli: 1, 8, 9
@@ -289,6 +299,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: addetti con denominatore per siti italiani o lombardi (relazioni dei proponenti, atti VIA, convenzioni) e fonte primaria sui sussidi per posto.
 - Assunzione provvisoria: nessun parametro di addetti per MW; riportare i totali delle fonti con il loro perimetro.
 - Avanzamento (C7.2): addetti dichiarati per il campus K2 [F169], in contrasto con F025 (vedi A050); nessun altro sito con fasi separate. Tentativo 1 di 3.
+- Nota (C7.4): denominatore della tabella 2-2 JLARC (F164) non chiarito dalla scheda.
 
 ### A048 · Gettito locale: IMU, imbullonati, oneri
 - Capitoli: 7, 5
@@ -315,6 +326,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: conciliare F169 (giugno 2026) e F025 (agosto 2026): potenza, definizione, addetti e durata del cantiere.
 - Assunzione provvisoria: mostrare entrambe le versioni, datate e attribuite al proponente.
+- Nota (C7.4): le cifre di agosto sono da riscontrare sulla pagina di F025; gli addetti di agosto stanno nella scheda F169.
 
 ### A051 · Ripartizione del costo per MW e spesa che resta in Italia
 - Capitoli: 7
@@ -339,6 +351,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
 - Assunzione provvisoria: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
+- Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
 - Risposta:
 
 ## Risolti

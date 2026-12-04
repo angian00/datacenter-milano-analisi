@@ -1,5 +1,5 @@
 {
- "descrizione": "Calcoli [S] del capitolo 7 (economia e lavoro), bozza C7.3 del 2026-12-04. Risultati generati ed eseguiti con python dai parametri riportati nelle formule. Nessuna fonte nuova.",
+ "descrizione": "Calcoli [S] del capitolo 7 (economia e lavoro), bozza C7.3 del 2026-12-04. Risultati generati ed eseguiti con python dai parametri riportati nelle formule. Nessuna fonte nuova. Controllo cifre C7.4 (2026-12-04): tutti i calcoli ricalcolati; integrati C7-PwC-moltiplicatore e C7-Virginia-costo-netto.",
  "avvertenze_generali": [
   "Le cifre di progetto (K2, Opera) sono dichiarazioni di proponenti o di parti; i rapporti derivati ne ereditano l'incertezza.",
   "I MW delle fonti non sono definiti in modo omogeneo (A017): i rapporti per MW sono controlli di ordine di grandezza, non parametri.",
@@ -232,26 +232,29 @@
   {
    "id": "C7-PwC-moltiplicatore",
    "descrizione": "Posti indiretti e indotti per posto diretto (USA 2024, PwC per DCC)",
-   "formula": "m = 4.490.020 / 1.005.080",
+   "formula": "m = 4.490.020 / 1.005.080; m_oper_incl_diretti = (1.005.080 + 2.778.900) / 1.005.080; m_tot = 5.495.100 / 1.005.080",
    "fonti": [
     "F159"
    ],
-   "avvertenze": "Posti, non FTE; definizione funzionale del settore; misura attivita' sostenuta, non effetto aggiuntivo.",
+   "avvertenze": "Posti, non FTE; definizione funzionale del settore; misura attivita' sostenuta, non effetto aggiuntivo. Il 3,8 'operativo' della scheda coincide numericamente con m_oper_incl_diretti (include il posto diretto), mentre il 4,5 esclude il diretto: interpretazione nostra, non verificata sul PDF.",
    "risultati": {
     "valore": 4.47,
-    "unita": "posti per posto diretto"
+    "unita": "posti per posto diretto",
+    "m_oper_incl_diretti": 3.76,
+    "m_tot_incl_diretti": 5.47
    }
   },
   {
    "id": "C7-Virginia-costo-netto",
    "descrizione": "Costo netto per lo Stato della Virginia per dollaro di esenzione e quota statale",
-   "formula": "costo_netto = 1 - 0,48; quota_statale = 683 / 928,6",
+   "formula": "costo_netto_A = 1 - 0,48 (se il dollaro di esenzione e' la sola quota statale); costo_netto_B = 683/928,6 - 0,48 (se e' l'esenzione totale); quota_statale = 683 / 928,6",
    "fonti": [
     "F164"
    ],
-   "avvertenze": "Il ritorno di 0,48 e' sul solo gettito statale.",
+   "avvertenze": "Il ritorno di 0,48 e' sul solo gettito statale; la scheda non dice se il denominatore 'dollaro di esenzione' sia la quota statale o il totale (statale, locale e regionale): Tabella 2-2 non controllata. Lettura A usata nel testo, B come alternativa.",
    "risultati": {
-    "costo_netto_USD_per_USD": 0.52,
+    "costo_netto_A_USD_per_USD": 0.52,
+    "costo_netto_B_USD_per_USD_esenzione_totale": 0.26,
     "quota_statale_pct": 73.6
    }
   },
@@ -264,7 +267,7 @@
    ],
    "avvertenze": "Ripartizione non coerente con 'oltre 8.000' posti di esercizio nella stessa scheda: da controllare sul PDF.",
    "risultati": {
-    "rapporto": 8.0,
+    "rapporto": 7.95,
     "quota_costruzione_pct": 89.0
    }
   },
