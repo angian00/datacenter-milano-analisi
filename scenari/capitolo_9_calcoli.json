@@ -1,0 +1,197 @@
+{
+ "descrizione": "Calcoli [S] del capitolo 9 (Milano e Lombardia: progetti, attori, posizioni), bozza C9.3 del 2026-12-04, ricalcolati con python. Nessuna fonte nuova.",
+ "avvertenze_generali": [
+  "Nessuna somma tra grandezze di potenza diverse (IT, nominale non definita, richiesta di connessione, connessa, termica).",
+  "Le serie F155, F091, F018 e F007 non sono riconciliabili: i calcoli che le mettono a confronto servono a dichiararlo, non a stimare crescite."
+ ],
+ "parametri": {},
+ "calcoli": [
+  {
+   "id": "C9-F018-totale-nazionale-implicito",
+   "descrizione": "Totale nazionale implicito nei 414 MW 'nominali' pari al 68% (F018), confronto con i 609 MW IT di F091",
+   "formula": "T [MW] = 414 / 0,68",
+   "fonti": [
+    "F018",
+    "F091"
+   ],
+   "avvertenze": "Ricostruzione: suggerisce che F018 e F091 usino la stessa base (Osservatorio, fine 2025) e che 'nominale' = IT, ma non e' verificato (A017).",
+   "risultati": {
+    "valore": 609.0,
+    "unita": "MW",
+    "confronto_F091_MW_IT": 609
+   }
+  },
+  {
+   "id": "C9-F155-quota-citta-metropolitana",
+   "descrizione": "Quota della Citta' metropolitana sulla potenza IT nazionale 2024 (F155), confronto con il '47%' senza denominatore",
+   "formula": "q [%] = 100 * 238 / 513",
+   "fonti": [
+    "F155"
+   ],
+   "avvertenze": "Il 47% della slide non ha denominatore; la coincidenza con 46% non prova che si riferisca alla Citta' metropolitana.",
+   "risultati": {
+    "valore": 46.4,
+    "unita": "% della potenza IT nazionale 2024"
+   }
+  },
+  {
+   "id": "C9-serie-non-riconciliate",
+   "descrizione": "Variazioni implicite se si confrontassero le serie F155 (2024) e F091 (fine 2025)",
+   "formula": "dCM = 414 - 238; dIT = 609 - 513; dResto = (609 - 414) - (513 - 238)",
+   "fonti": [
+    "F155",
+    "F091"
+   ],
+   "avvertenze": "Calcolo usato solo per mostrare che le due serie non sono confrontabili (basi di 186 e oltre 300 infrastrutture, metodo non dichiarato): non e' una crescita.",
+   "risultati": {
+    "delta_citta_metropolitana_MW": 176,
+    "delta_italia_MW": 96,
+    "delta_resto_italia_MW": -80
+   }
+  },
+  {
+   "id": "C9-F018-quota-attivi",
+   "descrizione": "Quota della Citta' metropolitana sui data center attivi in Lombardia (conteggio)",
+   "formula": "q [%] = 100 * 33 / 49",
+   "fonti": [
+    "F018"
+   ],
+   "avvertenze": "Conteggio di impianti, non di potenza.",
+   "risultati": {
+    "valore": 67.3,
+    "unita": "% degli impianti attivi lombardi"
+   }
+  },
+  {
+   "id": "C9-F018-media-implicita",
+   "descrizione": "Potenza media implicita per impianto attivo nella Citta' metropolitana, confronto con la 'media sotto 10 MW' di F018",
+   "formula": "m [MW] = 414 / 33",
+   "fonti": [
+    "F018"
+   ],
+   "avvertenze": "Se i 414 MW si riferissero ai soli 33 attivi, la media sarebbe superiore a 10 MW: incoerenza interna del comunicato o perimetri diversi (414 MW forse comprensivi di impianti non attivi). Non verificato.",
+   "risultati": {
+    "valore": 12.5,
+    "unita": "MW per impianto"
+   }
+  },
+  {
+   "id": "C9-F002-province",
+   "descrizione": "Richieste di connessione per provincia (maggio 2025): somma e quote sul totale lombardo",
+   "formula": "S = somma delle province; q_p [%] = 100 * p / 26,25",
+   "fonti": [
+    "F002"
+   ],
+   "avvertenze": "Potenza in prelievo richiesta, non potenza installata ne' consumo.",
+   "risultati": {
+    "somma_GW": 26.26,
+    "totale_fonte_GW": 26.25,
+    "quota_Milano_pct": 49.3,
+    "quota_Lodi_Pavia_pct": 22.4,
+    "quota_Bergamo_Monza_pct": 15.3
+   }
+  },
+  {
+   "id": "C9-richieste-su-installato-Milano",
+   "descrizione": "Rapporto tra richieste di connessione dell'area di Milano (maggio 2025) e potenza IT installata (fine 2025)",
+   "formula": "k = 12930 / 414",
+   "fonti": [
+    "F002",
+    "F091"
+   ],
+   "avvertenze": "Grandezze diverse (prelievo richiesto contro potenza IT) e date diverse: serve solo a mostrare la distanza tra richieste e impianti, non e' un fattore di crescita.",
+   "risultati": {
+    "valore": 31.2,
+    "unita": "rapporto adimensionale"
+   }
+  },
+  {
+   "id": "C9-richieste-lombardia-2025-2026",
+   "descrizione": "Variazione delle richieste lombarde tra maggio 2025 (F002) e novembre 2026 (F007)",
+   "formula": "k_GW = 48,6 / 26,25; k_pratiche = 316 / 188",
+   "fonti": [
+    "F002",
+    "F007"
+   ],
+   "avvertenze": "Il dato 2026 viene da stampa; non e' verificato che misuri la stessa grandezza ne' come siano trattate le richieste ritirate (A007).",
+   "risultati": {
+    "rapporto_GW": 1.85,
+    "rapporto_pratiche": 1.68
+   }
+  },
+  {
+   "id": "C9-richieste-lombardia-su-punta",
+   "descrizione": "Richieste lombarde (novembre 2026) rispetto alla punta di domanda nazionale di luglio 2026",
+   "formula": "q [%] = 100 * 48,6 / 57,94",
+   "fonti": [
+    "F007",
+    "F023"
+   ],
+   "avvertenze": "Richieste di connessione, non carico: la gran parte non sara' realizzata (Terna, F002). La punta di luglio non e' necessariamente annuale.",
+   "risultati": {
+    "valore": 83.9,
+    "unita": "% della punta di luglio 2026"
+   }
+  },
+  {
+   "id": "C9-richieste-lombardia-su-nazionale",
+   "descrizione": "Quota lombarda sulle richieste nazionali, con totale nazionale di circa 95-100 GW",
+   "formula": "q [%] = 100 * 48,6 / T, T in [95; 100]",
+   "fonti": [
+    "F007",
+    "F006",
+    "F105"
+   ],
+   "avvertenze": "Date diverse tra numeratore e denominatore; 95 GW da stampa, circa 100 GW da documento Terna senza data esplicita (A007).",
+   "risultati": {
+    "intervallo_pct": [
+     48.6,
+     51.2
+    ]
+   }
+  },
+  {
+   "id": "C9-scenario-F091-vs-F018",
+   "descrizione": "Incremento implicito dello scenario 'best case' di F091 per Milano al 2028, confronto con i +318 MW di F018",
+   "formula": "d [MW] = 1109 - 414; k = d / 318",
+   "fonti": [
+    "F091",
+    "F018"
+   ],
+   "avvertenze": "Definizioni di scenario non dichiarate; 318 MW 'nominali' con apertura 2028.",
+   "risultati": {
+    "incremento_MW_IT": 695,
+    "rapporto_su_318": 2.19
+   }
+  },
+  {
+   "id": "C9-conteggio-righe",
+   "descrizione": "Righe lombarde del dataset per provincia e per stato (conteggio di righe, non di siti)",
+   "formula": "conteggio su dati/progetti_data_center.csv con regione = Lombardia",
+   "fonti": [
+    "dataset"
+   ],
+   "avvertenze": "Programmi multi-sito e siti si sovrappongono; la rassegna non e' completa (A012).",
+   "risultati": {
+    "righe_lombarde": 21,
+    "per_provincia": {
+     "MI": 10,
+     "PV": 2,
+     "LO": 5,
+     "MI; LO": 2,
+     "BS": 2
+    },
+    "per_stato": {
+     "annuncio": 8,
+     "non verificato": 5,
+     "ipotesi": 3,
+     "istanza": 4,
+     "in costruzione": 1
+    },
+    "con_potenza_IT": [
+     "P024"
+    ]
+   }
+  }
+ ]
+}

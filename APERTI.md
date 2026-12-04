@@ -211,6 +211,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
 - Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
 - Avanzamento (C1.2): chiusa in parte: potenza IT installata (F008, F073), disponibile/impegnata/prelevata (F067), connessione (F069, versione 2013), MWt (F068). Restano il TICA, la revisione vigente del Codice di rete e la potenza totale della struttura.
+- Note (C9.3): il comunicato F018 appare incoerente (414 MW su 33 impianti attivi darebbero circa 12,5 MW ciascuno, ma riporta una media sotto 10 MW); da controllare in C9.4.
 
 ### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
 - Capitoli: 1

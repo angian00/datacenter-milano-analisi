@@ -1,0 +1,119 @@
+# Capitolo 9. Milano e Lombardia: progetti, attori, posizioni
+
+*Bozza del 4 dicembre 2026 (C9.3). Base: `report/capitolo_9/confronto.md`, schede in `fonti/schede/`, `dati/progetti_data_center.csv` e `report/capitolo_10/sintesi_progetti.md`. Nessuna fonte nuova; quasi tutte le schede vengono da letture parziali.*
+
+Etichette: [D] dato su fonte (anche [D via stampa]); [S] calcolo nostro, con l'ID in `scenari/capitolo_9_calcoli.json`; [O] posizione attribuita. Sono [O] anche le cifre dichiarate da un proponente o da un'associazione di parte, se non confermate su atti. [Fxxx] rimanda a `fonti/registro.csv`, ⟦DA CONFERMARE: Axxx⟧ ad `APERTI.md`.
+
+Le potenze portano sempre la loro definizione: **IT** (potenza delle apparecchiature informatiche), **nominale non definita**, **richiesta di connessione** (potenza in prelievo chiesta a Terna), **connessa**, **termica** (MWt dei gruppi elettrogeni di emergenza). Definizioni nel capitolo 3; grandezze diverse non si sommano né si sottraggono. L'elenco dei singoli progetti, con stato e fonti, è nel capitolo 10.
+
+## 9.1 Che cosa c'è oggi
+
+Le fonti lette danno serie di potenza con definizioni, perimetri e date diversi.
+
+| Grandezza | Valore | Perimetro | Data del dato | Fonte e tipo |
+|---|---|---|---|---|
+| IT | 513 MW | Italia | 2024 | F155, accademica (slide) |
+| IT | 238 MW | Città metropolitana di Milano | 2024 | F155 |
+| nominale non definita | circa 414 MW (68% del nazionale) | Città metropolitana | comunicato del 27/02/2026 | F018, comunicato universitario |
+| IT | 609 MW; «Milano» 414 MW (68%) | Italia; Milano, perimetro non precisato | fine 2025 | F091, accademica (slide) |
+| connessa («nominali connessi») | 800 MW | Lombardia | audizione del 03/11/2026 | F007, Terna via stampa |
+
+**Conteggi.** Secondo un comunicato del Politecnico, nella Città metropolitana sono attivi 33 data center su 49 in Lombardia [D, F018], cioè circa due su tre degli impianti attivi lombardi [S, C9-F018-quota-attivi]. Secondo la stampa, in audizione regionale Terna ha indicato 14 «grandi» data center in esercizio in Lombardia, sotto 1 GW nel complesso [D via stampa, F007]. I due conteggi non si confrontano: la soglia di «grande» non è definita. I «circa 30» impianti citati dai comitati («in valutazione ambientale» [O, F016], «realizzati o progettati» [O, F017]) sono insiemi diversi dai 33 attivi.
+
+**Una cifra riconciliabile, come ricostruzione.** I 414 MW «nominali» del comunicato [F018] e i 414 MW IT della presentazione dell'Osservatorio [F091] hanno la stessa cifra e la stessa quota del 68%; 414 diviso 0,68 dà circa 609 MW, il totale nazionale IT di F091 [S, C9-F018-totale-nazionale-implicito]. Probabilmente le due fonti usano lo stesso database e «nominale» indica potenza IT della Città metropolitana a fine 2025: è una ricostruzione, non un dato ⟦DA CONFERMARE: A017⟧. Lo stesso comunicato indica per gli impianti attivi una «potenza media sotto 10 MW» [D, F018], mentre 414 MW su 33 impianti farebbero circa 12,5 MW ciascuno [S, C9-F018-media-implicita]: o i 414 MW includono impianti non ancora attivi, o il comunicato non è coerente.
+
+**Serie non riconciliabili.** Le serie F155, F091, F018 e F007 non si possono mettere in fila. Se si leggessero 238 MW IT nel 2024 [F155] e 414 MW IT a fine 2025 [F091] come due punti della stessa serie, la Città metropolitana crescerebbe di 176 MW in circa un anno mentre l'Italia cresce di 96 MW, e il resto d'Italia perderebbe circa 80 MW [S, C9-serie-non-riconciliate]. Non è plausibile: le basi sono diverse (186 infrastrutture in F155, oltre 300 in F091) e nessuna presentazione dichiara il metodo. Le due serie restano separate, senza tassi di crescita. Il «47%» che compare nelle slide di F155 senza denominatore coincide con 238 su 513 MW, circa il 46% [S, C9-F155-quota-citta-metropolitana]: è probabilmente la quota della Città metropolitana, non della Lombardia, ma non è verificato.
+
+Gli 800 MW «nominali connessi» [F007] misurano un'altra cosa (contratti o capacità di connessione, non potenza IT), su un altro perimetro (Lombardia), e sono noti solo dalla stampa: non si sommano ai 414 MW né se ne sottraggono. La coincidenza con «circa 0,8 GW con contratto firmato» della presentazione di Terna del 2025 è solo numerica, perché quel valore riguarda l'Italia a maggio 2025 [F002].
+
+## 9.2 Richieste, pipeline, progetti
+
+Le cifre sul futuro stanno su tre livelli distinti.
+
+**1. Richieste di connessione.** A maggio 2025 Terna contava in Lombardia 188 pratiche per 26,25 GW di potenza in prelievo richiesta, circa il 60% del totale nazionale di circa 44 GW; l'area di Milano ne valeva 12,93 GW [D, F002]. A novembre 2026, secondo la stampa, le richieste lombarde erano 316 per 48,6 GW, di cui 9 GW con corrispettivo di progettazione accettato e 1,6 GW vicini alla connessione finale [D via stampa, F007]. Sarebbero circa 1,85 volte quelle del 2025 [S, C9-richieste-lombardia-2025-2026], ma il dato 2026 viene da un articolo e il trattamento delle richieste ritirate non è noto ⟦DA CONFERMARE: A007⟧. Rispetto a un totale nazionale di circa 95-100 GW, di fonti e date diverse [F006, F105], la Lombardia avrebbe circa metà delle richieste (48,6-51,2%) [S, C9-richieste-lombardia-su-nazionale] ⟦DA CONFERMARE: A007⟧. Come ordine di grandezza, 48,6 GW sono circa l'84% della punta di domanda elettrica nazionale di luglio 2026, 57,94 GW [S, C9-richieste-lombardia-su-punta, su F023]. Non è un carico atteso: Terna giudica «non realistico» il totale delle richieste [O, F002] e osserva che gli impianti non assorbono subito la potenza chiesta [O, F007, via stampa].
+
+**2. Pipeline degli operatori (potenza IT o nominale).** Il comunicato del Politecnico indica 318 MW in più con apertura nel 2028 e circa 600 MW «in valutazione» al 2030 nella Città metropolitana [D, F018]. La presentazione dell'Osservatorio indica 874 MW IT in costruzione o in pipeline in Italia e, in uno scenario «best case», 1.109 MW IT potenzialmente attivi a Milano nel 2028, il 75% del totale nazionale [D, F091]; la stessa fonte avverte che il 30% degli investimenti in pipeline potrebbe slittare, sulla base dello storico [D, stima della fonte, F091]. Lo scenario di F091 implica circa 695 MW in più al 2028, più del doppio dei 318 MW di F018 [S, C9-scenario-F091-vs-F018]: i due documenti costruiscono gli scenari in modi non dichiarati e non vanno combinati.
+
+**3. Progetti con nome.** La rassegna del capitolo 10 conta 21 righe lombarde: 8 annunci, 4 istanze, 3 ipotesi, 1 cantiere (ex raffineria Gulf di Bertonico e Turano Lodigiano), 5 con stato non verificato [S, C9-conteggio-righe] ⟦DA CONFERMARE: A012⟧. Una sola riga lombarda ha una potenza IT, dichiarata dall'operatore: 32 MW per Vantage MXP2 a Settimo Milanese [O, F049]. Le altre cifre hanno definizione non specificata o diversa: K2 «fino a circa 400 MW» [F025]; Apto 300 MW e Amazon a Zibido 61,9 MW, entrambi da stampa locale senza atto [F191]; Opera 60 MW indicati come consumo [F041]; Travagliato 120 MW [F048]; Montirone 100 MW richiesti, da una lettera a un giornale [F040]; 1.010, 270 e 132 MWt termici dei gruppi elettrogeni a Lacchiarella, Rozzano e Segrate, dai soli titoli dei procedimenti ministeriali [F026, F027, F028]. Non si sommano tra loro né con il § 9.1. Per K2 la stampa attribuisce i 400 MW a un decreto «del 5 agosto», mentre il comunicato del ministero è del 4 agosto 2026 [F191, F025] ⟦DA CONFERMARE: A050⟧.
+
+La distanza tra i livelli: 12,93 GW richiesti nell'area di Milano a maggio 2025 [F002] contro circa 414 MW IT installati a fine 2025 [F091], circa 31 a 1 [S, C9-richieste-su-installato-Milano]. Sono grandezze diverse; il rapporto non è un fattore di crescita.
+
+## 9.3 Geografia
+
+**Province.** Le richieste di connessione di maggio 2025 si distribuiscono così: Milano 12,93 GW, Lodi 2,94, Pavia 2,93, Bergamo 2,19, Monza 1,83, Mantova 1,3, Brescia 1,18, Cremona 0,7, Varese 0,26 [D, F002]; la somma (26,26 GW) torna con il totale [S, C9-F002-province]. Milano vale circa il 49% delle richieste lombarde, Lodi e Pavia insieme circa il 22%, Bergamo e Monza circa il 15% [S, C9-F002-province]. Le righe lombarde della rassegna sono 10 in provincia di Milano, 5 a Lodi, 2 programmi tra Milano e Lodi, 2 a Pavia, 2 a Brescia [S, C9-conteggio-righe]: sono righe, non siti, e programmi e siti si sovrappongono. Bergamo e Monza non hanno righe, mentre la stampa cita Arcene [F188], Sorisole e Cividate [F193]: è una lacuna della rassegna, non un'assenza di progetti ⟦DA CONFERMARE: A012⟧.
+
+Molte righe si collocano in due aree: il sud-ovest di Milano (Zibido San Giacomo, Lacchiarella, Rozzano, Opera, Bornasco, Certosa di Pavia) e il Lodigiano lungo la via Emilia (Tavazzano, Casalpusterlengo, Bertonico e Turano). Le ragioni (latenza, nodi di rete, prezzo dei terreni) non sono documentate nelle fonti lette ⟦DA CONFERMARE: A021⟧.
+
+**Suolo.** IDA, associazione degli operatori, afferma che l'80% delle superfici dei progetti analizzati in Italia è su aree urbanizzate o dismesse, senza campione dichiarato [O, F194, F007]. Ricercatori del Politecnico osservano che gli impianti più grandi si installano su aree ancora verdi [O, F018]. I casi documentati vanno in entrambe le direzioni: aree a destinazione agricola a Zibido [D, F047, F171] e terreni agricoli a Tavazzano [D via stampa, F032]; «greenfield» di quasi 23 ettari per Apto [D via stampa, F191]; aree già industriali a Bertonico (ex raffineria) [D via stampa, F032] e al Cederna (§ 9.8). Nessuna delle due affermazioni è un censimento ⟦DA CONFERMARE: A056⟧ (capitolo 5).
+
+## 9.4 Regole regionali e metropolitane
+
+**Fatti.** Il Consiglio regionale ha approvato la legge sui data center il 26 maggio 2026 [D, F192, F200]; la copia letta, non ufficiale, è la L.R. 3 giugno 2026 n. 11 [F173], il cui testo sul BURL non è stato letto ⟦DA CONFERMARE: A015⟧. Il procedimento unico regionale riguarda i centri dati con gruppi elettrogeni da 50 a meno di 300 MWt di potenza termica; sopra 300 MWt, o per i siti di interesse strategico nazionale, la competenza è statale [D, F013, F043]. Le linee di indirizzo regionali, note in bozza [F014], risultano approvate con DGR XII/6646 del 3 agosto 2026 secondo un'associazione di costruttori [F102] ⟦DA CONFERMARE: A008⟧. Dettagli nei capitoli 5 e 8.
+
+**Soglie con unità diverse.** Le soglie citate usano tre grandezze: 50 MWt dei generatori [F013, F043, F178], «potenza di connessione superiore a 10 MW» per la rilevanza sovracomunale [F173], 5 MW per la destinazione produttiva [O, F015]. Il comunicato di Zibido cita una soglia regionale di «50 MW» senza unità termica [F047], e anche le pagine regionali alternano «50 MW» e «MWt» [F013, F043]: probabile confusione tra potenza elettrica e termica [S], da chiarire sul testo ufficiale ⟦DA CONFERMARE: A015⟧.
+
+**Le modifiche di novembre, note solo dalla stampa.** Due articoli riferiscono l'approvazione in Consiglio di modifiche alla legge (41 sì, 24 no, 2 astenuti), uno il 30 novembre 2026 [F021], l'altro senza data [F104]. Le modifiche porterebbero il contributo di costruzione «al 300%» su terreni agricoli e «al 500%» nelle aree protette, fisserebbero una quota di riferimento del 60% di rinnovabili e chiederebbero che la richiesta di connessione indichi stazioni elettriche esistenti o autorizzate [D via stampa, F021, F104]. Il testo approvato non è stato letto; la base di «300%» non è indicata, quindi la cifra non si confronta con il +100% della copia di giugno [F173, F015] ⟦DA CONFERMARE: A005⟧. Il passaggio dal 100% di rinnovabili della proposta della Giunta al 60% è riferito solo dalla CGIL [O, F196]. Le date non tornano: IDA commenta il 27 ottobre modifiche «appena approvate» [O, F194], la CGIL riferisce che la commissione competente si è fermata il 5 novembre per mancanza del numero legale [O, F196], e la pagina regionale aggiornata al 24 novembre non cita modifiche [F013] ⟦DA CONFERMARE: A005⟧.
+
+**Città metropolitana.** Agisce con la pianificazione: una variante della STTM 3 ammette i data center in aree produttive e prepara criteri localizzativi (aree dismesse, produttive, vicine alle reti) [D, F178, F186]; il decreto di adozione nella copia letta è senza numero e data, e l'approvazione non è verificata (capitolo 5).
+
+## 9.5 Gli attori
+
+Ogni posizione è presentata nella versione più solida che le fonti consentono, con lo stesso schema (argomento, fonte); la valutazione è in § 9.6.
+
+**Regione Lombardia** [O]. *Argomento:* il settore è già presente e una legge regionale dà «regole certe, procedure omogenee», orienta verso aree dismesse e recupero del calore, prevede compensazioni per i Comuni e lascia allo Stato la pianificazione della rete [F199]; secondo la stampa le modifiche di novembre rendono più costoso il consumo di suolo agricolo e fissano una quota di rinnovabili [F104]. Nei casi singoli la Giunta ha riconosciuto criticità su suolo, paesaggio e falda per Certosa di Pavia [D via stampa, F033] e, per K2, ha richiamato la restituzione del suolo agricolo sottratto «per almeno la stessa superficie» [F171]. *Fonte:* comunicato regionale sulla legge originaria; per le modifiche, solo stampa. Il primato «per numero e capacità» rivendicato nel comunicato [F199] non vi ha dato né denominatore; le cifre del § 9.1 sono compatibili con esso.
+
+**Comune di Milano.** Nessun atto o dichiarazione del Comune sui data center è stato trovato nelle fonti lette, compresi tre atti urbanistici ⟦DA CONFERMARE: A061⟧.
+
+**Comuni interessati** [O]. *Argomento:* valutano caso per caso. Chi ospita aree bonificate vede un recupero senza consumo di suolo (sindaci di Bertonico e Turano Lodigiano) [D via stampa, F032]; chi ha aree agricole chiede garanzie, bilancio ecologico e aree da rinaturalizzare, 8,5 ettari nel caso di Zibido, senza esprimere un orientamento definitivo [F047, F171]; Lacchiarella non vede «motivi ostativi» [F171]; Rho risponde solo sul piano procedurale [F174]. Secondo la stampa Casalpusterlengo ha dato parere favorevole all'avvio del procedimento [F203], Travagliato e Opera sono prudenti [F048, F041], Tavazzano ha votato un atto di indirizzo contrario e Borgarello è contraria [F032, F033]. ANCI Lombardia ha riserve sui tempi concessi ai Comuni [O, F022, via stampa]. *Fonte:* documenti diretti per Zibido, Lacchiarella (nel report dell'incontro regionale) e Rho; stampa per gli altri.
+
+**Operatori e categorie economiche** [O]. *Argomento:* il settore recupera un ritardo («non un'invasione») e molte richieste di connessione sono speculative [F007, via stampa]; le imprese non chiedono deroghe ai controlli ma chiarezza su requisiti e tempi, in un quadro nazionale coordinato, e molte esigenze erano gestibili con gli strumenti esistenti [F194]; localizzare vicino alle reti esistenti riduce le nuove opere [F015]; le compensazioni vanno orientate alla digitalizzazione delle piccole imprese [F200]. *Fonte:* documenti diretti di IDA, Assolombarda e Confcommercio Lombardia. Le cifre di parte (36,9 miliardi di euro di investimenti e circa 26.000 occupati al 2036 [F194]; 2 GW di domanda in più in cinque anni [F007, F009]) non sono verificate e restano [O].
+
+**Comitati** [O]. *Argomento:* il punto più forte non è il rifiuto dei data center ma il cumulo: la somma dei progetti in un territorio (calore, aria, rete) non viene valutata nei singoli procedimenti; serve una sospensione temporanea delle autorizzazioni finché un piano nazionale non dica quanti impianti servono e dove [F016, F202, F201]. Chiedono studi di ricaduta degli inquinanti e di dispersione termica [F017], la VAS sui singoli casi [F032], chiarezza su chi paga le reti [F011]. *Fonte:* quasi solo stampa. I testi diretti letti sono una petizione di un privato per un anno di moratoria (2.075 firme secondo la piattaforma) [F201] e una mozione di una lista civica di Zibido a sostegno della moratoria della rete dei comitati, pubblicata da un sito locale, con esito non letto [F202]. Il nome della rete varia tra le fonti [F007, F016, F202]: che sia un solo soggetto non è verificato ⟦DA CONFERMARE: A011⟧.
+
+**Ambientalisti** [O]. *Argomento:* Legambiente Lombardia sostiene piano attuativo e VAS per le aree libere, ma giudica insufficienti le misure: chiede una norma nazionale sulla domanda, connessioni accompagnate da fotovoltaico e accumuli, niente gruppi diesel di continuità, più partecipazione; non chiede una moratoria [F113, F022]. *Fonte:* documento diretto del 30 novembre 2026 [F113]; stampa per le posizioni precedenti [F180, F193].
+
+**Sindacati** [O]. *Argomento:* «non siamo contro gli investimenti» [F197]; servono programmazione pubblica sopra i singoli Comuni, valutazione degli impatti cumulati, garanzie su acqua, energia e calore, verifica delle condizioni di lavoro nei subappalti, dati pubblici per progetto; la CGIL Lombardia giudica le modifiche di novembre un arretramento [F196, F104]. *Fonte:* solo stampa; il comunicato originale non è stato trovato.
+
+**Agricoltori** [O]. *Argomento:* per CIA Lombardia la priorità alle aree dismesse non basta perché restano le opere accessorie (linee, cabine, eventuali centrali); i costi delle reti non devono ricadere su cittadini e imprese agricole; niente compensazioni con alberi su nuovi terreni agricoli [F192]. *Fonte:* stampa che riporta il presidente regionale. Una posizione di Coldiretti non è stata trovata.
+
+## 9.6 Dove si dissente
+
+**Disaccordi di fatto, risolvibili con dati.**
+
+- *Quota di progetti su suolo agricolo.* L'80% su aree urbanizzate o dismesse [O, F194] e i grandi impianti «su aree ancora verdi» [O, F018] non poggiano su un censimento; serve una rilevazione per sito ⟦DA CONFERMARE: A056⟧.
+- *Quanta potenza verrà davvero richiesta alla rete.* Richieste in decine di GW [F002, F007], pipeline in centinaia di MW IT [F018, F091]. Manca la serie primaria con le richieste ritirate ⟦DA CONFERMARE: A007⟧.
+- *Contenuto delle modifiche di novembre:* data, base delle percentuali, quota di rinnovabili della proposta iniziale ⟦DA CONFERMARE: A005⟧.
+- *Impatti locali citati dai comitati.* +2 °C entro 400 metri a Siziano, fino a +4 °C a Magenta, circa 1.300 generatori in Lombardia [O, F011, F017]: senza fonte verificata (capitoli 5 e 6).
+- *Chi paga le reti* [O, F192, F011]: la regola tariffaria è verificabile ed è trattata nei capitoli 3 e 8.
+
+**Disaccordi di valore, non risolvibili con dati.**
+
+- *Pianificare prima o autorizzare caso per caso:* moratoria in attesa di un piano [F016, F201, F202] contro certezza e prevedibilità delle regole [F194].
+- *Livello di governo:* Comune, Regione o Stato. Sindacati e Legambiente chiedono regole sovracomunali e nazionali [F197, F113]; la Regione rivendica il ruolo regionale e lascia la rete allo Stato [F199]; ANCI difende i tempi dei Comuni [F022].
+- *Peso del suolo agricolo rispetto agli investimenti:* divieto [F180, F192], maggiorazioni del contributo [F173, F104], compensazioni [F200].
+- *Distanza dalle case:* nel caso Cederna è un giudizio della redazione [F031] e del presidente del Municipio [F030]; nessun limite normativo di distanza è stato trovato nelle fonti lette.
+
+**Valutazione** [S]. Su due punti le posizioni sono più vicine di quanto suggeriscano i titoli. Terna e IDA riconoscono che le richieste di connessione sovrastimano la domanda reale [O, F002, F007]. Un quadro sovracomunale o nazionale è chiesto da IDA [F194], Legambiente [F113], CGIL [F197] e comitati [F016]. Il disaccordo riguarda soprattutto la sequenza: i comitati chiedono di sospendere le autorizzazioni finché il piano non c'è, IDA chiede certezza e prevedibilità delle regole nel frattempo. Le fonti lette non dicono quale scelta produca risultati migliori. Sul suolo i dati sono insufficienti per entrambe le tesi. Le posizioni di comitati, sindacati e agricoltori sono note quasi solo dalla stampa (§ 9.7): la valutazione è provvisoria.
+
+## 9.7 Nota sulle fonti
+
+Le fonti non sono equilibrate tra gli attori. Operatori, associazioni d'impresa e istituzioni parlano con documenti propri (F013, F014, F015, F025, F043, F047, F171, F174, F178, F194, F199, F200). Comitati, sindacati e agricoltori parlano quasi solo attraverso la stampa: gli unici testi diretti contrari letti sono una petizione di un privato [F201] e una mozione di una lista civica riportata da un sito locale [F202]; tra le associazioni ambientaliste Legambiente ha un documento diretto [F113]. Le posizioni dei comitati sono quindi filtrate da giornalisti che selezionano frasi e titoli («guerra», «assalto», «rivolta» [F195, F032, F048], citati qui solo come titoli). I testi originali dei critici, che potrebbero argomentare diversamente, non sono stati trovati ⟦DA CONFERMARE: A011⟧.
+
+Altre lacune: nessun atto del Comune di Milano ⟦DA CONFERMARE: A061⟧ né di Tavazzano, Borgarello, Bertonico, Turano e Casalpusterlengo; nessuna posizione di Coldiretti, utility, Camera di commercio o singoli operatori (salvo K2 in F171); stato dei procedimenti ministeriali di Lacchiarella, Segrate, Rozzano e Bornasco noto solo dai titoli ⟦DA CONFERMARE: A012⟧; atti dei programmi di interesse strategico ⟦DA CONFERMARE: A014⟧. L'assenza di una posizione nelle fonti lette non indica che non esista.
+
+## 9.8 Riquadro: il caso Cederna
+
+*Solo fonti pubbliche e stampa; dettagli di sito nel capitolo 10.*
+
+**Che cosa si sa.** L'area è l'ex cotonificio Cederna, in via Gratosoglio, nel Municipio 5, tra edifici residenziali e il Lambro meridionale; circa 30.000 m², di proprietà del gruppo Tmr, che ha chiuso lo stabilimento nel 2020 [D via stampa, F031, F030]. A settembre 2026 una testata locale riferiva, su «voci e indizi», una trattativa «in fase avanzata» con un fondo straniero [D via stampa, F031]; il 1° novembre 2026 un quotidiano la dava ancora in corso, con un fondo «inglese» e senza istanze presentate [D via stampa, F030]. La rassegna classifica il caso come «ipotesi» [P006].
+
+**Posizioni** [O]. Il presidente del Municipio 5 esprime preoccupazione per la collocazione tra le case e giudica il tema prematuro («siamo ancora alla trattativa») [F030]; il capogruppo del PD in Consiglio regionale definisce l'ipotesi una «follia» [F030]; la redazione de Il Sud Milano sostiene che impianti di questo tipo non debbano sorgere vicino alle case [F031]. Nessun comitato e nessun proponente sono citati.
+
+**Che cosa non si sa.** Proponente, potenza (in nessuna definizione), investimento, atti amministrativi, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧. Il paragone con i 60 MW di Opera e la definizione di progetto «di media grandezza» sono della redazione, senza una potenza [O, F031]. Secondo la stampa l'iter richiederebbe un parere di Terna sulla connessione [D via stampa, F030]. Dove consultare eventuali atti pubblici è indicato nel capitolo 10 ⟦DA CONFERMARE: A013⟧.
+
+## 9.9 In breve
+
+- Nella Città metropolitana sono attivi 33 data center su 49 lombardi [D, F018]. Per la potenza ci sono serie non riconciliabili: 238 MW IT nel 2024 [F155], circa 414 MW IT a fine 2025, il 68% del nazionale [F091] ⟦DA CONFERMARE: A017⟧; gli 800 MW «connessi» lombardi [F007, stampa] sono un'altra grandezza.
+- Le richieste di connessione lombarde sono 26,25 GW a maggio 2025 [F002] e 48,6 GW a novembre 2026 secondo la stampa [F007], circa l'84% della punta nazionale di luglio 2026 [S, C9-richieste-lombardia-su-punta]; Terna giudica il totale non realistico [O, F002] ⟦DA CONFERMARE: A007⟧.
+- Delle 21 righe lombarde della rassegna una è in costruzione e una ha una potenza IT dichiarata [S, C9-conteggio-righe] ⟦DA CONFERMARE: A012⟧.
+- Le modifiche di novembre alla legge regionale sono note solo dalla stampa ⟦DA CONFERMARE: A005⟧. Operatori e istituzioni parlano con documenti propri, i critici quasi solo attraverso la stampa ⟦DA CONFERMARE: A011⟧. Il disaccordo principale è di valore: pianificare prima o autorizzare caso per caso.
