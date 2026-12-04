@@ -1,6 +1,6 @@
 # Capitolo 1. Che cos'è un data center: tipologie, componenti, terminologia
 
-*Bozza del 3 dicembre 2026 (blocco C1.3), corretta il 4 dicembre 2026 secondo `controllo_cifre.md` e `revisione.md` (blocchi C1.4-C1.5). Scritta solo a partire dalle schede di fonte e da `report/capitolo_1/definizioni.md`; nessuna fonte originale è stata riaperta. Le citazioni tra virgolette vengono da estrazioni automatiche e non sono ancora state riscontrate sul documento: i due tentativi di riscontro non hanno avuto accesso web ⟦DA CONFERMARE: A018⟧.*
+*Bozza del 3 dicembre 2026 (blocco C1.3), corretta il 4 dicembre 2026 secondo `controllo_cifre.md` e `revisione.md` (blocchi C1.4-C1.5). Scritta solo a partire dalle schede di fonte e da `report/capitolo_1/definizioni.md`; nessuna fonte originale è stata riaperta.[^c1-citazioni] ⟦DA CONFERMARE: A018⟧*
 
 **Come leggere le etichette.** [D] è un dato verificato su una fonte primaria (ente pubblico, atto, gestore, laboratorio pubblico). Quando il dato arriva da una fonte non primaria lo diciamo nell'etichetta: [D via stampa], [D via fonte secondaria] (commenti di studi legali, siti tecnici, studi commissionati), [D via indagine di settore]. Una proiezione o un'ipotesi della fonte è etichettata [D, proiezione della fonte] o [D sulla frase]. [S] è una lettura, un calcolo o una definizione nostra; [O] la posizione di un attore, a cui è attribuita. I codici [F001]-[F073] rimandano a `fonti/registro.csv`. Il marcatore ⟦DA CONFERMARE: Axxx⟧ segnala che l'affermazione dipende da un punto aperto in `APERTI.md`.
 
@@ -8,45 +8,45 @@
 
 Il capitolo fissa il vocabolario usato nel resto del libro. Le domande sono sei: come le norme definiscono un data center; quali tipologie esistono e se hanno soglie di dimensione; da quali parti è composto e quanto consuma ciascuna; che cosa misurano le diverse «potenze» che compaiono nei documenti; quali indicatori di prestazione sono previsti; come si classificano affidabilità e ridondanza.
 
-In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizione europea generale che abbiamo letto è statistica (quella della direttiva del 2023 non l'abbiamo letta), il regolamento europeo del 2024 classifica i centri per modello di gestione e non per dimensione, la legge lombarda è stata letta solo in riproduzioni parziali. Nelle fonti lette le etichette di mercato («hyperscale», «edge») non hanno soglie formali. ⟦DA CONFERMARE: A016⟧ Le quote di consumo per componente disponibili riguardano gli Stati Uniti; **per l'Italia e la Lombardia non ne abbiamo trovate**. Le fonti primarie lette definiscono sette grandezze di potenza diverse (§1.5), più altre usate senza definizione; misurano cose diverse e non si possono sostituire l'una all'altra. Per questo il libro ne adotta due, la potenza IT e la potenza di prelievo, sempre etichettate.
+In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizione europea generale che abbiamo letto è statistica,[^c1-dir2023-sintesi] il regolamento europeo del 2024 classifica i centri per modello di gestione e non per dimensione.[^c1-lr-sintesi] Nelle fonti lette le etichette di mercato («hyperscale», «edge») non hanno soglie formali. ⟦DA CONFERMARE: A016⟧ Le quote di consumo per componente disponibili riguardano gli Stati Uniti; **per l'Italia e la Lombardia non ne abbiamo trovate**. Le fonti primarie lette definiscono sette grandezze di potenza diverse (§1.5), più altre usate senza definizione; misurano cose diverse e non si possono sostituire l'una all'altra. Per questo il libro ne adotta due, la potenza IT e la potenza di prelievo, sempre etichettate.
 
 ## 1.2 Che cosa le norme chiamano «centro dati»
 
 | Atto | Stato | Che cosa definisce | Soglia |
 |---|---|---|---|
-| Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022 (vigenza del testo consolidato non verificata); ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D; traduzione nostra dal testo spagnolo] | nessuna [D] |
+| Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022[^c1-reg2022-vigenza]; ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D][^c1-reg2022-traduzione] | nessuna [D] |
 | Reg. delegato (UE) 2024/1364, artt. 1-2 [F008, letto su F073] | vigente | nessuna definizione generale; tre tipologie: centro dati aziendale, in coubicazione, in co-hosting [D] | 500 kW di potenza IT installata, solo per l'obbligo di comunicazione (art. 1) [D] |
-| Dir. (UE) 2023/1791, art. 2 e art. 12 [F070] | pubblicata nella GUUE il 20/9/2023; entrata in vigore non verificata | non letto [F070] ⟦DA CONFERMARE: A016⟧ | non verificato |
+| Dir. (UE) 2023/1791, art. 2 e art. 12 [F070] | pubblicata nella GUUE il 20/9/2023[^c1-dir2023-vigore] | —[^c1-dir2023-tabella] ⟦DA CONFERMARE: A016⟧ | — |
 | DL 21/2026, art. 8 [F055] | vigente | nessuna definizione propria; rinvio all'art. 2, nn. 1-3, del Reg. 2024/1364, cioè alle tre tipologie [D] ⟦DA CONFERMARE: A015⟧ | nessuna soglia in MW; per le connessioni oltre 220 kV l'autorità competente è la regione (c. 8) [D] |
-| L.R. Lombardia 11/2026, art. 1 [F054, F071] | vigente; testo ufficiale non letto | testo riportato da un sito tecnico: «il complesso costituito dalla struttura fisica e dall'infrastruttura tecnologica…», citazione troncata [D via fonte secondaria, F054]; rinvio al Reg. 2024/1364 (c. 3) ⟦DA CONFERMARE: A015⟧ | vedi §1.5 |
-| Proposta di legge C. 1928, XIX legislatura [F072] | **non vigente**; iter non verificato | «centri di elaborazione dati» come insieme di risorse umane, fisiche, architetturali, elettroniche e tecnologiche (parafrasi da estrazione automatica, non verificata) [D, parafrasi] | nessuna nel testo letto [D] |
+| L.R. Lombardia 11/2026, art. 1 [F054, F071] | vigente[^c1-lr-testo] | testo riportato da un sito tecnico: «il complesso costituito dalla struttura fisica e dall'infrastruttura tecnologica…» [D via fonte secondaria, F054][^c1-lr-troncata]; rinvio al Reg. 2024/1364 (c. 3) ⟦DA CONFERMARE: A015⟧ | vedi §1.5 |
+| Proposta di legge C. 1928, XIX legislatura [F072] | **non vigente**[^c1-c1928-iter] | «centri di elaborazione dati» come insieme di risorse umane, fisiche, architetturali, elettroniche e tecnologiche [D, parafrasi][^c1-c1928-parafrasi] | nessuna nel testo letto [D] |
 
 Quattro osservazioni [S].
 
 1. **L'unica definizione europea generale letta è statistica.** Serve a classificare i consumi di energia [F053] e include anche le «attività connesse»; non è stata scritta per autorizzare impianti.
-2. **Il regolamento del 2024 classifica per gestione, non per dimensione.** Un centro dati *aziendale* è «gestito da un'azienda, il cui unico scopo è soddisfare e gestire le esigenze dell'azienda stessa»; *in coubicazione* è un centro in cui i clienti installano e gestiscono propri server, reti e apparecchiature di archiviazione; *in co-hosting* è un centro in cui il gestore fornisce come servizio sia le apparecchiature informatiche sia l'infrastruttura di sostegno [D, F008 su F073]. Il testo letto è quello italiano trasmesso al Consiglio, non la Gazzetta ufficiale dell'UE [F073].
-3. **Il rinvio del DL 21/2026 non porta con sé la soglia di 500 kW.** La soglia sta nell'art. 1 del regolamento e riguarda la comunicazione dei dati; l'art. 8 del DL 21/2026 rinvia invece all'art. 2 [S, lettura combinata di F055 e F008, da confermare con un commento giuridico]. L'attribuzione dell'art. 8 al DL 21/2026 è confermata per ora solo da un commento legale non registrato ⟦DA CONFERMARE: A015⟧. Per la legge lombarda non sappiamo a quali punti del regolamento rinvii [F054].
-4. **Sulla definizione della legge lombarda le due fonti secondarie che ne parlano non concordano.** Il sito tecnico Certifico riporta un testo dell'art. 1 [F054]; il commento dello studio Osborne Clarke afferma che la legge «non riporta la definizione letterale» [O, F054]. Decide solo il Bollettino ufficiale (BURL n. 23 del 5 giugno 2026), che non abbiamo letto ⟦DA CONFERMARE: A015⟧.
+2. **Il regolamento del 2024 classifica per gestione, non per dimensione.** Un centro dati *aziendale* è «gestito da un'azienda, il cui unico scopo è soddisfare e gestire le esigenze dell'azienda stessa»; *in coubicazione* è un centro in cui i clienti installano e gestiscono propri server, reti e apparecchiature di archiviazione; *in co-hosting* è un centro in cui il gestore fornisce come servizio sia le apparecchiature informatiche sia l'infrastruttura di sostegno [D, F008 su F073].[^c1-reg2024-testo]
+3. **Il rinvio del DL 21/2026 non porta con sé la soglia di 500 kW.** La soglia sta nell'art. 1 del regolamento e riguarda la comunicazione dei dati; l'art. 8 del DL 21/2026 rinvia invece all'art. 2 [S, lettura combinata di F055 e F008].[^c1-dl-lettura] ⟦DA CONFERMARE: A015⟧[^c1-lr-rinvio]
+4. **Sulla definizione della legge lombarda le due fonti secondarie che ne parlano non concordano.** Il sito tecnico Certifico riporta un testo dell'art. 1 [F054]; il commento dello studio Osborne Clarke afferma che la legge «non riporta la definizione letterale» [O, F054]. Decide solo il Bollettino ufficiale (BURL n. 23 del 5 giugno 2026).[^c1-burl] ⟦DA CONFERMARE: A015⟧
 
-La proposta C. 1928 [F072] è un esempio di definizione italiana più ampia di quelle europee lette, perché comprende anche le risorse umane [S]; non è una norma in vigore e lo stato del suo iter non è verificato.
+La proposta C. 1928 [F072] è un esempio di definizione italiana più ampia di quelle europee lette, perché comprende anche le risorse umane [S]; non è una norma in vigore.[^c1-c1928-iter-bis]
 
 ## 1.3 Tipologie
 
 Le fonti usano due classificazioni diverse, che conviene tenere separate.
 
-**Per modello di gestione (giuridica).** Sono le tre tipologie del regolamento del 2024 descritte sopra [D, F008]. Il DL 21/2026 richiama solo queste tre tipologie [D, F055] ⟦DA CONFERMARE: A015⟧. La legge lombarda rinvia alle definizioni del regolamento [D via fonte secondaria, F054], ma non sappiamo a quali punti: non verificato.
+**Per modello di gestione (giuridica).** Sono le tre tipologie del regolamento del 2024 descritte sopra [D, F008]. Il DL 21/2026 richiama solo queste tre tipologie [D, F055] ⟦DA CONFERMARE: A015⟧. La legge lombarda rinvia alle definizioni del regolamento [D via fonte secondaria, F054].[^c1-lr-punti]
 
-**Per modello di mercato (descrittiva).** Uno studio esterno commissionato dall'organismo europeo dei regolatori delle comunicazioni elettroniche (BEREC), redatto da PwC e PSNC e classificato nel registro come fonte secondaria [F056], descrive queste categorie:
+**Per modello di mercato (descrittiva).** Uno studio esterno commissionato dall'organismo europeo dei regolatori delle comunicazioni elettroniche (BEREC), redatto da PwC e PSNC [F056],[^c1-berec-tipo] descrive queste categorie:
 
 | Etichetta | Descrizione nella fonte | Cifra associata | Grandezza |
 |---|---|---|---|
 | Enterprise | solo etichetta, non definita | nessuna | — |
 | Colocation | modello di servizio in cui un fornitore affitta spazio fisico, energia, raffreddamento e connettività | nessuna | — |
-| Hyperscale | operatori con capacità IT molto elevata, automazione avanzata e presenza globale | «tens or even hundreds of megawatts of IT capacity» (decine o anche centinaia di MW di capacità IT; traduzione nostra) (ordine di grandezza, non soglia) | potenza IT dichiarata, definizione non data |
+| Hyperscale | operatori con capacità IT molto elevata, automazione avanzata e presenza globale | «tens or even hundreds of megawatts of IT capacity» (decine o anche centinaia di MW di capacità IT; traduzione nostra)[^c1-hyperscale-ordine] | potenza IT dichiarata[^c1-hyperscale-def] |
 | Edge | centri più piccoli e distribuiti, vicini agli utenti | potenza massima richiesta non superiore a 2 MW | grandezza non dichiarata (IT o intero sito) |
 | HPC (calcolo ad alte prestazioni), modulari, pubblici, telco (degli operatori di telecomunicazioni), ibridi | descrizioni qualitative | nessuna | — |
 
-Fonte: [D via fonte secondaria, F056]; lettura parziale (circa 100.000 caratteri su circa 647.000); le citazioni vanno riscontrate sul PDF.
+Fonte: [D via fonte secondaria, F056].[^c1-berec-parziale]
 
 Le due cifre della tabella non si possono confrontare tra loro, perché la fonte non dichiara se si riferiscono alla stessa grandezza [S]. Nella parte letta lo studio non fissa soglie in MW, in numero di server o in metri quadrati per enterprise, colocation e hyperscale [D via fonte secondaria, F056]. Le parole «hyperscale» o «edge» nei documenti di progetto o di stampa vanno quindi lette come descrizioni, non come categorie con confini definiti [S].
 
@@ -54,18 +54,18 @@ Le due cifre della tabella non si possono confrontare tra loro, perché la fonte
 
 ### Le parti di un data center
 
-Le fonti lette descrivono i componenti in modo frammentario. Quello che segue è ciò che le schede permettono di dire; per il resto la descrizione è **non verificata**.
+Le fonti lette descrivono i componenti in modo frammentario. Quello che segue è ciò che le schede permettono di dire.[^c1-componenti]
 
-- **Apparecchiature IT.** Il regolamento europeo le identifica in reti, server e apparecchiature di archiviazione installati nella sala computer [D, F008 su F073]. Un rapporto statunitense del 2007 scompone il consumo di picco di un server tipico del 2006 (251 W): processore 31,9%, memoria 14,3%, perdite dell'alimentatore 15,1%, dischi 4,8% [D, F065]. È un dato vecchio e riferito agli Stati Uniti, utile solo per mostrare che anche dentro il server una parte dell'energia è persa nella conversione [S].
+- **Apparecchiature IT.** Il regolamento europeo le identifica in reti, server e apparecchiature di archiviazione installati nella sala computer [D, F008 su F073]. Un rapporto statunitense del 2007 scompone il consumo di picco di un server tipico del 2006 (251 W): processore 31,9%, memoria 14,3%, perdite dell'alimentatore 15,1%, dischi 4,8% [D, F065]. Il dato mostra che anche dentro il server una parte dell'energia è persa nella conversione [S].[^c1-server2006]
 - **Infrastruttura.** Il rapporto LBNL del 2016 la definisce come le apparecchiature del data center non usate solo per il calcolo, e vi include raffreddamento, illuminazione, alimentazione e sicurezza [D, F064].
-- **Continuità dell'alimentazione (UPS).** Il rapporto del 2007 la descrive come riserva a batteria («The UPS acts as a battery backup») [D, F065]. Funzionamento, rendimento e perdite tipiche: non verificati.
-- **Gruppi elettrogeni.** Compaiono nelle fonti come componenti ridondanti [D via stampa, F061] e, in Lombardia, come criterio di competenza autorizzativa, misurati in potenza termica [D, F043]. Nessuna fonte letta ne descrive il funzionamento o le ore di esercizio.
-- **Trasformatori.** Compaiono solo come colonna di una tabella del 2016 con base di calcolo ambigua [F064]: nessuna descrizione verificata.
-- **Raffreddamento.** Secondo LBNL è la voce che domina il consumo dell'infrastruttura [D, F063]. L'unica tecnologia descritta da una scheda è il raffreddamento a liquido ad acqua calda di un centro di calcolo pubblico statunitense: acqua in ingresso fino a circa 24 °C, in uscita a circa 38 °C, calore dissipato con torri evaporative indirette, senza refrigerazione meccanica [D, F057]. La stessa pagina dichiara che con questa tecnica si possono raggiungere «60 kilowatts (kW) per rack or more» (60 kW o più per rack, cioè per armadio di server) [D, F057]: è una capacità dichiarata per un singolo rack di un singolo sito, non un valore medio di mercato [S]. Il raffreddamento ad aria non è descritto in nessuna scheda: non verificato.
+- **Continuità dell'alimentazione (UPS).** Il rapporto del 2007 la descrive come riserva a batteria («The UPS acts as a battery backup») [D, F065].[^c1-ups]
+- **Gruppi elettrogeni.** Compaiono nelle fonti come componenti ridondanti [D via stampa, F061] e, in Lombardia, come criterio di competenza autorizzativa, misurati in potenza termica [D, F043].[^c1-gruppi]
+- **Trasformatori.** Compaiono solo come colonna di una tabella del 2016 [F064].[^c1-trasformatori]
+- **Raffreddamento.** Secondo LBNL è la voce che domina il consumo dell'infrastruttura [D, F063]. L'unica tecnologia descritta da una scheda è il raffreddamento a liquido ad acqua calda di un centro di calcolo pubblico statunitense: acqua in ingresso fino a circa 24 °C, in uscita a circa 38 °C, calore dissipato con torri evaporative indirette, senza refrigerazione meccanica [D, F057]. La stessa pagina dichiara che con questa tecnica si possono raggiungere «60 kilowatts (kW) per rack or more» (60 kW o più per rack, cioè per armadio di server) [D, F057].[^c1-rack60][^c1-aria]
 
 ### Quanto consuma ciascuna parte
 
-Le quote disponibili riguardano tutte gli Stati Uniti, oppure non indicano paese e anno. Le fonti non definiscono «infrastruttura» allo stesso modo (F063: raffreddamento e distribuzione dell'energia; F065: alimentazione e raffreddamento): le righe del 2006 e quelle del 2018-2024 non vanno lette come una serie storica [S].
+Le quote disponibili riguardano tutte gli Stati Uniti, oppure non indicano paese e anno. Le fonti non definiscono «infrastruttura» allo stesso modo:[^c1-infrastruttura] le righe del 2006 e quelle del 2018-2024 non vanno lette come una serie storica [S].
 
 | Quota | Valore | Denominatore | Paese, anno | Fonte |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Le quote disponibili riguardano tutte gli Stati Uniti, oppure non indicano paese
 | Infrastruttura di sito (alimentazione e raffreddamento insieme) | 50% | 61,4 miliardi di kWh | USA, 2006 | [D, F065] |
 | Server (volume, fascia media, fascia alta) | 34% + 4% + 2% | idem | USA, 2006 | [S, quote calcolate sui valori della Fig. 2-1 di F065] |
 | Archiviazione; rete | 5%; 5% | idem | USA, 2006 | [S, quote calcolate sui valori della Fig. 2-1 di F065] |
-| Raffreddamento | circa 7% negli hyperscale efficienti; oltre 30% negli enterprise meno efficienti | consumo del data center (base non precisata) | paese e anno non indicati | [D, F001] |
+| Raffreddamento | circa 7% negli hyperscale efficienti; oltre 30% negli enterprise meno efficienti | consumo del data center[^c1-base-f001] | paese e anno non indicati | [D, F001] |
 
 Per dare un denominatore di sistema: nel 2024 i data center statunitensi hanno consumato 192 TWh, il 4,7% dell'elettricità degli Stati Uniti [D, F063].
 
@@ -92,7 +92,7 @@ Nei documenti sui data center la parola «potenza» indica cose diverse. La tabe
 | Potenza disponibile (kW) | «la massima potenza prelevabile in un punto di prelievo senza che il cliente finale sia disalimentato» [D, F067] | punto di prelievo di un cliente finale delle reti di distribuzione |
 | Potenza impegnata | se consentito, la potenza contrattualmente impegnata; altrimenti «il valore massimo della potenza prelevata nel mese» [D, F067] | idem |
 | Potenza prelevata | «il valore medio della potenza prelevata nel quarto d'ora fisso in cui tale valore è massimo» [D, F067] | idem; è un picco di 15 minuti, non una media annua (la delibera prevede in alternativa il 70% della potenza massima istantanea) |
-| Potenza di connessione (MW) | «Potenza dell'impianto per la quale è richiesto l'accesso alle infrastrutture della rete» [D, F069, versione 2013] ⟦DA CONFERMARE: A017⟧ | rete di trasmissione; non è un prelievo effettivo |
+| Potenza di connessione (MW) | «Potenza dell'impianto per la quale è richiesto l'accesso alle infrastrutture della rete» [D, F069][^c1-codice2013] ⟦DA CONFERMARE: A017⟧ | rete di trasmissione; non è un prelievo effettivo |
 | Potenza termica nominale (MWt) | potere calorifico inferiore del combustibile per la portata massima dichiarata dal costruttore, «espressa in Watt termici o suoi multipli» (D.Lgs. 152/2006, art. 268, c. 1, lett. hh) [D, F068] | singolo impianto di combustione, per esempio un gruppo elettrogeno |
 | Energia (MWh, TWh) | energia totale del data center (EDC) ed energia IT (EIT), alla base del PUE, l'indicatore di efficienza spiegato nel §1.6 [D, F008] | un periodo, di solito l'anno |
 
@@ -103,23 +103,23 @@ Nei documenti sui data center la parola «potenza» indica cose diverse. La tabe
 **La convenzione del libro** [S, definizione nostra, coerente con la decisione A002]:
 
 - **Potenza IT (P_IT, MW):** la domanda di potenza IT installata del Reg. 2024/1364 quando la fonte la usa; altrimenti «potenza IT dichiarata», con la definizione data dalla fonte o con la dicitura «non specificata».
-- **Potenza di prelievo (P_rete, MW):** la potenza per cui il data center chiede l'accesso alla rete (potenza di connessione) [F069, versione 2013] ⟦DA CONFERMARE: A017⟧. Se la fonte riporta invece la potenza disponibile o impegnata [F067], la indichiamo con il suo nome e non la sommiamo né la confrontiamo con la potenza di connessione. Le definizioni ARERA lette riguardano i clienti allacciati alle reti di distribuzione, mentre i grandi data center si allacciano in alta tensione [F062]: la loro applicazione ai data center è una nostra estensione [S]. La P_rete è un tetto, non un consumo: il prelievo effettivo può essere più basso [S]. Da non confondere con la «potenza prelevata» di ARERA, che è il picco di un quarto d'ora.
+- **Potenza di prelievo (P_rete, MW):** la potenza per cui il data center chiede l'accesso alla rete (potenza di connessione) [F069].[^c1-codice2013-bis] ⟦DA CONFERMARE: A017⟧ Se la fonte riporta invece la potenza disponibile o impegnata [F067], la indichiamo con il suo nome e non la sommiamo né la confrontiamo con la potenza di connessione.[^c1-arera-estensione] La P_rete è un tetto, non un consumo: il prelievo effettivo può essere più basso [S]. Da non confondere con la «potenza prelevata» di ARERA, che è il picco di un quarto d'ora.
 - **Energia (MWh/anno)** e **potenza media** (energia annua divisa per 8.760 ore), sempre separate dalle due precedenti.
-- **MWt:** solo per i gruppi elettrogeni e per le soglie ambientali; mai sommati o confrontati con MW elettrici. Il passaggio da MWt a MW elettrici richiede il rendimento dei gruppi, che nessuna fonte letta fornisce.
+- **MWt:** solo per i gruppi elettrogeni e per le soglie ambientali; mai sommati o confrontati con MW elettrici. Il passaggio da MWt a MW elettrici richiede il rendimento dei gruppi.[^c1-rendimento]
 - Ogni cifra porta l'etichetta della grandezza; se la fonte non la dichiara, scriviamo «grandezza non dichiarata».
 
-**Dalla potenza all'energia.** Il fattore di utilizzo è il rapporto tra energia consumata in un anno e una potenza di riferimento moltiplicata per 8.760 ore [S]; il valore cambia a seconda che la potenza di riferimento sia la potenza IT o la potenza di prelievo, e va sempre detto quale si usa. Nessuna fonte letta lo misura. Il rapporto statunitense LBNL del 2024, per convertire le sue proiezioni in TWh in GW, lo **assume** pari al 50% («Assuming an average capacity utilization rate of 50%» (ipotizzando un utilizzo medio della capacità del 50%)) [D sulla frase, F019, p. 7]: è un'ipotesi della fonte, non una misura, e riguarda gli Stati Uniti. La fonte non dice a quale potenza si riferisca il 50% [F019].
+**Dalla potenza all'energia.** Il fattore di utilizzo è il rapporto tra energia consumata in un anno e una potenza di riferimento moltiplicata per 8.760 ore [S]; il valore cambia a seconda che la potenza di riferimento sia la potenza IT o la potenza di prelievo, e va sempre detto quale si usa.[^c1-utilizzo-misura] Il rapporto statunitense LBNL del 2024, per convertire le sue proiezioni in TWh in GW, lo **assume** pari al 50% («Assuming an average capacity utilization rate of 50%» (ipotizzando un utilizzo medio della capacità del 50%)) [D sulla frase, F019, p. 7].[^c1-utilizzo-50]
 
 **Le soglie lombarde.** Sulle soglie della L.R. 11/2026 abbiamo solo due commenti di studi legali, che non concordano sulla grandezza ⟦DA CONFERMARE: A015⟧:
 
 | Soglia riportata | Effetto riportato | Grandezza secondo Osborne Clarke [O, F054] | Grandezza secondo un'altra newsletter legale [O, F071] |
 |---|---|---|---|
-| oltre 5 MW | insediamento produttivo | potenza termica dei gruppi elettrogeni | «potenza di connessione» (MW elettrici o termici non detto) |
+| oltre 5 MW | insediamento produttivo | potenza termica dei gruppi elettrogeni | «potenza di connessione»[^c1-f071-mw] |
 | oltre 10 MW | rilevanza sovracomunale | idem | idem |
 | oltre 50 MW | ruolo diretto della Regione | idem | idem |
 | 50-300 MW | autorizzazione integrata ambientale regionale | idem | non riportata |
 
-Le due grandezze non sono equivalenti né convertibili con le fonti lette [S]. Nessuna delle soglie della legge è confermata da una fonte primaria. Una fonte primaria esiste per un intervallo simile, ma in un'altra norma: la pagina della Regione assegna alla competenza regionale i centri dati con gruppi elettrogeni di potenza termica nominale totale compresa tra 50 (incluso) e 300 MWt (escluso), in base al Codice dell'ambiente (D.Lgs. 152/2006, All. VIII, Parte II, cat. 1.1) [D, F043; nella pagina, secondo l'estrazione, il primo estremo è scritto «50 MW» senza «t»: non riscontrato]. Lo stesso commento Osborne Clarke collega l'intervallo 50-300 all'autorizzazione integrata ambientale regionale prevista dal Codice dell'ambiente (art. 7, c. 4-ter, D.Lgs. 152/2006) [O, F054]. È quindi probabile, ma non verificato, che i 50-300 MW vengano da questa norma ambientale e non dall'articolo urbanistico della legge [S] ⟦DA CONFERMARE: A015⟧. Fino alla lettura del BURL, nel libro le soglie 5, 10 e 50 MW restano «riportate da commenti», con la grandezza indicata come incerta.
+Le due grandezze non sono equivalenti né convertibili con le fonti lette [S]. Nessuna delle soglie della legge è confermata da una fonte primaria. Una fonte primaria esiste per un intervallo simile, ma in un'altra norma: la pagina della Regione assegna alla competenza regionale i centri dati con gruppi elettrogeni di potenza termica nominale totale compresa tra 50 (incluso) e 300 MWt (escluso), in base al Codice dell'ambiente (D.Lgs. 152/2006, All. VIII, Parte II, cat. 1.1) [D, F043].[^c1-f043-mwt] Lo stesso commento Osborne Clarke collega l'intervallo 50-300 all'autorizzazione integrata ambientale regionale prevista dal Codice dell'ambiente (art. 7, c. 4-ter, D.Lgs. 152/2006) [O, F054]. È quindi probabile che i 50-300 MW vengano da questa norma ambientale e non dall'articolo urbanistico della legge [S].[^c1-50-300] ⟦DA CONFERMARE: A015⟧ Fino alla lettura del BURL, nel libro le soglie 5, 10 e 50 MW restano «riportate da commenti», con la grandezza indicata come incerta.
 
 ## 1.6 Indicatori di prestazione
 
@@ -132,17 +132,17 @@ Il Reg. 2024/1364 elenca nell'Allegato III gli indicatori che i centri con almen
 | FRE (fattore di riutilizzo dell'energia) | EREUSE / EDC | quota di energia recuperata come calore riutilizzato |
 | REF (fattore di energia rinnovabile) | ERES-TOT / EDC | quota di energia rinnovabile |
 
-Fonte: [D, F008]. Il regolamento chiede anche dati su capacità IT e traffico [D, F008]. La banca dati europea pubblica valori aggregati per Stato; i dati dei singoli centri restano riservati (art. 5) [D, F008]. Il PUE è oggetto anche della norma ISO/IEC 30134-2, seconda edizione, gennaio 2026 [D, F060]; abbiamo letto solo la pagina di catalogo, quindi la formula della norma e il periodo di misura non sono verificati [F060].
+Fonte: [D, F008]. Il regolamento chiede anche dati su capacità IT e traffico [D, F008]. La banca dati europea pubblica valori aggregati per Stato; i dati dei singoli centri restano riservati (art. 5) [D, F008]. Il PUE è oggetto anche della norma ISO/IEC 30134-2, seconda edizione, gennaio 2026 [D, F060].[^c1-iso30134]
 
 Dalla formula del PUE segue che la quota di energia non IT sul totale è pari a 1 − 1/PUE [S]. Con i PUE medi statunitensi di 1,55 (2018) e 1,45 (2024) [D, F063] si ottengono circa 35% e 31% [S], valori vicini alle quote dell'infrastruttura riportate dalla stessa fonte (36% e 31%) [D, F063]. Il rapporto statunitense del 2007 osservava, su 24 siti di riferimento, che «only about half the power entering the data center is used by the IT equipment» (solo circa metà della potenza in ingresso è usata dalle apparecchiature IT) [D, F065], cioè, se lo stesso rapporto valesse per l'energia consumata in un anno, un PUE intorno a 2 [S, 1/0,5].
 
-Un'indagine di settore su rispondenti volontari, con valori autodichiarati, riporta un PUE medio mondiale ponderato di 1,54 nel 2025 (681 risposte), stabile da sei anni, e un 15% di rispondenti con PUE pari o inferiore a 1,3 [D via indagine di settore, F005]. Non abbiamo un PUE medio misurato per l'Italia.
+Un'indagine di settore[^c1-indagine] riporta un PUE medio mondiale ponderato di 1,54 nel 2025 (681 risposte), stabile da sei anni, e un 15% di rispondenti con PUE pari o inferiore a 1,3 [D via indagine di settore, F005]. Non abbiamo un PUE medio misurato per l'Italia.
 
 Il PUE non dice quanto consuma un centro in assoluto, né quale lavoro di calcolo svolge [S].
 
 ## 1.7 Affidabilità e ridondanza
 
-Una classificazione dell'affidabilità usata nel settore è quella in quattro livelli («Tier») dell'Uptime Institute, un'organizzazione privata che rilascia certificazioni su richiesta dei gestori [D via stampa, F061]. Non abbiamo letto la fonte primaria: la descrizione viene da un articolo di stampa specializzata [F061].
+Una classificazione dell'affidabilità usata nel settore è quella in quattro livelli («Tier») dell'Uptime Institute, un'organizzazione privata che rilascia certificazioni su richiesta dei gestori [D via stampa, F061].[^c1-uptime-fonte]
 
 | Livello | Descrizione riportata [D via stampa, F061] |
 |---|---|
@@ -151,7 +151,7 @@ Una classificazione dell'affidabilità usata nel settore è quella in quattro li
 | Tier III | componenti e percorsi ridondanti; la manutenzione non richiede di spegnere l'IT, ma il progetto «may inherently contain single points of failure» (può contenere per sua natura punti singoli di guasto) |
 | Tier IV | sistemi ridondanti isolati e più percorsi attivi; interruzioni annue «measured in minutes» (misurate in minuti) |
 
-Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti installati stabilmente nel sito: l'alimentazione dalla rete non conta come ridondanza [D via stampa, F061]. Ne segue che, per ottenere un livello Tier, la riserva di energia deve essere prodotta nel sito, per esempio con gruppi elettrogeni [S]. Diversi progetti lombardi in valutazione ambientale prevedono gruppi elettrogeni di emergenza [F026-F029, solo titoli dei procedimenti]; le ragioni dei proponenti non sono verificate. Le percentuali di disponibilità associate a ciascun livello non sono nella fonte letta. Le norme europee EN 50600 e ISO/IEC TS 22237 non sono state lette: il loro rapporto con i Tier non è verificato.
+Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti installati stabilmente nel sito: l'alimentazione dalla rete non conta come ridondanza [D via stampa, F061]. Ne segue che, per ottenere un livello Tier, la riserva di energia deve essere prodotta nel sito, per esempio con gruppi elettrogeni [S]. Diversi progetti lombardi in valutazione ambientale prevedono gruppi elettrogeni di emergenza [F026-F029].[^c1-progetti-lombardi][^c1-tier-limiti]
 
 ## 1.8 Che cosa non è stato possibile verificare
 
@@ -164,3 +164,48 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 - **Soglie di tipologia.** Nessuna soglia formale per enterprise, colocation e hyperscale nelle parti lette; lo studio BEREC è stato letto per circa un sesto [F056].
 - **Norme tecniche.** ISO/IEC 30134 (testo), EN 50600, ISO/IEC TS 22237 e la fonte primaria Uptime sui Tier: non lette.
 - **Letture parziali** dichiarate nelle schede o nel registro: F019, F053, F054, F055, F056, F060, F062, F063, F064, F065, F067, F069, F070, F072, F073.
+
+[^c1-citazioni]: Le citazioni tra virgolette vengono da estrazioni automatiche e non sono ancora state riscontrate sul documento: i due tentativi di riscontro non hanno avuto accesso web.
+[^c1-dir2023-sintesi]: La definizione della direttiva (UE) 2023/1791 non l'abbiamo letta [F070].
+[^c1-lr-sintesi]: La legge lombarda (L.R. 11/2026) è stata letta solo in riproduzioni parziali [F054, F071].
+[^c1-reg2022-vigenza]: Vigenza del testo consolidato non verificata.
+[^c1-reg2022-traduzione]: Traduzione nostra dal testo spagnolo.
+[^c1-dir2023-vigore]: Entrata in vigore non verificata.
+[^c1-dir2023-tabella]: Gli articoli 2 e 12 non sono stati letti [F070]: definizione e soglia non verificate.
+[^c1-lr-testo]: Testo ufficiale non letto.
+[^c1-lr-troncata]: Citazione troncata.
+[^c1-c1928-iter]: Iter non verificato.
+[^c1-c1928-parafrasi]: Parafrasi da estrazione automatica, non verificata.
+[^c1-reg2024-testo]: Il testo letto è quello italiano trasmesso al Consiglio, non la Gazzetta ufficiale dell'UE [F073].
+[^c1-dl-lettura]: Lettura da confermare con un commento giuridico. L'attribuzione dell'art. 8 al DL 21/2026 è confermata per ora solo da un commento legale non registrato.
+[^c1-lr-rinvio]: Per la legge lombarda non sappiamo a quali punti del regolamento rinvii [F054].
+[^c1-burl]: Il BURL non l'abbiamo letto.
+[^c1-c1928-iter-bis]: Lo stato del suo iter non è verificato.
+[^c1-lr-punti]: Non sappiamo a quali punti del regolamento rinvii: non verificato.
+[^c1-berec-tipo]: Lo studio è classificato nel registro come fonte secondaria.
+[^c1-hyperscale-ordine]: Ordine di grandezza, non soglia.
+[^c1-hyperscale-def]: Definizione non data dalla fonte.
+[^c1-berec-parziale]: Lettura parziale (circa 100.000 caratteri su circa 647.000); le citazioni vanno riscontrate sul PDF.
+[^c1-componenti]: Per il resto la descrizione dei componenti è non verificata.
+[^c1-server2006]: È un dato vecchio e riferito agli Stati Uniti, utile solo a questo scopo [S].
+[^c1-ups]: Funzionamento, rendimento e perdite tipiche degli UPS: non verificati.
+[^c1-gruppi]: Nessuna fonte letta descrive il funzionamento o le ore di esercizio dei gruppi elettrogeni.
+[^c1-trasformatori]: La tabella ha una base di calcolo ambigua; nessuna descrizione dei trasformatori è verificata.
+[^c1-rack60]: È una capacità dichiarata per un singolo rack di un singolo sito, non un valore medio di mercato [S].
+[^c1-aria]: Il raffreddamento ad aria non è descritto in nessuna scheda: non verificato.
+[^c1-infrastruttura]: F063: raffreddamento e distribuzione dell'energia; F065: alimentazione e raffreddamento.
+[^c1-base-f001]: Base non precisata dalla fonte.
+[^c1-codice2013]: Letta la versione 2013 del Codice di rete; la revisione vigente non è stata letta.
+[^c1-codice2013-bis]: Definizione letta nella versione 2013 del Codice di rete.
+[^c1-arera-estensione]: Le definizioni ARERA lette riguardano i clienti allacciati alle reti di distribuzione, mentre i grandi data center si allacciano in alta tensione [F062]: la loro applicazione ai data center è una nostra estensione [S].
+[^c1-rendimento]: Nessuna fonte letta fornisce il rendimento dei gruppi elettrogeni.
+[^c1-utilizzo-misura]: Nessuna fonte letta misura il fattore di utilizzo.
+[^c1-utilizzo-50]: È un'ipotesi della fonte, non una misura, e riguarda gli Stati Uniti. La fonte non dice a quale potenza si riferisca il 50% [F019].
+[^c1-f071-mw]: La newsletter non dice se si tratti di MW elettrici o termici.
+[^c1-f043-mwt]: Nella pagina, secondo l'estrazione, il primo estremo è scritto «50 MW» senza «t»: non riscontrato.
+[^c1-50-300]: Non verificato.
+[^c1-iso30134]: Abbiamo letto solo la pagina di catalogo, quindi la formula della norma e il periodo di misura non sono verificati [F060].
+[^c1-indagine]: Indagine su rispondenti volontari, con valori autodichiarati.
+[^c1-uptime-fonte]: Non abbiamo letto la fonte primaria: la descrizione viene da un articolo di stampa specializzata [F061].
+[^c1-progetti-lombardi]: Delle fonti F026-F029 abbiamo letto solo i titoli dei procedimenti; le ragioni dei proponenti non sono verificate.
+[^c1-tier-limiti]: Le percentuali di disponibilità associate a ciascun livello non sono nella fonte letta. Le norme europee EN 50600 e ISO/IEC TS 22237 non sono state lette: il loro rapporto con i Tier non è verificato.
