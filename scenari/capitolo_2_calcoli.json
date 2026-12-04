@@ -1,5 +1,5 @@
 {
-  "descrizione": "Calcoli [S] del capitolo 2 (bozza C2.3, 2026-12-04). Ogni risultato è arrotondato come nel testo.",
+  "descrizione": "Calcoli [S] del capitolo 2 (bozza C2.3, 2026-12-04). Ogni risultato è arrotondato come nel testo. Controllo cifre (2026-12-04): aggiunti tre calcoli usati in confronto.md e schede.",
   "calcoli": [
     {
       "id": "C2-quota-Terna-2030",
@@ -227,6 +227,63 @@
           3.1
         ]
       }
+    },
+    {
+      "id": "C2-F002-denominatore-implicito",
+      "formula": "GW_aggiunti / quota_carico; consumo_annuo / 8760 h",
+      "parametri": {
+        "GW_aggiunti": 10,
+        "quota_carico": [
+          0.2,
+          0.25
+        ],
+        "domanda_2024_TWh": 312,
+        "punta_luglio_2026_GW": 57.94
+      },
+      "fonte": "F002, F003, F023",
+      "risultati": {
+        "denominatore_implicito_GW": [
+          40,
+          50
+        ],
+        "potenza_media_2024_GW": 35.6
+      },
+      "nota": "Il 'carico nazionale' di F002 non è definito: il denominatore implicito sta tra potenza media e punta."
+    },
+    {
+      "id": "C2-Terna-2030-potenza-media",
+      "formula": "TWh * 1000 / 8760",
+      "parametri": {
+        "consumo_DC_2030_TWh": 11
+      },
+      "fonte": "F003",
+      "risultati": {
+        "potenza_media_GW": 1.26
+      },
+      "nota": "Potenza media annua prelevata dall'intera struttura; non confrontabile con potenza IT né con richieste di connessione (A002). Il rapporto con i 95-96 GW richiesti è stato rimosso da confronto.md."
+    },
+    {
+      "id": "C2-ritmo-richieste-2024-2025",
+      "formula": "(GW_fine - GW_inizio) / mesi",
+      "parametri": {
+        "dic2024_GW": 30,
+        "mar2025_GW": 42,
+        "mag2025_GW": 44,
+        "mesi_dic_mag": [
+          4.5,
+          5
+        ],
+        "mesi_mar_mag": 2
+      },
+      "fonte": "F012, F003, F002",
+      "risultati": {
+        "GW_al_mese_dic_mag": [
+          2.8,
+          3.1
+        ],
+        "GW_al_mese_mar_mag": 1.0
+      },
+      "nota": "Perimetri non identici (F012 e F003: alta tensione; F002: potenza in prelievo richiesta). Serve a valutare i 'quasi 50 GW' di giugno 2025 di F090."
     }
   ]
 }

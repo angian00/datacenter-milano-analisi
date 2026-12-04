@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C2.3 completato)
+Ultimo aggiornamento: 2026-12-04 (C2.4 completato, capitolo 2 chiuso)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 02:04. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -25,7 +25,9 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C2.1 (2026-12-04): domande e copertura in `report/capitolo_2/piano.md`; fonti F074-F084 (11, una oltre il tetto di 10: il comunicato Istat letto insieme a quello Eurostat); voci A019-A020.
 - [x] C2.2 (2026-12-04): fonti F085-F094 (10, al tetto); confronto in `report/capitolo_2/confronto.md` (sotto-agente `opus`); voci A021-A023, aggiornata A007.
 - [x] C2.3 (2026-12-04): bozza `report/capitolo_2/capitolo_2.md` (circa 3.500 parole, sezioni 2.1-2.10, sotto-agente `opus`); calcoli [S] in `scenari/capitolo_2_calcoli.json`; nessuna fonte nuova.
-- **Prossimo: blocco C2.4** (capitolo 2): controllo cifre sulle schede e revisione degli artifici retorici, con sotto-agenti `opus` (`controllo_cifre.md`, `revisione.md`). Punti segnalati in C2.3 da verificare: LBNL 176 TWh 2023 [F019] e 192 TWh 2024 [F063]; programmi strategici F025, 5 su 7 in area milanese, non "quasi tutti" come in `confronto.md` (A014); F002 "+10 GW = +20-25% del carico" etichettato [D] nella scheda e [O] nel confronto; F090 "quasi 50 GW" a giugno 2025 contro circa 44 GW a maggio [F002]; BCG usa le proiezioni PoliMi, quindi le due previsioni non sono indipendenti (correggere `confronto.md`, compreso il confronto tra 1,26 GW medi e richieste di connessione).
+- [x] C2.4 (2026-12-04): controllo cifre (`report/capitolo_2/controllo_cifre.md`: 13 calcoli [S] corretti, corrette etichette, attribuzioni e un confronto tra grandezze diverse) e revisione (`revisione.md`, circa 3.860 parole), due sotto-agenti `opus`; riepilogo di fine capitolo inviato. CAPITOLO 2 CHIUSO, con marcatori aperti (non bloccanti) e scelte editoriali in A024.
+- **Prossimo: blocco C8.1** (capitolo 8, onda 1): domande e copertura in `report/capitolo_8/piano.md` (rileggere PROGETTO.md per il perimetro) e prime fonti nuove (massimo 10). Punti di partenza già schedati: F043, F052, F008/F073; voci collegate A005, A008, A010, A015, A016, A020, A022.
+- Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
 - Convenzioni confermate: potenza = due grandezze etichettate (IT e prelievo) [A002]; denominatore = Lombardia, Italia come confronto [A003]; Cederna = una riga della rassegna [A001 -> A012, A013].
 - Modelli: sotto-agenti `opus` per sintesi e controlli, `haiku` per schede; coordinatore Sonnet 5.5. Frequenza: due attività gemelle, un lancio ogni 30 minuti (4 e 34), ore 0-13 e 20-23 (Roma).
@@ -102,3 +104,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 00:35 (C2.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (due dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 229k token, 43 chiamate strumento. 11 fonti nuove (tetto 10 superato di una). Non lette: pagina Eurostat sul cloud (redirect non seguito), pagina AgID sul regolamento cloud (PROVENANCE_REQUIRED, non aggirata). `opus` non usato (blocco di raccolta). Nessun errore di limite.
 - [x] 2026-12-04 01:16 (C2.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 340k token, 60 chiamate strumento. Non letto: EUR-Lex GDPR (rifiuto del permesso, PROVENANCE_REQUIRED, non aggirato; usata la copia del Garante privacy); osservatori.net non trovato. Nessun errore di limite.
 - [x] 2026-12-04 01:39 (C2.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 150k token, 19 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-04 02:04 (C2.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 231k token, 31 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. Il modello del coordinatore configurato è claude-sonnet-5-5.

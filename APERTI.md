@@ -13,7 +13,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 
 ## Richiedono un umano
 
-(nessuno al momento)
+### A024 · Scelte editoriali del capitolo 2
+- Capitoli: 2
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) cifre Terna da stampa (95-96 GW; 46 o 49 GW in Lombardia): [O], come nel capitolo 2, o [D via stampa], come nel capitolo 1; (2) previsione BCG, letta solo nel comunicato: nel testo o in nota; (3) articolo di QualEnergia senza autore né data, unica voce critica italiana con cifre: nel testo o in nota; (4) §2.6, circa 450 parole di valutazioni: tenerle o ridurle con una tabella delle previsioni; (5) ordine Milano/sovranità: allineare piano e capitolo.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
 
 ## Chiudibili dall'agente
 
