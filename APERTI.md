@@ -108,6 +108,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: non citarle come fatto; riportarle solo se attribuite a una fonte.
 - Avanzamento (C8.1): la stampa (F104, Open, 1/12/2026) riferisce l'approvazione in Consiglio (41-24-2) e i contenuti principali; data della seduta e testo non verificati. Tentativi: BURL ancora non letto.
 - Note: C5.2 (2026-12-04): F194 (IDA, 27/10) commenta modifiche «appena approvate», mentre F021 (stampa) colloca il voto del Consiglio sulle modifiche al 30/11: passaggio non identificato. La base di «300%/500%» (F021, F104) è ambigua: non scrivere «triplicato». Vedi `report/capitolo_5/confronto.md`.
+- Avanzamento (C9.2): testo ufficiale delle modifiche non trovato; la pagina regionale F013 (aggiornata al 24/11) non le cita (precede il voto riferito da F104).
 
 ### A006 · Punta di carico 2026 e valori della Lombardia
 - Capitoli: 3
@@ -168,6 +169,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (R3): un comunicato diretto di un ente locale (Zibido, F047); nessun documento diretto di comitati.
 - Avanzamento (C8.2): documenti diretti di Legambiente Lombardia (F113) e ANCI Lombardia (F114); comitati e Cgil ancora solo via stampa.
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
+- Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
 
 ### A014 · Atti sui programmi strategici (Vantage e altri)
 - Capitoli: 10
@@ -575,3 +577,4 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Serve: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
 - Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
 - Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
+- Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).

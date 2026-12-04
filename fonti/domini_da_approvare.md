@@ -44,5 +44,6 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | pubblicazioniweb.consiglio.regione.lombardia.it | «Request Rejected» (2026-12-04, C9.1) | modifiche alla legge regionale; A005, A015 | da verificare (non aggirare) |
 | www.consiglio.regione.lombardia.it | `robots_disallowed` (2026-12-04, C9.1) | PDL 150; A005 | da verificare (non è un permesso; non aggirare) |
 | startupitalia.eu | `client_error` (2026-12-04, C9.1) | caso Cederna; A061 | da verificare |
+| pgt.comune.milano.it e www.comune.milano.it (pagine /en/w/) | `client_error` (2026-12-04, C9.2); alcuni PDF su www.comune.milano.it sono leggibili | PGT, lavori del Consiglio; A061 | da verificare |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.
