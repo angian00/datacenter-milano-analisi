@@ -37,6 +37,20 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 - Se una fonte non è accessibile o un dato non si trova, scrivilo ("non verificato"). Non inventare e non completare a memoria.
 - Presenta la versione migliore di ciascuna posizione prima di valutarla.
 
+## Scelte editoriali del PDF (decise dall'utente, 2026-12-04)
+
+- Impaginazione V2 (`scripts/prova_impaginazione.py`): caratteri con grazie, titoli senza grazie, accento arancio, formato 16,5 x 24 cm.
+- Le etichette [D], [S], [O] restano nel testo; le fonti vanno in nota a piè pagina e non come codici nel testo.
+- Nelle note i codici Fxxx sono espansi in riferimenti leggibili (ente, «titolo», data), costruiti dal registro con `scripts/riferimenti.py`; a fine capitolo c'è l'elenco completo (con indirizzo e tipo di fonte). Per questo `fonti/registro.csv` deve avere sempre ente, titolo e data corretti (A062). Nei capitoli (markdown) si continua a scrivere il codice `[D, F091]`.
+
+## Visualizzazioni
+
+- Ogni capitolo ha almeno due elementi visuali (grafici, diagrammi o tabelle impaginate di sintesi). Non nascono dai blocchi di testo: li produce il blocco VIS di quel capitolo (vedi `STATO.md`).
+- Ogni grafico ha un dato in `dati/capN_*.csv`, uno script in `scripts/` e il file in `report/grafici/capN_*.png` (300 dpi, larghezza 11,7 cm). Nessun valore che non sia già nel capitolo, nei calcoli [S] (`scenari/`) o in una scheda: il blocco VIS non introduce numeri nuovi.
+- Nel capitolo: `![Figura N.k. Che cosa mostra, unità, denominatore, etichetta [D]/[S]/[O], fonti Fxxx](../grafici/capN_nome.png)`.
+- Stile: palette V2 (inchiostro 1E2A38, accento C0561B; [D] 0F8A6A, [S] B05E00, [O] 7B3F8C), un solo asse, segni sottili, etichette dirette, niente 3D né decorazioni; il tipo dell'informazione si legge anche dalla forma del segno e dall'etichetta, non solo dal colore. Se disponibile, usare lo skill `dataviz` e validare la palette (`validate_palette.js`). Esempio: `scripts/figura_cap2_stime_consumi.py`.
+- Un grafico non sostituisce il testo e non deve suggerire più certezza dei dati: intervalli come intervalli, stime di parte con etichetta [O].
+
 ## Artifici retorici da evitare
 
 Aggettivi valutativi non supportati ("enorme", "devastante", "rivoluzionario"), appelli all'emozione, falsi dilemmi, selezione di dati favorevoli, cifre senza denominatore, "fino a" e "oltre" senza base, attribuzione di intenzioni, analogie al posto di prove, autorità citata senza contenuto verificabile.

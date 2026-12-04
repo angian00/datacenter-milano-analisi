@@ -56,3 +56,8 @@ da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non
 - Ogni capitolo: 5-8 blocchi (ricerca e schede; confronto posizioni; bozza; controllo cifre e artifici; chiusura). Un blocco per lancio.
 
 - Modifica 2026-12-03: il capitolo 10 non è più un caso singolo ma una rassegna dei progetti previsti. La rassegna (dataset + schede) parte subito, in blocchi R1-R4 prima del capitolo 1, perché alimenta i capitoli 9, 10 e 11.
+
+## Decisioni editoriali e visualizzazioni (2026-12-04)
+
+- Impaginazione scelta: V2 (note a piè pagina, riferimenti espansi, bibliografia per capitolo). Vedi `CLAUDE.md`.
+- Visualizzazioni: blocchi VIS-1 ... VIS-9 per i capitoli già scritti, poi un blocco VIS dentro ogni capitolo ancora da scrivere (10, 11, 12). Almeno due elementi per capitolo, dati in `dati/`, script in `scripts/`.

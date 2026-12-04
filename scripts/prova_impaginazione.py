@@ -6,6 +6,9 @@
 # Uso: python3 scripts/prova_impaginazione.py [capitolo.md] [--varianti V1,V2,V3,V4]
 # Nota: e' una prova grafica, NON un'uscita del libro: non passa dal controllo dei punti aperti (i marcatori restano visibili).
 import re, subprocess, sys, pathlib, argparse
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import riferimenti
+REG = riferimenti.carica()
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 USCITA = RADICE / "report" / "prove_impaginazione"
@@ -17,6 +20,7 @@ def esc(s):
         s = s.replace(a, b)
     return s
 
+NUDO = re.compile(r"\[(F\d{3}(?:\s*[,;]\s*F\d{3})*)\]")
 ETICHETTA = re.compile(r"\[([DSO])((?: via [a-zà-ù ]+)?)(?:,\s*([^\]]*))?\]")
 
 def trasforma(testo, modo):
@@ -24,6 +28,8 @@ def trasforma(testo, modo):
     righe = []
     for riga in testo.split("\n"):
         tab = riga.lstrip().startswith("|")
+        if riga.startswith("!["):
+            righe.append(riga); continue
         def sost(m):
             lett, via, resto = m.group(1), m.group(2).strip(), (m.group(3) or "").strip()
             chip = r"\chip{%s}" % lett + (r"\chipvia{%s}" % esc(via) if via else "")
@@ -32,14 +38,24 @@ def trasforma(testo, modo):
             if not resto:
                 return chip
             nota = {"piede": "footnote", "margine": "sidenote", "fine": "endnote"}[modo]
-            return chip + r"\%s{%s}" % (nota, esc(resto))
+            return chip + r"\%s{%s}" % (nota, esc(riferimenti.espandi(resto, REG)))
         riga = ETICHETTA.sub(sost, riga)
+        if not tab and modo != "testo":
+            riga = NUDO.sub(lambda m: r"\%s{%s}" % ({"piede": "footnote", "margine": "sidenote", "fine": "endnote"}[modo],
+                                                   esc(riferimenti.espandi(m.group(1), REG))), riga)
         riga = re.sub(r"⟦DA CONFERMARE:\s*([^⟧]*)⟧", lambda m: r"\daconf{%s}" % esc(m.group(1).strip()), riga)
         righe.append(riga)
     return "\n".join(righe)
 
 def prepara_corpo(md_path, modo):
     t = pathlib.Path(md_path).read_text(encoding="utf-8")
+    base = pathlib.Path(md_path).resolve().parent
+    def abs_img(riga):
+        if riga.startswith("![") and riga.rstrip().endswith(")") and "](" in riga:
+            i = riga.rfind("](")
+            return riga[:i + 2] + str((base / riga[i + 2:].rstrip()[:-1]).resolve()) + ")"
+        return riga
+    t = "\n".join(abs_img(r) for r in t.split("\n"))
     righe = t.split("\n")
     m = re.match(r"#\s+(Capitolo\s+\d+)\.\s+(.*)", righe[0])
     testa = r"\chapterhead{%s}{%s}" % (esc(m.group(1)), esc(m.group(2))) if m else ""
@@ -62,9 +78,9 @@ COMUNE = r"""
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{longtable,booktabs,array,calc}
-\usepackage{caption}
+\usepackage{caption}\captionsetup{labelformat=empty,font={footnotesize,sf},justification=raggedright,singlelinecheck=false,skip=4pt}
 \usepackage{enumitem}
-\usepackage{hyperref}
+\usepackage{graphicx}\setkeys{Gin}{width=\linewidth,keepaspectratio}\usepackage{float}\usepackage{hyperref}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \setcounter{secnumdepth}{-1}
 \setlist{nosep,leftmargin=1.4em}
@@ -200,7 +216,7 @@ VARIANTI["V2"] = dict(
 \definecolor{inchiostro}{HTML}{1E2A38}\definecolor{accento}{HTML}{C0561B}\definecolor{sfondo}{HTML}{F6F1E7}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}
 \linespread{1.1}
-""" + macro_etichette("1B6E5A", "B05E00", "7B3F8C", "Inter") + r"""
+""" + macro_etichette("0F8A6A", "B05E00", "7B3F8C", "Inter") + r"""
 \renewcommand{\thefootnote}{\textcolor{accento}{\arabic{footnote}}}
 \usepackage[bottom]{footmisc}
 \renewcommand{\footnotesize}{\fontsize{8}{10}\selectfont}
@@ -271,6 +287,19 @@ VARIANTI["V4"] = dict(
     fine=r"\printendnotes",
 )
 
+def bibliografia(md_path):
+    codici = sorted(set(re.findall(r"\bF\d{3}\b", pathlib.Path(md_path).read_text(encoding="utf-8"))))
+    out = [r"\clearpage\section*{Fonti citate nel capitolo}", r"{\footnotesize\raggedright\sloppy"]
+    for c in codici:
+        r = REG.get(c)
+        if not r:
+            out.append(r"\noindent\hangindent=1.2em %s (non nel registro)\par\vspace{3pt}" % c); continue
+        s = esc(riferimenti.breve(r) + " [%s; %s]" % (c, riferimenti.TIPO.get(r["tipo"], r["tipo"])))
+        u = (r.get("url") or "").strip()
+        out.append(r"\noindent\hangindent=1.2em %s%s\par\vspace{3pt}" % (s, (r". \url{%s}" % u) if u else "."))
+    out.append("}")
+    return "\n".join(out)
+
 def costruisci(sigla, md):
     v = VARIANTI[sigla]
     tex_dir = USCITA / "tex"; tex_dir.mkdir(parents=True, exist_ok=True)
@@ -281,7 +310,10 @@ def costruisci(sigla, md):
                     "--top-level-division=section", "-o", str(corpo_tex)], check=True)
     doc = r"\documentclass[11pt,openany]{book}" + "\n" + v["pre"] + "\n" + v.get("extra_pre", "")
     doc += "\n\\begin{document}\n" + v["cover"] + "\n\\input{corpo_%s.tex}\n" % sigla
-    doc += v.get("fine", "") + "\n\\end{document}\n"
+    doc += v.get("fine", "") + "\n"
+    if v["modo"] != "testo":
+        doc += bibliografia(md) + "\n"
+    doc += "\\end{document}\n"
     tex = tex_dir / f"prova_{sigla}.tex"
     tex.write_text(doc, encoding="utf-8")
     for _ in range(2):

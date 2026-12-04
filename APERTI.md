@@ -422,6 +422,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Note (C5.4): restano da leggere gli originali di Legambiente, CGIL (dichiarazione all'Ansa riportata da F104) e CIA.
 - Risposta:
 
+### A062 · Date e testate mancanti nel registro delle fonti
+- Capitoli: tutti (bibliografia finale)
+- Tipo: non bloccante
+- Chi: agente
+- Stato: agente
+- Serve: completare `data_pubblicazione` (e per la stampa la testata in `ente`) per le 38 fonti senza data (per esempio F006, F014, F026-F029, F034, F038, F044, F047, F050, F061, F068, F071, F082, F085, F090, F095, F098, F105, F106, F109, F117, F128, F131, F140, F141, F144-F146, F153, F162, F170, F178, F181, F182, F185, F199; 5 sono articoli di stampa). Prima dalle schede in `fonti/schede/`, poi con una WebFetch mirata solo se il dominio non è in `fonti/domini_da_approvare.md` come "da approvare".
+- Perché: i riferimenti nelle note del PDF sono costruiti dal registro (`scripts/riferimenti.py`: ente, titolo, data); senza data compare "senza data".
+- Assunzione provvisoria: nelle note e nella bibliografia la fonte appare con "senza data"; nessuna data dedotta.
+
 ## Risolti
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
