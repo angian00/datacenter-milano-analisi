@@ -53,12 +53,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 6
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) cifre del preprint Google (F143): [O], come ora, o [D, dati di prima parte]; (2) scenario di mercato con copertura al 60% (72.000 t), basato su un solo articolo di stampa (F021): tenerlo o sospenderlo; (3) quote sui gas serra lombardi e sull'obiettivo PREAC (CO2 contro CO2eq): tenerle come approssimazioni o toglierle finché A038 è aperta; (4) somma "più di 452 MWt" di gruppi elettrogeni: tenerla o lasciare le tre potenze separate; (5) scala mondiale dei PPA (270 TWh): reinserirla solo con un denominatore con fonte.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
 - Decisioni voce per voce: (1) cifre del preprint Google (F143): [O], con nota che sono dati di prima parte; (2) scenario con copertura al 60% (72.000 t): resta, con nota che si basa su un solo articolo di stampa (F021); (3) quote sui gas serra lombardi e sull'obiettivo PREAC: restano come approssimazioni, con nota su CO2 contro CO2eq e su A038; (4) somma «più di 452 MWt» di gruppi elettrogeni: resta, con nota su che cosa somma; (5) scala mondiale dei PPA (270 TWh): solo in nota, con l'avvertenza che manca un denominatore con fonte.
 - Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+- Esito (2026-12-04, NOTE-6): applicate le cinque decisioni; 42 note in `report/capitolo_6/capitolo_6.md`.
 
 ### A054 · Scelte editoriali del capitolo 7
 - Capitoli: 7
