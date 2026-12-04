@@ -109,7 +109,7 @@
         ],
         "etichetta": "D"
       },
-      "note": "Consumo / prelievo (F129, 'consumption ratio', costante nella tabella, variabile nella realta'). Non disponibile per la classe a liquido con torre a circuito chiuso: per quella classe il prelievo non si calcola."
+      "note": "Consumo / prelievo (F129, 'consumption ratio', costante nella tabella, variabile nella realta'). Non disponibile per la classe a liquido con torre a circuito chiuso: per quella classe il prelievo non si calcola. Direzione consumo/prelievo dalla scheda F129; non riscontrata sull'originale (accesso non concesso, controllo cifre C4)."
     },
     "prelievi_potabili_Lombardia_2024_m3": {
       "valore": 1420000000,
@@ -491,7 +491,7 @@
       "fonti": [
         "F117"
       ],
-      "avvertenze": "Esempi illustrativi USA; unita' di EWIF presunta nella scheda; non trasferibile al mix italiano.",
+      "avvertenze": "Esempi illustrativi USA; unita' di EWIF presunta nella scheda; non trasferibile al mix italiano. Base dell'EWIF (consumo o prelievo della generazione) non verificata: l'EWIF alto (7,6) supera l'intervallo di consumo che F117 da' altrove (<5 L/kWh); il rapporto e' omogeneo solo se l'EWIF e' di consumo (controllo cifre C4, 2026-12-04).",
       "risultati": {
         "alto": 5.32,
         "basso": 5.23,
@@ -505,7 +505,7 @@
       "fonti": [
         "F122"
       ],
-      "avvertenze": "Coerenza interna di previsioni del proponente; '+15 GWh' senza anno. Non e' un rapporto MWt/MW elettrici.",
+      "avvertenze": "Coerenza interna di previsioni del proponente; '+15 GWh' senza anno. Non e' un rapporto MWt/MW elettrici. Il calcolo presuppone che i +15 GWh siano annui: il comunicato non lo dice (controllo cifre C4, 2026-12-04).",
       "risultati": {
         "ore": 6000,
         "frazione_anno": 0.68

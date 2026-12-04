@@ -31,6 +31,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta:
 
+### A036 · Scelte editoriali del capitolo 4
+- Capitoli: 4
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) quote sui prelievi potabili lombardi e abitanti equivalenti, o solo confronto con la soglia di 100 l/s; (2) rapporto di circa cinque volte tra acqua indiretta e diretta, benché non si sappia se l'EWIF di F117 misuri consumo o prelievo; (3) aggiungere la classe «economizzatore lato aria» (0,50-1,80 L/kWh IT, F129); (4) ore equivalenti di Avalon 3, che presuppongono annui i 15 GWh; (5) reinserire il dato sul Po con il riferimento di F120.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
@@ -328,3 +337,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Serve: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
 - Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
 
+### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
+- Capitoli: 4
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
+- Stato: agente
+- Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
+- Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
+- Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
