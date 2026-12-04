@@ -167,6 +167,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
 - Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
 - Aggiornamento (C8.4): l'attribuzione dell'art. 8 al DL 21/2026 è confermata anche da F013, oltre che dal commento legale; il testo di legge resta non letto. Restano aperti BURL e grandezza delle soglie.
+- Avanzamento (C7.2): copia non ufficiale della L.R. 11/2026 [F173]: numerazione delle maggiorazioni e della soglia di 10 MW diversa da un commento di terzi; confermare sul BURL.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -278,6 +279,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: rapporto dell'Osservatorio PoliMi (non slide o stampa) con definizione di investimento, perimetro e metodo; confronto con la potenza IT di IDA (F161).
 - Assunzione provvisoria: riportare le cifre come dell'Osservatorio via stampa o slide [F155, F156], distinguendo realizzati e annunciati, senza costruire serie.
+- Avanzamento (C7.2): nessuna fonte nuova sul rapporto PoliMi. Tentativo 1 di 3.
 
 ### A047 · Occupazione per MW o per sito (cantiere ed esercizio)
 - Capitoli: 7
@@ -286,6 +288,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: addetti con denominatore per siti italiani o lombardi (relazioni dei proponenti, atti VIA, convenzioni) e fonte primaria sui sussidi per posto.
 - Assunzione provvisoria: nessun parametro di addetti per MW; riportare i totali delle fonti con il loro perimetro.
+- Avanzamento (C7.2): addetti dichiarati per il campus K2 [F169], in contrasto con F025 (vedi A050); nessun altro sito con fasi separate. Tentativo 1 di 3.
 
 ### A048 · Gettito locale: IMU, imbullonati, oneri
 - Capitoli: 7, 5
@@ -294,6 +297,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: testo della circolare 2/E del 2016 e trattamento degli impianti di un data center; atti comunali con oneri e compensazioni; testo delle maggiorazioni nella legge regionale.
 - Assunzione provvisoria: nessuna stima del gettito IMU; riportare solo la regola generale come da fonte secondaria.
+- Avanzamento (C7.2): regola sugli imbullonati da fonte istituzionale secondaria [F172]; maggiorazioni della L.R. 11/2026 lette solo in copia non ufficiale [F173]; nessun atto comunale con importi (F174 non ne contiene). Tentativo 1 di 3.
 
 ### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
 - Capitoli: 7
@@ -302,6 +306,31 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
 - Assunzione provvisoria: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
+- Avanzamento (C7.2): nessun documento originale TEHA-A2A o metodo IDA letto. Tentativo 1 di 3.
+
+### A050 · Campus K2: cifre divergenti su potenza e addetti
+- Capitoli: 7, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: conciliare F169 (giugno 2026) e F025 (agosto 2026): potenza, definizione, addetti e durata del cantiere.
+- Assunzione provvisoria: mostrare entrambe le versioni, datate e attribuite al proponente.
+
+### A051 · Ripartizione del costo per MW e spesa che resta in Italia
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: fonte con le quote di edificio, impianti e apparati IT e con il contenuto locale o importato.
+- Assunzione provvisoria: nessuna stima della quota che resta in Italia.
+
+### A052 · Agevolazioni: applicabilità ai beni dei data center
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: testo del DI 7/5/2026 e allegato dei beni [F170]; regime di accise ed energivori per i data center.
+- Assunzione provvisoria: descrivere la misura generale senza affermare che si applichi ai data center.
 
 ## Risolti
 

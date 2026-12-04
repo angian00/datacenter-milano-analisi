@@ -33,5 +33,9 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | www.legislazionetecnica.it | `robots_disallowed` (2026-12-04) | circolare 2/E (F162); A048 | da verificare (non è un permesso; non aggirare) |
 | www.agenziaentrate.gov.it | `client_error` (2026-12-04) | circolare 2/E (F162); A048 | da verificare |
 | goodjobsfirst.org | `client_error` (2026-12-04) | F160; A047 | da verificare |
+| turnerandtownsend.com | `client_error` (2026-12-04) | indice dei costi; capitolo 7 | da verificare |
+| www.nber.org (PDF w35194) | `client_error` (2026-12-04) | F158 | da verificare |
+| www.fiscooggi.it | `client_error` (2026-12-04) | imbullonati; A048 | da verificare |
+| documenti.camera.it / temi.camera.it | `client_error` e `SERVER_ERROR` (2026-12-04) | dossier DL 21/2026; capitoli 7, 8 | da verificare |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.
