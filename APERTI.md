@@ -79,6 +79,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: una fonte primaria; il valore viene da stampa (F006).
 - Assunzione provvisoria: non usarla come dato; riportarla solo come [O] attribuita.
 - Aggiornamento (C2.2): valori vicini ma diversi per le richieste totali (95,38, 95,9, 96 GW a date diverse; vedi `report/capitolo_2/confronto.md`). Serve la serie primaria di Terna, con le richieste ritirate.
+- Avanzamento (C8.2): Terna, in un documento di audizione presso ARERA, indica circa 100 GW di richieste per data center (F105, data non esplicita). È una fonte diretta del gestore, ma non la serie con le richieste ritirate.
 
 ### A008 · Approvazione delle linee di indirizzo regionali (F014)
 - Capitoli: 8, 9
@@ -105,6 +106,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: atti del regolatore e del ministero sulla flessibilità del carico e sulle connessioni.
 - Assunzione provvisoria: nel capitolo la flessibilità resta un'ipotesi [S] dichiarata.
 - Avanzamento (C8.1): nessun atto ARERA o Terna sulle connessioni dei data center identificato (F100 non pertinente); tentativo 1 di 3. Da cercare: DL 21/2026 oltre l'art. 8, proposta di modifica del Codice di Rete.
+- Avanzamento (C8.2): delibera ARERA 12/2026/R/eel sulla modulazione dei prelievi, non specifica per data center (F107); proposte di Terna (F105) e IDA (F106) sulle connessioni; DL 21/2026, solo metadati (F108). Non letti: decreto sulla saturazione virtuale annunciato dalla stampa a settembre 2026, articoli del DL 21/2026, delibere ARERA 2026 trovate in ricerca (300, 408, 434). Dossier Camera non accessibile (ROBOTS_UNREACHABLE, non aggirato). Tentativo 2 di 3.
 
 ### A011 · Documenti diretti dei comitati e delle associazioni
 - Capitoli: 9
@@ -115,6 +117,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Perché: nel pilota le posizioni dei proponenti hanno fonti dirette, quelle dei comitati vengono da articoli: squilibrio da correggere.
 - Assunzione provvisoria: attribuire come [O] con la testata come fonte e dichiararlo.
 - Avanzamento (R3): un comunicato diretto di un ente locale (Zibido, F047); nessun documento diretto di comitati.
+- Avanzamento (C8.2): documenti diretti di Legambiente Lombardia (F113) e ANCI Lombardia (F114); comitati e Cgil ancora solo via stampa.
 
 ### A014 · Atti sui programmi strategici (Vantage e altri)
 - Capitoli: 10
@@ -132,6 +135,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
 - Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
 - Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
+- Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -209,6 +213,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: recepimento italiano dell'art. 12 della direttiva 2023/1791 (FAQ MASE individuata, non letta); stato al Senato e articolato della delega (F098); versione ufficiale e vigente delle linee guida MASE sulla valutazione ambientale (F099); posizioni dirette di operatori (IDA) e di ANCI sul quadro di regole.
 - Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
+- Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
 
 ## Risolti
 

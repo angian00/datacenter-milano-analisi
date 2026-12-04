@@ -24,3 +24,9 @@ Nessuna bozza in questo blocco. Perimetro (PROGETTO.md): norme e procedure UE, i
 
 - C8.2: colmare Q5, Q7, recepimento e delega (massimo 10 fonti); confronto delle posizioni in `confronto.md`.
 - C8.3: bozza. C8.4: controllo cifre e revisione. C8.5: chiusura e riepilogo.
+
+## Esito C8.2 (2026-12-04)
+
+- 10 fonti nuove (F105-F114); confronto in `confronto.md`, con la struttura proposta per la bozza.
+- Da non citare: "Reg. (UE) 2024/264" in F111 (probabile errore di lettura).
+- F096 scrive "superiore a 500 kW", F008 "almeno 500 kW": usare il testo dell'atto (F008).

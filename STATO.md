@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C8.1 completato)
+Ultimo aggiornamento: 2026-12-04 (C8.2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 03:04 (blocco C8.2). (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -27,7 +27,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C2.3 (2026-12-04): bozza `report/capitolo_2/capitolo_2.md` (circa 3.500 parole, sezioni 2.1-2.10, sotto-agente `opus`); calcoli [S] in `scenari/capitolo_2_calcoli.json`; nessuna fonte nuova.
 - [x] C2.4 (2026-12-04): controllo cifre (`report/capitolo_2/controllo_cifre.md`: 13 calcoli [S] corretti, corrette etichette, attribuzioni e un confronto tra grandezze diverse) e revisione (`revisione.md`, circa 3.860 parole), due sotto-agenti `opus`; riepilogo di fine capitolo inviato. CAPITOLO 2 CHIUSO, con marcatori aperti (non bloccanti) e scelte editoriali in A024.
 - [x] C8.1 (2026-12-04): domande e copertura in `report/capitolo_8/piano.md`; fonti F095-F100, F102-F104 (9; F101 non usato); voce A025, aggiornate A005, A008, A010, A016.
-- **Prossimo: blocco C8.2** (capitolo 8): colmare Q5 (connessione alla rete, A010), Q7 (posizioni da fonti dirette), recepimento art. 12 e stato della delega (A025); massimo 10 fonti; confronto in `report/capitolo_8/confronto.md` (sotto-agente `opus`).
+- [x] C8.2 (2026-12-04): 10 fonti (F105-F114) su connessione, recepimento, delega e posizioni dirette; confronto in `report/capitolo_8/confronto.md` (sotto-agente `opus`); aggiornate A007, A010, A011, A015, A025.
+- **Prossimo: blocco C8.3** (capitolo 8): bozza `report/capitolo_8/capitolo_8.md` (sotto-agente `opus`) sulla base di `confronto.md` e delle schede; nessuna fonte nuova.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -94,6 +95,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-03 22:04 (C1.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Quattro sotto-agenti `general-purpose` richiesti con modello `haiku` (tre in parallelo, poi uno): parametro accettato, tutti conclusi; modello effettivo non verificabile; circa 307k token, 68 chiamate strumento. 9 fonti registrate (una decima scheda, solo metadati e superata, eliminata). Non leggibili: EUR-Lex direttiva 2023/1791 (limite di richieste, poi solo metadati), PDF JRC (rifiutato), pagina Tier di Uptime (bloccata dal sistema di permessi, non aggirata). Nessun errore di limite di utilizzo del piano.
 - [x] 2026-12-03 22:34-22:48 (C1.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Tre sotto-agenti richiesti con `haiku` (uno dichiara Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 320k token, 73 chiamate strumento. 10 fonti nuove (al tetto). Il sistema di permessi ha rifiutato varie pagine (BOE F008, Normattiva, IEA-4E, PDF GU, pagina EUR-Lex /ita, URL Terna con www): non aggirate; per F062 usato l'URL senza www restituito da WebSearch e per il Reg. 2024/1364 un documento ufficiale del Consiglio. normelombardia rifiuta la richiesta. Un comando shell del coordinatore è andato in timeout (redirezione in attesa di input), senza effetti. Nessun errore di limite di utilizzo.
 - [x] 2026-12-03 23:06 (C1.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` per la bozza (dichiara Opus 5.5; non verificabile dal coordinatore); circa 106k token, 8 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+
+- [x] 2026-12-04 (C8.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile; circa 321k token, 57 chiamate strumento. 10 fonti nuove (al tetto). Non accessibile: dossier Camera sul DL 21/2026 (ROBOTS_UNREACHABLE, non aggirato). Nessun errore di limite.
 
 ## Note
 
