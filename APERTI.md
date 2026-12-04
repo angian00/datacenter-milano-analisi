@@ -265,3 +265,51 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 ## Verifiche di piattaforma (non sono punti del libro)
 
 Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a un Project, il massimo di esecuzioni del piano Pro e il modello effettivo dei sotto-agenti: vedi `report/rapporto_finale_pilota.md`.
+
+### A029 · Definizioni di prelievo, consumo e WUE
+- Capitoli: 4, 10, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: testo ufficiale di EN 50600-4-9 o ISO/IEC 30134-9 (oggi solo anteprima, F115); definizione normativa di prelievo. La pagina ISO è stata bloccata dai permessi, non aggirata.
+- Assunzione provvisoria: definizioni operative di F117 e F115, dichiarate; WIN del Reg. 2024/1364 (F008) tenuto distinto.
+
+### A030 · PUE e WUE per tecnologia di raffreddamento
+- Capitoli: 4, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
+- Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
+
+### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
+- Assunzione provvisoria: fabbisogno per progetto "non verificato".
+
+### A032 · Denominatore idrico di Lombardia e Milano
+- Capitoli: 4, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.
+- Assunzione provvisoria: solo uso potabile (F125, 2024), sempre dichiarato.
+
+### A033 · Regole su derivazioni, falda e restituzione del calore
+- Capitoli: 4, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
+- Assunzione provvisoria: descrivere solo competenze e soglie di F121.
+
+### A034 · Recupero del calore: stato dei progetti milanesi
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
+- Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
