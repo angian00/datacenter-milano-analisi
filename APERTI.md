@@ -77,12 +77,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 5
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) L.R. 11/2026 letta su copia non ufficiale (F173): [D] con marcatore A015, come ora, o [D via copia non ufficiale] con meno dettaglio sugli articoli fino al BURL; (2) modifiche di novembre note solo dalla stampa («300%», «500%»): nel corpo, come ora, o in un riquadro «in attesa del testo»; (3) rapporto di Settimo Milanese (circa 1.930 m² di lotto per MWe): caso singolo in §5.3, come ora, o rimozione; (4) tesi delle procedure per progetto rafforzata dalla revisione con strumenti normativi (rilevanza sovracomunale oltre 10 MW, criteri STTM), che è una nostra ricostruzione: tenerla o ridurla alle posizioni dichiarate; (5) studio di Phoenix sul calore di superficie: nel testo come ipotesi, come ora, o in nota fino a studi in clima temperato. Dettagli in `report/capitolo_5/revisione.md`.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
 - Decisioni voce per voce: (1) L.R. 11/2026 su copia non ufficiale (F173): [D] con marcatore A015, e nota che il testo è una copia non ufficiale fino al BURL; (2) modifiche di novembre note solo dalla stampa: in nota («in attesa del testo»), non nel corpo; (3) Settimo Milanese (circa 1.930 m² di lotto per MWe): resta caso singolo in §5.3, con nota sul limite; (4) tesi delle procedure per progetto: resta, con nota che è una nostra ricostruzione sugli strumenti normativi e va distinta dalle posizioni dichiarate; (5) studio di Phoenix sul calore di superficie: solo in nota, come ipotesi fino a studi in clima temperato.
 - Applicazione: blocco NOTE del capitolo (vedi `STATO.md`); poi portare la voce a `risolto`.
+- Esito (2026-12-04/05, NOTE-5): applicate le cinque decisioni; 48 note in `report/capitolo_5/capitolo_5.md`.
 
 ### A063 · Lunghezza dei capitoli
 - Capitoli: tutti
