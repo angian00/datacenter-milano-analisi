@@ -1,0 +1,232 @@
+{
+  "descrizione": "Calcoli [S] del capitolo 2 (bozza C2.3, 2026-12-04). Ogni risultato è arrotondato come nel testo.",
+  "calcoli": [
+    {
+      "id": "C2-quota-Terna-2030",
+      "formula": "consumo_DC_2030 / fabbisogno_nazionale_2030",
+      "parametri": {
+        "consumo_DC_2030_TWh": 11,
+        "fabbisogno_nazionale_2030_TWh": 362
+      },
+      "fonte": "F003",
+      "risultati": {
+        "quota": 0.03
+      }
+    },
+    {
+      "id": "C2-BCG-denominatori-impliciti",
+      "formula": "consumo / quota dichiarata; consumo / fabbisogno Terna",
+      "parametri": {
+        "consumo_oggi_TWh": 4,
+        "quota_oggi": 0.013,
+        "consumo_2030_TWh": [
+          10,
+          20
+        ],
+        "quota_2030": [
+          0.05,
+          0.1
+        ],
+        "fabbisogno_2030_Terna_TWh": 362,
+        "fabbisogno_2024_Terna_TWh": 312
+      },
+      "fonte": "F079, F003",
+      "risultati": {
+        "denominatore_implicito_oggi_TWh": 308,
+        "denominatore_implicito_2030_TWh": 200,
+        "quota_2030_su_362_TWh": [
+          0.028,
+          0.055
+        ]
+      }
+    },
+    {
+      "id": "C2-BCG-moltiplicatori",
+      "formula": "GW_IT_2030 / GW_IT_oggi; (GW_IT_globale_2030 / GW_IT_globale_2025)^(1/5) - 1",
+      "parametri": {
+        "GW_IT_oggi": 0.6,
+        "GW_IT_2030": [
+          1.2,
+          1.7,
+          1.9
+        ],
+        "globale_2025_GW_IT": 70,
+        "globale_2030_GW_IT": 168
+      },
+      "fonte": "F079",
+      "risultati": {
+        "moltiplicatori_Italia": [
+          2.0,
+          2.8,
+          3.2
+        ],
+        "crescita_media_annua_globale": 0.191
+      }
+    },
+    {
+      "id": "C2-PoliMi-quote",
+      "formula": "MW_IT_Milano / MW_IT_Italia; MW_IT_2028 / MW_IT_2025",
+      "parametri": {
+        "Milano_2025": 414,
+        "Italia_2025": 609,
+        "Milano_2028_best": 1109,
+        "Italia_2028_best": 1483
+      },
+      "fonte": "F091, F018",
+      "risultati": {
+        "quota_Milano_2025": 0.68,
+        "quota_Milano_2028": 0.748,
+        "moltiplicatore_2025_2028": 2.44
+      }
+    },
+    {
+      "id": "C2-QualEnergia-PUE-implicito",
+      "formula": "TWh / (GW_IT * 8,76 * utilizzo)",
+      "parametri": {
+        "TWh_2030": 14,
+        "GW_IT_2030": 2.0,
+        "utilizzo": 0.6
+      },
+      "fonte": "F090",
+      "risultati": {
+        "energia_IT_TWh": 10.5,
+        "PUE_implicito": 1.33
+      }
+    },
+    {
+      "id": "C2-totale-richieste-da-quote-regionali",
+      "formula": "GW_regione / quota_regione",
+      "parametri": {
+        "Piemonte_GW": 13.13,
+        "Piemonte_quota": 0.137,
+        "Lazio_GW": 11.79,
+        "Lazio_quota": 0.123
+      },
+      "fonte": "F035",
+      "risultati": {
+        "totale_da_Piemonte_GW": 95.8,
+        "totale_da_Lazio_GW": 95.9
+      }
+    },
+    {
+      "id": "C2-quote-richieste-maggio-2025",
+      "formula": "GW_area / GW_Italia",
+      "parametri": {
+        "Italia_GW": 44,
+        "Lombardia_GW": 26.25,
+        "area_Milano_GW": 12.93
+      },
+      "fonte": "F002",
+      "risultati": {
+        "quota_Lombardia": 0.597,
+        "quota_area_Milano": 0.294
+      }
+    },
+    {
+      "id": "C2-avanzamento-richieste-2024",
+      "formula": "(GW_in_realizzazione + GW_in_esercizio) / GW_richiesti",
+      "parametri": {
+        "in_realizzazione_GW": 0.6,
+        "in_esercizio_GW": 0.17,
+        "richiesti_GW": 30
+      },
+      "fonte": "F012",
+      "risultati": {
+        "quota_realizzazione_o_esercizio": 0.026,
+        "quota_esercizio": 0.006
+      }
+    },
+    {
+      "id": "C2-Georgia-Power",
+      "formula": "MW_rimossi / MW_previsti",
+      "parametri": {
+        "rimossi_MW": 5445,
+        "previsti_MW": 12135
+      },
+      "fonte": "F078 (riportato)",
+      "risultati": {
+        "quota_rimossa": 0.449
+      }
+    },
+    {
+      "id": "C2-moltiplicatori-previsioni",
+      "formula": "valore_finale / valore_iniziale",
+      "parametri": {
+        "IEA_2024_TWh": 415,
+        "IEA_2030_TWh": 945,
+        "LBNL_2023_TWh": 176,
+        "LBNL_2028_TWh": [
+          325,
+          580
+        ]
+      },
+      "fonte": "F001, F019",
+      "risultati": {
+        "IEA": 2.28,
+        "LBNL": [
+          1.85,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "C2-Istat-IA",
+      "formula": "quota_2025 / quota_2024",
+      "parametri": {
+        "quota_2025": 16.4,
+        "quota_2024": 8.2
+      },
+      "fonte": "F084",
+      "risultati": {
+        "moltiplicatore": 2.0
+      }
+    },
+    {
+      "id": "C2-quote-2030-su-Terna",
+      "formula": "TWh_2030 / 362",
+      "parametri": {
+        "TWh_2030": [
+          10,
+          11,
+          14,
+          20
+        ],
+        "fabbisogno_2030_TWh": 362
+      },
+      "fonte": "F003, F079, F090",
+      "risultati": {
+        "quote": [
+          0.028,
+          0.03,
+          0.039,
+          0.055
+        ]
+      }
+    },
+    {
+      "id": "C2-quote-consumo-attuale",
+      "formula": "TWh / 312 (domanda 2024); quota USA / quota mondo",
+      "parametri": {
+        "TWh_min_IDA": 0.5,
+        "TWh_BCG": 4,
+        "domanda_2024_TWh": 312,
+        "quota_USA": [
+          0.044,
+          0.047
+        ],
+        "quota_mondo": 0.015
+      },
+      "fonte": "F009, F079, F003, F001, F019, F063",
+      "risultati": {
+        "quote_Italia": [
+          0.0016,
+          0.0128
+        ],
+        "rapporto_USA_mondo": [
+          2.9,
+          3.1
+        ]
+      }
+    }
+  ]
+}
