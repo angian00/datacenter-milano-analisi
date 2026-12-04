@@ -4,7 +4,7 @@ Ultimo aggiornamento: 2026-12-04 (NOTE-2 completato: note del capitolo 2)
 
 ## Esecuzione in corso
 
-Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+dal 2026-12-04 21:05. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
