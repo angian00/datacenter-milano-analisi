@@ -10,7 +10,7 @@ Nessuna bozza in questo blocco. Le coperture si basano sulle schede, in gran par
 | Q4. Quale denominatore idrico per Lombardia e Milano? | F125, F118, F120 | parziale | prelievi per tutti gli usi in Lombardia; volume annuo e anno per Milano; livello della falda (A032) |
 | Q5. Quali regole su derivazioni, falda, scarichi termici? | F119, F121, F097, F008 | scarsa | R.R. 2/2006, DGR 3768/2025, condizioni sul calore restituito, criteri della L.R. 11/2026 (A033) |
 | Q6. Che cosa si può fare con il calore di scarto? | F122, F123 | parziale | stato di Avalon 3; altri accordi (A2A-Equinix); distanza e costi (A034) |
-| Q7. Posizioni | F009, F046, F048, F113, F124 | squilibrata | documenti diretti critici sull'acqua (A011); posizioni dirette di operatori su acqua e calore |
+| Q7. Posizioni | F009, F017, F046, F048, F113 | squilibrata | documenti diretti critici sull'acqua (A011); posizioni dirette di operatori su acqua e calore |
 
 ## Convenzioni provvisorie (A029)
 
@@ -23,7 +23,7 @@ Nessuna bozza in questo blocco. Le coperture si basano sulle schede, in gran par
 - Non applicare a Milano i valori WUE ed EWIF statunitensi di F117 come dati: solo scenari [S] con intervalli.
 - F118: il volume di Milano è senza anno; il totale di circa 202 Mm³ è un calcolo per differenza [S].
 - F122: cifre previsionali del 2024; "2,5 MWt annui" è un'espressione impropria della fonte (potenza, non energia). Nessun rapporto MWt/MW nel testo finché la base dei 3,2 MW non è definita.
-- F124: solo posizioni; le cifre non si usano.
+- F017 (con integrazione C4.1): solo posizioni; le cifre non si usano.
 - F120: situazione di ottobre 2026, non una media annua.
 
 ## Blocchi successivi
