@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-04 (C5.1 completato)
+Ultimo aggiornamento: 2026-12-04 (C5.2 completato)
 
 ## Esecuzione in corso
 
-dal 2026-12-04 11:04. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Nessuna. (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
 ## Fase corrente
 
@@ -43,7 +43,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C7.3 (2026-12-04): bozza `report/capitolo_7/capitolo_7.md` (sezioni 7.1-7.11, circa 3.300 parole di testo, sotto-agente `opus`); 22 calcoli [S] in `scenari/capitolo_7_calcoli.json`; voce nuova A053; nessuna fonte nuova.
 - [x] C7.4 (2026-12-04): controllo cifre (`report/capitolo_7/controllo_cifre.md`) e revisione (`revisione.md`, circa 3.600 parole), due sotto-agenti `opus` in sequenza; voce A054; riepilogo di fine capitolo inviato. CAPITOLO 7 CHIUSO, con marcatori aperti (non bloccanti).
 - [x] C5.1 (2026-12-04): domande e copertura in `report/capitolo_5/piano.md`; fonti F175-F184 (10, al tetto); voci A055-A059.
-- **Prossimo: blocco C5.2** (capitolo 5): al massimo 10 fonti secondo le priorità di `report/capitolo_5/piano.md`, poi confronto in `report/capitolo_5/confronto.md` (sotto-agente `opus`).
+- [x] C5.2 (2026-12-04): fonti F185-F194 (10, al tetto); confronto in `report/capitolo_5/confronto.md` (sotto-agente `opus`, circa 2.450 parole); note in A005, A055-A059.
+- **Prossimo: blocco C5.3** (capitolo 5): bozza `report/capitolo_5/capitolo_5.md` (sotto-agente `opus`) a partire da `piano.md` e `confronto.md`, seguendo le priorità in fondo al confronto; eventuali calcoli [S] in `scenari/capitolo_5_calcoli.json`; nessuna fonte nuova.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -118,6 +119,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 08:35 (C7.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 244k token, 48 chiamate strumento. 10 fonti nuove. Non letti, non aggirati: legislazionetecnica.it (robots), agenziaentrate.gov.it, goodjobsfirst.org (client_error). Nessun errore di limite.
 - [x] 2026-12-04 10:04 (C7.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 273k token, 62 chiamate strumento. WebFetch respinti con PROVENANCE_REQUIRED su biblus.acca.it e www.fondazioneifel.it, non aggirati, aggiunti a `fonti/domini_da_approvare.md`. 0 fonti nuove, nessun errore di limite.
 - [x] 2026-12-04 10:34 (C5.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` (dichiarano Haiku 5.5; non verificabile dal coordinatore); circa 236k token, 52 chiamate strumento. 10 fonti nuove (al tetto). Non letto, non aggirato: rapporto SNPA completo (client_error). `opus` non usato (blocco di raccolta). Nessun errore di limite.
+- [x] 2026-12-04 11:10 (C5.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Tre sotto-agenti `general-purpose` richiesti con `haiku` e uno con `opus` (dichiara Opus 5.5; modelli non verificabili dal coordinatore); circa 324k token, 54 chiamate strumento. Nessun WebFetch respinto per permessi; `client_error` sul portale VIA va.mite.gov.it (annotato in `fonti/domini_da_approvare.md`). `controlla_aperti.py` eseguito senza `--blocca` (nessun PDF o Artifacts).
 
 ## Note
 

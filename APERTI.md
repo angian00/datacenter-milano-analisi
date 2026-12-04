@@ -98,6 +98,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: il testo delle modifiche, non trovato nel pilota.
 - Assunzione provvisoria: non citarle come fatto; riportarle solo se attribuite a una fonte.
 - Avanzamento (C8.1): la stampa (F104, Open, 1/12/2026) riferisce l'approvazione in Consiglio (41-24-2) e i contenuti principali; data della seduta e testo non verificati. Tentativi: BURL ancora non letto.
+- Note: C5.2 (2026-12-04): F194 (IDA, 27/10) commenta modifiche «appena approvate», mentre F021 (stampa) colloca il voto del Consiglio sulle modifiche al 30/11: passaggio non identificato. La base di «300%/500%» (F021, F104) è ambigua: non scrivere «triplicato». Vedi `report/capitolo_5/confronto.md`.
 
 ### A006 · Punta di carico 2026 e valori della Lombardia
 - Capitoli: 3
@@ -361,6 +362,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
 - Assunzione provvisoria: usare Lombardia e Italia; dire che il dato milanese non è verificato.
+- Note: C5.2: dato di Città metropolitana e comune di Milano non trovato (F185 non lo contiene). La differenza «nel 2024» / «2023-2024» sembra di dicitura (F177 etichetta allo stesso modo il consumo lombardo): da confermare.
 - Risposta:
 
 ### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
@@ -370,6 +372,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: per i progetti della rassegna, superficie di lotto, coperta e impermeabilizzata, MW IT o di prelievo, uso precedente dell'area (agricolo o dismesso), da studi ambientali, VIA o atti comunali.
 - Assunzione provvisoria: nessun valore medio di superficie per MW; solo casi singoli con definizioni.
+- Note: C5.2: casi parziali da stampa o fonti di parte (F188-F191); fascicoli VIA MASE 8791, 10977, 11503, 11715 in `client_error`. Nessuna superficie per MW utilizzabile.
 - Risposta:
 
 ### A057 · Stato della variante STTM 3 e delle regole sulla localizzazione
@@ -379,6 +382,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: data di adozione e approvazione della variante (F178), tavola «aree idonee», coordinamento con la L.R. 11/2026 (F173, vedi A005), norme del Parco Agricolo Sud.
 - Assunzione provvisoria: descrivere la variante come adottata, approvazione non verificata.
+- Note: C5.2: F186 (album cartografico, tav. 16 solo legenda; decreto con numero e data in bianco). Approvazione non verificata. Da chiarire anche il dato sui parcheggi: 20% (F178) rispetto a riduzione 50-75% (F173).
 - Risposta:
 
 ### A058 · Rumore e calore locale: norme ed evidenze
@@ -388,6 +392,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: norma italiana sui limiti acustici citati in F183 (testo primario), un secondo caso di valutazione acustica, studi sul calore locale con misure dell'aria in climi temperati.
 - Assunzione provvisoria: presentare F183 e F184 come casi singoli, non generalizzabili.
+- Note: C5.2: nessuna fonte nuova.
 - Risposta:
 
 ### A059 · Posizioni dirette su suolo e localizzazione
@@ -397,6 +402,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
 - Assunzione provvisoria: attribuire le posizioni riportate dalla stampa come tali.
+- Note: C5.2: trovati CIA Lombardia (F192), Legambiente (F193), IDA 2026 (F194), Parco Sud (F187), in parte via stampa. Coldiretti non trovato; originali di CIA e Legambiente non letti.
 - Risposta:
 
 ## Risolti
