@@ -1,6 +1,6 @@
 # Capitolo 4. Acqua, raffreddamento e calore di scarto
 
-*Bozza rivista del 4 dicembre 2026 (C4.4). Base: schede in `fonti/schede/` e `confronto.md`, quasi tutte da letture parziali; norme tecniche solo in anteprima. Calcoli [S] in `scenari/capitolo_4_calcoli.json` (`scripts/scenario_acqua.py`).*
+*Bozza rivista del 4 dicembre 2026 (C4.4); avvertenze spostate in nota nel blocco NOTE-4. Base: schede in `fonti/schede/` e `confronto.md`.[^c4-letture] Calcoli [S] in `scenari/capitolo_4_calcoli.json` (`scripts/scenario_acqua.py`).*
 
 Etichette: [D] dato su fonte (anche [D via stampa]); [S] calcolo nostro; [O] posizione o previsione attribuita (anche le cifre dei comunicati dei proponenti). [Fxxx] rimanda a `fonti/registro.csv`, ⟦DA CONFERMARE: Axxx⟧ ad `APERTI.md`.
 
@@ -20,24 +20,24 @@ In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo
 
 Le tre grandezze non si sommano né si confrontano senza dirlo: un impianto può prelevare molta acqua e consumarne poca.
 
-**Il WUE.** Nella norma EN 50600-4-9 l'indicatore di efficienza idrica (*Water Usage Effectiveness*, WUE) è il consumo d'acqua del data center diviso l'energia delle apparecchiature IT, in MWh [D, F115]; la definizione è letta solo da un'anteprima ospitata da un terzo e la definizione normativa di prelievo non è stata trovata. Il Regolamento delegato (UE) 2024/1364 usa lo stesso nome per WUE = WIN/EIT, dove WIN è l'acqua **in ingresso** [D, F008]. Il WUE «europeo» include quindi l'acqua che rientra in fognatura o in falda, quello «di consumo» no: i due non si confrontano. Qui WUE significa consumo diretto in litri per kWh di energia IT (L/kWh IT). La definizione del rapporto universitario commissionato da WWF Italia (litri per «kWh elettrico», senza dire se IT o totale) non si usa [D, F127].
+**Il WUE.** Nella norma EN 50600-4-9 l'indicatore di efficienza idrica (*Water Usage Effectiveness*, WUE) è il consumo d'acqua del data center diviso l'energia delle apparecchiature IT, in MWh [D, F115].[^c4-en50600] Il Regolamento delegato (UE) 2024/1364 usa lo stesso nome per WUE = WIN/EIT, dove WIN è l'acqua **in ingresso** [D, F008]. Il WUE «europeo» include quindi l'acqua che rientra in fognatura o in falda, quello «di consumo» no: i due non si confrontano. Qui WUE significa consumo diretto in litri per kWh di energia IT (L/kWh IT). La definizione del rapporto universitario commissionato da WWF Italia (litri per «kWh elettrico») non si usa [D, F127].[^c4-wwf]
 
 **Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica della generazione (EWIF, litri per kWh generato) [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
 
-**Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008]. Non è stato letto alcun aggregato italiano sull'acqua, né le linee guida tecniche del Centro comune di ricerca (JRC) collegate ⟦DA CONFERMARE: A016⟧. Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126]; il denominatore di questa tabella non è indicato nella scheda.
+**Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008] ⟦DA CONFERMARE: A016⟧.[^c4-aggregato] Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126].[^c4-coc-denominatore]
 
 ## 4.3 Tecnologie di raffreddamento: lo scambio tra elettricità e acqua
 
-Il modo in cui si porta fuori il calore delle apparecchiature IT decide quanta acqua e quanta elettricità servono. I valori della tabella vengono da sistemi, climi e perimetri diversi e non sono valori milanesi ⟦DA CONFERMARE: A030⟧.
+Il modo in cui si porta fuori il calore delle apparecchiature IT decide quanta acqua e quanta elettricità servono. La tabella riassume le classi trattate dalle fonti ⟦DA CONFERMARE: A030⟧.[^c4-tab-classi]
 
-| Classe | WUE diretto (L/kWh IT) | PUE o energia | Fonte e perimetro |
+| Classe[^c4-economizzatore] | WUE diretto (L/kWh IT) | PUE o energia | Fonte e perimetro |
 |---|---|---|---|
 | Aria o liquido a secco (dry cooler) | circa 0 | aria a secco: PUE 1,25-1,40; liquido a secco: 1,07-1,08 (solo raffreddamento) | F129, sintesi USA; F128, simulazione |
 | Ibrido, assistito da evaporazione | 0,30-1,50 | non riportato | F129, sintesi USA |
 | Liquido con torre a circuito chiuso | 0,38-2,63 secondo il clima | 1,07-1,08 (solo raffreddamento) | F128, simulazione in 57 città |
 | Torre evaporativa | 1,99-4,00 | non riportato | F129, 15 zone climatiche USA |
 
-Il PUE (*Power Usage Effectiveness*) è il rapporto tra energia totale del sito ed energia IT [D, F008]. I PUE di F128 riguardano solo il raffreddamento simulato di un modulo da 10 kW IT; per F129 il perimetro non è indicato. Il PUE di 1,07 di F128 non contraddice quindi le medie autodichiarate tra 1,81 e 1,89 nei 288 siti europei del 2017, che non mostrano differenze nette tra raffreddamento ad aria, ad acqua e senza free cooling [D, F126].
+Il PUE (*Power Usage Effectiveness*) è il rapporto tra energia totale del sito ed energia IT [D, F008]. I PUE di F128 riguardano solo il raffreddamento simulato di un modulo da 10 kW IT.[^c4-pue-f129] Il PUE di 1,07 di F128 non contraddice quindi le medie autodichiarate tra 1,81 e 1,89 nei 288 siti europei del 2017, che non mostrano differenze nette tra raffreddamento ad aria, ad acqua e senza free cooling [D, F126].
 
 Tre risultati sono coerenti tra le fonti, almeno in senso qualitativo [S, F128, F129, F117]:
 
@@ -45,7 +45,7 @@ Tre risultati sono coerenti tra le fonti, almeno in senso qualitativo [S, F128, 
 - **il raffreddamento a liquido riduce l'energia di raffreddamento** del 25-56% rispetto all'aria nelle condizioni simulate [D, risultato di modello, F128] e, secondo il gestore di un sito di calcolo statunitense, consente 60 kW per rack o più [D, capacità dichiarata, F057];
 - **il clima pesa quanto la tecnologia**: nella stessa simulazione la torre a circuito chiuso va da 0,38 a 2,63 L/kWh IT secondo la città [D, F128]; nello stesso impianto il WUE varia da 1,3 a 2,5 L/kWh tra le stagioni [D, F129].
 
-Con il liquido lo scambio si attenua: nella simulazione il sistema a secco ha un PUE più basso di quello evaporativo nel 75,6% delle combinazioni, con differenze piccole (PUE mediano 1,075 contro 1,083, solo raffreddamento) [D, F128]. La scheda non dice quali combinazioni formino il denominatore del 75,6%, né il meccanismo; un'ipotesi del modello sfavorisce l'evaporativo (pompa a spruzzo della torre sempre in funzione, scelta che gli autori dichiarano cautelativa) [D, F128]. Il risultato riguarda solo piastre fredde monofase, esclude l'acqua indiretta [D, F128] e non si estende al raffreddamento ad aria. Nessuna fonte tratta il clima padano: F128 cita due stazioni italiane, a Roma e in Sicilia, senza analisi specifica.
+Con il liquido lo scambio si attenua: nella simulazione il sistema a secco ha un PUE più basso di quello evaporativo nel 75,6% delle combinazioni, con differenze piccole (PUE mediano 1,075 contro 1,083, solo raffreddamento) [D, F128].[^c4-756] Il risultato riguarda solo piastre fredde monofase, esclude l'acqua indiretta [D, F128] e non si estende al raffreddamento ad aria.[^c4-clima-padano]
 
 ## 4.4 Quanta acqua: che cosa dicono le fonti
 
@@ -54,9 +54,9 @@ Gli esempi più completi riguardano gli Stati Uniti al 2030 [D, esempio illustra
 - scenario alto: raffreddamento ad aria con rigetto evaporativo, WUE 2,5 L/kWh IT, PUE 1,75, EWIF 7,6;
 - scenario basso: rack a liquido, WUE 0,22 L/kWh IT, PUE 1,04, EWIF 1,11.
 
-Gli autori indicano che il risultato complessivo varia di oltre 20 volte tra le ipotesi [D, F117]. In entrambi gli esempi il prodotto PUE per EWIF (13,3 e 1,15) è circa cinque volte il WUE diretto [S, C4-F117-indiretta-su-diretta]. Due limiti: l'unità dell'EWIF non è esplicita nel testo letto (presumibilmente L/kWh generato), e non è verificato se misuri consumo o prelievo; il valore alto, 7,6, supera l'intervallo di consumo che lo stesso preprint dà altrove (da 0 a meno di 5 L/kWh) [D, F117]. Il rapporto è quindi omogeneo solo se l'EWIF è di consumo, e dipende dal mix statunitense: per l'Italia non si può ripetere ⟦DA CONFERMARE: A035⟧.
+Gli autori indicano che il risultato complessivo varia di oltre 20 volte tra le ipotesi [D, F117]. In entrambi gli esempi il prodotto PUE per EWIF (13,3 e 1,15) è circa cinque volte il WUE diretto [S, C4-F117-indiretta-su-diretta].[^c4-ewif] Il rapporto dipende dal mix statunitense: per l'Italia non si può ripetere ⟦DA CONFERMARE: A035⟧.
 
-Altri riferimenti: il WUE cumulativo dei grandi operatori (*hyperscale*) va da 0,09 a 1,80 L/kWh [D, F129, da Lei e Masanet; area geografica non indicata nella scheda]; il riempimento iniziale dei circuiti richiede da 468.000 a 1,5 milioni di litri per 100 MW IT [S degli autori, F117]. La parte sull'acqua del rapporto del Lawrence Berkeley National Laboratory (F019) non è stata letta; il rapporto WWF-Università di Padova non riporta valori idrici [D, F127].
+Altri riferimenti: il WUE cumulativo dei grandi operatori (*hyperscale*) va da 0,09 a 1,80 L/kWh [D, F129];[^c4-hyperscale] il riempimento iniziale dei circuiti richiede da 468.000 a 1,5 milioni di litri per 100 MW IT [S degli autori, F117].[^c4-lbnl] Il rapporto WWF-Università di Padova non riporta valori idrici [D, F127].
 
 Per la Lombardia nessuna fonte letta riporta un fabbisogno dichiarato ⟦DA CONFERMARE: A031⟧: gli articoli su Lacchiarella-Zibido e Travagliato riportano solo che residenti e associazioni contestano il consumo d'acqua [O via stampa, F046, F048].
 
@@ -65,33 +65,33 @@ Per la Lombardia nessuna fonte letta riporta un fabbisogno dichiarato ⟦DA CONF
 Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 - **Prelievi per uso potabile, 2024**: Italia 8,87 miliardi di m³, pari a 150 m³ per abitante; Lombardia 1,42 miliardi di m³, il 16,0% del totale nazionale [D, F125; controllo: S, C4-quota-Lombardia-Italia]. Solo uso potabile, misurato come prelievo.
-- **Prelievi per tutti gli usi** (industriali, irrigui, raffreddamento): sono nell'Elaborato 5 del Programma di tutela e uso delle acque (PTUA) 2025, in un archivio di circa 342 MB non letto [D, F119, F132].
-- **Milano**: tutta l'acqua captata dall'acquedotto viene dalla falda, con circa 400 pozzi attivi [D, F118]. Il volume trattato riportato dalla fonte non ha anno di riferimento né denominatore esplicito: non lo usiamo [D, F118].
-- **Stato della risorsa**: al 19 ottobre 2026 i grandi laghi prealpini regolati (Maggiore, Como, Iseo, Idro, Garda) erano tra l'11% (Idro) e il 52% (Iseo) del riempimento [D, F120]. È un'istantanea autunnale, non una media.
+- **Prelievi per tutti gli usi** (industriali, irrigui, raffreddamento): sono nell'Elaborato 5 del Programma di tutela e uso delle acque (PTUA) 2025 [D, F119, F132].[^c4-ptua]
+- **Milano**: tutta l'acqua captata dall'acquedotto viene dalla falda, con circa 400 pozzi attivi [D, F118].[^c4-volume-milano]
+- **Stato della risorsa**: al 19 ottobre 2026 i grandi laghi prealpini regolati (Maggiore, Como, Iseo, Idro, Garda) erano tra l'11% (Idro) e il 52% (Iseo) del riempimento [D, F120].[^c4-laghi][^c4-po]
 
 ## 4.6 Le regole su derivazioni, falda e scarichi
 
 **Concessioni.** Le acque sotterranee sono pubbliche. In Lombardia la Regione rilascia le grandi derivazioni, la Città metropolitana le piccole per il territorio di Milano; per gli usi diversi da idroelettrico e irriguo la soglia di grande derivazione è 100 l/s; le grandi derivazioni industriali hanno concessioni di durata massima di 15 anni [D, F121].
 
-**Scambio termico con la falda.** Il regolamento regionale 2/2006 disciplina l'uso delle acque sotterranee «per scambio termico» e il recupero energetico con pompe di calore [D, F130]. Prevede la reimmissione in falda delle acque usate per lo scambio termico, con deroghe secondo criteri rinviati a una delibera di Giunta non letta; chiede per le concessioni industriali una relazione sui possibili ricicli e nega la concessione se mancano impianti di riciclo quando la destinazione li consente; stabilisce che le acque restituite non modifichino i «parametri chimico-fisici» del corpo ricettore [D, F130]. Nel testo letto non c'è un limite di temperatura per l'acqua restituita, e la versione vigente non è verificata ⟦DA CONFERMARE: A033⟧.
+**Scambio termico con la falda.** Il regolamento regionale 2/2006 disciplina l'uso delle acque sotterranee «per scambio termico» e il recupero energetico con pompe di calore [D, F130]. Prevede la reimmissione in falda delle acque usate per lo scambio termico, con deroghe secondo criteri rinviati a una delibera di Giunta; chiede per le concessioni industriali una relazione sui possibili ricicli e nega la concessione se mancano impianti di riciclo quando la destinazione li consente; stabilisce che le acque restituite non modifichino i «parametri chimico-fisici» del corpo ricettore [D, F130]. Il testo letto non contiene un limite di temperatura per l'acqua restituita ⟦DA CONFERMARE: A033⟧.[^c4-rr2]
 
-**Deflusso ecologico.** La DGR XII/3768 del 13 gennaio 2025 impone di adeguare entro il 31 dicembre 2026 le derivazioni da acque **superficiali** al rilascio del deflusso ecologico [D, F131]; la pagina regionale letta non tratta la falda.
+**Deflusso ecologico.** La DGR XII/3768 del 13 gennaio 2025 impone di adeguare entro il 31 dicembre 2026 le derivazioni da acque **superficiali** al rilascio del deflusso ecologico [D, F131].[^c4-deflusso]
 
-**Norme sui data center.** Le modifiche alla legge regionale 11/2026 votate dal Consiglio regionale comprenderebbero il raffreddamento a circuito chiuso e il recupero del calore [D via stampa, F104] e limiti all'acqua di raffreddamento con eccezioni [D via stampa, F021]; il testo approvato non è stato letto e le due testate lo descrivono in modo diverso ⟦DA CONFERMARE: A005⟧. Secondo un commento legale non registrato, la legge originaria dà priorità a un raffreddamento «ad alta efficienza idrica» e rinvia i criteri alla Giunta (non verificato) ⟦DA CONFERMARE: A015⟧. La bozza delle linee di indirizzo regionali chiede uno studio di fattibilità sul recupero del calore [D, F014] ⟦DA CONFERMARE: A008⟧. Le fonti non definiscono «circuito chiuso» in queste norme: una torre a circuito chiuso può comunque evaporare acqua (§4.3, F128).
+**Norme sui data center.** Le modifiche alla legge regionale 11/2026 votate dal Consiglio regionale comprenderebbero il raffreddamento a circuito chiuso[^c4-circuito-chiuso] e il recupero del calore [D via stampa, F104] e limiti all'acqua di raffreddamento con eccezioni [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c4-lr-modifiche] Secondo un commento legale, la legge originaria dà priorità a un raffreddamento «ad alta efficienza idrica» e rinvia i criteri alla Giunta ⟦DA CONFERMARE: A015⟧.[^c4-commento-legale] La bozza delle linee di indirizzo regionali chiede uno studio di fattibilità sul recupero del calore [D, F014] ⟦DA CONFERMARE: A008⟧.
 
 ## 4.7 Il calore di scarto
 
-**Temperature.** Una rassegna accademica riporta 50-60 °C per il ritorno dei sistemi a liquido e 25-47 °C per l'aria di ritorno, contro 45-55 °C di mandata delle reti di teleriscaldamento; per arrivare alla temperatura di rete servono pompe di calore, che consumano elettricità [D, da studi originali, F123]. Il sito statunitense a liquido di F057 restituisce acqua a circa 38 °C [D, F057], sotto la mandata tipica [S]. Le quote di recupero della letteratura vanno dal 20% al 96% secondo lo studio, spesso senza denominatore [D, F123].
+**Temperature.** Una rassegna accademica riporta 50-60 °C per il ritorno dei sistemi a liquido e 25-47 °C per l'aria di ritorno, contro 45-55 °C di mandata delle reti di teleriscaldamento; per arrivare alla temperatura di rete servono pompe di calore, che consumano elettricità [D, da studi originali, F123]. Il sito statunitense a liquido di F057 restituisce acqua a circa 38 °C [D, F057], sotto la mandata tipica [S]. Le quote di recupero della letteratura vanno dal 20% al 96% secondo lo studio [D, F123].[^c4-quote-recupero]
 
-**Avalon 3 (Milano, Municipio 6).** Secondo il comunicato congiunto A2A-Retelit dell'agosto 2024, il centro avrebbe reso disponibili alla rete di teleriscaldamento 2,5 MW termici, 15 GWh di energia recuperabile in più e il calore per 1.250 famiglie in più, con esercizio previsto nei primi mesi del 2026 [O, previsione dei proponenti, F122]. Se i 15 GWh sono annui (il comunicato non indica periodo né anno di riferimento), a 2,5 MWt corrispondono circa 6.000 ore a piena potenza, il 68% dell'anno [S, C4-F122-ore-equivalenti]: compatibile con un'erogazione quasi continua, ma è un controllo di coerenza tra previsioni, non un dato di esercizio. Lo stato nel 2026 non è verificato ⟦DA CONFERMARE: A034⟧. Il comunicato attribuisce al centro anche 3,2 MW senza dire di quale potenza si tratti (solo la stampa la descrive come potenza elettrica assorbita [D via stampa, F134]): per questo non mettiamo in rapporto i 2,5 MWt con i 3,2 MW.
+**Avalon 3 (Milano, Municipio 6).** Secondo il comunicato congiunto A2A-Retelit dell'agosto 2024, il centro avrebbe reso disponibili alla rete di teleriscaldamento 2,5 MW termici, 15 GWh di energia recuperabile in più e il calore per 1.250 famiglie in più, con esercizio previsto nei primi mesi del 2026 [O, previsione dei proponenti, F122] ⟦DA CONFERMARE: A034⟧.[^c4-avalon-stato] Assumendo 15 GWh all'anno, a 2,5 MWt corrispondono circa 6.000 ore a piena potenza, il 68% dell'anno [S, C4-F122-ore-equivalenti]: compatibile con un'erogazione quasi continua.[^c4-avalon-ore] Il comunicato attribuisce al centro anche 3,2 MW, che non mettiamo in rapporto con i 2,5 MWt.[^c4-avalon-32]
 
-**A2A-Equinix (Settimo Milanese).** Il 2 luglio 2026 A2A ed Equinix hanno firmato un *agreement on terms* per recuperare il calore del campus di Settimo Milanese: «fino a 225 GWh/anno» a regime, quattro pompe di calore per 72 MW complessivi (il comunicato non dice se termici o elettrici), due sistemi di accumulo termico da 6.000 m³ (non chiarito se ciascuno o in totale), circa il 20% in più del calore distribuito dalla rete di Milano [O, previsione dei firmatari, F133]. Il comunicato avverte che i risultati possono differire in modo sostanziale e non dà una data di esercizio [D, F133].
+**A2A-Equinix (Settimo Milanese).** Il 2 luglio 2026 A2A ed Equinix hanno firmato un *agreement on terms* per recuperare il calore del campus di Settimo Milanese: «fino a 225 GWh/anno» a regime, quattro pompe di calore per 72 MW complessivi,[^c4-equinix-72] due sistemi di accumulo termico da 6.000 m³,[^c4-equinix-accumulo] circa il 20% in più del calore distribuito dalla rete di Milano [O, previsione dei firmatari, F133]. Il comunicato avverte che i risultati possono differire in modo sostanziale e non dà una data di esercizio [D, F133].
 
 ## 4.8 Le tesi a confronto
 
 ### Quanta acqua consuma un data center
 
-**La tesi del consumo rilevante, nella versione migliore.** Con raffreddamento evaporativo il WUE diretto arriva a 2-4 L/kWh IT [D, F129]; negli esempi statunitensi l'acqua indiretta della produzione elettrica è circa cinque volte quella diretta [S, C4-F117-indiretta-su-diretta, con i limiti del §4.4]. Il WUE varia con le stagioni [D, F129] e la risorsa può essere scarsa: al 19 ottobre 2026 i grandi laghi prealpini erano tra l'11% e il 52% di riempimento [D, F120]. Residenti e associazioni a Lacchiarella-Zibido e Travagliato contestano il consumo d'acqua dei progetti [O via stampa, F046, F048] ⟦DA CONFERMARE: A011⟧.
+**La tesi del consumo rilevante, nella versione migliore.** Con raffreddamento evaporativo il WUE diretto arriva a 2-4 L/kWh IT [D, F129]; negli esempi statunitensi l'acqua indiretta della produzione elettrica è circa cinque volte quella diretta [S, C4-F117-indiretta-su-diretta].[^c4-ewif-tesi] Il WUE varia con le stagioni [D, F129] e la risorsa può essere scarsa: al 19 ottobre 2026 i grandi laghi prealpini erano tra l'11% e il 52% di riempimento [D, F120]. Residenti e associazioni a Lacchiarella-Zibido e Travagliato contestano il consumo d'acqua dei progetti [O via stampa, F046, F048] ⟦DA CONFERMARE: A011⟧.
 
 **La tesi del consumo contenibile, nella versione migliore.** Il consumo dipende dalla tecnologia scelta più che dalla presenza del data center: il liquido con dry cooler elimina l'evaporazione in sito con un PUE di raffreddamento simile a quello evaporativo [D, F128]; l'esempio basso statunitense dà 0,22 L/kWh IT [D, F117]. Gli strumenti di trasparenza esistono, con il WUE tra gli indicatori da comunicare [D, F008].
 
@@ -99,7 +99,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 ### Aria, evaporativo o liquido
 
-**Versioni migliori.** *Evaporativo*: evaporare acqua riduce l'elettricità del raffreddamento; uno studio citato da una rassegna riporta -21% di consumo totale in un container [D, studio originale non letto, F123]. *Aria a secco*: nessun consumo diretto d'acqua [D, F129]. *Liquido*: meno energia di raffreddamento, nessuna evaporazione con dry cooler [D, F128], densità elevate per rack [D, F057] e temperature di recupero più alte [D, F123].
+**Versioni migliori.** *Evaporativo*: evaporare acqua riduce l'elettricità del raffreddamento; uno studio citato da una rassegna riporta -21% di consumo totale in un container [D, F123].[^c4-container] *Aria a secco*: nessun consumo diretto d'acqua [D, F129]. *Liquido*: meno energia di raffreddamento, nessuna evaporazione con dry cooler [D, F128], densità elevate per rack [D, F057] e temperature di recupero più alte [D, F123].
 
 **Valutazione** [S]. Lo scambio tra acqua ed elettricità è documentato in modo coerente, ma i numeri vengono da simulazioni e da dati statunitensi, non dal clima padano: ogni classe va usata come intervallo di scenario.
 
@@ -115,7 +115,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Versione migliore della tesi favorevole.** Il calore dei data center è prodotto con continuità: in un caso della letteratura è utilizzato nel 95-99% delle ore [D, F123]; un solo accordo milanese prevede circa il 20% di calore in più per la rete [O, F133]; Avalon 3 è presentato come primo caso italiano [O, F122]; l'associazione di settore IDA presenta i data center come fornitori di calore per il teleriscaldamento [O, IDA, F009].
 
-**Versione migliore della tesi scettica.** Le temperature di uscita sono sotto quelle di rete [D, F123, F057]: servono pompe di calore che consumano elettricità (nel caso Equinix 72 MW, senza dire se termici o elettrici [O, F133]). Le quote di recupero della letteratura vanno dal 20% al 96% [D, F123] e le cifre milanesi sono previsioni con clausola di cautela [D, F133].
+**Versione migliore della tesi scettica.** Le temperature di uscita sono sotto quelle di rete [D, F123, F057]: servono pompe di calore che consumano elettricità (nel caso Equinix 72 MW [O, F133])[^c4-equinix-72-tesi]. Le quote di recupero della letteratura vanno dal 20% al 96% [D, F123] e le cifre milanesi sono previsioni con clausola di cautela [D, F133].
 
 **Valutazione** [S]. Il recupero è tecnicamente documentato e a Milano ha due iniziative con soggetti identificati [D, F122, F133], ma nessuna cifra misurata ⟦DA CONFERMARE: A034⟧; un bilancio netto (calore utile meno elettricità delle pompe di calore) non si può fare con le fonti lette.
 
@@ -125,8 +125,8 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 > consumo diretto (m³/anno) = potenza IT (MW) × 8.760 h × utilizzo × WUE (L/kWh IT)
 
-- **Utilizzo**: 30-100%, centrale 50%, come nel capitolo 3. Il 50% coincide con un'ipotesi del Lawrence Berkeley National Laboratory per gli Stati Uniti al 2028, non con una misura né con un dato italiano [D, F019]; il 100% è un limite fisico di calcolo. L'intervallo principale è quello al 50%.
-- **WUE**: le quattro classi del §4.3 [F128, F129], con gli esempi di F117 come controllo; valori statunitensi o simulati ⟦DA CONFERMARE: A030⟧.
+- **Utilizzo**: 30-100%, centrale 50%, come nel capitolo 3. Il 50% coincide con un'ipotesi del Lawrence Berkeley National Laboratory per gli Stati Uniti al 2028 [D, F019];[^c4-utilizzo] il 100% è un limite fisico di calcolo. L'intervallo principale è quello al 50%.
+- **WUE**: le quattro classi del §4.3 [F128, F129], con gli esempi di F117 come controllo ⟦DA CONFERMARE: A030⟧.[^c4-wue-scenari]
 
 | Classe (WUE, L/kWh IT) | 10 MW IT, utilizzo 50% | 100 MW IT, utilizzo 50% | 100 MW IT, estremo di calcolo* |
 |---|---|---|---|
@@ -139,16 +139,16 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Lettura.** A parità di potenza e utilizzo, la classe di raffreddamento sposta il consumo da circa zero a 1,75 milioni di m³/anno per 100 MW IT [S]. Il riempimento iniziale dei circuiti, 468-1.500 m³ per 100 MW [S degli autori, F117], vale meno dell'1,2% del consumo annuo centrale della classe ibrida e meno dello 0,2% di quella evaporativa [S, C4-riempimento].
 
-**Confronto con i prelievi potabili lombardi.** Gli scenari calcolano un **consumo**, il dato lombardo è un **prelievo** per il solo uso potabile [D, F125]. Portiamo lo scenario a prelievo dividendo per il rapporto di consumo (consumo su prelievo) che F129 indica per due classi: 70-90% per la torre evaporativa, 40-70% per l'ibrido [D, F129]; per la torre a circuito chiuso il rapporto non è nelle fonti e il confronto non si fa. Il risultato è un ordine di grandezza, non una quota: il denominatore comprende solo l'uso potabile ⟦DA CONFERMARE: A032⟧, e un impianto servito dall'acquedotto è già dentro quel denominatore, uno con pozzi propri no.
+**Confronto con i prelievi potabili lombardi.** Gli scenari calcolano un **consumo**, il dato lombardo è un **prelievo** per il solo uso potabile [D, F125]. Portiamo lo scenario a prelievo dividendo per il rapporto di consumo (consumo su prelievo) che F129 indica per due classi: 70-90% per la torre evaporativa, 40-70% per l'ibrido [D, F129]; per la torre a circuito chiuso il rapporto non è nelle fonti e il confronto non si fa. Il risultato è un ordine di grandezza ⟦DA CONFERMARE: A032⟧.[^c4-ordine-grandezza]
 
 Per il modulo da 100 MW IT al 50% di utilizzo [S, C4-prelievo-diretto, C4-quota-potabile-Lombardia, C4-abitanti-equivalenti]:
 
-- **torre evaporativa**: prelievo stimato di 0,97-2,5 milioni di m³/anno, pari allo 0,07-0,18% dei prelievi potabili lombardi del 2024, o ai prelievi potabili medi di 6.500-16.700 abitanti italiani (a 150 m³ per abitante); all'estremo di calcolo 5,0 milioni di m³, lo 0,35%;
+- **torre evaporativa**: prelievo stimato di 0,97-2,5 milioni di m³/anno, pari allo 0,07-0,18% dei prelievi potabili lombardi del 2024, o ai prelievi potabili medi di 6.500-16.700 abitanti italiani (a 150 m³ per abitante);[^c4-abitanti] all'estremo di calcolo 5,0 milioni di m³, lo 0,35%;
 - **ibrido**: 0,19-1,6 milioni di m³/anno, pari allo 0,01-0,12%; all'estremo 3,3 milioni di m³, lo 0,23%.
 
-Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla sull'effetto locale, che si misura sul corpo idrico da cui si preleva (pozzo, tratto di falda, canale): su questo le fonti lette non danno dati.
+Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla sull'effetto locale, che si misura sul corpo idrico da cui si preleva (pozzo, tratto di falda, canale).[^c4-effetto-locale]
 
-**Confronto con la soglia di grande derivazione.** Se l'acqua fosse derivata direttamente da falda o da acque superficiali, il modulo da 100 MW con torre evaporativa avrebbe una portata media di 31-79 l/s, sotto la soglia di 100 l/s, e di circa 159 l/s all'estremo di calcolo; con l'ibrido 6-52 l/s, e circa 104 l/s all'estremo [S, C4-portata-media; D, F121]. Sono medie annue (d'estate la portata sarebbe più alta); non è verificato se la soglia valga per la portata media o massima.
+**Confronto con la soglia di grande derivazione.** Se l'acqua fosse derivata direttamente da falda o da acque superficiali, il modulo da 100 MW con torre evaporativa avrebbe una portata media di 31-79 l/s, sotto la soglia di 100 l/s, e di circa 159 l/s all'estremo di calcolo; con l'ibrido 6-52 l/s, e circa 104 l/s all'estremo [S, C4-portata-media; D, F121]. Sono medie annue.[^c4-soglia]
 
 **Acqua indiretta: sospesa.** Lo scenario indiretto richiede un EWIF per il mix elettrico italiano, assente nelle fonti lette ⟦DA CONFERMARE: A035⟧; i valori statunitensi di F117 non hanno base italiana. Le tabelle non sono quindi il consumo idrico complessivo.
 
@@ -169,3 +169,41 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 - Il consumo diretto va da circa 0 a circa 4 L/kWh IT secondo tecnologia e clima (dati statunitensi o simulati); con l'aria meno acqua costa più elettricità, con il liquido a secco lo scambio si attenua nelle simulazioni.
 - Modulo ipotetico da 100 MW IT al 50% di utilizzo: da circa zero a 1,75 milioni di m³/anno di consumo diretto secondo la classe, cioè per la torre evaporativa lo 0,07-0,18% dei prelievi potabili lombardi espresso come prelievo; nessun fabbisogno lombardo dichiarato; acqua indiretta sospesa.
 - Falda per scambio termico prevista dalle norme, limiti termici non verificati; recupero del calore a Milano solo come previsione dei proponenti.
+
+[^c4-letture]: Quasi tutte le schede vengono da letture parziali; le norme tecniche sono state lette solo in anteprima.
+[^c4-en50600]: La definizione è letta solo da un'anteprima ospitata da un terzo; la definizione normativa di prelievo non è stata trovata (A029).
+[^c4-wwf]: Il rapporto non dice se il kWh sia di energia IT o totale: per questo la sua definizione non si usa.
+[^c4-aggregato]: Non è stato letto alcun aggregato italiano sull'acqua, né le linee guida tecniche del Centro comune di ricerca (JRC) collegate.
+[^c4-coc-denominatore]: Il denominatore di questa tabella (su quanti siti si calcola lo 0,4%) non è indicato nella scheda.
+[^c4-tab-classi]: I valori della tabella vengono da sistemi, climi e perimetri diversi e non sono valori milanesi.
+[^c4-economizzatore]: La stessa sintesi di F129 riporta anche la classe «economizzatore lato aria», con WUE diretto di 0,50-1,80 L/kWh IT, dipendente da clima e umidità [D, F129]; come le altre classi di F129 è una sintesi di fonti diverse, con dati prevalentemente statunitensi. Non entra nella tabella né negli scenari del §4.9.
+[^c4-pue-f129]: Per i PUE di F129 il perimetro non è indicato.
+[^c4-756]: La scheda non dice quali combinazioni formino il denominatore del 75,6%, né il meccanismo. Un'ipotesi del modello sfavorisce l'evaporativo: la pompa a spruzzo della torre è sempre in funzione, scelta che gli autori dichiarano cautelativa [D, F128].
+[^c4-clima-padano]: Nessuna fonte tratta il clima padano: F128 cita due stazioni italiane, a Roma e in Sicilia, senza analisi specifica.
+[^c4-ewif]: Due limiti. L'unità dell'EWIF non è esplicita nel testo letto (presumibilmente L/kWh generato) e non è noto se l'EWIF di F117 misuri consumo o prelievo; il valore alto, 7,6, supera l'intervallo di consumo che lo stesso preprint dà altrove (da 0 a meno di 5 L/kWh) [D, F117]. Il rapporto di circa cinque volte è omogeneo solo se l'EWIF è di consumo.
+[^c4-hyperscale]: F129 riprende il valore da Lei e Masanet; l'area geografica non è indicata nella scheda.
+[^c4-lbnl]: La parte sull'acqua del rapporto del Lawrence Berkeley National Laboratory (F019) non è stata letta.
+[^c4-ptua]: L'Elaborato 5 è in un archivio di circa 342 MB, non letto: i suoi valori non sono riportati.
+[^c4-volume-milano]: La fonte riporta anche un volume d'acqua trattato, senza anno di riferimento né denominatore esplicito: non lo usiamo [D, F118].
+[^c4-laghi]: È un'istantanea autunnale, non una media.
+[^c4-po]: Lo stesso bollettino riporta, al 18 ottobre 2026, portate del Po di 380 m³/s a Piacenza (-66% rispetto al riferimento), 470 m³/s a Cremona (-58%) e 627 m³/s a Pontelagoscuro (-68%); come riferimento indica 1.967 m³/s, media giornaliera storica 1991-2020 [D, F120]. Il bollettino non associa il riferimento a una stazione, quindi i deficit per stazione non sono verificabili con il solo testo; non sono stati letti bollettini successivi.
+[^c4-rr2]: La versione vigente del regolamento non è verificata e la delibera di Giunta sui criteri di deroga non è stata letta.
+[^c4-deflusso]: La pagina regionale letta non tratta la falda.
+[^c4-circuito-chiuso]: Le fonti non definiscono «circuito chiuso» in queste norme: una torre a circuito chiuso può comunque evaporare acqua (§4.3, F128).
+[^c4-lr-modifiche]: Il testo approvato non è stato letto e le due testate lo descrivono in modo diverso.
+[^c4-commento-legale]: Il commento legale non è registrato in `fonti/registro.csv` e l'affermazione non è verificata sul testo della legge.
+[^c4-quote-recupero]: Le quote sono spesso riportate senza denominatore.
+[^c4-avalon-stato]: Lo stato dell'impianto nel 2026 non è verificato.
+[^c4-avalon-ore]: Il calcolo assume che i 15 GWh siano annui: il comunicato non indica periodo né anno di riferimento. È un controllo di coerenza tra previsioni dei proponenti, non un dato di esercizio.
+[^c4-avalon-32]: Il comunicato non dice di quale potenza si tratti; solo la stampa la descrive come potenza elettrica assorbita [D via stampa, F134].
+[^c4-equinix-72]: Il comunicato non dice se i 72 MW siano termici o elettrici.
+[^c4-equinix-accumulo]: Non è chiarito se i 6.000 m³ siano di ciascun sistema o in totale.
+[^c4-ewif-tesi]: Il rapporto ha i limiti indicati al §4.4: in particolare non è noto se l'EWIF di F117 misuri consumo o prelievo.
+[^c4-container]: Lo studio originale, citato dalla rassegna, non è stato letto.
+[^c4-equinix-72-tesi]: Il comunicato non dice se i 72 MW siano termici o elettrici.
+[^c4-utilizzo]: È un'ipotesi di scenario, non una misura né un dato italiano.
+[^c4-wue-scenari]: Sono valori statunitensi o simulati, non misure in clima padano.
+[^c4-ordine-grandezza]: Non è una quota in senso proprio: il denominatore comprende solo l'uso potabile, e un impianto servito dall'acquedotto è già dentro quel denominatore, uno con pozzi propri no.
+[^c4-abitanti]: Gli abitanti equivalenti dividono il prelievo stimato per il prelievo potabile medio italiano del 2024, 150 m³ per abitante all'anno [D, F125]: è una media nazionale, non lombarda, e serve solo come termine di confronto, non indica una popolazione servita. Quote e abitanti equivalenti dipendono inoltre dai rapporti di consumo di F129, assunti costanti.
+[^c4-effetto-locale]: Su questo le fonti lette non danno dati.
+[^c4-soglia]: D'estate la portata sarebbe più alta. Non è verificato se la soglia di 100 l/s valga per la portata media o massima: il confronto con la soglia va letto con questo limite.

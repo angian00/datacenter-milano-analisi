@@ -42,7 +42,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 4
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: (1) quote sui prelievi potabili lombardi e abitanti equivalenti, o solo confronto con la soglia di 100 l/s; (2) rapporto di circa cinque volte tra acqua indiretta e diretta, benché non si sappia se l'EWIF di F117 misuri consumo o prelievo; (3) aggiungere la classe «economizzatore lato aria» (0,50-1,80 L/kWh IT, F129); (4) ore equivalenti di Avalon 3, che presuppongono annui i 15 GWh; (5) reinserire il dato sul Po con il riferimento di F120.
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta (2026-12-04, utente): tutto nelle note. Avvertenze su dati imprecisi o incerti e chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo né in riquadri; il corpo riporta l'affermazione al livello che la fonte sostiene. Il contenuto dubbio non si toglie (salvo dove manca un dato o un denominatore con fonte): resta con la nota. Le etichette [D]/[S]/[O] restano quelle attuali, con la nota che spiega che cosa significano in quel punto.
