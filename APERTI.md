@@ -61,6 +61,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: il testo delle modifiche, non trovato nel pilota.
 - Assunzione provvisoria: non citarle come fatto; riportarle solo se attribuite a una fonte.
+- Avanzamento (C8.1): la stampa (F104, Open, 1/12/2026) riferisce l'approvazione in Consiglio (41-24-2) e i contenuti principali; data della seduta e testo non verificati. Tentativi: BURL ancora non letto.
 
 ### A006 · Punta di carico 2026 e valori della Lombardia
 - Capitoli: 3
@@ -86,6 +87,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: verificare se e quando sono state approvate.
 - Assunzione provvisoria: presentarle come "non verificate" finché manca la conferma.
+- Avanzamento (C8.1): approvate con DGR XII/6646 del 3/8/2026, BURL SO n. 35 del 28/8/2026, secondo ANCE (F102, F103). Manca il riscontro su BURL o Regione: citare come [D da fonte secondaria]. Da correggere nel capitolo 3 in revisione del libro.
 
 ### A009 · Consumo reale italiano e denominatore elettrico Milano/Lombardia
 - Capitoli: 3, 6, 11
@@ -102,6 +104,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: atti del regolatore e del ministero sulla flessibilità del carico e sulle connessioni.
 - Assunzione provvisoria: nel capitolo la flessibilità resta un'ipotesi [S] dichiarata.
+- Avanzamento (C8.1): nessun atto ARERA o Terna sulle connessioni dei data center identificato (F100 non pertinente); tentativo 1 di 3. Da cercare: DL 21/2026 oltre l'art. 8, proposta di modifica del Codice di Rete.
 
 ### A011 · Documenti diretti dei comitati e delle associazioni
 - Capitoli: 9
@@ -138,6 +141,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
 - Assunzione provvisoria: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
 - Avanzamento (C1.2): Direttiva 2023/1791: letti solo i considerando (F070); art. 2 e 12 non letti. Linee guida JRC ancora non lette. Il Reg. delegato 2024/1364, artt. 1-2, ora letto (F073).
+- Avanzamento (C8.1): art. 12 e allegato VII della direttiva 2023/1791 letti (F097); art. 2 e linee guida JRC ancora non letti.
 
 ### A017 · Definizioni di potenza da fonte primaria
 - Capitoli: 1, 3, 10, 11
@@ -197,6 +201,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: testo dell'articolo su Science (oggi solo la pagina di sintesi LBNL).
 - Assunzione provvisoria: riportare l'argomento qualitativo, senza cifre.
+
+### A025 · Recepimento, delega al Senato e testi ufficiali del quadro normativo
+- Capitoli: 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: recepimento italiano dell'art. 12 della direttiva 2023/1791 (FAQ MASE individuata, non letta); stato al Senato e articolato della delega (F098); versione ufficiale e vigente delle linee guida MASE sulla valutazione ambientale (F099); posizioni dirette di operatori (IDA) e di ANCI sul quadro di regole.
+- Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
 
 ## Risolti
 
