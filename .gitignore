@@ -4,3 +4,8 @@ fonti/raw/*
 !fonti/raw/.gitkeep
 fonti/testo_completo/*
 !fonti/testo_completo/.gitkeep
+report/prove_impaginazione/tex/*.aux
+report/prove_impaginazione/tex/*.log
+report/prove_impaginazione/tex/*.out
+report/prove_impaginazione/tex/*.pdf
+report/prove_impaginazione/tex/corpo_*.md

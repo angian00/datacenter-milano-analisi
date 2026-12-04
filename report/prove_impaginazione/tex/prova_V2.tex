@@ -1,0 +1,67 @@
+\documentclass[11pt,openany]{book}
+
+\usepackage{fontspec}
+\usepackage[italian,provide=*]{babel}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-1}
+\setlist{nosep,leftmargin=1.4em}
+\hypersetup{hidelinks}
+\emergencystretch=2em
+
+\usepackage[paperwidth=16.5cm,paperheight=24cm,inner=2.6cm,outer=2.2cm,top=2.4cm,bottom=2.8cm]{geometry}
+\setmainfont{Cardo}[Scale=1.04]
+\definecolor{inchiostro}{HTML}{1E2A38}\definecolor{accento}{HTML}{C0561B}\definecolor{sfondo}{HTML}{F6F1E7}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}
+\linespread{1.1}
+
+\definecolor{cD}{HTML}{1B6E5A}\definecolor{cS}{HTML}{B05E00}\definecolor{cO}{HTML}{7B3F8C}
+\newfontfamily\chipfont{Inter}
+\newcommand{\chip}[1]{{\chipfont\scriptsize\bfseries\textcolor{c#1}{[#1]}}}
+\newcommand{\chipvia}[1]{{\chipfont\scriptsize\textcolor{gray}{\,#1}}}
+\newcommand{\srcinline}[1]{{\chipfont\scriptsize\textcolor{gray!80!black}{\,#1}}}
+\newcommand{\daconf}[1]{{\chipfont\scriptsize\colorbox{yellow!35}{\,da confermare: #1\,}}}
+
+\renewcommand{\thefootnote}{\textcolor{accento}{\arabic{footnote}}}
+\usepackage[bottom]{footmisc}
+\renewcommand{\footnotesize}{\fontsize{8}{10}\selectfont}
+\newcommand{\chapterhead}[2]{\clearpage{\color{accento}\sffamily\small\bfseries\MakeUppercase{#1}}\par\vspace{0.2cm}{\raggedright\sffamily\fontsize{24}{27}\selectfont\bfseries #2\par}\vspace{0.4cm}{\color{accento}\rule{2.4cm}{2pt}}\par\vspace{0.9cm}}
+\titleformat{\section}{\sffamily\large\bfseries\color{inchiostro}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.6em}{0.5em}
+\titleformat{\subsection}{\sffamily\normalsize\bfseries\color{accento}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{1.1em}{0.3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\tiny\color{gray}\MakeUppercase{Data center in Italia e a Milano}}
+\fancyfoot[R]{\sffamily\small\thepage}\fancyfoot[L]{\sffamily\tiny\color{gray}prova di impaginazione}
+\renewcommand{\headrulewidth}{0pt}
+
+
+\begin{document}
+
+\begin{titlepage}
+\newgeometry{margin=0pt}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+ \fill[sfondo] (current page.south west) rectangle (current page.north east);
+ \fill[accento] ([xshift=2.2cm]current page.south west) rectangle ([xshift=2.45cm]current page.north west);
+ \node[anchor=south west,text width=11cm,align=left,xshift=3.3cm,yshift=11.2cm] at (current page.south west)
+   {\fontsize{34}{38}\selectfont\bfseries\color{inchiostro} Data center\\ in Italia\\ e a Milano};
+ \node[anchor=north west,text width=11cm,align=left,xshift=3.3cm,yshift=-1.2cm] at (current page.west)
+   {\large\itshape\color{inchiostro!80} Che cosa dicono i dati};
+ \node[anchor=south west,text width=11cm,align=left,xshift=3.3cm,yshift=1.8cm] at (current page.south west)
+   {\footnotesize\color{inchiostro!70} Titolo e sottotitolo provvisori\\[2pt] \color{inchiostro!50} PROVA DI IMPAGINAZIONE · 4 dicembre 2026 · non per la diffusione};
+\end{tikzpicture}
+\end{titlepage}
+\restoregeometry
+
+\input{corpo_V2.tex}
+
+\end{document}
