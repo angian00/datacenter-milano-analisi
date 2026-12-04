@@ -269,10 +269,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 ### A029 · Definizioni di prelievo, consumo e WUE
 - Capitoli: 4, 10, 11
 - Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Chi: umano
+- Stato: umano
 - Serve: testo ufficiale di EN 50600-4-9 o ISO/IEC 30134-9 (oggi solo anteprima, F115); definizione normativa di prelievo. La pagina ISO è stata bloccata dai permessi, non aggirata.
 - Assunzione provvisoria: definizioni operative di F117 e F115, dichiarate; WIN del Reg. 2024/1364 (F008) tenuto distinto.
+- Aggiornamento (C4.2): Serve: PDF di EN 50600-4-9 o ISO/IEC 30134-9 in `fonti/forniti/`. Assunzione provvisoria: definizioni di F117; WUE di consumo [F115] e WUE in ingresso [F008] tenuti distinti; la definizione di F127 non si usa.
 
 ### A030 · PUE e WUE per tecnologia di raffreddamento
 - Capitoli: 4, 11
@@ -281,6 +282,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
 - Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
+- Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
 
 ### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
 - Capitoli: 4, 10
@@ -289,6 +291,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
 - Assunzione provvisoria: fabbisogno per progetto "non verificato".
+- Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
 
 ### A032 · Denominatore idrico di Lombardia e Milano
 - Capitoli: 4, 11
@@ -297,6 +300,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.
 - Assunzione provvisoria: solo uso potabile (F125, 2024), sempre dichiarato.
+- Aggiornamento (C4.2): Il bilancio per tutti gli usi risulta nell'archivio "Elaborati PTUA 2025" (circa 342 MB) [F132], non letto: cercare una versione in PDF singolo dell'Elaborato 5; se non c'è, serve il file in `fonti/forniti/`. Milano: volume senza anno [F118]; livello della falda non trovato. Assunzione: solo uso potabile [F125], sempre dichiarato.
 
 ### A033 · Regole su derivazioni, falda e restituzione del calore
 - Capitoli: 4, 8
@@ -305,6 +309,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
 - Assunzione provvisoria: descrivere solo competenze e soglie di F121.
+- Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
 
 ### A034 · Recupero del calore: stato dei progetti milanesi
 - Capitoli: 4, 10
@@ -313,3 +318,4 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
 - Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
+- Aggiornamento (C4.2): Trovato l'accordo A2A-Equinix del 2/7/2026 [F133]; 3,2 MW di Avalon 3 descritti come elettrici solo dalla stampa [F134]. Stato di Avalon 3 nel 2026: non verificato dopo due ricerche. Prossimo tentativo: rapporti di sostenibilità A2A o Retelit 2026; al terzo esito negativo, "non verificato" nel testo. Assunzione: cifre come previsioni dei proponenti [O]; nessun rapporto MWt/MW.
