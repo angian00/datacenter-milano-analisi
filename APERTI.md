@@ -22,6 +22,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: il testo resta com'è oggi.
 - Risposta:
 
+### A028 · Scelte editoriali del capitolo 8
+- Capitoli: 8
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: (1) leggi e delibere lombarde note solo da fonti secondarie e stampa: nel testo con avvertenze (oggi) o in un riquadro; (2) Tassonomia UE e NIS2: fuori perimetro o da aggiungere; (3) lunghezza (circa 4.260 parole): accettarla o ridurre a 3.500 in assemblaggio.
+- Assunzione provvisoria: il testo resta com'è oggi.
+- Risposta:
+
 ## Chiudibili dall'agente
 
 ### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
@@ -80,6 +89,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: non usarla come dato; riportarla solo come [O] attribuita.
 - Aggiornamento (C2.2): valori vicini ma diversi per le richieste totali (95,38, 95,9, 96 GW a date diverse; vedi `report/capitolo_2/confronto.md`). Serve la serie primaria di Terna, con le richieste ritirate.
 - Avanzamento (C8.2): Terna, in un documento di audizione presso ARERA, indica circa 100 GW di richieste per data center (F105, data non esplicita). È una fonte diretta del gestore, ma non la serie con le richieste ritirate.
+- Nota (C8.4): nel capitolo 8 il punto riguarda anche la data del valore di circa 100 GW (F105).
 
 ### A008 · Approvazione delle linee di indirizzo regionali (F014)
 - Capitoli: 8, 9
@@ -136,6 +146,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
 - Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
 - Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
+- Aggiornamento (C8.4): l'attribuzione dell'art. 8 al DL 21/2026 è confermata anche da F013, oltre che dal commento legale; il testo di legge resta non letto. Restano aperti BURL e grandezza delle soglie.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -222,6 +233,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: come si coordinano la VIA statale (oltre 150 MWt, F099) e il procedimento unico con AIA regionale (50-300 MWt, F013, F043).
 - Assunzione provvisoria: segnalare il punto come non chiarito dalle fonti lette.
+- Aggiornamento (C8.4): il punto va esteso a 50-300 MWt: secondo F099 anche la verifica di assoggettabilità (50-150 MWt) è di competenza statale.
 
 ### A027 · Durate effettive dei procedimenti unici
 - Capitoli: 8, 10

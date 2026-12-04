@@ -13,7 +13,7 @@
       "risultati": {
         "prima_scadenza_italiana": "2024-11-16"
       },
-      "avvertenze": "Testo coordinato con la legge di conversione non letto: il termine potrebbe essere stato modificato (A025)."
+      "avvertenze": "Testo coordinato con la legge di conversione non letto: il termine potrebbe essere stato modificato (A025). Ricalcolo C8.4: 17/9/2024 + 60 giorni = 16/11/2024, confermato."
     },
     {
       "id": "C8-rating-fine-controllo",
@@ -26,7 +26,7 @@
       "risultati": {
         "fine_controllo_teorica": "2026-11-21"
       },
-      "avvertenze": "Data di trasmissione formale a Parlamento e Consiglio non verificata; il periodo puo' decorrere da una data diversa e puo' essere prorogato. Entrata in vigore non verificata."
+      "avvertenze": "Data di trasmissione formale a Parlamento e Consiglio non presente in F095 e F096: si assume, solo a fini illustrativi, la data della proposta (21/9/2026). Il periodo puo' decorrere da una data diversa e puo' essere prorogato. Entrata in vigore non verificata. Ricalcolo C8.4: 21/9/2026 + 2 mesi = 21/11/2026, confermato."
     },
     {
       "id": "C8-IDA-corrispettivo-richiesta",
@@ -34,7 +34,10 @@
       "parametri": {
         "corrispettivo_proposto_EUR_per_MW": 500,
         "quota_fissa_attuale_EUR": 2500,
-        "MW_richiesti_esempio": [5, 100]
+        "MW_richiesti_esempio": [
+          5,
+          100
+        ]
       },
       "fonte": "F106",
       "risultati": {
@@ -42,7 +45,7 @@
         "corrispettivo_100_MW_EUR": 50000,
         "rapporto_100_MW_su_quota_fissa": 20
       },
-      "avvertenze": "Proposta di un'associazione di settore (advocacy_pro), non adottata; 100 MW e' la soglia citata dalla stessa proposta, 5 MW un valore illustrativo. Le cifre non sono verificate su fonte primaria."
+      "avvertenze": "Proposta di un'associazione di settore (advocacy_pro), non adottata; 100 MW e' la soglia citata dalla stessa proposta, 5 MW un valore illustrativo. Le cifre non sono verificate su fonte primaria. Ricalcolo C8.4: 500 x 100 = 50.000 EUR; 50.000 / 2.500 = 20; 500 x 5 = 2.500 EUR, confermati."
     }
   ]
 }
