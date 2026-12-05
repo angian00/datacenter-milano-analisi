@@ -46,10 +46,10 @@ L'utente ha concesso il permesso di provare tutti i domini dalla sessione intera
 | www.snpambiente.it (PDF del rapporto completo) | `client_error` (2026-12-04, C5.1); la sintesi sullo stesso sito è stata letta | rapporto consumo di suolo 2025; A055 | da verificare; 2026-12-05 interattivo: risponde (200) |
 | va.mite.gov.it (pagine e file del portale VIA) | `client_error` (2026-12-04, C5.2); in blocchi precedenti alcuni file erano leggibili (F182) | fascicoli MASE 8791, 10977, 11503, 11715; A056 | da verificare (non è un permesso); 2026-12-05 interattivo: risponde (200) |
 | pubblicazioniweb.consiglio.regione.lombardia.it | «Request Rejected» (2026-12-04, C9.1) | modifiche alla legge regionale; A005, A015 | da verificare (non aggirare); 2026-12-05 interattivo: risponde (200) |
-| www.consiglio.regione.lombardia.it | `robots_disallowed` (2026-12-04, C9.1) | PDL 150; A005 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200) |
-| startupitalia.eu | `client_error` (2026-12-04, C9.1) | caso Cederna; A061 | da verificare; 2026-12-05 interattivo: risponde (200) |
-| pgt.comune.milano.it e www.comune.milano.it (pagine /en/w/) | `client_error` (2026-12-04, C9.2); alcuni PDF su www.comune.milano.it sono leggibili | PGT, lavori del Consiglio; A061 | da verificare; 2026-12-05 interattivo: risponde (200) |
-| www.regione.piemonte.it (PDF del Bollettino ufficiale) | `ROBOTS_UNREACHABLE` (2026-12-05, C10.2) | P017; capitolo 10 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200) |
-| clok.uclan.ac.uk | pagina bloccata dal sistema anti-bot, «Access Denied» (2026-12-05, C11.1) | articolo su PUE/WUE; A030 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200) |
+| www.consiglio.regione.lombardia.it | `robots_disallowed` (2026-12-04, C9.1) | PDL 150; A005 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200); robots resta da rispettare |
+| startupitalia.eu | `client_error` (2026-12-04, C9.1) | caso Cederna; A061 | da verificare; 2026-12-05 interattivo: 403 |
+| pgt.comune.milano.it e www.comune.milano.it (pagine /en/w/) | `client_error` (2026-12-04, C9.2); alcuni PDF su www.comune.milano.it sono leggibili | PGT, lavori del Consiglio; A061 | da verificare; 2026-12-05 interattivo: 403 (anche www.comune.milano.it) |
+| www.regione.piemonte.it (PDF del Bollettino ufficiale) | `ROBOTS_UNREACHABLE` (2026-12-05, C10.2) | P017; capitolo 10 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200); robots resta da rispettare |
+| clok.uclan.ac.uk | pagina bloccata dal sistema anti-bot, «Access Denied» (2026-12-05, C11.1) | articolo su PUE/WUE; A030 | da verificare (non è un permesso; non aggirare); 2026-12-05 interattivo: risponde (200) alla radice; l'articolo era bloccato da anti-bot |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.
