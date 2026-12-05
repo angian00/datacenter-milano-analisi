@@ -31,6 +31,8 @@ La rassegna non è completa. Per l'area di Como, la Campania, la Sicilia e l'Abr
 
 **Prova.** La colonna «prova» dice da dove viene lo stato. Undici righe poggiano su una fonte primaria letta (D), una su una dichiarazione dell'operatore, tre sul solo titolo di un procedimento ministeriale, sedici sulla stampa (D via stampa) e due su fonti non verificate: una lettera a un giornale e un articolo non rileggibile [S, C10-prova]. In Lombardia la stampa sostiene 13 righe su 27 [S, C10-prova].[^c10-prova-primaria]
 
+![Figura 10.1. Righe della rassegna per tipo di prova dello stato, numero di righe su 33; [S] C10-prova](../grafici/cap10_prova.png)[^c10-fig101] ⟦DA CONFERMARE: A014⟧
+
 **Potenza.** Le cifre di potenza stanno in tre gruppi che non si sommano né si convertono l'uno nell'altro ⟦DA CONFERMARE: A017⟧:
 
 - *potenza IT* (apparecchiature informatiche): 2 righe, entrambe dichiarate dal proponente (P023, P024);
@@ -39,9 +41,13 @@ La rassegna non è completa. Per l'area di Como, la Campania, la Sicilia e l'Abr
 
 Quindici righe non hanno alcuna cifra di potenza, e nessuna ha la potenza in prelievo [S, C10-grandezze-potenza].[^c10-p023-doppia] I MWt misurano i motori diesel di riserva, non il carico del data center: servono a capire quale ente è competente, perché il procedimento unico regionale riguarda i centri dati con gruppi tra 50 e meno di 300 MWt [D, F013, F043], mentre da 300 MWt [D, F013], o per i siti di interesse strategico nazionale [D, F013, F043], la competenza è statale. Un termine di confronto omogeneo esiste solo per la potenza IT: la potenza IT installata a fine 2025 secondo l'Osservatorio del Politecnico [D, F091]. Per i MW non definiti le fonti lette non ne danno uno, e i MWt si confrontano solo con le soglie di competenza.
 
+![Figura 10.2. Righe della rassegna per grandezza di potenza registrata, numero di righe su 33 (P023 in due gruppi); grandezze non sommabili né convertibili; [S] C10-grandezze-potenza](../grafici/cap10_potenza.png)[^c10-fig102] ⟦DA CONFERMARE: A017⟧ ⟦DA CONFERMARE: A050⟧
+
 **Investimento.** Dieci righe hanno un importo dichiarato da un proponente o da un ente: i quattro programmi e sei righe di sito [S, C10-investimenti].[^c10-investimento-terzi] Gli importi non si sommano, perché i programmi possono comprendere siti con una riga propria e perché la definizione di investimento (spesa in Italia, su quanti anni, con o senza apparecchiature) non è indicata nelle fonti ⟦DA CONFERMARE: A046⟧.
 
 **Completezza.** Su 33 righe, il proponente è noto in 27, lo stato in 26, la data dello stato in 23, una posizione di enti locali in 15, una posizione di comitati o altri soggetti in 11 [S, C10-completezza]. Delle 23 date, 16 sono del 2026, 5 del 2025, una del 2024 e una del 2023; la più recente è del 26 novembre 2026 [S, C10-date].
+
+![Figura 10.3. Righe con un valore registrato, per campo del dataset, numero di righe su 33; [S] C10-completezza](../grafici/cap10_completezza.png)[^c10-fig103] ⟦DA CONFERMARE: A017⟧ ⟦DA CONFERMARE: A046⟧
 
 ## 10.3 Città metropolitana di Milano
 
@@ -262,3 +268,6 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 [^c10-prova-primaria]: «Fonte primaria» non significa «fatto accertato»: una pagina ministeriale attesta che un procedimento esiste, un documento del proponente attesta che cosa il proponente dichiara.
 [^c10-sulcis-quota]: Come per MXP2, il numeratore è la capacità di progetto dichiarata dal proponente e il denominatore lo stock installato a fine 2025 [F091]; il rapporto è un ordine di grandezza, non una quota futura.
 [^c10-portale-mase]: Le schede dei procedimenti sul portale non si sono aperte con i nostri strumenti.
+[^c10-fig101]: Righe, non siti. «D» indica una fonte primaria letta, anche quando è una dichiarazione del proponente. Per i quattro programmi la «D» poggia su un'integrazione della scheda del comunicato ministeriale non ancora riscontrata sulla pagina.
+[^c10-fig102]: La figura conta le righe, non i MW. I MWt misurano i gruppi elettrogeni di emergenza, non il carico. Le due potenze IT sono dichiarate dal proponente [O]. Per il campus K2 non è stabilito quale cifra valga.
+[^c10-fig103]: Un valore presente non è un valore verificato su atti: vale il campo «prova». Lo stato «non verificato», contato fra i nove stati nella Tabella 10.1, qui conta come valore mancante. Le righe con altra grandezza di potenza comprendono le 5 in MWt. Importi e potenze non si sommano.

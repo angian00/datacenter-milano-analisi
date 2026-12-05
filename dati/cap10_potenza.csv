@@ -1,0 +1,6 @@
+grandezza,righe,id_progetto,etichetta,calcolo
+Potenza IT (dichiarata),2,P023;P024,S,C10-grandezze-potenza
+MWt gruppi di emergenza,5,P002;P003;P004;P005;P031,S,C10-grandezze-potenza
+MW di altro tipo o non definiti,12,P001;P017;P018;P019;P020;P021;P022;P023;P025;P026;P028;P030,S,C10-grandezze-potenza
+Nessuna cifra di potenza,15,P006;P007;P008;P009;P010;P011;P012;P013;P014;P015;P016;P027;P029;P032;P033,S,C10-grandezze-potenza
+Potenza in prelievo,0,,S,C10-grandezze-potenza
