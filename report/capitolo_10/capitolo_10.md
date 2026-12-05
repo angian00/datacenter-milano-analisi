@@ -27,7 +27,7 @@ La rassegna non è completa. Per l'area di Como, la Campania, la Sicilia e l'Abr
 
 **Prova.** La colonna «prova» dice da dove viene lo stato. Undici righe poggiano su una fonte primaria letta (D), una su una dichiarazione dell'operatore, tre sul solo titolo di un procedimento ministeriale, sedici sulla stampa (D via stampa) e due su fonti non verificate: una lettera a un giornale e un articolo non rileggibile [S, C10-prova]. In Lombardia la stampa sostiene 13 righe su 27 [S, C10-prova].[^c10-prova-primaria]
 
-![Figura 10.1. Righe della rassegna per tipo di prova dello stato, numero di righe su 33; [S] C10-prova](../grafici/cap10_prova.png)[^c10-fig101] ⟦DA CONFERMARE: A014⟧
+![Figura 10.1. Righe della rassegna per tipo di prova dello stato, numero di righe su 33; [S] C10-prova](../grafici/cap10_prova.png)[^c10-fig101]
 
 **Potenza.** Le cifre di potenza stanno in tre gruppi che non si sommano né si convertono l'uno nell'altro ⟦DA CONFERMARE: A017⟧:
 
@@ -159,7 +159,7 @@ Le sei righe fuori dalla Lombardia sono tutte annunci; nessuna ha un atto autori
 
 *Tabella 10.7. Righe in Piemonte, Puglia e Sardegna: potenza, investimento, fonti.*[^c10-tab-regioni]
 
-In Piemonte, il campus di Trino, nell'area dell'ex centrale, è presentato dalla Regione con favore, con attenzione alle fasi autorizzative [O, F036]; il ministero lo include tra i programmi di interesse strategico, con circa 4 miliardi [D, F025] ⟦DA CONFERMARE: A014⟧. La Regione indica come previsti la conferenza dei servizi entro la fine del 2026, l'autorizzazione unica nel 2027 e il primo lotto in esercizio nel 2028 [O, F036]: sono previsioni, non atti.[^c10-trino] A Moncalieri la stampa riferisce 576 MW di capacità elettrica totale prevista per l'area ex ILTE [F050].[^c10-moncalieri]
+In Piemonte, il campus di Trino, nell'area dell'ex centrale, è presentato dalla Regione con favore, con attenzione alle fasi autorizzative [O, F036]; il ministero lo include tra i programmi di interesse strategico, con circa 4 miliardi [D, F025]. La Regione indica come previsti la conferenza dei servizi entro la fine del 2026, l'autorizzazione unica nel 2027 e il primo lotto in esercizio nel 2028 [O, F036]: sono previsioni, non atti.[^c10-trino] A Moncalieri la stampa riferisce 576 MW di capacità elettrica totale prevista per l'area ex ILTE [F050].[^c10-moncalieri]
 
 In Puglia le tre righe di Adriatic DC vengono dalle dichiarazioni del proponente riportate da un articolo del giugno 2025 [D via stampa, F037]: 200 MW a Bari, 500 a Brindisi e 1.500 per un hub non localizzato, con definizione non indicata [O via stampa, F037]. Nessun atto del 2026 è stato trovato.[^c10-adriatic]
 
@@ -167,7 +167,7 @@ In Sardegna, Digital Vault Sulcis a Gonnesa è stato dichiarato di preminente in
 
 ## 10.6 Programmi multi-sito e sovrapposizioni
 
-Il comunicato del ministero del 4 agosto 2026 elenca, oltre a K2 e Sulcis, altri programmi di interesse strategico nazionale [D, F025] ⟦DA CONFERMARE: A014⟧. Quattro sono righe a sé nella rassegna.
+Il comunicato del ministero del 4 agosto 2026 elenca, oltre a K2 e Sulcis, altri programmi di interesse strategico nazionale [D, F025]. Quattro sono righe a sé nella rassegna.
 
 | ID | Programma | Comuni | Data | Investimento (mld €) | Fonti |
 |---|---|---|---|---|---|
@@ -178,12 +178,12 @@ Il comunicato del ministero del 4 agosto 2026 elenca, oltre a K2 e Sulcis, altri
 
 *Tabella 10.8. Programmi multi-sito: tutti in stato «annuncio», prova D, potenza non verificata. Gli importi non si sommano tra loro né con le righe dei siti.*[^c10-tab-programmi]
 
-Una dichiarazione di interesse strategico non è un'autorizzazione: per K2 e Sulcis il ministero scrive che l'autorizzazione unica non è ancora rilasciata [D, F025]. Per il programma Vantage è stato nominato un commissario straordinario; il decreto cita la delibera del Consiglio dei ministri del 2 ottobre 2025, tre siti (Melegnano, Settimo Milanese, Cornaredo) e un valore non inferiore a un miliardo, la soglia di legge [D, F044]. Tavazzano compare nel comunicato del ministero ma non nel decreto [D, F025, F044] ⟦DA CONFERMARE: A014⟧. L'operatore dichiara 96 MW IT per MXP1 e MXP2 insieme [O, F049]; la cifra non copre Cornaredo e Tavazzano e non è la potenza del programma.[^c10-vantage-96]
+Una dichiarazione di interesse strategico non è un'autorizzazione: per K2 e Sulcis il ministero scrive che l'autorizzazione unica non è ancora rilasciata [D, F025]. Per il programma Vantage è stato nominato un commissario straordinario; il decreto cita la delibera del Consiglio dei ministri del 2 ottobre 2025, tre siti (Melegnano, Settimo Milanese, Cornaredo) e un valore non inferiore a un miliardo, la soglia di legge [D, F044]. Tavazzano non compare nel decreto perché è entrato nel programma dopo: il 4 giugno 2026 il Consiglio dei ministri ha esteso la dichiarazione a un quarto progetto nel Comune di Tavazzano [D, F226], per ulteriori 3,79 miliardi indicati nel comunicato [O, F226]. L'operatore dichiara 96 MW IT per MXP1 e MXP2 insieme [O, F049]; la cifra non copre Cornaredo e Tavazzano e non è la potenza del programma.[^c10-vantage-96]
 
 Le relazioni tra righe sono undici; una sola è provata.[^c10-coppie]
 
 - *Provata:* MXP2 (P024) è parte del programma Vantage (P014), per la sigla comune nel decreto e nel comunicato dell'operatore [D, F044; O, F049].
-- *Probabili, non provate:* Rho e Pero (P027) e via Longarone a Zibido (P028) nel programma Amazon (P013); Bertonico (P010) e Opera (P019) nel programma EdgeConneX (P015); il campus di Tavazzano (P009) nel programma Vantage (P014); ML9 (P032) nel programma Equinix (P016). In tutti i casi il proponente e il comune della riga coincidono con quelli del programma nel comunicato del ministero [F025] ⟦DA CONFERMARE: A014⟧, ma nessuna fonte letta collega il singolo sito al programma. Per Rho e Pero c'è un indizio in più: il Comune di Rho richiama per l'intervento la norma sui progetti di interesse strategico nazionale, senza nominare Amazon [D, F174]. La coincidenza di comune e proponente è un indizio, non una prova.[^c10-coppie-probabili]
+- *Probabili, non provate:* Rho e Pero (P027) e via Longarone a Zibido (P028) nel programma Amazon (P013); Bertonico (P010) e Opera (P019) nel programma EdgeConneX (P015); il campus di Tavazzano (P009) nel programma Vantage (P014); ML9 (P032) nel programma Equinix (P016). In tutti i casi il proponente e il comune della riga coincidono con quelli del programma nel comunicato del ministero [F025], ma nessuna fonte letta collega il singolo sito al programma. Per Rho e Pero c'è un indizio in più: il Comune di Rho richiama per l'intervento la norma sui progetti di interesse strategico nazionale, senza nominare Amazon [D, F174]. La coincidenza di comune e proponente è un indizio, non una prova.[^c10-coppie-probabili]
 - *Incerte:* il procedimento ministeriale di Bornasco (P005) e i progetti Microsoft (P029) e Vld (P030), che nessuna fonte collega al procedimento, salvo un riepilogo di stampa senza atti per Microsoft [F207]; «Tavazzano 5.0» (P008) e il campus Vantage (P009), che l'articolo tratta come distinti senza escludere un legame [D via stampa, F032]; il campus K2 (P001) e Campus Apto (P002), che la stampa tratta come distinti [D via stampa, F191].
 
 A Rho, un esposto alla Corte dei conti riguarda un data center nell'area ATU4 [D via stampa, F163]. Proponente e potenza non sono indicati, quindi non ha una riga: può coincidere con P027.
@@ -216,7 +216,7 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 
 - **Ministero dell'Ambiente, portale delle valutazioni ambientali** (va.mite.gov.it). Ha una scheda per ogni procedimento di VIA statale; i numeri dei procedimenti di Segrate, Lacchiarella, Rozzano e Bornasco sono 10977, 11503, 11715 e 8791 [F026-F029]. *Non verificato come modalità di consultazione*;[^c10-portale-mase] si sono letti invece singoli documenti allegati, raggiungibili come file (Rho e Pero [F045], MIL03 [F142, F182], ML9 [F153]).
 - **Regione Lombardia, procedimento unico centri dati** [F013, F043] e pagina sui procedimenti autorizzatori dei data center [F204]. *Verificato:* pagine lette, aggiornate al 24 novembre e al 2 settembre 2026; spiegano competenze e norme, ma non elencano i progetti.
-- **Presidenza del Consiglio, Amministrazione trasparente, commissari straordinari.** *Verificato* per il decreto del programma Vantage [F044]; per gli altri programmi non sono stati trovati decreti ⟦DA CONFERMARE: A014⟧.
+- **Presidenza del Consiglio, Amministrazione trasparente, commissari straordinari.** *Verificato* per il decreto del programma Vantage [F044]; per gli altri programmi non sono stati trovati decreti di nomina (pagina consultata il 5 dicembre 2026). Le date delle delibere del Consiglio dei ministri risultano dai comunicati ufficiali: Amazon 29 novembre 2024 [D, F228]; Vantage 2 ottobre 2025 [D, F044], esteso a Tavazzano il 4 giugno 2026 [D, F226]; EdgeConneX 14 maggio 2026 [D, F227]; Equinix e Trino 24 luglio 2026 [D, F229]; K2 e Sulcis 4 agosto 2026 [D, F025].
 - **Ministero delle Imprese, comunicati stampa** [F025, F169]. *Verificato:* riportano le dichiarazioni di interesse strategico, senza numero della delibera.
 - **Siti dei Comuni.** *Verificato* per Zibido San Giacomo (comunicati e report dell'incontro in Regione [F047, F171]), Rho (risposta a un'interpellanza [F174]) e Brescia (allegati della variante al PGT [F183]). *Non verificato* per gli altri Comuni, compreso l'albo pretorio del Comune di Milano ⟦DA CONFERMARE: A061⟧.
 - **Per il caso Cederna.** Nessun atto è stato trovato. Se un'istanza venisse presentata, dovrebbe comparire in uno dei canali sopra, a seconda della potenza termica dei gruppi di emergenza: Regione tra 50 e meno di 300 MWt, Stato da 300 MWt o per i siti di interesse strategico nazionale [D, F013, F043]. È una deduzione dalla norma regionale, non una verifica [S].
@@ -227,7 +227,7 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 - Quanta potenza elettrica chiederanno i progetti: nessuna riga ha la potenza in prelievo; due hanno una potenza IT, dichiarata dal proponente ⟦DA CONFERMARE: A017⟧.
 - Lo stato di Segrate, Rozzano e Bornasco, noti solo dal titolo del procedimento, e l'esito delle verifiche di MIL03, ML9 e Rho-Pero.
 - L'esito della VAS di Casalpusterlengo e della conferenza di Travagliato.
-- Gli atti dei programmi Amazon, EdgeConneX ed Equinix e la base dell'inclusione di Tavazzano nel programma Vantage ⟦DA CONFERMARE: A014⟧.
+- I decreti di nomina dei commissari per i programmi diversi da Vantage, non trovati al 5 dicembre 2026, e il collegamento dei singoli siti ai programmi.
 - Quale cifra di potenza valga per il campus K2 ⟦DA CONFERMARE: A050⟧.
 - Che cosa comprendono gli investimenti dichiarati ⟦DA CONFERMARE: A046⟧.
 - Fabbisogno d'acqua, calore recuperato e ore dei gruppi di emergenza per singolo sito ⟦DA CONFERMARE: A031⟧ ⟦DA CONFERMARE: A034⟧ ⟦DA CONFERMARE: A039⟧.
@@ -265,6 +265,6 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 [^c10-sulcis-quota]: Come per MXP2, il numeratore è la capacità di progetto dichiarata dal proponente e il denominatore lo stock installato a fine 2025 [F091]; il rapporto è un ordine di grandezza, non una quota futura.
 [^c10-solo-titolo]: La cifra viene dal solo titolo del procedimento sul portale del ministero; il fascicolo non è stato letto (prova «D (solo titolo)» nel dataset).
 [^c10-portale-mase]: Le schede dei procedimenti sul portale non si sono aperte con i nostri strumenti.
-[^c10-fig101]: Righe, non siti. «D» indica una fonte primaria letta, anche quando è una dichiarazione del proponente. Per i quattro programmi la «D» poggia su un'integrazione della scheda del comunicato ministeriale non ancora riscontrata sulla pagina.
+[^c10-fig101]: Righe, non siti. «D» indica una fonte primaria letta, anche quando è una dichiarazione del proponente. Per i quattro programmi la «D» poggia sul comunicato ministeriale che li elenca [F025] e sui comunicati delle delibere [F226, F227, F228, F229].
 [^c10-fig102]: La figura conta le righe, non i MW. I MWt misurano i gruppi elettrogeni di emergenza, non il carico. Le due potenze IT sono dichiarate dal proponente [O]. Per il campus K2 non è stabilito quale cifra valga.
 [^c10-fig103]: Un valore presente non è un valore verificato su atti: vale il campo «prova». Lo stato «non verificato», contato fra i nove stati nella Tabella 10.1, qui conta come valore mancante. Le righe con altra grandezza di potenza comprendono le 5 in MWt. Importi e potenze non si sommano.

@@ -146,12 +146,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 3, 8, 9
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire il PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: il testo delle modifiche, non trovato nel pilota.
 - Assunzione provvisoria: non citarle come fatto; riportarle solo se attribuite a una fonte.
 - Avanzamento (C8.1): la stampa (F104, Open, 1/12/2026) riferisce l'approvazione in Consiglio (41-24-2) e i contenuti principali; data della seduta e testo non verificati. Tentativi: BURL ancora non letto.
 - Note: C5.2 (2026-12-04): F194 (IDA, 27/10) commenta modifiche «appena approvate», mentre F021 (stampa) colloca il voto del Consiglio sulle modifiche al 30/11: passaggio non identificato. La base di «300%/500%» (F021, F104) è ambigua: non scrivere «triplicato». Vedi `report/capitolo_5/confronto.md`.
 - Avanzamento (C9.2): testo ufficiale delle modifiche non trovato; la pagina regionale F013 (aggiornata al 24/11) non le cita (precede il voto riferito da F104).
+- Tentativi (2026-12-05, interattivo): la pagina regionale F013 (con allegati la L.R. 11/2026 e le DGR) non riporta ancora la legge di modifica; una ricerca trova solo un documento di ottobre 2026 (qualenergia.it, probabile proposta) che modifica gli artt. 1, 2, 4, 5 e 8 della L.R. 11/2026, non il testo approvato; il sito del BURL non risponde a richieste automatiche. Serve all'umano: quando la legge di modifica sarà pubblicata sul BURL, salvarne il PDF in fonti/forniti/ (oppure segnalare l'URL dell'allegato sulla pagina regionale del procedimento unico).
 
 ### A007 · Cifra di 95 GW senza fonte primaria
 - Capitoli: 3, 9
@@ -201,16 +202,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C8.2): documenti diretti di Legambiente Lombardia (F113) e ANCI Lombardia (F114); comitati e Cgil ancora solo via stampa.
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 - Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
-
-### A014 · Atti sui programmi strategici (Vantage e altri)
-- Capitoli: 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano)
-- Stato: agente
-- Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
-- Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
-- Nota (C7.4): anche il conteggio dei sette programmi e «oltre 25 mld» dipendono da un'aggiunta alla scheda F025 non riscontrata.
-- Nota (C10.4): conferme parziali da altre schede (Amazon a Rho/Pero e Zibido F046; Equinix e Trino F039; Trino F036; siti Vantage F044; Tavazzano e Bertonico strategici F032; Rho/Pero richiamato all'art. 13 DL 104/2023 da F174). Senza conferma esterna: 8 mld Vantage, circa 3 mld e siti di Opera e Pieve Emanuele per EdgeConneX, numero dei programmi e totale. Dettaglio in `report/capitolo_10/controllo_cifre.md`.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -456,6 +447,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A014 · Atti sui programmi strategici (Vantage e altri)
+- Capitoli: 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: risolto
+- Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
+- Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
+- Nota (C7.4): anche il conteggio dei sette programmi e «oltre 25 mld» dipendono da un'aggiunta alla scheda F025 non riscontrata.
+- Nota (C10.4): conferme parziali da altre schede (Amazon a Rho/Pero e Zibido F046; Equinix e Trino F039; Trino F036; siti Vantage F044; Tavazzano e Bertonico strategici F032; Rho/Pero richiamato all'art. 13 DL 104/2023 da F174). Senza conferma esterna: 8 mld Vantage, circa 3 mld e siti di Opera e Pieve Emanuele per EdgeConneX, numero dei programmi e totale. Dettaglio in `report/capitolo_10/controllo_cifre.md`.
+- Esito (2026-12-05, interattivo): la pagina MIMIT F025 (4/8/2026) contiene davvero l'elenco dei sette programmi per oltre 25 mld, con comuni e importi (Amazon 1,2; Vantage 8 con Tavazzano; EdgeConneX circa 3 a Opera, Pieve Emanuele/Fizzonasco e Bertonico; Equinix circa 4; Techbau circa 4; K2 5,3; Sulcis 1,49): l'integrazione della scheda è riscontrata. Date delle delibere da comunicati ufficiali: Amazon 29/11/2024 [F228]; Vantage 2/10/2025 [F044] ed estensione a Tavazzano 4/6/2026 [F226]; EdgeConneX 14/5/2026 [F227]; Equinix e Trino 24/7/2026 [F229]. Il decreto F044 non riporta la propria data (firma digitale; premesse fino al 17/3/2026): data lasciata vuota. Decreti di nomina per gli altri programmi non trovati nella pagina della Presidenza (5/12/2026): dichiarato nel capitolo 10 senza marcatore. Capitoli 2, 7, 9, 10, 12 aggiornati.
 
 ### A008 · Approvazione delle linee di indirizzo regionali (F014)
 - Capitoli: 8, 9

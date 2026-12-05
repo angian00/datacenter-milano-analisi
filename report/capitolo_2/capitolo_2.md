@@ -97,7 +97,7 @@ Versione migliore: un data center si costruisce dove ci sono già clienti, reti 
 - **Interconnessione.** Il punto di interscambio MIX contava a fine 2025 oltre 445 reti connesse e un picco di traffico di 3,44 Tb/s, in crescita del 20% in dodici mesi [D, F085].[^c2-mix]
 - **Mercato.** Il broker immobiliare CBRE prevede che nel 2028 Milano superi Dublino come quinto mercato europeo della colocation, con 255 MW di nuova offerta tra 2027 e 2028; nei cinque mercati principali (FLAP-D: Francoforte, Londra, Amsterdam, Parigi, Dublino) la capacità sfitta era il 5,8% nel terzo trimestre 2026 [O, F087].[^c2-cbre]
 - **Logica di localizzazione.** Uno studio statunitense su dati 2018-2019 indica che la colocation cerca la vicinanza ai clienti (finanza, sanità, bassa latenza), gli operatori hyperscale energia, terreni, dorsali di rete e scala [O, F086].[^c2-studio-usa]
-- **Scelta pubblica.** Il Consiglio dei ministri ha dichiarato di preminente interesse strategico nazionale sette programmi per oltre 25 miliardi di euro; cinque hanno sedi in comuni dell'area milanese o lodigiana, uno è in Piemonte e uno in Sardegna [D, F025] ⟦DA CONFERMARE: A014⟧.
+- **Scelta pubblica.** Il Consiglio dei ministri ha dichiarato di preminente interesse strategico nazionale sette programmi per oltre 25 miliardi di euro; cinque hanno sedi in comuni dell'area milanese o lodigiana, uno è in Piemonte e uno in Sardegna [D, F025].
 
 ### Le obiezioni
 

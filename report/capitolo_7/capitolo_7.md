@@ -4,7 +4,7 @@
 
 Quanto si è investito in data center in Italia e in Lombardia e quanto è solo annunciato; quanta spesa diventa domanda per imprese italiane; quanti posti di lavoro si creano, in quale fase e con quale perimetro; che cosa trovano gli studi causali; che cosa ricevono i Comuni; quali incentivi esistono; quali costi e usi alternativi vanno considerati.[^c7-letture]
 
-In sintesi. Le cifre sugli investimenti misurano oggetti diversi e non si sommano [F155, F156, F025] ⟦DA CONFERMARE: A014⟧. K2 è l'unico progetto lombardo con addetti dichiarati per fase [O, F025, F169].[^c7-dichiarate] Gli studi causali statunitensi trovano effetti positivi sull'occupazione delle contee [D, F158, F168]. Quota di spesa che resta in Italia e gettito locale non sono stimabili con le fonti lette (sintesi in § 7.11).
+In sintesi. Le cifre sugli investimenti misurano oggetti diversi e non si sommano [F155, F156, F025]. K2 è l'unico progetto lombardo con addetti dichiarati per fase [O, F025, F169].[^c7-dichiarate] Gli studi causali statunitensi trovano effetti positivi sull'occupazione delle contee [D, F158, F168]. Quota di spesa che resta in Italia e gettito locale non sono stimabili con le fonti lette (sintesi in § 7.11).
 
 ## 7.2 Investimenti: realizzati, annunciati, dichiarati strategici
 
@@ -14,11 +14,11 @@ Per il 2023-2025 l'Osservatorio Data Center del Politecnico dà due cifre, in du
 
 **Annunci.** La stessa edizione indica 25,4 mld EUR "previsti" nel 2026-2028, da 83 progetti annunciati da 30 aziende [D via stampa, F156], che l'articolo definisce "valore potenziale" da annunci, non spesa deliberata. In media annua sono circa 8,5 mld contro circa 2,3 mld realizzati nel 2023-2025, un rapporto di circa 3,6 [S, C7-annunci-su-realizzati].[^c7-annunci-rapporto]
 
-**Programmi strategici.** Il ministero delle Imprese (MIMIT) dichiara di preminente interesse strategico nazionale il campus K2 a Zibido San Giacomo e Lacchiarella [D, F025], con un investimento di circa 5,3 mld EUR indicato dal proponente [O, F025].[^c7-k2-importo] La stessa pagina porta a sette i programmi strategici, per "oltre 25 mld EUR" dichiarati dai proponenti [O, F025] ⟦DA CONFERMARE: A014⟧; la somma degli importi elencati, circa 27 mld [S, C7-programmi-strategici], è coerente.[^c7-a014]
+**Programmi strategici.** Il ministero delle Imprese (MIMIT) dichiara di preminente interesse strategico nazionale il campus K2 a Zibido San Giacomo e Lacchiarella [D, F025], con un investimento di circa 5,3 mld EUR indicato dal proponente [O, F025].[^c7-k2-importo] La stessa pagina porta a sette i programmi strategici, per "oltre 25 mld EUR" dichiarati dai proponenti [O, F025]; la somma degli importi elencati, circa 27 mld [S, C7-programmi-strategici], è coerente.[^c7-a014]
 
 **Scenari.** BCG associa allo scenario di "pieno potenziale" (1,7-1,9 GW IT al 2030, contro 1,2 GW IT di quello tendenziale) 5-7 mld EUR di capex aggiuntivo [O, F079].[^c7-bcg-capex]
 
-![Figura 7.1. Cifre sugli investimenti in data center: anni coperti e natura della cifra (realizzato, previsto, annunciato, derivato, dichiarato), importi in mld EUR; le cifre non si sommano; nessun denominatore macroeconomico disponibile; [D], [S], [O] come indicato; fonti F155, F091, F156, F025, F079.](../grafici/cap7_investimenti.png)[^c7-fig71] ⟦DA CONFERMARE: A046⟧ ⟦DA CONFERMARE: A014⟧ ⟦DA CONFERMARE: A053⟧
+![Figura 7.1. Cifre sugli investimenti in data center: anni coperti e natura della cifra (realizzato, previsto, annunciato, derivato, dichiarato), importi in mld EUR; le cifre non si sommano; nessun denominatore macroeconomico disponibile; [D], [S], [O] come indicato; fonti F155, F091, F156, F025, F079.](../grafici/cap7_investimenti.png)[^c7-fig71] ⟦DA CONFERMARE: A046⟧ ⟦DA CONFERMARE: A053⟧
 
 **Perché non si sommano.** I 25,4 mld di F156 e gli "oltre 25" di F025 hanno lo stesso ordine di grandezza, ma 83 progetti su un triennio non sono sette programmi senza orizzonte temporale. Nessuna fonte letta le rapporta al PIL o agli investimenti fissi lordi italiani o lombardi: il denominatore macroeconomico è **non verificato** ⟦DA CONFERMARE: A053⟧. L'unico termine di confronto disponibile è la potenza: l'Osservatorio stima 513 MW IT in Italia nel 2024 [D, F155], IDA circa 600 MW a fine 2024 e circa 760 a fine 2025 [O, F161], BCG 0,6 GW IT [O, F079].[^c7-bcg-anno] L'Osservatorio indica 609 MW IT a fine 2025, di cui 414 a Milano (68%) [D, F091], cifre riportate anche dalla stampa [F156]; la quota milanese del 46% [O, F157] corrisponde al rapporto 238/513 MW delle slide del 2024 [S, C7-quota-milano-F155].[^c7-quote-milano]
 
@@ -137,7 +137,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ## 7.10 Che cosa non si sa
 
-- **Investimenti**: definizione e metodo dell'Osservatorio (A046); atti dei programmi strategici (A014); un denominatore macroeconomico (A053).
+- **Investimenti**: definizione e metodo dell'Osservatorio (A046); un denominatore macroeconomico (A053).
 - **Contenuto locale**: ripartizione del costo per MW e quota di spesa in Italia (A051). A nostro giudizio è la lacuna che pesa di più per valutare gli investimenti.
 - **Lavoro**: addetti per sito e per fase da atti (A047); cifre K2 (A050); metodo di IDA e TEHA (A049); tabelle JLARC; occupati locali (A053).
 - **Gettito**: circolare 2/E e classificazione degli impianti, atti comunali con importi (A048).
@@ -146,7 +146,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ## 7.11 In breve
 
-- Spesa realizzata (5 mld EUR nel 2023-2024; per il 2023-2025, 10,5 mld [D, F091] o 7 mld [D via stampa, F156] secondo l'edizione dell'Osservatorio[^c7-investimenti]), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F091, F156, F025] ⟦DA CONFERMARE: A014⟧.[^c7-breve-a014]
+- Spesa realizzata (5 mld EUR nel 2023-2024; per il 2023-2025, 10,5 mld [D, F091] o 7 mld [D via stampa, F156] secondo l'edizione dell'Osservatorio[^c7-investimenti]), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F091, F156, F025].[^c7-breve-a014]
 - Quanta spesa resti in Italia è non verificato; i costi per MW disponibili (9,79 mln USD/MW a Milano; 13,3-17,7 mln EUR/MW per K2) hanno perimetri diversi e non si confrontano [D via stampa, F165; S, C7-K2-costo-MW].
 - K2, cifre del proponente: circa 200 addetti diretti di esercizio, 0,5-0,67 per MW e circa 26,5 mln EUR di investimento per addetto; cantiere di 2.000 ULA annue per quattro anni o "fino a 8.000" occupati [O, F025, F169; S, C7-K2-diretti-MW, C7-K2-capitale-per-addetto].[^c7-breve-k2]
 - Uno studio causale statunitense trova +3,5% di occupazione di contea (IC 95% 1,5-5,4%), concentrato nelle contee metropolitane [D, F168]; un secondo trova effetti positivi, di grandezza non letta [D, F158]. Le stime nazionali di IDA e TEHA sono di parte e senza metodo letto [O, F161, F157].
@@ -158,7 +158,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-2025-implicito]: Il valore è indicativo: vale solo se le due edizioni dell'Osservatorio hanno lo stesso perimetro, cosa non nota. Non va confrontato con i 10,1 mld previsti per il 2025-2026. Calcolato sui 7 mld dell'edizione di gennaio [F156]; con i 10,5 mld di ottobre [F091] non vale.
 [^c7-annunci-rapporto]: Il rapporto misura la distanza tra annunci e spesa passata, non è una previsione. Calcolato sui 7 mld dell'edizione di gennaio [F156]; con i 10,5 mld di ottobre [F091] non vale.
 [^c7-k2-importo]: L'atto di dichiarazione è un dato del ministero; l'importo di circa 5,3 mld EUR è una cifra dichiarata dal proponente e riportata nel comunicato, per questo è [O].
-[^c7-a014]: I sette programmi e gli "oltre 25 mld EUR" vengono da un'integrazione della scheda F025 non ancora riscontrata sulla pagina del MIMIT (punto aperto A014): il corpo della scheda descrive solo due progetti. Gli importi sono dichiarati dai proponenti, per questo [O]; la somma di circa 27 mld è un nostro controllo di coerenza sull'elenco dell'integrazione.
+[^c7-a014]: I sette programmi e gli «oltre 25 mld EUR» sono nella pagina del MIMIT, che elenca anche i cinque programmi deliberati in precedenza con comuni e importi [F025]; le date delle delibere sono nei comunicati ufficiali [F226, F227, F228, F229]. Gli importi sono dichiarati dai proponenti, per questo [O]; la somma di circa 27 mld è un nostro controllo di coerenza sull'elenco.
 [^c7-bcg-capex]: Il comunicato di BCG non dice rispetto a quale base il capex sia "aggiuntivo". La stima è dichiarata da un consulente del settore, per questo [O].
 [^c7-bcg-anno]: BCG non indica l'anno a cui si riferisce la stima di 0,6 GW IT.
 [^c7-quote-milano]: La differenza tra le due quote può dipendere da perimetri (città metropolitana nel 2024, area milanese estesa ai comuni limitrofi nel 2025) e anni diversi: non verificato.
@@ -197,7 +197,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-comitati-stampa]: Le posizioni dei comitati sono note solo dalla stampa.
 [^c7-k2-bonifica]: È una stima del Comune, riportata nel report dell'incontro in Regione [F171].
 [^c7-importi-natura]: Gli importi sono voci di natura diversa: per K2 la sola bonifica, per Rho monetizzazione più contributo compensativo.
-[^c7-breve-a014]: I sette programmi strategici e gli "oltre 25 mld" vengono da un'integrazione non riscontrata della scheda F025 (punto aperto A014) e sono importi dichiarati dai proponenti.
+[^c7-breve-a014]: I sette programmi strategici e gli «oltre 25 mld» sono nella pagina del MIMIT [F025] e sono importi dichiarati dai proponenti.
 [^c7-breve-k2]: I 26,5 mln EUR per addetto sono un nostro calcolo [S] su cifre dichiarate dal proponente (intero investimento diviso per gli addetti diretti di esercizio).
 [^c7-fig71]: La definizione di «investimento» dell'Osservatorio non è dichiarata. I circa 2 mld del 2025 valgono solo se le due edizioni hanno lo stesso perimetro. I 25,4 mld sono un valore potenziale da annunci. I sette programmi strategici vengono da un'integrazione non riscontrata della scheda F025. BCG non indica la base del capex «aggiuntivo» né l'anno di inizio.
 [^c7-fig72]: Nessun tasso di cambio è nel registro, quindi i valori non sono convertiti. La fonte F166 è commerciale. L'importo di K2 è dichiarato dal proponente. Il calcolo su BCG vale solo se il capex riguarda la differenza tra i due scenari (C7-K2-costo-MW, C7-BCG-capex-MW).
