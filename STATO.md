@@ -4,7 +4,7 @@ Ultimo aggiornamento: 2026-12-05 (C10.3 completato: bozza del capitolo 10)
 
 ## Esecuzione in corso
 
-Nessuna
+dal 2026-12-05 07:34
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
