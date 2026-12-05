@@ -1,24 +1,20 @@
 # Capitolo 7. Economia e lavoro: investimenti, occupazione, gettito
 
-*Bozza del 4 dicembre 2026 (C7.3), rivista col controllo cifre e la revisione C7.4 (`controllo_cifre.md`, `revisione.md`); avvertenze spostate in nota nel blocco NOTE-7. Base: schede in `fonti/schede/` e `confronto.md`.[^c7-letture] Nessuna fonte nuova.*
-
-Etichette: [D] dato su fonte (anche [D via stampa]); [S] calcolo nostro, con l'ID in `scenari/capitolo_7_calcoli.json`; [O] posizione o previsione attribuita. Sono [O] anche le cifre che un'impresa dichiara sui propri progetti, se non verificate altrove, e le stime di studi commissionati da parti interessate o di associazioni e consulenti del settore (K2, PwC per DCC, IDA, TEHA con A2A, BCG), come in `confronto.md`.[^c7-dichiarate] [Fxxx] rimanda a `fonti/registro.csv`, ⟦DA CONFERMARE: Axxx⟧ ad `APERTI.md`.
-
 ## 7.1 Le domande del capitolo
 
-Quanto si è investito in data center in Italia e in Lombardia e quanto è solo annunciato; quanta spesa diventa domanda per imprese italiane; quanti posti di lavoro si creano, in quale fase e con quale perimetro; che cosa trovano gli studi causali; che cosa ricevono i Comuni; quali incentivi esistono; quali costi e usi alternativi vanno considerati.
+Quanto si è investito in data center in Italia e in Lombardia e quanto è solo annunciato; quanta spesa diventa domanda per imprese italiane; quanti posti di lavoro si creano, in quale fase e con quale perimetro; che cosa trovano gli studi causali; che cosa ricevono i Comuni; quali incentivi esistono; quali costi e usi alternativi vanno considerati.[^c7-letture]
 
-In sintesi. Le cifre sugli investimenti misurano oggetti diversi e non si sommano [F155, F156, F025] ⟦DA CONFERMARE: A014⟧. K2 è l'unico progetto lombardo con addetti dichiarati per fase [O, F025, F169]. Gli studi causali statunitensi trovano effetti positivi sull'occupazione delle contee [D, F158, F168]. Quota di spesa che resta in Italia e gettito locale non sono stimabili con le fonti lette (sintesi in § 7.11).
+In sintesi. Le cifre sugli investimenti misurano oggetti diversi e non si sommano [F155, F156, F025] ⟦DA CONFERMARE: A014⟧. K2 è l'unico progetto lombardo con addetti dichiarati per fase [O, F025, F169].[^c7-dichiarate] Gli studi causali statunitensi trovano effetti positivi sull'occupazione delle contee [D, F158, F168]. Quota di spesa che resta in Italia e gettito locale non sono stimabili con le fonti lette (sintesi in § 7.11).
 
 ## 7.2 Investimenti: realizzati, annunciati, dichiarati strategici
 
 **Spesa realizzata.** Secondo le slide dell'Osservatorio Data Center del Politecnico di Milano per ANCI Lombardia (dati 2024), in Italia si sono investiti 5 mld EUR nel 2023-2024; per il 2025-2026 ne sono previsti 10,1, con un incremento del 102% che il nostro calcolo conferma [D, F155; S, C7-incremento-F155]. Per la Lombardia le slide indicano 8-12 mld EUR previsti tra il 2023 e il 2026 [D, F155]. Il perimetro sono 186 infrastrutture; per le aperture 2025-2026 sono esclusi gli impianti sotto 0,5 MW.[^c7-osservatorio-def] ⟦DA CONFERMARE: A046⟧
 
-L'Osservatorio Data Center del Politecnico indica 10,5 mld EUR investiti in Italia nel 2023-2025 [D, F091].[^c7-investimenti] Un articolo di gennaio 2026 riporta i dati dell'edizione precedente: 7 mld EUR realizzati nel 2023-2025 [D via stampa, F156]. Il 2025 varrebbe circa 2 mld [S, C7-invest-2025-implicito].[^c7-2025-implicito]
+Per il 2023-2025 l'Osservatorio Data Center del Politecnico dà due cifre, in due edizioni diverse: 10,5 mld EUR investiti in Italia [D, F091] e 7 mld EUR realizzati, secondo un articolo di gennaio 2026 sull'edizione precedente [D via stampa, F156].[^c7-investimenti] Il 2025 varrebbe circa 2 mld [S, C7-invest-2025-implicito].[^c7-2025-implicito]
 
 **Annunci.** La stessa edizione indica 25,4 mld EUR "previsti" nel 2026-2028, da 83 progetti annunciati da 30 aziende [D via stampa, F156], che l'articolo definisce "valore potenziale" da annunci, non spesa deliberata. In media annua sono circa 8,5 mld contro circa 2,3 mld realizzati nel 2023-2025, un rapporto di circa 3,6 [S, C7-annunci-su-realizzati].[^c7-annunci-rapporto]
 
-**Programmi strategici.** Il ministero delle Imprese (MIMIT) dichiara di preminente interesse strategico nazionale il campus K2 a Zibido San Giacomo e Lacchiarella, con un investimento di circa 5,3 mld EUR indicato dal proponente [D per l'atto, O per l'importo, F025].[^c7-k2-importo] La stessa pagina porta a sette i programmi strategici, per "oltre 25 mld EUR" dichiarati dai proponenti [O, F025] ⟦DA CONFERMARE: A014⟧; la somma degli importi elencati, circa 27 mld [S, C7-programmi-strategici], è coerente.[^c7-a014]
+**Programmi strategici.** Il ministero delle Imprese (MIMIT) dichiara di preminente interesse strategico nazionale il campus K2 a Zibido San Giacomo e Lacchiarella [D, F025], con un investimento di circa 5,3 mld EUR indicato dal proponente [O, F025].[^c7-k2-importo] La stessa pagina porta a sette i programmi strategici, per "oltre 25 mld EUR" dichiarati dai proponenti [O, F025] ⟦DA CONFERMARE: A014⟧; la somma degli importi elencati, circa 27 mld [S, C7-programmi-strategici], è coerente.[^c7-a014]
 
 **Scenari.** BCG associa allo scenario di "pieno potenziale" (1,7-1,9 GW IT al 2030, contro 1,2 GW IT di quello tendenziale) 5-7 mld EUR di capex aggiuntivo [O, F079].[^c7-bcg-capex]
 
@@ -32,10 +28,10 @@ Le fonti lette non contengono una ripartizione del costo tra terreno, edificio, 
 
 I pochi valori unitari non sono confrontabili tra loro:
 
-- costo di costruzione a Milano 9,79 USD/W, cioè 9,79 mln USD per MW, l'11% sotto la media europea (circa 11,0 USD/W implicito) [D via stampa, dati Turner & Townsend, F165; S, C7-TT-media-europea];[^c7-tt-perimetro]
+- costo di costruzione a Milano 9,79 USD/W, cioè 9,79 mln USD per MW, l'11% sotto la media europea (circa 11,0 USD/W implicito) [D via stampa, F165; S, C7-TT-media-europea];[^c7-tt-perimetro]
 - costo medio di sviluppo greenfield negli Stati Uniti 17,6 mln USD/MW [D, F166];[^c7-greenfield]
-- campus K2: 5,3 mld EUR per circa 300 o 400 MW, cioè 13,3-17,7 mln EUR/MW [S, C7-K2-costo-MW; F025, F169] ⟦DA CONFERMARE: A017⟧;[^c7-k2-costo-mw]
-- BCG: 5-7 mld per 0,5-0,7 GW IT aggiuntivi, cioè 7,1-14 mln EUR/MW IT [S, C7-BCG-capex-MW; F079].[^c7-bcg-capex-mw]
+- campus K2: 5,3 mld EUR per circa 300 o 400 MW, cioè 13,3-17,7 mln EUR/MW [S, C7-K2-costo-MW; O, F025, F169] ⟦DA CONFERMARE: A017⟧;[^c7-k2-costo-mw]
+- BCG: 5-7 mld per 0,5-0,7 GW IT aggiuntivi, cioè 7,1-14 mln EUR/MW IT [S, C7-BCG-capex-MW; O, F079].[^c7-bcg-capex-mw]
 
 Valute diverse, perimetri diversi e MW non definiti impediscono il confronto, e le fonti non dicono dove siano prodotti gli apparati IT.[^c7-valute] L'unica indicazione sulla filiera viene dall'articolo su Turner & Townsend: il mercato locale fatica a fornire trasformatori e raffreddamento avanzato, e l'83% dei developer intervistati si dice preoccupato per la filiera locale [D via stampa, F165].[^c7-tt-indagine]
 
@@ -65,7 +61,7 @@ Tutte le cifre sono [O]: dichiarazioni del proponente riportate dal ministero.[^
 
 Orizzonti e perimetri diversi le rendono non confrontabili tra loro né con i dati di sito. Controllo di ordine di grandezza: gli 11.900 diretti di IDA, divisi per la potenza visibile al 2031 (circa 2.299 MW) o per il totale potenziale (circa 3.400 MW), danno 3,5-5,2 FTE per MW, circa 5-10 volte gli 0,5-0,67 di K2 [S, C7-IDA-FTE-MW]. Il confronto suggerisce solo che i "diretti" di IDA comprendano più categorie di quelli di K2, e non lo usiamo come parametro.[^c7-ida-potenza]
 
-**Fuori dall'Italia.** In Virginia la commissione di audit legislativo (JLARC) stima per il FY23 circa 39.400 posti diretti, di cui 35.000 in costruzione e 4.400 in esercizio, e circa 74.000 con indiretti e indotti (modello input-output IMPLAN) [D, F164], cioè circa 8 diretti di costruzione per diretto di esercizio [S, C7-Virginia-costruzione-esercizio].[^c7-jlarc-ripartizione] Negli Stati Uniti PwC, per la Data Center Coalition, conta 1.005.080 posti diretti e 4.490.020 indiretti e indotti nel 2024 (posti, non FTE), cioè circa 4,5 per diretto [O, studio commissionato dall'industria, F159; S, C7-PwC-moltiplicatore].[^c7-pwc-dichiarate] Il settore è definito in modo funzionale e lo studio stesso avverte che descrive attività sostenuta, non nuova: un moltiplicatore input-output non misura l'effetto aggiuntivo di un sito [F159].
+**Fuori dall'Italia.** In Virginia la commissione di audit legislativo (JLARC) stima per il FY23 circa 39.400 posti diretti, di cui 35.000 in costruzione e 4.400 in esercizio, e circa 74.000 con indiretti e indotti (modello input-output IMPLAN) [D, F164], cioè circa 8 diretti di costruzione per diretto di esercizio [S, C7-Virginia-costruzione-esercizio].[^c7-jlarc-ripartizione] Negli Stati Uniti PwC, per la Data Center Coalition, conta 1.005.080 posti diretti e 4.490.020 indiretti e indotti nel 2024 (posti, non FTE), cioè circa 4,5 per diretto [O, F159; S, C7-PwC-moltiplicatore].[^c7-pwc-dichiarate] Il settore è definito in modo funzionale e lo studio stesso avverte che descrive attività sostenuta, non nuova: un moltiplicatore input-output non misura l'effetto aggiuntivo di un sito [F159].
 
 ![Figura 7.3. Cifre sull'occupazione per fase, componenti, unità (posti, ULA, FTE, addetti) e orizzonte: misurano oggetti diversi e non si sommano; denominatore occupazionale locale non disponibile; [D], [O] come indicato; fonti F025, F169, F041, F161, F157, F164, F159.](../grafici/cap7_lavoro.png)[^c7-fig73] ⟦DA CONFERMARE: A050⟧ ⟦DA CONFERMARE: A047⟧ ⟦DA CONFERMARE: A049⟧ ⟦DA CONFERMARE: A053⟧
 
@@ -83,7 +79,7 @@ Le tre fonti concordano sulla direzione. Nessuna misura l'effetto per MW o rigua
 
 ## 7.6 Gettito e contropartite locali
 
-**IMU.** Dal 2016 la rendita catastale dei fabbricati di categoria D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo" (i cosiddetti imbullonati); restano nella stima gli elementi che caratterizzano il fabbricato [D, fonti secondarie, F162, F172].[^c7-imu-secondarie] Sui grandi trasformatori le due fonti divergono ⟦DA CONFERMARE: A053⟧: la relazione IFEL li cita come esempio di elemento incluso [F172]; il riassunto BibLus della circolare 2/E li elenca tra le esclusioni, con turbine, aerogeneratori e linee produttive, e indica come inclusi gli impianti elettrici e di climatizzazione "strutturalmente connessi" alla costruzione [F162].[^c7-imu-datacenter] Nessuna fonte dà una rendita o un gettito per un data center: il gettito IMU è **non stimato** ⟦DA CONFERMARE: A048⟧.
+**IMU.** Dal 2016 la rendita catastale dei fabbricati di categoria D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo" (i cosiddetti imbullonati); restano nella stima gli elementi che caratterizzano il fabbricato [D via fonte secondaria, F162, F172].[^c7-imu-secondarie] Sui grandi trasformatori le due fonti divergono ⟦DA CONFERMARE: A053⟧: la relazione IFEL li cita come esempio di elemento incluso [F172]; il riassunto BibLus della circolare 2/E li elenca tra le esclusioni, con turbine, aerogeneratori e linee produttive, e indica come inclusi gli impianti elettrici e di climatizzazione "strutturalmente connessi" alla costruzione [F162].[^c7-imu-datacenter] Nessuna fonte dà una rendita o un gettito per un data center: il gettito IMU è **non stimato** ⟦DA CONFERMARE: A048⟧.
 
 **Contributo di costruzione.** Secondo la L.R. Lombardia 11/2026, i centri dati sono assimilati agli insediamenti produttivi ai fini del contributo; fuori dalle aree prioritarie e con consumo di suolo agricolo il contributo aumenta del 100% (del 200% in aree della l.r. 86/1983); la componente rifiuti si riduce del 10-30% e i parcheggi pertinenziali del 50-75% [D, F173] ⟦DA CONFERMARE: A015⟧.[^c7-lr-copia] La legge non contiene importi in euro.
 
@@ -91,7 +87,7 @@ Le tre fonti concordano sulla direzione. Nessuna misura l'effetto per MW o rigua
 
 - **Rho, area ATU4**: monetizzazione di 23.027,50 m2 di standard non ceduti a 90,40 EUR/m2, per 2.081.686 EUR, e contributo compensativo di 2,5 mln EUR, cifre del Comune [D via stampa, F163].[^c7-rho-fonte] Il nostro ricalcolo conferma la monetizzazione e dà 4,58 mln EUR per le due voci insieme [S, C7-Rho-monetizzazione].
 - **Opera**: 2,1 mln EUR di opere compensative [D via stampa, F041], circa lo 0,1% dei 2 mld EUR di investimento citati da un consigliere di opposizione [O, F041; S, C7-Opera-compensazioni].[^c7-opera-rapporto]
-- **K2**: la bonifica di un'area dismessa a Lacchiarella, nel bilanciamento del consumo di suolo, è stimata in circa 775.000 EUR, oltre ad acquisto e demolizione [D, stima comunale, F171].
+- **K2**: la bonifica di un'area dismessa a Lacchiarella, nel bilanciamento del consumo di suolo, è stimata in circa 775.000 EUR, oltre ad acquisto e demolizione [D, F171].[^c7-k2-bonifica]
 
 **Le posizioni sul caso Rho.** I promotori dell'esposto (Osservatorio Datacenter Rho e Comitato di Quartiere), nella versione migliore: la monetizzazione a 90,40 EUR/m2 è inferiore ai prezzi di offerta di aree produttive vicine (333-428 EUR/m2), con un differenziale di 5,6-7,8 mln EUR che chiedono di verificare, senza anticipare giudizi di responsabilità [O, F163]; il nostro ricalcolo riproduce l'intervallo [S, C7-Rho-monetizzazione]. Una posizione del Comune sul valore dell'area non compare nelle fonti lette; la sua risposta a un'interpellanza non riporta importi [F174]. Valore di monetizzazione degli standard e prezzo di mercato di un'area sono grandezze di natura giuridica diversa: il disaccordo riguarda il metodo, non solo le cifre.[^c7-rho-convenzione]
 
@@ -119,15 +115,15 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 **La tesi dei benefici, nella versione migliore.** Un campus richiede per anni migliaia di addetti di cantiere: circa 2.000 ULA l'anno per quattro anni a K2 secondo il proponente [O, F025], cioè 8.000 ULA-anno [S, C7-K2-cantiere-ULA]. In esercizio sostiene lavoro qualificato e una filiera di manutenzione, energia e servizi: 1.300 addetti di indotto per K2 secondo il proponente [O, F025], circa 26.000 FTE ricorrenti in Italia al 2036 secondo IDA [O, F161]. Gli studi causali statunitensi trovano effetti positivi e persistenti [D, F158], concentrati nelle contee metropolitane, il tipo di area più vicino a quella milanese [D, F168].
 
-**La tesi critica, nella versione migliore.** In esercizio il lavoro per unità di capitale è basso: circa 26,5 mln EUR per addetto diretto a K2 [S, C7-K2-capitale-per-addetto].[^c7-k2-capitale-tesi] Il cantiere è temporaneo e, in Virginia, i posti di costruzione sono circa l'89% dei diretti [S, C7-Virginia-costruzione-esercizio].[^c7-virginia-89] I moltiplicatori input-output misurano attività sostenuta, non aggiuntiva [F159], e il costo principale di esercizio è l'elettricità, con legami locali ridotti [O, LeRoy, F160].
+**La tesi critica, nella versione migliore.** In esercizio il lavoro per unità di capitale è basso: circa 26,5 mln EUR per addetto diretto a K2 [S, C7-K2-capitale-per-addetto].[^c7-k2-capitale-tesi] Il cantiere è temporaneo e, in Virginia, i posti di costruzione sono circa l'89% dei diretti [S, C7-Virginia-costruzione-esercizio].[^c7-virginia-89] I moltiplicatori input-output misurano attività sostenuta, non aggiuntiva [F159], e il costo principale di esercizio è l'elettricità, con legami locali ridotti, secondo Greg LeRoy, fondatore di Good Jobs First [O, F160].
 
 **Valutazione** [S]. Le due tesi descrivono fasi e perimetri diversi e possono essere vere insieme. Il punto più solido della prima sono gli effetti causali positivi, ma in percentuale di contea e in un altro Paese; quello più solido della seconda è il rapporto tra capitale e addetti diretti, che però dipende da cifre del proponente e da MW non definiti. Le cifre aggregate di IDA e TEHA non aiutano a decidere: sono di parte e senza metodo letto.
 
 ### Incentivi
 
-**A favore, nella versione migliore.** Il settore porta investimenti e lavoro [O, F161, F157]; la localizzazione è contendibile tra Paesi e la finestra per attrarli è di 12-24 mesi [O, BCG, F079].
+**A favore, nella versione migliore.** Il settore porta investimenti e lavoro [O, F161, F157]; la localizzazione è contendibile tra Paesi e, secondo BCG, la finestra per attrarli è di 12-24 mesi [O, F079].
 
-**Contro, nella versione migliore.** In un settore a bassa intensità di lavoro gli incentivi trasferiscono risorse dai contribuenti agli azionisti; meglio accordi sui benefici per la comunità e garanzie su acqua, rumore e aria prima delle approvazioni [O, LeRoy, F160].
+**Contro, nella versione migliore.** Secondo LeRoy, in un settore a bassa intensità di lavoro gli incentivi trasferiscono risorse dai contribuenti agli azionisti; meglio accordi sui benefici per la comunità e garanzie su acqua, rumore e aria prima delle approvazioni [O, F160].
 
 **Valutazione** [S]. Tra le fonti lette, l'unico bilancio fiscale misurato da un ente indipendente, in Virginia, mostra un recupero parziale: 0,48 USD di gettito statale per dollaro di esenzione [D, F164].[^c7-virginia-valutazione] In Italia non risulta un'esenzione analoga da valutare; le agevolazioni sono soprattutto procedurali e nessuna fonte ne stima il valore economico. Per l'Italia nessuna fonte permette di misurare il saldo tra le due tesi.
 
@@ -137,7 +133,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 **Comitati.** A Rho chiedono di verificare la valutazione dell'area e le garanzie di ripristino [O, F163] ⟦DA CONFERMARE: A011⟧.[^c7-comitati-stampa] Mancano posizioni di sindacati e associazioni imprenditoriali.
 
-**Valutazione** [S]. Gli importi noti (circa 0,8-4,6 mln EUR per singolo caso) [F041, F163, F171; S, C7-Rho-monetizzazione] non hanno un denominatore di bilancio comunale; l'unico rapporto con l'investimento (0,1% a Opera) si basa su una cifra di parte.[^c7-importi-natura]
+**Valutazione** [S]. Gli importi noti (circa 0,8-4,6 mln EUR per singolo caso) [D via stampa, F041, F163; D, F171; S, C7-Rho-monetizzazione] non hanno un denominatore di bilancio comunale; l'unico rapporto con l'investimento (0,1% a Opera) si basa su una cifra di parte.[^c7-importi-natura]
 
 ## 7.10 Che cosa non si sa
 
@@ -150,7 +146,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ## 7.11 In breve
 
-- Spesa realizzata (5 mld EUR nel 2023-2024; 10,5 mld nel 2023-2025 [F091]), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F091, F156, F025] ⟦DA CONFERMARE: A014⟧.[^c7-breve-a014]
+- Spesa realizzata (5 mld EUR nel 2023-2024; per il 2023-2025, 10,5 mld [D, F091] o 7 mld [D via stampa, F156] secondo l'edizione dell'Osservatorio[^c7-investimenti]), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F091, F156, F025] ⟦DA CONFERMARE: A014⟧.[^c7-breve-a014]
 - Quanta spesa resti in Italia è non verificato; i costi per MW disponibili (9,79 mln USD/MW a Milano; 13,3-17,7 mln EUR/MW per K2) hanno perimetri diversi e non si confrontano [D via stampa, F165; S, C7-K2-costo-MW].
 - K2, cifre del proponente: circa 200 addetti diretti di esercizio, 0,5-0,67 per MW e circa 26,5 mln EUR di investimento per addetto; cantiere di 2.000 ULA annue per quattro anni o "fino a 8.000" occupati [O, F025, F169; S, C7-K2-diretti-MW, C7-K2-capitale-per-addetto].[^c7-breve-k2]
 - Uno studio causale statunitense trova +3,5% di occupazione di contea (IC 95% 1,5-5,4%), concentrato nelle contee metropolitane [D, F168]; un secondo trova effetti positivi, di grandezza non letta [D, F158]. Le stime nazionali di IDA e TEHA sono di parte e senza metodo letto [O, F161, F157].
@@ -166,7 +162,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-bcg-capex]: Il comunicato di BCG non dice rispetto a quale base il capex sia "aggiuntivo". La stima è dichiarata da un consulente del settore, per questo [O].
 [^c7-bcg-anno]: BCG non indica l'anno a cui si riferisce la stima di 0,6 GW IT.
 [^c7-quote-milano]: La differenza tra le due quote può dipendere da perimetri (città metropolitana nel 2024, area milanese estesa ai comuni limitrofi nel 2025) e anni diversi: non verificato.
-[^c7-tt-perimetro]: L'articolo non indica anno e perimetro del costo di costruzione.
+[^c7-tt-perimetro]: L'articolo riporta dati di Turner & Townsend e non indica anno e perimetro del costo di costruzione.
 [^c7-greenfield]: È una fonte commerciale; il perimetro del costo non è stato letto.
 [^c7-k2-costo-mw]: I MW di K2 non sono definiti (IT o allacciamento) e non si sa se l'investimento includa gli apparati IT. L'importo è dichiarato dal proponente.
 [^c7-bcg-capex-mw]: Il calcolo vale se il capex si riferisce alla sola differenza tra i due scenari, cosa che il comunicato non dice.
@@ -199,11 +195,12 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-virginia-89]: È una nostra quota (35.000 su 39.400 posti diretti) su cifre JLARC la cui ripartizione non è chiarita: la stessa scheda riporta "oltre 8.000" posti di esercizio, non 4.400 (§ 7.4).
 [^c7-virginia-valutazione]: Il costo netto per lo Stato dipende dal denominatore, non chiarito nella scheda: circa 0,52 o circa 0,26 USD per dollaro (§ 7.7).
 [^c7-comitati-stampa]: Le posizioni dei comitati sono note solo dalla stampa.
+[^c7-k2-bonifica]: È una stima del Comune, riportata nel report dell'incontro in Regione [F171].
 [^c7-importi-natura]: Gli importi sono voci di natura diversa: per K2 la sola bonifica, per Rho monetizzazione più contributo compensativo.
 [^c7-breve-a014]: I sette programmi strategici e gli "oltre 25 mld" vengono da un'integrazione non riscontrata della scheda F025 (punto aperto A014) e sono importi dichiarati dai proponenti.
 [^c7-breve-k2]: I 26,5 mln EUR per addetto sono un nostro calcolo [S] su cifre dichiarate dal proponente (intero investimento diviso per gli addetti diretti di esercizio).
 [^c7-fig71]: La definizione di «investimento» dell'Osservatorio non è dichiarata. I circa 2 mld del 2025 valgono solo se le due edizioni hanno lo stesso perimetro. I 25,4 mld sono un valore potenziale da annunci. I sette programmi strategici vengono da un'integrazione non riscontrata della scheda F025. BCG non indica la base del capex «aggiuntivo» né l'anno di inizio.
 [^c7-fig72]: Nessun tasso di cambio è nel registro, quindi i valori non sono convertiti. La fonte F166 è commerciale. L'importo di K2 è dichiarato dal proponente. Il calcolo su BCG vale solo se il capex riguarda la differenza tra i due scenari (C7-K2-costo-MW, C7-BCG-capex-MW).
 [^c7-fig73]: Le cifre di K2 sono del proponente, riportate dal ministero in due comunicati diversi. Per Opera i 60 MW non sono definiti. Il metodo di IDA e TEHA non è stato letto. Per JLARC la ripartizione tra cantiere ed esercizio non è chiarita (la scheda riporta anche «oltre 8.000» posti di esercizio). PwC è uno studio commissionato dall'industria, con definizione funzionale del settore, e descrive attività sostenuta, non aggiuntiva.
-[^c7-investimenti]: Il perimetro non è dettagliato nella presentazione [F091]. Un articolo di gennaio 2026 riporta, per lo stesso periodo, 7 mld EUR dall'edizione precedente dell'Osservatorio [D via stampa, F156]; la differenza non è spiegata dalle fonti lette, e i valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
-[^c7-perimetri-milano]: Le quote milanesi delle richieste hanno perimetri e denominatori diversi: l'«area di Milano» vale 12,93 GW a maggio 2025, circa il 29% dei circa 44 GW nazionali [S, C04, su F002] e circa il 49% dei 26,25 GW lombardi [S, C9-F002-province]; la provincia di Milano circa 9,2 GW su circa 30 a fine 2024, circa il 31% [S, C05, su F012]; l'«area milanese» estesa ai comuni limitrofi 31,1 su 68,5 GW al 30/11/2025, circa il 45% [S, C7-Terna-quote, su F156]. Non è verificato che questi perimetri coincidano con la «Milano» delle cifre di potenza IT [F091, F018].
+[^c7-investimenti]: Le due cifre vengono da edizioni diverse dell'Osservatorio: i 10,5 mld dalla presentazione di ottobre 2026 [F091], i 7 mld dall'edizione precedente, riferita da un articolo di gennaio 2026 [D via stampa, F156]. Il perimetro dei 10,5 mld non è dichiarato nella presentazione; la differenza tra le due cifre non è spiegata dalle fonti lette, e i valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
+[^c7-perimetri-milano]: Le quote milanesi delle richieste hanno perimetri e denominatori diversi: l'«area di Milano» vale 12,93 GW a maggio 2025, circa il 29% dei circa 44 GW nazionali [S, C04; D, F002] e circa il 49% dei 26,25 GW lombardi [S, C9-F002-province]; la provincia di Milano circa 9,2 GW su circa 30 a fine 2024, circa il 31% [S, C05; D, F012]; l'«area milanese» estesa ai comuni limitrofi 31,1 su 68,5 GW al 30/11/2025, circa il 45% [S, C7-Terna-quote; D via stampa, F156]. Non è verificato che questi perimetri coincidano con la «Milano» delle cifre di potenza IT [F091, F018].

@@ -1,12 +1,8 @@
 # Capitolo 2. Perché si costruiscono: domanda di calcolo, cloud, IA, sovranità dei dati
 
-*Bozza del 4 dicembre 2026 (blocco C2.3), corretta lo stesso giorno secondo `controllo_cifre.md` e `revisione.md` (blocco C2.4); avvertenze spostate in nota nel blocco NOTE-2.[^c2-letture] Formule e parametri dei calcoli [S] sono in `scenari/capitolo_2_calcoli.json`.*
-
-Le etichette sono quelle del capitolo 1: [D] dato su fonte primaria, con le varianti [D via stampa] e [D via fonte secondaria]; [S] calcolo o lettura nostra; [O] posizione o previsione di un attore, a cui è attribuita. I codici [Fxxx] rimandano a `fonti/registro.csv`; il marcatore ⟦DA CONFERMARE: Axxx⟧ segnala un punto aperto in `APERTI.md`.
-
 ## 2.1 Le domande del capitolo
 
-Le domande del capitolo sono sei: quanto consumano oggi; quanto si usano cloud e intelligenza artificiale (IA); se la crescita del calcolo si traduce in megawatt; che cosa dicono le previsioni e perché divergono; perché si costruisce a Milano; che cosa impongono le norme sulla sovranità dei dati. Le risposte in breve sono al §2.9.
+Le domande del capitolo sono sei: quanto consumano oggi; quanto si usano cloud e intelligenza artificiale (IA); se la crescita del calcolo si traduce in megawatt; che cosa dicono le previsioni e perché divergono; perché si costruisce a Milano; che cosa impongono le norme sulla sovranità dei dati.[^c2-letture] Le risposte in breve sono al §2.9.
 
 ## 2.2 Tre grandezze da non confondere
 
@@ -43,7 +39,7 @@ Il centro di ricerca Epoch AI stima che il calcolo usato per addestrare i modell
 
 Non dividiamo la crescita del calcolo per quella dell'efficienza per ricavarne i consumi [S]: le tre serie misurano oggetti diversi (modelli di frontiera, vendite trimestrali, GPU dal 2008) e nessuna misura il parco installato o il suo utilizzo.[^c2-epoch-limite]
 
-Il peso dell'efficienza sulle previsioni è quantificato solo dagli scenari IEA: al 2035 il consumo mondiale va da circa 970 TWh con alta efficienza a oltre 1.700 TWh nello scenario di crescita più rapida (Lift-Off) [D, proiezione della fonte, F001];[^c2-iea-scenari] il più basso (Headwinds) è di circa 700 TWh [D, proiezione della fonte, F001]. Un articolo del 2020 di Masanet e coautori su *Science* sostiene che le stime del passato, che prevedevano raddoppi nel decennio precedente e triplicazioni o quadruplicazioni in quello successivo, hanno sottovalutato l'efficienza cresciuta in parallelo [O degli autori, F089].[^c2-masanet] ⟦DA CONFERMARE: A023⟧
+Il peso dell'efficienza sulle previsioni è quantificato solo dagli scenari IEA: al 2035 il consumo mondiale va da circa 970 TWh con alta efficienza a oltre 1.700 TWh nello scenario di crescita più rapida (Lift-Off) [D, proiezione della fonte, F001];[^c2-iea-scenari] il più basso (Headwinds) è di circa 700 TWh [D, proiezione della fonte, F001]. Un articolo del 2020 di Masanet e coautori su *Science* sostiene che le stime del passato, che prevedevano raddoppi nel decennio precedente e triplicazioni o quadruplicazioni in quello successivo, hanno sottovalutato l'efficienza cresciuta in parallelo [O, F089].[^c2-masanet] ⟦DA CONFERMARE: A023⟧
 
 ## 2.6 Le tesi a confronto: quanto crescerà la domanda
 
@@ -53,7 +49,7 @@ Versione migliore: la capacità esistente è quasi satura, gli investimenti rich
 
 - **Mondo.** Goldman Sachs prevede che la potenza assorbita dai data center cresca del 50% al 2027 e «fino al» 165% al 2030 rispetto al 2023, a partire da circa 55 GW nel 2023 (esclusi raffreddamento e altri servizi); l'occupazione della capacità passerebbe da circa l'85% nel 2023 a oltre il 95% a fine 2026 [O, F077]. Lo stesso articolo riconosce un rischio di sovraofferta dal 2027 e uno scostamento di 9-13 GW dallo scenario base in caso di rallentamento dell'IA, rispetto a 84 GW previsti al 2027, senza costruire uno scenario negativo completo [O, F077].[^c2-goldman]
 - **Italia, BCG.** Da 0,6 GW IT[^c2-bcg-anno] a 1,2 GW IT al 2030 nello scenario tendenziale e a 1,7-1,9 GW IT nello scenario di «pieno potenziale», cioè da 2 a circa 3,2 volte [S]; consumi da circa 4 TWh a 10-20 TWh l'anno [O, F079] ⟦DA CONFERMARE: A019⟧. L'argomento è che l'Italia ha una finestra di 12-24 mesi e che serve una regia nazionale (mappa dei nodi di rete, tariffe contro le richieste speculative) [O, F079].
-- **Italia, Politecnico di Milano.** Nello scenario «best case» la potenza IT nazionale passa da 609 MW a fine 2025 a 1.483 MW nel 2028, circa 2,4 volte [D, proiezione della fonte, F091; S per il rapporto]. Milano ne avrebbe 1.109 MW IT, il 74,8% [S], coerente con il 75% indicato dalla fonte. La fonte riporta anche valori intermedi (823 e 1.171 MW IT)[^c2-polimi-anni] ⟦DA CONFERMARE: A019⟧. Secondo la stessa fonte, il 30% degli investimenti in programma potrebbe subire ritardi [D, F091].[^c2-polimi-metodo]
+- **Italia, Politecnico di Milano.** Nello scenario «best case» la potenza IT nazionale passa da 609 MW a fine 2025 a 1.483 MW nel 2028, circa 2,4 volte [D, proiezione della fonte, F091; S]. Milano ne avrebbe 1.109 MW IT, il 74,8% [S], coerente con il 75% indicato dalla fonte. La fonte riporta anche valori intermedi (823 e 1.171 MW IT)[^c2-polimi-anni] ⟦DA CONFERMARE: A019⟧. Secondo la stessa fonte, il 30% degli investimenti in programma potrebbe subire ritardi [D, F091].[^c2-polimi-metodo]
 
 BCG cita le proiezioni dell'Osservatorio tra i propri dati di ingresso [F079]: le due previsioni italiane non sono indipendenti [S].[^c2-bcg-polimi] ⟦DA CONFERMARE: A019⟧
 
@@ -68,14 +64,14 @@ Versione migliore: le previsioni di domanda si sono già rivelate eccessive in p
 
 ### I dati primari
 
-- **IEA, mondo.** 945 TWh al 2030 nello scenario di base, sotto il 3% del consumo elettrico mondiale, circa 2,3 volte il 2024 [D, proiezione della fonte, F001; S per il rapporto].
-- **LBNL, Stati Uniti.** 325-580 TWh nel 2028, tra il 6,7% e il 12,0% del consumo nazionale, cioè da 1,8 a 3,3 volte il 2023 [D, proiezione della fonte, F019; S per il rapporto].
+- **IEA, mondo.** 945 TWh al 2030 nello scenario di base, sotto il 3% del consumo elettrico mondiale, circa 2,3 volte il 2024 [D, proiezione della fonte, F001; S].
+- **LBNL, Stati Uniti.** 325-580 TWh nel 2028, tra il 6,7% e il 12,0% del consumo nazionale, cioè da 1,8 a 3,3 volte il 2023 [D, proiezione della fonte, F019; S].
 - **Terna, Italia.** 11 TWh di consumo dei data center al 2030, il 3% dei 362 TWh di fabbisogno nazionale previsto [D, proiezione della fonte, F003; S, 11/362 = 3,0%].
-- **Terna, richieste di connessione.** Circa 30 GW in alta tensione al 31 dicembre 2024, di cui 0,6 GW in realizzazione e 170 MW in esercizio [D, F012]; circa 42 GW a marzo 2025 [D, F003]; circa 44 GW a maggio 2025, di cui circa 0,8 GW con contratto firmato [D, F002]. In un'audizione presso ARERA Terna indica circa 100 GW di richieste per data center «ad oggi» [D, F105]. Nel 2026 la stampa riporta, attribuendoli a Terna, valori tra 95,4 e 96 GW [O, F006, F024, F035, F088].[^c2-terna-stampa] ⟦DA CONFERMARE: A007⟧
+- **Terna, richieste di connessione.** Circa 30 GW in alta tensione al 31 dicembre 2024, di cui 0,6 GW in realizzazione e 170 MW in esercizio [D, F012]; circa 42 GW a marzo 2025 [D, F003]; circa 44 GW a maggio 2025, di cui circa 0,8 GW con contratto firmato [D, F002]. In un'audizione presso ARERA Terna indica circa 100 GW di richieste per data center «ad oggi» [D, F105]. Nel 2026 la stampa riporta, attribuendoli a Terna, valori tra 95,4 e 96 GW [O via stampa, F006, F024, F035, F088].[^c2-terna-stampa] ⟦DA CONFERMARE: A007⟧
 
 ### Valutazione
 
-**1. La divergenza principale è tra grandezze, non tra previsioni.** In potenza IT, le stime italiane al 2030 stanno tra 1,2 GW (BCG tendenziale) e circa 2 GW (IDA, F009; QualEnergia, F090) [O].[^c2-ida-definizione] In energia, tra 10 e 20 TWh (BCG), con 11 TWh di Terna e circa 14 TWh di QualEnergia al loro interno. Le richieste di connessione sono un'altra grandezza e non sono una previsione: al 31 dicembre 2024 la potenza degli impianti in realizzazione o in esercizio valeva circa il 2,6% della potenza richiesta [S, (0,6 + 0,17) / 30; F012], e il gestore stesso considera il totale non realistico [O, F002]. Non confrontiamo quindi le richieste con le previsioni in GW IT o in TWh.
+**1. La divergenza principale è tra grandezze, non tra previsioni.** In potenza IT, le stime italiane al 2030 stanno tra 1,2 GW (BCG tendenziale) e circa 2 GW (IDA, F009; QualEnergia, F090) [O].[^c2-ida-definizione] In energia, tra 10 e 20 TWh (BCG), con 11 TWh di Terna e circa 14 TWh di QualEnergia al loro interno. Le richieste di connessione sono un'altra grandezza e non sono una previsione: al 31 dicembre 2024 la potenza degli impianti in realizzazione o in esercizio valeva circa il 2,6% della potenza richiesta [S, (0,6 + 0,17) / 30; D, F012], e il gestore stesso considera il totale non realistico [O, F002]. Non confrontiamo quindi le richieste con le previsioni in GW IT o in TWh.
 
 La Figura 2.1 mette sullo stesso asse, in GW IT, la potenza rilevata o di partenza e le previsioni; non comprende le richieste di connessione, che sono un'altra grandezza [S].[^c2-fig21] ⟦DA CONFERMARE: A019⟧
 
@@ -85,7 +81,7 @@ La Figura 2.1 mette sullo stesso asse, in GW IT, la potenza rilevata o di parten
 
 **3. Le cause documentate della divergenza sono sei** [S]: grandezze e anni base diversi (GW assorbiti dal 2023 in F077, GW IT da un anno non indicato in F079, TWh dal 2024 in F001: i moltiplicatori al 2030 non vanno confrontati); richieste multiple, documentate per gli Stati Uniti da atti regolatori riportati (F078) e per l'Italia solo da opinioni (F002, F088, F090); l'efficienza, sostenuta da una fonte accademica (F089);[^c2-masanet-sintesi] i vincoli di chip e di rete, invocati da entrambe le tesi (F080, F077); metodi non dichiarati (F079, F091); interessi diversi degli autori: banca d'investimento (F077), consulenza (F079), associazione di settore (F009), advocacy per la transizione energetica e ambientale (F078, F080).
 
-**4. Che cosa le prove non sostengono.** Per l'Italia nessuna delle due tesi estreme ha un dato primario: né che le richieste anticipino la domanda reale, né che la crescita sia in gran parte una bolla. Manca una serie di Terna sulle richieste ritirate o decadute ⟦DA CONFERMARE: A007⟧. Le prove sostengono un'affermazione più limitata: i consumi italiani al 2030 resterebbero, in tutte le stime lette espresse in TWh, tra circa il 2,8% e il 5,5% del fabbisogno nazionale previsto [S, da 10/362 a 20/362; F003, F079, F090], con un massimo del 10% solo nel calcolo di BCG che abbiamo segnalato come incongruente.
+**4. Che cosa le prove non sostengono.** Per l'Italia nessuna delle due tesi estreme ha un dato primario: né che le richieste anticipino la domanda reale, né che la crescita sia in gran parte una bolla. Manca una serie di Terna sulle richieste ritirate o decadute ⟦DA CONFERMARE: A007⟧. Le prove sostengono un'affermazione più limitata: i consumi italiani al 2030 resterebbero, in tutte le stime lette espresse in TWh, tra circa il 2,8% e il 5,5% del fabbisogno nazionale previsto [S, C2-quote-2030-su-Terna; D, proiezione della fonte, F003; O, F079, F090], con un massimo del 10% solo nel calcolo di BCG che abbiamo segnalato come incongruente.
 
 La Figura 2.2 riunisce le stime di consumo, attuali e al 2030, con la quota sul consumo o fabbisogno elettrico nazionale dove disponibile.[^c2-fig22]
 
@@ -100,7 +96,7 @@ Versione migliore: un data center si costruisce dove ci sono già clienti, reti 
 - **Concentrazione esistente.** Milano ospita 414 MW IT su 609, il 68% della potenza nazionale [D, F091]; un comunicato dello stesso ateneo conta 33 data center attivi nella Città metropolitana su 49 in Lombardia [D via fonte secondaria, F018].[^c2-potenza-nominale]
 - **Interconnessione.** Il punto di interscambio MIX contava a fine 2025 oltre 445 reti connesse e un picco di traffico di 3,44 Tb/s, in crescita del 20% in dodici mesi [D, F085].[^c2-mix]
 - **Mercato.** Il broker immobiliare CBRE prevede che nel 2028 Milano superi Dublino come quinto mercato europeo della colocation, con 255 MW di nuova offerta tra 2027 e 2028; nei cinque mercati principali (FLAP-D: Francoforte, Londra, Amsterdam, Parigi, Dublino) la capacità sfitta era il 5,8% nel terzo trimestre 2026 [O, F087].[^c2-cbre]
-- **Logica di localizzazione.** Uno studio statunitense su dati 2018-2019 indica che la colocation cerca la vicinanza ai clienti (finanza, sanità, bassa latenza), gli operatori hyperscale energia, terreni, dorsali di rete e scala [O degli autori, F086].[^c2-studio-usa]
+- **Logica di localizzazione.** Uno studio statunitense su dati 2018-2019 indica che la colocation cerca la vicinanza ai clienti (finanza, sanità, bassa latenza), gli operatori hyperscale energia, terreni, dorsali di rete e scala [O, F086].[^c2-studio-usa]
 - **Scelta pubblica.** Il Consiglio dei ministri ha dichiarato di preminente interesse strategico nazionale sette programmi per oltre 25 miliardi di euro; cinque hanno sedi in comuni dell'area milanese o lodigiana, uno è in Piemonte e uno in Sardegna [D, F025] ⟦DA CONFERMARE: A014⟧.
 
 ### Le obiezioni
@@ -113,7 +109,7 @@ Versione migliore: la concentrazione è un'eredità, non un vantaggio da replica
 
 ### Valutazione
 
-Le fonti sostengono che a Milano ci sono già capacità e interconnessione e che lì si concentra la domanda di connessione: a maggio 2025 l'area di Milano valeva 12,93 GW su circa 44 GW di richieste nazionali (29% [S]) e la Lombardia 26,25 GW (circa 60%) [D, F002].[^c2-perimetro-milano] Per il 2026 la stampa attribuisce alla Lombardia 46 GW [O, F024] oppure 49 GW [O, F006].[^c2-terna-lombardia] ⟦DA CONFERMARE: A006⟧
+Le fonti sostengono che a Milano ci sono già capacità e interconnessione e che lì si concentra la domanda di connessione: a maggio 2025 l'area di Milano valeva 12,93 GW su circa 44 GW di richieste nazionali (29% [S]) e la Lombardia 26,25 GW (circa 60%) [D, F002].[^c2-perimetro-milano] Per il 2026 la stampa attribuisce alla Lombardia 46 GW [O via stampa, F024] oppure 49 GW [O via stampa, F006].[^c2-terna-lombardia] ⟦DA CONFERMARE: A006⟧
 
 Non sostengono ancora il *perché*. Nessuna fonte letta misura la latenza in millisecondi, i prezzi della zona di mercato Nord, il costo dei terreni, la disponibilità di nodi della rete elettrica o il confronto con i mercati FLAP-D ⟦DA CONFERMARE: A021⟧. Applicare a Milano lo studio statunitense è un'ipotesi nostra [S], non un risultato: la vicinanza ai clienti si adatta alla colocation, meno a campus di centinaia di MW come quello dichiarato a Zibido San Giacomo e Lacchiarella, «fino a circa 400 MW» [D, F025].[^c2-zibido]
 
@@ -136,7 +132,7 @@ Versione migliore: conta chi controlla il fornitore, non dove sta il server; e i
 
 ### Valutazione
 
-Le prove lette sostengono un legame tra sovranità e capacità in Italia solo per una parte dei dati pubblici (strategici e, in parte, critici), e su base di strategia, non di norma letta ⟦DA CONFERMARE: A022⟧. Il diritto europeo letto va contro la localizzazione nazionale dei dati non personali (F081) e la proposta CADA sposta il criterio dal luogo al controllo del fornitore (F094). Il CLOUD Act, citato a sostegno della prima tesi, pesa soprattutto a favore della seconda: la sola collocazione in Italia non esclude l'accesso di autorità estere se l'operatore è soggetto alla legge statunitense [S, da F093].[^c2-colocation] ⟦DA CONFERMARE: A022⟧
+Le prove lette sostengono un legame tra sovranità e capacità in Italia solo per una parte dei dati pubblici (strategici e, in parte, critici), e su base di strategia, non di norma letta ⟦DA CONFERMARE: A022⟧. Il diritto europeo letto va contro la localizzazione nazionale dei dati non personali (F081) e la proposta CADA sposta il criterio dal luogo al controllo del fornitore (F094). Il CLOUD Act, citato a sostegno della prima tesi, pesa soprattutto a favore della seconda: la sola collocazione in Italia non esclude l'accesso di autorità estere se l'operatore è soggetto alla legge statunitense [S, F093].[^c2-colocation] ⟦DA CONFERMARE: A022⟧
 
 Nessuna fonte letta quantifica la capacità richiesta dai dati della pubblica amministrazione: con le prove disponibili, la sovranità non spiega la scala delle richieste di connessione [S]. La proposta CADA introduce invece un fattore di localizzazione diverso: almeno una zona di accelerazione per i data center in ogni Stato membro e autorizzazioni entro 12 mesi nelle zone (artt. 10 e 13, par. 5) [D, F094].[^c2-cada-articoli] ⟦DA CONFERMARE: A020⟧ È una proposta, non una norma in vigore.
 
@@ -155,7 +151,7 @@ Che cosa le prove sostengono [S]:
 ## 2.10 Che cosa non è stato possibile verificare
 
 - **Dati.** Consumo attuale dei data center italiani da fonte primaria; serie Terna 2026 delle richieste, con le pratiche ritirate ⟦DA CONFERMARE: A007⟧ e i valori lombardi ⟦DA CONFERMARE: A006⟧; fattori di localizzazione misurati per Milano ⟦DA CONFERMARE: A021⟧; perimetro di «Milano» nelle cifre su potenza IT e richieste; cifre MIX da riscontrare sulla tabella originale (F085); efficienza algoritmica ed effetto rimbalzo, che nessuna fonte letta quantifica.
-- **Documenti.** Rapporto BCG, nota metodologica del Politecnico, tabella Eurostat sul cloud ⟦DA CONFERMARE: A019⟧. Per gli investimenti, l'Osservatorio Data Center del Politecnico indica 10,5 mld EUR investiti in Italia nel 2023-2025 [D, F091] (cap. 7 §7.2).[^c2-investimenti] Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
+- **Documenti.** Rapporto BCG, nota metodologica del Politecnico, tabella Eurostat sul cloud ⟦DA CONFERMARE: A019⟧. Per gli investimenti in Italia nel 2023-2025 le fonti lette danno due cifre: 10,5 mld EUR secondo l'Osservatorio Data Center del Politecnico [D, F091] e 7 mld EUR secondo un articolo sull'edizione precedente dello stesso Osservatorio [D via stampa, F156] (cap. 7 §7.2).[^c2-investimenti] Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
 - **Norme.** Regolamento dell'Agenzia per la cybersicurezza nazionale, capo V del GDPR per intero, parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧; capacità del Polo Strategico Nazionale e CLOUD Act per la colocation ⟦DA CONFERMARE: A022⟧.
 - **Letture parziali.** Diverse fonti del capitolo sono state lette solo in parte.[^c2-letture-parziali]
 
@@ -197,7 +193,7 @@ Che cosa le prove sostengono [S]:
 [^c2-colocation]: Se ciò valga per gli operatori di colocation, che affittano spazio e non gestiscono i dati dei clienti, non è verificato (A022).
 [^c2-cada-articoli]: Numerazione degli articoli da verificare sul testo della proposta [F094] (A020).
 [^c2-sintesi-perimetro]: I perimetri di «Milano» nelle due cifre non sono verificati come identici [F091, F002].
-[^c2-investimenti]: Il perimetro non è dettagliato nella presentazione [F091]. Un articolo di gennaio 2026 riporta, per lo stesso periodo, 7 mld EUR dall'edizione precedente dell'Osservatorio [D via stampa, F156]; la differenza non è spiegata dalle fonti lette, e i valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
+[^c2-investimenti]: Le due cifre vengono da edizioni diverse dell'Osservatorio: i 10,5 mld dalla presentazione di ottobre 2026 [F091], i 7 mld da un articolo di gennaio 2026 sull'edizione precedente [F156]. Il perimetro dei 10,5 mld non è dichiarato nella presentazione. La differenza non è spiegata dalle fonti lette, e i valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
 [^c2-letture-parziali]: Lette in parte: F019, F063, F077, F079, F080, F086, F087, F089, F091, F092, F094; F074 è un dato Eurostat letto su un sito di notizie.
 [^c2-fig21]: Le previsioni non sono omogenee né indipendenti: il «best case» del Politecnico si riferisce al 2028 e la fonte non ne descrive il metodo [F091]; BCG, letta solo nel comunicato (A019), cita le proiezioni del Politecnico e non indica l'anno degli 0,6 GW IT [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090]. La figura non include la stima di circa 2 GW di IDA, che non dichiara la definizione della grandezza [O, F009].
 [^c2-fig22]: I due gruppi non formano una serie storica. Per il consumo attuale manca un dato primario; le cifre di BCG sono lette solo nel comunicato e il loro 5-10% al 2030 implica un denominatore diverso da quello di Terna, come discusso al punto 2 (A019) [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090].
