@@ -33,6 +33,10 @@ Ogni regola citata porta uno di quattro stati:
 | Delega al Governo sui centri di elaborazione dati (S. 1821) | Italia | proposta (approvata dalla sola Camera) | F098, F110 |
 | Linee guida nazionali del MIMIT | Italia | annuncio di una proposta | F052 |
 
+![Figura 8.1. Atti, termini e previsioni citati nel capitolo, 2024-2027, per livello (UE, Italia, Lombardia). La forma del segno indica lo stato a dicembre 2026; il trattino indica una scadenza o una previsione. Etichette [D]; il 17/9/2024, il 16/11/2024 e il 21/11/2026 sono calcoli [S]. Spaziatura non in scala. Fonti: F004, F008, F013, F021, F052, F055, F094, F095, F096, F097, F098, F099, F102, F103, F107, F110, F111.](../grafici/cap8_atti.png)
+
+La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A008⟧ ⟦DA CONFERMARE: A005⟧ ⟦DA CONFERMARE: A015⟧.[^c8-fig81]
+
 ## 8.2 Grandezze e soglie: scale da non convertire
 
 Le soglie che decidono quale regola si applica sono espresse in grandezze diverse. Il libro non le converte l'una nell'altra e non le mette in serie: un centro con 500 kW di potenza IT e uno con gruppi elettrogeni da 50 MWt non sono due punti della stessa scala [S]. Le definizioni di potenza del libro sono nel capitolo 1 ⟦DA CONFERMARE: A017⟧.
@@ -97,6 +101,10 @@ La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una val
 
 **Il nodo tra 150 e 300 MWt.** Per un centro con gruppi elettrogeni tra 150 e 300 MWt le fonti indicano due livelli: VIA statale [F099] e AIA regionale, quindi procedimento unico regionale [F013, F055]. Lo stesso doppio livello vale tra 50 e 150 MWt, dove la verifica di assoggettabilità è statale [F099]. Nessuna fonte letta spiega se l'art. 8 assorba la valutazione ambientale, la affianchi o la sostituisca [S] ⟦DA CONFERMARE: A026⟧.
 
+![Figura 8.2. Autorità per fascia di potenza termica nominale dei gruppi elettrogeni (MWt): AIA [D], verifica di assoggettabilità e VIA [D]; la colonna «livelli coinvolti» è una nostra lettura [S]. Fonti: F013, F043, F055, F099.](../grafici/cap8_competenze.png)
+
+Il procedimento unico è rilasciato dall'autorità competente per l'AIA [D, F055]; le potenze IT non sono convertibili in MWt (§8.2) ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A026⟧ ⟦DA CONFERMARE: A015⟧.[^c8-fig82]
+
 **Che cosa misura il tetto dei dieci mesi.** La bozza delle linee di indirizzo lombarde lo fa decorrere dalla verifica di completezza dell'istanza, da concludere entro 60 giorni [D, F014] ⟦DA CONFERMARE: A008⟧. Nessuna fonte riporta durate effettive (§8.9) ⟦DA CONFERMARE: A027⟧.
 
 ## 8.6 Lombardia: una legge, due delibere, una modifica
@@ -142,6 +150,10 @@ Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 - *«Assenza di VIA» nella legge nazionale.* L'affermazione dei comitati [F017] non è confermata né smentita: le linee guida MASE prevedono la verifica di assoggettabilità tra 50 e 150 MWt e la VIA oltre 150 MWt [F099], e non è verificato se l'art. 8 la mantenga; la delega propone di semplificarla [F110].
 - *Una cifra da non usare.* La quota del «10% del fabbisogno» energetico italiano attribuita a un comitato non ha base nella fonte [F016].
 - *Punto di contatto.* Industria, ambientalisti, Comuni e comitati chiedono tutti un quadro nazionale coordinato [F112, F113, F114, F016]: il disaccordo riguarda il contenuto (accelerare o programmare), non la necessità del quadro. I criteri della delega contengono elementi di entrambe le tesi: semplificazione e priorità di rete accanto ad aree dismesse e uso dei centri esistenti [F110]. Lo stesso vale per le modifiche lombarde: contributi maggiorati e requisiti su rinnovabili e acqua [F104, F021] dentro una procedura che Legambiente e Cgil criticano per tempi e partecipazione [F113, F104].[^c8-modifiche-contatto]
+
+![Figura 8.3. Posizioni degli attori sul quadro autorizzativo come attribuite nel §8.9 [O], con il tipo di fonte (diretta o stampa). Fonti: F015, F016, F017, F022, F052, F104, F105, F106, F112, F113, F114.](../grafici/cap8_posizioni.png)
+
+Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦DA CONFERMARE: A011⟧.[^c8-fig83]
 
 **Squilibrio delle fonti.** Le associazioni d'impresa hanno fonti dirette (F106, F112, F015); tra le voci critiche solo Legambiente Lombardia ne ha una (F113), mentre comitati e Cgil sono documentati dalla stampa ⟦DA CONFERMARE: A011⟧.[^c8-squilibrio]
 
@@ -200,3 +212,6 @@ Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 [^c8-mimit]: Notizia di agenzia: il testo della proposta non è stato letto e nessuna soglia è nota.
 [^c8-modifiche-contatto]: Contenuto delle modifiche lombarde per quanto riferito dalla stampa [F104, F021].
 [^c8-squilibrio]: Comitati e Cgil sono noti solo dalla stampa (A011). La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla legge regionale e al DL 21/2026 [F114]. Mancano singoli operatori e la Regione come attore politico (solo una dichiarazione in F022).
+[^c8-fig81]: La data del 15/5/2024 è da verificare sul testo della direttiva [D, F097]. Il 17/9/2024 è ricavato dall'art. 18 del decreto [S, F111]. Le date delle delibere regionali [F102, F103] e del voto regionale [F021] non sono state lette su atti ufficiali. Esito del controllo sul rating, stato al Senato della delega dopo febbraio 2026 e vigenza attuale delle linee guida MASE non sono verificati. Il capitolo non dà una data al DL 21/2026 [F055] né alla proposta CADA [F094].
+[^c8-fig82]: La soglia AIA è «pari o superiore a 50 MW» in una fonte [D, F043] e «superiore a 50 MW» in un'altra [D, F099]: la differenza non è verificata; la figura non mostra quindi la fascia fino a 50 MWt. Le linee guida MASE sono lette su una copia non ufficiale [D, F099]. Il calcolo della potenza comprende i gruppi di riserva, con il dimezzamento riferito al §8.5. Nei siti di interesse strategico nazionale la competenza AIA è statale [D, F013, F043]. Non è verificato se l'art. 8 assorba, affianchi o sostituisca la valutazione ambientale. Il comma 8 viene da un'estrazione frammentaria [F055]. La soglia di 300 MW per la valutazione d'impatto sanitario non è mostrata e non va confusa con i 300 MWt dell'AIA.
+[^c8-fig83]: «Non indicato» non significa che l'attore sia contrario. La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla L.R. 11/2026 e al DL 21/2026 [O, F114]. Comitati e Cgil sono documentati solo dalla stampa. Mancano singoli operatori e la Regione come attore politico.
