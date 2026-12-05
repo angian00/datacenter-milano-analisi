@@ -1,0 +1,7 @@
+componente,quota_pct,base,paese,anno,tipo,fonte
+Infrastruttura di sito (alimentazione e raffreddamento),50,"61,4 miliardi di kWh",USA,2006,D,F065
+"Server, fascia volume",34,"61,4 miliardi di kWh",USA,2006,S,F065
+"Server, fascia media",4,"61,4 miliardi di kWh",USA,2006,S,F065
+"Server, fascia alta",2,"61,4 miliardi di kWh",USA,2006,S,F065
+Archiviazione,5,"61,4 miliardi di kWh",USA,2006,S,F065
+Rete,5,"61,4 miliardi di kWh",USA,2006,S,F065

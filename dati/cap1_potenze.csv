@@ -1,0 +1,10 @@
+grandezza,punto,unita,adottata_dal_libro,fonte
+potenza di connessione,accesso alla rete di trasmissione,MW,si (P_rete),F069
+potenza disponibile,punto di prelievo (distribuzione),kW,no,F067
+potenza impegnata,punto di prelievo (distribuzione),non indicata,no,F067
+potenza prelevata,punto di prelievo (distribuzione),non indicata,no,F067
+potenza totale della struttura,intero sito,non definita,no,
+domanda di potenza IT installata,sala computer,kW,si (P_IT),F008
+carico nominale IT,sala computer,kW,no,F008
+potenza termica nominale,impianto di combustione (gruppi),MWt,solo gruppi e soglie ambientali,F068
+potenza media standard (Terna),non dichiarato,MW,no,F062

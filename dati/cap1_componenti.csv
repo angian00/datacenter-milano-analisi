@@ -1,0 +1,10 @@
+elemento,dove,tipo,fonti
+rete elettrica,fuori dal sito,S,
+alimentazione e continuita (UPS),infrastruttura,S,F064 F065
+raffreddamento,infrastruttura,S,F064
+illuminazione e sicurezza,infrastruttura,S,F064
+"server, reti, archiviazione",sala computer,S,F008
+gruppi elettrogeni,riserva nel sito,S,F061 F043
+calore in uscita,fuori dal sito,S,F057
+EDC: energia totale del centro,confine del sito,S,F008
+EIT: energia delle apparecchiature IT,confine delle apparecchiature IT,S,F008

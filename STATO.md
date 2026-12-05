@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (VIS-3 completato: figure e tabella del capitolo 3)
+Ultimo aggiornamento: 2026-12-05 (VIS-1 completato: figure del capitolo 1)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 01:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -66,7 +66,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] NOTE-3 (2026-12-05): avvertenze del capitolo 3 spostate in 23 note (sotto-agente `opus`); cifre Terna di agosto 2026 passate a [O] con nota (A024, punto 1); marcatori invariati, nessuna cifra o codice perso, nessuna nota annidata. Per la revisione: le cifre di novembre 2026 riferite dalla stampa su dati Terna (F007: circa 800 MW connessi, 9 GW, 1,6 GW) conservano le etichette precedenti ([D via stampa] o [stampa]), perché la decisione citava solo quelle di agosto.
 - [x] NOTE-9 (2026-12-05): avvertenze del capitolo 9 spostate in 33 note (sotto-agente `opus`); marcatori invariati (30 occorrenze, stessi ID), nessuna cifra, etichetta o codice perso, nessuna nota annidata. BLOCCHI NOTE CONCLUSI.
 - [x] VIS-3 (2026-12-05): tre figure V2 (`cap3_connessioni`, `cap3_scenari`, `cap3_sensibilita`, script `scripts/figure_cap3.py`, dati `dati/cap3_*.csv`) e Tabella 3.1 sui denominatori, inserite nel capitolo 3; scelta con sotto-agente `opus`; nota c3-arrotondamento rimossa (il grafico ora riporta 145 GWh come il testo). Le figure `energia_*.png` del pilota restano nel repository ma non sono più usate nel capitolo. Per la revisione: la Tabella 3.1 ripete valori dell'elenco che la precede.
-- **Prossimo: blocco VIS-1**; poi VIS-2, VIS-4 ... VIS-9.
+- [x] VIS-1 (2026-12-05): tre figure V2 nel capitolo 1 (1.1 componenti e confini EDC/EIT; 1.2 quote USA 2006; 1.3 grandezze di potenza), script `scripts/figure_cap1.py`, dati `dati/cap1_*.csv`; scelta con sotto-agente `opus`; tre note (c1-fig11, -fig12, -fig13); un marcatore A017 in più, presso la figura 1.3. Nessun valore nuovo. La quarta figura proposta (curva 1 − 1/PUE) non è stata prodotta perché ripete il testo del §1.6.
+- **Prossimo: blocco VIS-2** (inserire anche `cap2_stime_consumi.png`); poi VIS-4 ... VIS-9.
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -159,6 +160,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 00:35 (NOTE-9): repo già nel workspace (HEAD staccato, riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 73k token, 5 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 - [x] 2026-12-05 01:06 (VIS-3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 62k token, 3 chiamate strumento. Skill `dataviz` caricato, palette D/S/O validata (tutti i controlli superati). 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-05 01:34 (VIS-1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 65k token, 3 chiamate strumento. Skill `dataviz` caricata, palette D/S/O validata. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 ## Note
 

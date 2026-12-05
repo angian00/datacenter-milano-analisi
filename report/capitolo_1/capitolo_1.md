@@ -63,6 +63,10 @@ Le fonti lette descrivono i componenti in modo frammentario. Quello che segue è
 - **Trasformatori.** Compaiono solo come colonna di una tabella del 2016 [F064].[^c1-trasformatori]
 - **Raffreddamento.** Secondo LBNL è la voce che domina il consumo dell'infrastruttura [D, F063]. L'unica tecnologia descritta da una scheda è il raffreddamento a liquido ad acqua calda di un centro di calcolo pubblico statunitense: acqua in ingresso fino a circa 24 °C, in uscita a circa 38 °C, calore dissipato con torri evaporative indirette, senza refrigerazione meccanica [D, F057]. La stessa pagina dichiara che con questa tecnica si possono raggiungere «60 kilowatts (kW) per rack or more» (60 kW o più per rack, cioè per armadio di server) [D, F057].[^c1-rack60][^c1-aria]
 
+La Figura 1.1 riunisce in uno schema le parti elencate e i confini delle due energie usate nel PUE (§1.6): quella dell'intero centro (EDC) e quella delle apparecchiature IT (EIT) [S].[^c1-fig11]
+
+![Figura 1.1. Componenti di un data center e confini delle energie EDC ed EIT usate nel PUE; schema qualitativo senza valori, [S] costruito su F008, F057, F061, F064, F065.](../grafici/cap1_componenti.png)
+
 ### Quanto consuma ciascuna parte
 
 Le quote disponibili riguardano tutte gli Stati Uniti, oppure non indicano paese e anno. Le fonti non definiscono «infrastruttura» allo stesso modo:[^c1-infrastruttura] le righe del 2006 e quelle del 2018-2024 non vanno lette come una serie storica [S].
@@ -78,6 +82,10 @@ Le quote disponibili riguardano tutte gli Stati Uniti, oppure non indicano paese
 | Raffreddamento | circa 7% negli hyperscale efficienti; oltre 30% negli enterprise meno efficienti | consumo del data center[^c1-base-f001] | paese e anno non indicati | [D, F001] |
 
 Per dare un denominatore di sistema: nel 2024 i data center statunitensi hanno consumato 192 TWh, il 4,7% dell'elettricità degli Stati Uniti [D, F063].
+
+La Figura 1.2 mostra le sole quote del 2006, che hanno un'unica fonte e un unico denominatore.[^c1-fig12]
+
+![Figura 1.2. Consumo elettrico dei data center degli Stati Uniti nel 2006 per componente, percentuale su 61,4 miliardi di kWh; infrastruttura [D], altre quote [S], fonte F065.](../grafici/cap1_quote2006.png)
 
 Tre limiti. Primo, **mancano quote di consumo per componente riferite all'Italia o alla Lombardia**: nessuna fonte letta le fornisce, e il dato non si può trasferire dagli Stati Uniti senza ipotesi su clima, tecnologie e tipo di impianti [S]. Secondo, l'unica fonte recente letta sulle quote (LBNL 2025) non dà quote separate per UPS, trasformatori e gruppi elettrogeni [F063]. Terzo, la tabella del 2016 che separa UPS e raffreddamento per tipo di spazio [F064] ha una base di calcolo non chiara e non viene usata finché la pagina non è riletta.
 
@@ -95,6 +103,10 @@ Nei documenti sui data center la parola «potenza» indica cose diverse. La tabe
 | Potenza di connessione (MW) | «Potenza dell'impianto per la quale è richiesto l'accesso alle infrastrutture della rete» [D, F069][^c1-codice2013] ⟦DA CONFERMARE: A017⟧ | rete di trasmissione; non è un prelievo effettivo |
 | Potenza termica nominale (MWt) | potere calorifico inferiore del combustibile per la portata massima dichiarata dal costruttore, «espressa in Watt termici o suoi multipli» (D.Lgs. 152/2006, art. 268, c. 1, lett. hh) [D, F068] | singolo impianto di combustione, per esempio un gruppo elettrogeno |
 | Energia (MWh, TWh) | energia totale del data center (EDC) ed energia IT (EIT), alla base del PUE, l'indicatore di efficienza spiegato nel §1.6 [D, F008] | un periodo, di solito l'anno |
+
+La Figura 1.3 colloca le grandezze di potenza dalla rete alla sala computer; la posizione di ciascuna è una nostra lettura [S].[^c1-fig13] ⟦DA CONFERMARE: A017⟧
+
+![Figura 1.3. Dove si applicano le grandezze di potenza, dalla rete alla sala computer; schema senza valori di scala, definizioni [D], collocazione [S], fonti F008, F062, F067, F068, F069.](../grafici/cap1_potenze.png)
 
 **Che cosa manca.** Nessuna fonte primaria letta definisce la *potenza totale della struttura* (IT più raffreddamento e perdite): il regolamento definisce solo l'energia totale del centro, usata nel PUE [D, F008]; l'equivalente in potenza non è definito [S] ⟦DA CONFERMARE: A017⟧. Non abbiamo letto la definizione di «potenza richiesta» nelle regole di connessione di ARERA (Testo integrato delle connessioni attive, TICA) né la revisione vigente del Codice di rete Terna ⟦DA CONFERMARE: A017⟧. Lo studio BEREC usa «contracted grid capacity» (capacità di rete contrattualizzata) senza definirla [D via fonte secondaria, F056].
 
@@ -209,3 +221,6 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-uptime-fonte]: Non abbiamo letto la fonte primaria: la descrizione viene da un articolo di stampa specializzata [F061].
 [^c1-progetti-lombardi]: Delle fonti F026-F029 abbiamo letto solo i titoli dei procedimenti; le ragioni dei proponenti non sono verificate.
 [^c1-tier-limiti]: Le percentuali di disponibilità associate a ciascun livello non sono nella fonte letta. Le norme europee EN 50600 e ISO/IEC TS 22237 non sono state lette: il loro rapporto con i Tier non è verificato.
+[^c1-fig11]: Le frecce indicano solo la direzione, non la quantità, e lo schema non è uno schema elettrico di un impianto. Il funzionamento di UPS e gruppi elettrogeni non è verificato; il calore in uscita è descritto da una fonte per un solo sito, con torri evaporative [F057]. L'attribuzione di alimentazione, raffreddamento, illuminazione e sicurezza all'infrastruttura segue LBNL [F064].
+[^c1-fig12]: Dati del 2006, riferiti agli Stati Uniti: non sono quote attuali né trasferibili all'Italia, e non formano una serie con i valori 2018-2024 della tabella. La fonte non separa alimentazione e raffreddamento. Le quote diverse dal 50% sono calcolate da noi sui valori della Fig. 2-1 [F065].
+[^c1-fig13]: Le grandezze non sono annidate né sottraibili tra loro. La potenza di connessione è letta nella versione 2013 del Codice di rete [F069]; le definizioni ARERA riguardano i clienti delle reti di distribuzione e la loro applicazione ai data center è una nostra estensione [F067]. Il valore di Terna sulla «potenza media standard» è discusso nel testo [F062].
