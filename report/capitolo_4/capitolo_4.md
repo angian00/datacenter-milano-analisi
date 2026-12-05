@@ -22,6 +22,10 @@ Le tre grandezze non si sommano né si confrontano senza dirlo: un impianto può
 
 **Il WUE.** Nella norma EN 50600-4-9 l'indicatore di efficienza idrica (*Water Usage Effectiveness*, WUE) è il consumo d'acqua del data center diviso l'energia delle apparecchiature IT, in MWh [D, F115].[^c4-en50600] Il Regolamento delegato (UE) 2024/1364 usa lo stesso nome per WUE = WIN/EIT, dove WIN è l'acqua **in ingresso** [D, F008]. Il WUE «europeo» include quindi l'acqua che rientra in fognatura o in falda, quello «di consumo» no: i due non si confrontano. Qui WUE significa consumo diretto in litri per kWh di energia IT (L/kWh IT). La definizione del rapporto universitario commissionato da WWF Italia (litri per «kWh elettrico») non si usa [D, F127].[^c4-wwf]
 
+![Figura 4.1. Prelievo, ingresso e consumo d'acqua, e quale grandezza misura ciascun WUE (acqua rispetto all'energia IT). Schema senza valori [D], fonti F117, F115, F008.](../grafici/cap4_grandezze.png)
+
+⟦DA CONFERMARE: A029⟧[^c4-fig41]
+
 **Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica della generazione (EWIF, litri per kWh generato) [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
 
 **Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008] ⟦DA CONFERMARE: A016⟧.[^c4-aggregato] Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126].[^c4-coc-denominatore]
@@ -46,6 +50,10 @@ Tre risultati sono coerenti tra le fonti, almeno in senso qualitativo [S, F128, 
 - **il clima pesa quanto la tecnologia**: nella stessa simulazione la torre a circuito chiuso va da 0,38 a 2,63 L/kWh IT secondo la città [D, F128]; nello stesso impianto il WUE varia da 1,3 a 2,5 L/kWh tra le stagioni [D, F129].
 
 Con il liquido lo scambio si attenua: nella simulazione il sistema a secco ha un PUE più basso di quello evaporativo nel 75,6% delle combinazioni, con differenze piccole (PUE mediano 1,075 contro 1,083, solo raffreddamento) [D, F128].[^c4-756] Il risultato riguarda solo piastre fredde monofase, esclude l'acqua indiretta [D, F128] e non si estende al raffreddamento ad aria.[^c4-clima-padano]
+
+![Figura 4.2. WUE diretto (consumo) per classe di raffreddamento, in litri per kWh di energia IT [D]. Barre piene: sintesi di dati USA; barra vuota: simulazione del solo raffreddamento; rombi: esempi USA al 2030. Non sono valori misurati in Lombardia. Fonti F128, F129, F117.](../grafici/cap4_wue.png)
+
+⟦DA CONFERMARE: A030⟧[^c4-fig42]
 
 ## 4.4 Quanta acqua: che cosa dicono le fonti
 
@@ -82,6 +90,8 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 ## 4.7 Il calore di scarto
 
 **Temperature.** Una rassegna accademica riporta 50-60 °C per il ritorno dei sistemi a liquido e 25-47 °C per l'aria di ritorno, contro 45-55 °C di mandata delle reti di teleriscaldamento; per arrivare alla temperatura di rete servono pompe di calore, che consumano elettricità [D, da studi originali, F123]. Il sito statunitense a liquido di F057 restituisce acqua a circa 38 °C [D, F057], sotto la mandata tipica [S]. Le quote di recupero della letteratura vanno dal 20% al 96% secondo lo studio [D, F123].[^c4-quote-recupero]
+
+![Figura 4.3. Temperature del calore in uscita dai data center e della mandata delle reti di teleriscaldamento (fascia), in gradi Celsius [D]. Fonti F123, F057.](../grafici/cap4_temperature.png)[^c4-fig43]
 
 **Avalon 3 (Milano, Municipio 6).** Secondo il comunicato congiunto A2A-Retelit dell'agosto 2024, il centro avrebbe reso disponibili alla rete di teleriscaldamento 2,5 MW termici, 15 GWh di energia recuperabile in più e il calore per 1.250 famiglie in più, con esercizio previsto nei primi mesi del 2026 [O, previsione dei proponenti, F122] ⟦DA CONFERMARE: A034⟧.[^c4-avalon-stato] Assumendo 15 GWh all'anno, a 2,5 MWt corrispondono circa 6.000 ore a piena potenza, il 68% dell'anno [S, C4-F122-ore-equivalenti]: compatibile con un'erogazione quasi continua.[^c4-avalon-ore] Il comunicato attribuisce al centro anche 3,2 MW, che non mettiamo in rapporto con i 2,5 MWt.[^c4-avalon-32]
 
@@ -150,6 +160,10 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 
 **Confronto con la soglia di grande derivazione.** Se l'acqua fosse derivata direttamente da falda o da acque superficiali, il modulo da 100 MW con torre evaporativa avrebbe una portata media di 31-79 l/s, sotto la soglia di 100 l/s, e di circa 159 l/s all'estremo di calcolo; con l'ibrido 6-52 l/s, e circa 104 l/s all'estremo [S, C4-portata-media; D, F121]. Sono medie annue.[^c4-soglia]
 
+![Figura 4.4. Portata media annua del prelievo stimato per un modulo ipotetico da 100 MW IT, in litri al secondo [S], rispetto alla soglia di grande derivazione di 100 l/s [D]. Barra: utilizzo 50%; cerchio: estremo di calcolo. Fonti F129, F019, F121.](../grafici/cap4_portata.png)
+
+⟦DA CONFERMARE: A030⟧ ⟦DA CONFERMARE: A031⟧[^c4-fig44]
+
 **Acqua indiretta: sospesa.** Lo scenario indiretto richiede un EWIF per il mix elettrico italiano, assente nelle fonti lette ⟦DA CONFERMARE: A035⟧; i valori statunitensi di F117 non hanno base italiana. Le tabelle non sono quindi il consumo idrico complessivo.
 
 ## 4.10 Che cosa non si sa
@@ -207,3 +221,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-abitanti]: Gli abitanti equivalenti dividono il prelievo stimato per il prelievo potabile medio italiano del 2024, 150 m³ per abitante all'anno [D, F125]: è una media nazionale, non lombarda, e serve solo come termine di confronto, non indica una popolazione servita. Quote e abitanti equivalenti dipendono inoltre dai rapporti di consumo di F129, assunti costanti.
 [^c4-effetto-locale]: Su questo le fonti lette non danno dati.
 [^c4-soglia]: D'estate la portata sarebbe più alta. Non è verificato se la soglia di 100 l/s valga per la portata media o massima: il confronto con la soglia va letto con questo limite.
+[^c4-fig41]: La definizione della norma EN 50600-4-9 è letta solo in anteprima [D, F115]; non è stata trovata una definizione normativa di prelievo. Le definizioni di prelievo, ingresso e consumo sono quelle del preprint [D, F117].
+[^c4-fig42]: I perimetri non coincidono: la barra vuota è una simulazione del solo raffreddamento di un modulo da 10 kW IT [D, F128]; le barre piene sono una sintesi di fonti diverse, prevalentemente statunitensi [D, F129]; i rombi sono esempi illustrativi degli autori [D, F117]. Per il raffreddamento a secco «circa 0» esclude i servizi per il personale e altri usi minori. È un consumo, non l'acqua in ingresso del regolamento europeo, e non comprende l'acqua indiretta. Nessun valore è misurato in clima padano.
+[^c4-fig43]: Le temperature dei sistemi a liquido, dell'aria di ritorno e della mandata sono riprese da una rassegna che cita studi originali, non letti [D, F123]; il valore di circa 38 °C riguarda un solo sito di calcolo statunitense [D, F057]. Sotto la temperatura di mandata servono pompe di calore, che consumano elettricità [D, F123].
+[^c4-fig44]: Medie annue: nei periodi caldi la portata può essere più alta. Non è verificato se la soglia si riferisca alla portata media o massima [D, F121]; il confronto vale per una derivazione diretta da falda o acque superficiali, non per l'allacciamento all'acquedotto. Il prelievo è ricavato dal consumo con rapporti statunitensi assunti costanti [S, F129]; la torre a circuito chiuso manca perché il rapporto non è nelle fonti. Il modulo da 10 MW IT vale un decimo.

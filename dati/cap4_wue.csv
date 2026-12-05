@@ -1,0 +1,7 @@
+voce,min_L_per_kWh_IT,max_L_per_kWh_IT,perimetro,tipo,fonte
+A secco,0.0,0.0,zero,D,F128 F129
+Ibrido,0.3,1.5,sintesi,D,F129
+"Liquido, torre a circuito chiuso",0.38,2.63,simulazione,D,F128
+Torre evaporativa,1.99,4.0,sintesi,D,F129
+Esempio basso (rack a liquido),0.22,0.22,esempio,D,F117
+"Esempio alto (aria, rigetto evaporativo)",2.5,2.5,esempio,D,F117

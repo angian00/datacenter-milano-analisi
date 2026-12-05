@@ -1,0 +1,4 @@
+classe,potenza_MW_IT,min_l_s,max_l_s,estremo_l_s,tipo,fonte
+Torre evaporativa,100,30.71,79.37,158.73,S,F129 F019
+Ibrido,100,5.95,52.08,104.17,S,F129 F019
+soglia di grande derivazione,,100,100,,D,F121

@@ -1,0 +1,6 @@
+grandezza,definizione,tipo,fonte
+prelievo,acqua estratta da fonti naturali,D,F117
+ingresso,acqua immessa dal sistema di approvvigionamento; differisce dal prelievo per le perdite di rete,D,F117
+consumo,ingresso meno scarichi,D,F117
+WUE EN 50600-4-9,consumo / energia IT,D,F115
+WUE Reg. (UE) 2024/1364,WIN (acqua in ingresso) / EIT,D,F008
