@@ -490,6 +490,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 
 ## Risolti
 - Esito (2026-12-05, ASM-1): applicata la tabella `report/assemblaggio/allineamento.md` (R1-R7) a tutti i capitoli (il 10 non richiedeva modifiche); note A068 del capitolo 12 riscritte (13) o tolte (2). Restano all'utente due scelte, con assunzione provvisoria applicata: investimenti (10,5 mld nel corpo, 7 mld in nota) e riga 95,38 GW della Tabella 11.2 (resta, con nota su F105).
+- Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ### A001 · Dati del sito ex cotonificio Cederna (riformulata)
 - Risposta (2026-12-03): l'utente non può chiedere l'accesso agli atti; invece del caso d'uso con dati del sito, raccogliere le notizie di stampa sullo stato di avanzamento o indicare coordinate di altra documentazione. Poi: invece di Cederna, una rassegna dei progetti previsti con stato di avanzamento.
