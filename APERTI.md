@@ -265,11 +265,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 1
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
-- Stato: agente
+- Stato: risolto
 - Serve: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in `report/capitolo_1/controllo_cifre.md`.
 - Perché: in C1.4 le richieste WebFetch del sotto-agente sono state respinte («permission request not answered in time»), senza aggiramenti; `fonti/raw/` era vuota.
 - Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
 - Tentativi: 2 di 3. Secondo tentativo (C1.5, 2026-12-04): tre domini richiesti (F073, F067, F069), tutti respinti dal sistema di permessi (nessuno ha approvato la richiesta); fermato senza aggiramenti. Dettaglio in `report/capitolo_1/controllo_cifre.md`, §5. Per chiudere serve che l'utente approvi l'accesso web dell'attività o fornisca i PDF.
+- Esito (2026-12-05, sessione interattiva, terzo tentativo): documenti scaricati e confrontati in locale con uno script (testo estratto, ricerca normalizzata delle citazioni). Identiche all'originale tutte le citazioni di F073 (testo italiano del Reg. 2024/1364; F008 è la copia spagnola), F067, F068, F062, F043, F056, F019, F065, F069; F053 confermata sul testo spagnolo («actividades conexas»). F043: l'incoerenza «50 MW … 300 MWt» è nella pagina regionale. Non raggiungibili: F057 (timeout) e F061 (403, non aggirato): citazioni come da schede, dichiarato in nota. Marcatori A018 tolti dal capitolo 1; note c1-citazioni e c1-f043-mwt aggiornate.
 
 ### A019 · Dati primari su adozione del cloud e dell'IA, e previsioni italiane oltre il comunicato
 - Capitoli: 2, 11

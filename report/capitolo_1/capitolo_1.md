@@ -10,7 +10,7 @@ In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizi
 
 | Atto | Stato | Che cosa definisce | Soglia |
 |---|---|---|---|
-| Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022[^c1-reg2022-vigenza]; ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D][^c1-reg2022-traduzione][^c1-citazioni] ⟦DA CONFERMARE: A018⟧ | nessuna [D] |
+| Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022[^c1-reg2022-vigenza]; ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D][^c1-reg2022-traduzione][^c1-citazioni] | nessuna [D] |
 | Reg. delegato (UE) 2024/1364, artt. 1-2 [F008, letto su F073] | vigente | nessuna definizione generale; tre tipologie: centro dati aziendale, in coubicazione, in co-hosting [D] | 500 kW di potenza IT installata, solo per l'obbligo di comunicazione (art. 1) [D] |
 | Dir. (UE) 2023/1791, art. 2 e art. 12 [F070] | pubblicata nella GUUE il 20/9/2023[^c1-dir2023-vigore] | —[^c1-dir2023-tabella] ⟦DA CONFERMARE: A016⟧ | — |
 | DL 21/2026, art. 8 [F055] | vigente | nessuna definizione propria; rinvio all'art. 2, nn. 1-3, del Reg. 2024/1364, cioè alle tre tipologie [D] ⟦DA CONFERMARE: A015⟧ | nessuna soglia in MW; per le connessioni oltre 220 kV l'autorità competente è la regione (c. 8) [D] |
@@ -165,7 +165,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 
 ## 1.8 Che cosa non è stato possibile verificare
 
-- **Citazioni.** Le citazioni tra virgolette non sono state confrontate con i documenti originali ⟦DA CONFERMARE: A018⟧.
+- **Citazioni.** Le citazioni tra virgolette sono state confrontate con i documenti originali, salvo quelle di due pagine web non raggiungibili (vedi la prima nota sulle citazioni).
 - **Testi ufficiali.** La L.R. Lombardia 11/2026 sul BURL: definizione dell'art. 1 e grandezza delle soglie (art. 5 secondo F071) ⟦DA CONFERMARE: A015⟧. L'art. 8 del DL 21/2026 non è stato riletto sulla Gazzetta Ufficiale ⟦DA CONFERMARE: A015⟧. Il Reg. 2024/1364 è stato letto sul testo trasmesso al Consiglio, non sulla Gazzetta dell'UE [F073].
 - **Direttiva (UE) 2023/1791.** Abbiamo letto solo i considerando: la definizione di centro di dati (art. 2) e l'art. 12 non sono verificati, come le linee guida JRC del Codice di condotta europeo [F058] ⟦DA CONFERMARE: A016⟧.
 - **Definizioni di potenza.** Mancano la potenza totale della struttura, la «potenza richiesta» nel TICA e la revisione vigente del Codice di rete (letta la versione 2013) ⟦DA CONFERMARE: A017⟧. La «potenza media standard» di Terna resta non definita [F062].
@@ -175,7 +175,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 - **Norme tecniche.** ISO/IEC 30134 (testo), EN 50600, ISO/IEC TS 22237 e la fonte primaria Uptime sui Tier: non lette.
 - **Letture parziali** dichiarate nelle schede o nel registro: F019, F053, F054, F055, F056, F060, F062, F063, F064, F065, F067, F069, F070, F072, F073.
 
-[^c1-citazioni]: Le citazioni tra virgolette vengono da estrazioni automatiche e non sono ancora state riscontrate sul documento: i due tentativi di riscontro non hanno avuto accesso web.
+[^c1-citazioni]: Le citazioni tra virgolette sono state confrontate il 5 dicembre 2026 con i documenti originali e coincidono. Quelle del Regolamento delegato (UE) 2024/1364 sono confrontate con il testo italiano trasmesso al Consiglio [F073]; quelle dei regolamenti letti in spagnolo sono traduzioni nostre, confrontate con il testo spagnolo. Non è stato possibile confrontare le citazioni della pagina del NREL sul raffreddamento a liquido e dell'articolo di DatacenterDynamics sui Tier (pagine non raggiungibili): sono riportate come nelle schede.
 [^c1-dir2023-sintesi]: La definizione della direttiva (UE) 2023/1791 non l'abbiamo letta [F070].
 [^c1-lr-sintesi]: La legge lombarda (L.R. 11/2026) è stata letta solo in riproduzioni parziali [F054, F071].
 [^c1-reg2022-vigenza]: Vigenza del testo consolidato non verificata.
@@ -209,7 +209,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-utilizzo-misura]: Nessuna fonte letta misura il fattore di utilizzo.
 [^c1-utilizzo-50]: È un'ipotesi della fonte, non una misura, e riguarda gli Stati Uniti. La fonte non dice a quale potenza si riferisca il 50% [F019].
 [^c1-f071-mw]: La newsletter non dice se si tratti di MW elettrici o termici.
-[^c1-f043-mwt]: Nella pagina, secondo l'estrazione, il primo estremo è scritto «50 MW» senza «t»: non riscontrato.
+[^c1-f043-mwt]: Nella pagina regionale il primo estremo è scritto «50 MW», senza «t», e il secondo «300 MWt» (riscontrato sull'originale il 5 dicembre 2026).
 [^c1-50-300]: Non verificato.
 [^c1-iso30134]: Abbiamo letto solo la pagina di catalogo, quindi la formula della norma e il periodo di misura non sono verificati [F060].
 [^c1-indagine]: Indagine su rispondenti volontari, con valori autodichiarati.
