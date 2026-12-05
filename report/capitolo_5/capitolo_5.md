@@ -16,6 +16,10 @@ La Lombardia ha consumato 834 ettari lordi e 768 netti, con 66 ettari di riprist
 
 **I data center.** La sintesi SNPA attribuisce ai data center oltre 37 ettari occupati nel 2024 negli interventi più significativi, soprattutto al Nord; il comunicato ISPRA parla di «oltre 37 ettari» [D, F175, F176].[^c5-37-anno] ⟦DA CONFERMARE: A055⟧ La presentazione ISPRA mostra due esempi: un cantiere di circa 14 ettari a Noviglio (MI) e circa 6 ettari a Vellezzo Bellini (PV) [D, F177].[^c5-vellezzo] Rapportati agli 8.370 ettari lordi nazionali, i 37 ettari valgono circa lo 0,44% [S, C5-dc-su-consumo-nazionale], un limite inferiore di una quota non nota.[^c5-37-minimo]
 
+![Figura 5.1. Consumo di suolo lordo nel 2024 in Italia e in Lombardia e superficie minima dei data center negli interventi più significativi individuati da ISPRA, in ettari, con le quote sul consumo lordo nazionale. Ettari [D], quote [S] (C5-lombardia-su-nazionale, C5-dc-su-consumo-nazionale). La barra vuota con freccia è un limite inferiore. Fonti F175, F176, F177.](../grafici/cap5_suolo.png)
+
+⟦DA CONFERMARE: A055⟧[^c5-fig51]
+
 **Che cosa non si può dire.** Dal dato nazionale non si ricava una quota lombarda o milanese dividendo per un denominatore regionale. Né si può confrontarlo con il consumo di suolo della logistica.[^c5-logistica] Il consumo di suolo della Città metropolitana e del comune di Milano non compare nelle fonti lette [F175, F176, F177, F185]: **non verificato**.[^c5-bes] ⟦DA CONFERMARE: A055⟧ Nessuna fonte ISPRA indica il suolo di origine (agricolo, naturale, già urbanizzato) dei 37 ettari.
 
 ## 5.3 Superfici dei siti e suolo di origine
@@ -35,6 +39,10 @@ La Lombardia ha consumato 834 ettari lordi e 768 netti, con 66 ettari di riprist
 | Noviglio | cantiere circa 14 ha | non indicata | F177, ente pubblico |
 
 Nessuna coppia di righe ha le stesse definizioni. I 132 MWt di Segrate coincidono con il titolo del procedimento MASE 10977 [D, F189; rassegna P003].[^c5-segrate-blog] Le cifre di Segrate, Rozzano e Settimo Milanese sono dichiarazioni di parte [O];[^c5-convenzione-o] Bornasco, Arcene e Lacchiarella sono dati di stampa, e le quote comunali di Bornasco e Arcene sono riferite da IrpiMedia [D via stampa, F188] ⟦DA CONFERMARE: A056⟧.
+
+![Figura 5.2. Quale superficie e quale potenza dichiarano le fonti per sette siti lombardi, e di che tipo è la fonte. Matrice qualitativa: nessuna grandezza è rappresentata. Proponenti e autore di parte [O] (F182, F189, F190); stampa [D via stampa] (F188, F191); ente pubblico [D] (F177).](../grafici/cap5_definizioni.png)
+
+⟦DA CONFERMARE: A056⟧[^c5-fig52]
 
 Per questo il capitolo non dà un valore medio di superficie per MW. L'unico rapporto calcolabile su un documento del proponente è quello di Settimo Milanese: 48.281 m² di lotto per 25 MWe, circa 1.930 m² per MWe [S, C5-F182-lotto-per-MWe].[^c5-settimo] Mostra l'ordine di grandezza di un caso: non è un parametro e non si estende ad altri siti ⟦DA CONFERMARE: A056⟧.
 
@@ -88,6 +96,15 @@ Le fonti lette non contengono norme del piano del Parco Agricolo Sud sui data ce
 Il 30 novembre 2026 il Consiglio regionale ha approvato modifiche alla legge (cronologia); il loro contenuto, noto solo dalla stampa, è riportato in nota in attesa del testo.[^c5-novembre] ⟦DA CONFERMARE: A005⟧
 
 IDA ha commentato il 27 ottobre 2026 modifiche «appena approvate» [O, F194].[^c5-ida-ottobre] ⟦DA CONFERMARE: A005⟧
+
+**Tabella 5.1. Regole sulla localizzazione: stato dell'atto, contenuto su suolo e localizzazione, soglie e grandezza a cui si riferiscono.**[^c5-tab51]
+
+| Atto | Stato | Suolo e localizzazione | Soglia e grandezza | Etichetta e fonte |
+|---|---|---|---|---|
+| L.R. 11/2026 (giugno) | letta su copia non ufficiale | contributo +100% per suolo agricolo fuori dalle aree prioritarie, +200% nelle aree protette; nessun divieto | oltre 10 MW di potenza di connessione: rilevanza sovracomunale | [D, F173] ⟦DA CONFERMARE: A015⟧ |
+| Letture di terzi della stessa legge | commenti | +100% e +200% (Assolombarda) | 5 MW per la destinazione produttiva (Assolombarda); 5, 10, 50 e 300 MW di potenza termica dei gruppi elettrogeni (commento legale) | [O, F015, F054] ⟦DA CONFERMARE: A015⟧ |
+| Variante STTM 3 | adottata, approvazione non verificata | data center in aree produttive; aree agricole non indicate tra i criteri delle aree idonee | oltre 50 MWt dei gruppi elettrogeni: linee guida MASE per VIA e VAS | [D, F178, F186] ⟦DA CONFERMARE: A057⟧ |
+| Modifiche del 30/11/2026 | approvate; testo non letto | in attesa del testo | in attesa del testo | [D via stampa, F021, F104] ⟦DA CONFERMARE: A005⟧ |
 
 ## 5.5 Impatti di prossimità: rumore e calore
 
@@ -192,3 +209,6 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 [^c5-sintesi-novembre]: Le modifiche («300%», «500%») sono note solo dalla stampa, con base non chiara [F021, F104].
 [^c5-sintesi-sttm]: L'approvazione della variante non è verificata.
 [^c5-sintesi-phoenix]: A Phoenix circa 0,5 °C di temperatura di superficie in più entro 1 km dai data center, senza causalità dimostrata [D, F184; S, C5-Phoenix-differenza-LST]; è un'ipotesi fino a studi in clima temperato.
+[^c5-fig51]: I 37 ettari sono una selezione («oltre», «interventi più significativi») stimata con un metodo non letto e riferita al 2024 o al 2023-2024; non se ne conosce la parte lombarda, quindi la loro barra non va letta come contenuta in quella della Lombardia. La freccia indica che il valore è un minimo, non un intervallo.
+[^c5-fig52]: La matrice riporta ciò che le fonti dichiarano, non definizioni verificate sugli atti; la «superficie lorda» di Arcene, riferita dalla stampa, può non coincidere con la SLP, e il documento di Settimo Milanese usa la potenza termica in modo incoerente [F182, F188].
+[^c5-tab51]: Le soglie misurano grandezze diverse o non dichiarate allo stesso modo (potenza di connessione, potenza termica dei gruppi elettrogeni) e non si confrontano tra loro. La variante STTM 3 non è una legge regionale: è un atto della Città metropolitana. L'assenza delle aree agricole riguarda la legenda della tavola letta, non un divieto [F186]. Per le modifiche di novembre il contenuto noto dalla stampa è nella nota sulle modifiche, in questa stessa sezione.
