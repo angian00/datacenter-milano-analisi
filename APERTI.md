@@ -662,9 +662,10 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Capitoli: 11, 12
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risolto
 - Serve: scelta se mostrare scenari «se si realizzasse una frazione delle richieste di connessione», dato che le frazioni non hanno fonte (unico dato osservato: quota in realizzazione o in esercizio a fine 2024, F012).
 - Assunzione provvisoria: griglia mostrata come [S] dichiarata, senza valore centrale, confrontata con la punta di domanda (F023).
+- Risposta (2026-12-05, utente): «decidi tu». Decisione dell'agente: si conferma l'assunzione provvisoria. La griglia resta come [S] dichiarata, senza valore centrale, confrontata con la punta di domanda [F023]; una nota dice che le frazioni sono ipotesi senza fonte e che l'unico dato osservato è la quota in realizzazione o in esercizio a fine 2024 [F012]. Motivo: mostra l'ordine di grandezza senza suggerire una previsione. In ASM-1 i marcatori A066 si sostituiscono con questa nota.
 
 ### A067 · Scelte editoriali del capitolo 11
 - Capitoli: 11
