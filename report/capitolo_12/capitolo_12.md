@@ -95,6 +95,20 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Stima.* Con le prove disponibili la sovranità non spiega la scala delle richieste di connessione [S] ⟦DA CONFERMARE: A022⟧.
 - *Non si sa.* La capacità richiesta dai dati della pubblica amministrazione.
 
+![Figura 12.1. Tipi di prova presenti nel §12.3, per tema: dato (cerchio), stima o giudizio nostro (quadrato), opinione di un attore (rombo); segno pieno presente, vuoto solo parziale, croce assente; a destra i punti aperti citati alla voce «Non si sa». Nessuna grandezza rappresentata e nessun denominatore; sintesi qualitativa [S] del §12.3, con le fonti indicate lì.](../grafici/cap12_prove.png)
+
+**Tabella 12.1. Un sito ipotetico e l'insieme: quote già calcolate nei capitoli 3, 6 e 11**
+
+| Grandezza e denominatore | Un sito ipotetico | L'insieme |
+|---|---|---|
+| Energia sul fabbisogno italiano | caso base: 0,14% del 2024 [S] (cap. 3 §3.5) | previsioni 2030 in TWh: circa 2,8-5,5% del fabbisogno previsto [S, da 10/362 a 20/362] |
+| Energia sul consumo elettrico lombardo 2023 | 27 combinazioni: 0,229-2,992% [S, C11-griglia; D via stampa, F147] ⟦DA CONFERMARE: A009⟧ | non calcolato nei capitoli |
+| Equivalenza in siti | un sito come il caso base | previsioni 2030: BCG 23,4-46,8 siti, Terna 25,8, QualEnergia 32,8 [S, C11-siti-equivalenti] |
+| CO2 sulla CO2 elettrica italiana, per localizzazione | caso base: circa 0,15% [S, C6-quote] | 11 TWh previsti da Terna, a fattore invariato: 3,8-3,9% [S, C6-Terna-2030] |
+| Potenza sulla punta di luglio 2026 (sito: prelievo a pieno carico; insieme: richieste realizzate) | nove combinazioni di taglia e PUE: 0,095-0,372% [S, C11-griglia; D, F023] (cap. 11 §11.4) ⟦DA CONFERMARE: A006⟧ | 1,3-4,3% con il rapporto osservato; 25,9-82,3% con metà realizzata [S, C11-frazioni] ⟦DA CONFERMARE: A066⟧ ⟦DA CONFERMARE: A006⟧ |
+
+*Le righe hanno numeratori, anni e denominatori diversi e non si sommano né si confrontano tra loro (§12.2). Sintesi dei §12.3 e dei capitoli di origine [S].*
+
 ## 12.4 Le tesi a confronto e le condizioni
 
 I capitoli 2-11 hanno presentato, per ogni tema, due tesi opposte nella versione più solida che le fonti consentono. Molte sono ricostruzioni nostre che riuniscono argomenti di attori diversi: nessun attore sostiene necessariamente tutta la tesi come è formulata (cap. 11 §11.10).
@@ -124,6 +138,8 @@ La Tabella 12.2 le riunisce. La colonna «regge se» riprende le condizioni indi
 | Regole | A: semplificare con tempi certi. B: regole più strette | A: i tempi certi sono rispettati (durate non note). B: gli effetti cumulativi non sono valutati | durate effettive; rapporto con la VIA (A027, A026) | 8 §8.9 |
 
 *Tabella 12.2, seconda parte. Come la prima parte, per i capitoli 5-11 [S].*
+
+![Figura 12.2. Condizioni sotto cui regge ciascuna di due letture opposte, per cinque temi (la riga principale di ciascuno dei capitoli 3-7, scelta nostra; le altre sono solo nella Tabella 12.2), e dato che deciderebbe; A e B sono nell'ordine della Tabella 12.2 e non indicano un esito né una preferenza. Condensato della Tabella 12.2 [S], senza grandezze né denominatore; per «Lavoro» le condizioni sono una lettura nostra (si veda il testo); fonti nei paragrafi indicati nella tabella.](../grafici/cap12_condizioni.png)
 
 **Le tesi spesso misurano cose diverse.** Su energia ed emissioni entrambe le letture sono coerenti con i calcoli, ciascuna sul proprio denominatore: un sito vale una frazione piccola del sistema; l'insieme dei siti previsti vale una frazione più ampia, che dipende da quanti se ne realizzano (cap. 6 §6.9; cap. 11 §11.10). Sul lavoro le due tesi descrivono fasi e perimetri diversi e possono essere vere insieme (cap. 7 §7.9); sui progetti, righe diverse della stessa rassegna (cap. 10 §10.9).
 

@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C12.3: controllo cifre e revisione del capitolo 12)
+Ultimo aggiornamento: 2026-12-05 (VIS-12: figure e tabella del capitolo 12)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 13:05
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -89,7 +89,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C12.1 (2026-12-05): piano in `report/capitolo_12/piano.md` (domande, matrice dei risultati, tesi opposte, incoerenze tra capitoli, VIS-12).
 - [x] C12.2 (2026-12-05): bozza `report/capitolo_12/capitolo_12.md` (sotto-agente `opus`): struttura 12.1-12.8, Tabella 12.2 in due parti, 14 note, circa 5.750 parole nel file (corpo circa 4.650 contro 4.050 indicative; A063). Controllo: nessun marcatore sconosciuto o risolto, note allineate. Nessuna fonte né voce nuova.
 - [x] C12.3 (2026-12-05): controllo cifre (`report/capitolo_12/controllo_cifre.md`, quattro correzioni) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; Tabella 12.2 corretta, criterio dell'ordine delle lacune dichiarato, «pesa poco» sostituito con le quote; 108 marcatori, 18 note; nessuna fonte nuova; voce A069 (scelte editoriali, non bloccante).
-- **Prossimo: blocco VIS-12** (specifiche in `report/capitolo_12/piano.md` e `CLAUDE.md`: almeno due elementi visuali, nessun numero nuovo; contare le tabelle già presenti). Poi C12.4 (chiusura, con riepilogo all'utente e domande di A069); quindi assemblaggio (considerare A068 e A069).
+- [x] VIS-12 (2026-12-05): Figure 12.1 (tipi di prova) e 12.2 (condizioni), Tabella 12.1 (un sito e l'insieme), `scripts/figure_cap12.py`, `dati/cap12_*.csv`; controllo `opus` applicato.
+- **Prossimo: blocco C12.4** (chiusura del capitolo 12: verifica, riepilogo di una pagina all'utente con le domande di A069, al massimo 5); quindi assemblaggio (considerare A068 e A069).
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -207,6 +208,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 12:34 (C12.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 332k token, 84 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifact).
 
 ## Note
+
+- 2026-12-05 (VIS-12): push su main riuscito all'avvio; un sotto-agente richiesto con `opus` (controllo, circa 95k token; modello effettivo non verificabile); nessun accesso web, nessun errore.
 
 - 2026-12-05 (C11.4): push su main riuscito (marcatore); un sotto-agente richiesto con `opus` (bozza, circa 151k token, 21 chiamate strumento; modello effettivo non verificabile); nessun accesso web, nessun errore.
 
