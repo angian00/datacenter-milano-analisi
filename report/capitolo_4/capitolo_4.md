@@ -81,7 +81,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Deflusso ecologico.** La DGR XII/3768 del 13 gennaio 2025 impone di adeguare entro il 31 dicembre 2026 le derivazioni da acque **superficiali** al rilascio del deflusso ecologico [D, F131].[^c4-deflusso]
 
-**Norme sui data center.** Le modifiche alla legge regionale 11/2026 votate dal Consiglio regionale comprenderebbero il raffreddamento a circuito chiuso[^c4-circuito-chiuso] e il recupero del calore [D via stampa, F104] e limiti all'acqua di raffreddamento con eccezioni [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c4-lr-modifiche] Secondo un commento legale, la legge originaria dà priorità a un raffreddamento «ad alta efficienza idrica» e rinvia i criteri alla Giunta ⟦DA CONFERMARE: A015⟧.[^c4-commento-legale] La bozza delle linee di indirizzo regionali chiede uno studio di fattibilità sul recupero del calore [D, F014] ⟦DA CONFERMARE: A008⟧.
+**Norme sui data center.** Le modifiche alla legge regionale 11/2026 votate dal Consiglio regionale comprenderebbero il raffreddamento a circuito chiuso[^c4-circuito-chiuso] e il recupero del calore [D via stampa, F104] e limiti all'acqua di raffreddamento con eccezioni [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c4-lr-modifiche] La legge originaria indica tra le priorità un raffreddamento che escluda i prelievi da acquedotto e da acque potabili o irrigue e che privilegi «tecnologie ad elevata efficienza idrica», e rinvia criteri e soglie alla Giunta (art. 2, c. 1, lett. d, e c. 2) [D, F224].[^c4-commento-legale] Le linee di indirizzo regionali approvate ad agosto 2026 chiedono, dove è compatibile con l'intervento, uno studio di fattibilità tecnico-economica sul recupero del calore [D, F225].
 
 ## 4.7 Il calore di scarto
 
@@ -201,7 +201,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-deflusso]: La pagina regionale letta non tratta la falda.
 [^c4-circuito-chiuso]: Le fonti non definiscono «circuito chiuso» in queste norme: una torre a circuito chiuso può comunque evaporare acqua (§4.3, F128).
 [^c4-lr-modifiche]: Il testo approvato non è stato letto e le due testate lo descrivono in modo diverso.
-[^c4-commento-legale]: Il commento legale non è registrato in `fonti/registro.csv` e l'affermazione non è verificata sul testo della legge.
+[^c4-commento-legale]: Testo letto sul Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026 [F224]; la stessa lettura era in un commento legale non registrato.
 [^c4-esempi]: Gli autori li presentano come esempi illustrativi [F117].
 [^c4-studi-originali]: La rassegna riprende i valori da studi originali, che non abbiamo letto [F123].
 [^c4-quote-recupero]: Le quote sono spesso riportate senza denominatore.

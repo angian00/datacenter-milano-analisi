@@ -153,34 +153,18 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Note: C5.2 (2026-12-04): F194 (IDA, 27/10) commenta modifiche «appena approvate», mentre F021 (stampa) colloca il voto del Consiglio sulle modifiche al 30/11: passaggio non identificato. La base di «300%/500%» (F021, F104) è ambigua: non scrivere «triplicato». Vedi `report/capitolo_5/confronto.md`.
 - Avanzamento (C9.2): testo ufficiale delle modifiche non trovato; la pagina regionale F013 (aggiornata al 24/11) non le cita (precede il voto riferito da F104).
 
-### A006 · Punta di carico 2026 e valori della Lombardia
-- Capitoli: 3
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: la punta annuale 2026 (usata quella di luglio) e la discordanza sulla Lombardia (46 o 49 GW ad agosto 2026) da fonte primaria.
-- Assunzione provvisoria: indicare entrambi i valori con la fonte.
-
 ### A007 · Cifra di 95 GW senza fonte primaria
 - Capitoli: 3, 9
 - Tipo: non bloccante
 - Chi: agente
-- Stato: agente
+- Stato: umano
 - Serve: una fonte primaria; il valore viene da stampa (F006).
 - Assunzione provvisoria: non usarla come dato; riportarla solo come [O] attribuita.
 - Aggiornamento (C2.2): valori vicini ma diversi per le richieste totali (95,38, 95,9, 96 GW a date diverse; vedi `report/capitolo_2/confronto.md`). Serve la serie primaria di Terna, con le richieste ritirate.
 - Avanzamento (C8.2): Terna, in un documento di audizione presso ARERA, indica circa 100 GW di richieste per data center (F105, data non esplicita). È una fonte diretta del gestore, ma non la serie con le richieste ritirate.
 - Nota (C8.4): nel capitolo 8 il punto riguarda anche la data del valore di circa 100 GW (F105).
 - Nota (C12.1): i capitoli 3 e 11 dicono «senza fonte primaria» senza richiamare F105 (circa 100 GW, usato nel capitolo 8): allineare (vedi A068).
-
-### A008 · Approvazione delle linee di indirizzo regionali (F014)
-- Capitoli: 8, 9
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano)
-- Stato: agente
-- Serve: verificare se e quando sono state approvate.
-- Assunzione provvisoria: presentarle come "non verificate" finché manca la conferma.
-- Avanzamento (C8.1): approvate con DGR XII/6646 del 3/8/2026, BURL SO n. 35 del 28/8/2026, secondo ANCE (F102, F103). Manca il riscontro su BURL o Regione: citare come [D da fonte secondaria]. Da correggere nel capitolo 3 in revisione del libro.
+- Tentativi (2026-12-05, interattivo): la serie è sul cruscotto Terna Econnextion (dati.terna.it/econnextion, aggiornamento mensile), che si carica via JavaScript e non è leggibile da qui. La stampa riporta: 95,86 GW nazionali e 44,96 GW lombardi al 31/7/2026; 95,38 GW al 21/8; Lombardia da 49,32 a 47,25 GW tra settembre e ottobre; 48,6 GW e 316 pratiche al 3/11; 108,2 GW nazionali a fine novembre (MF, 26/11/2026); non schedate. Terna (Lightbox) riporta 69,05 GW a fine 2025 e 78,79 GW a fine gennaio 2026. Serve all'umano: aprire Econnextion in un browser e annotare in fonti/forniti/ il totale nazionale e lombardo dei data center con data di riferimento (e, se c'è, il dato delle richieste ritirate). Comprende ora anche i valori lombardi (ex A006).
 
 ### A009 · Consumo reale italiano e denominatore elettrico Milano/Lombardia
 - Capitoli: 3, 6, 11
@@ -227,19 +211,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
 - Nota (C7.4): anche il conteggio dei sette programmi e «oltre 25 mld» dipendono da un'aggiunta alla scheda F025 non riscontrata.
 - Nota (C10.4): conferme parziali da altre schede (Amazon a Rho/Pero e Zibido F046; Equinix e Trino F039; Trino F036; siti Vantage F044; Tavazzano e Bertonico strategici F032; Rho/Pero richiamato all'art. 13 DL 104/2023 da F174). Senza conferma esterna: 8 mld Vantage, circa 3 mld e siti di Opera e Pieve Emanuele per EdgeConneX, numero dei programmi e totale. Dettaglio in `report/capitolo_10/controllo_cifre.md`.
-
-### A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026
-- Capitoli: 1, 8, 9
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
-- Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
-- Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
-- Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
-- Aggiornamento (C8.4): l'attribuzione dell'art. 8 al DL 21/2026 è confermata anche da F013, oltre che dal commento legale; il testo di legge resta non letto. Restano aperti BURL e grandezza delle soglie.
-- Avanzamento (C7.2): copia non ufficiale della L.R. 11/2026 [F173]: numerazione delle maggiorazioni e della soglia di 10 MW diversa da un commento di terzi; confermare sul BURL.
-- Nota (C5.4): la «DGR 6332/2026» della scheda F173 non compare nella copia della legge (riscontro mirato); le delibere attuative sono note solo da ANCE [F102]: DGR XII/6645 e XII/6646 del 3/8/2026, BURL n. 35 del 28/8/2026, da verificare sul BURL. La copia indica in calce la deliberazione consiliare n. XII/1532 del 26/05/2026; il voto era annunciato per il 12/05 [F180]: causa dello slittamento non indicata.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8
@@ -485,6 +456,39 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A008 · Approvazione delle linee di indirizzo regionali (F014)
+- Capitoli: 8, 9
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: risolto
+- Serve: verificare se e quando sono state approvate.
+- Assunzione provvisoria: presentarle come "non verificate" finché manca la conferma.
+- Avanzamento (C8.1): approvate con DGR XII/6646 del 3/8/2026, BURL SO n. 35 del 28/8/2026, secondo ANCE (F102, F103). Manca il riscontro su BURL o Regione: citare come [D da fonte secondaria]. Da correggere nel capitolo 3 in revisione del libro.
+- Esito (2026-12-05, interattivo): la pagina regionale F013 elenca la DGR n. 6645 e la DGR n. 6646 del 3/8/2026 (linee di indirizzo, art. 4, c. 8, L.R. 11/2026), pubblicate sul BURL SO n. 35 del 28/08/2026, e la DGR n. 6814 del 28/9/2026 (BURL n. 40 dell'1/10/2026), e ne allega i testi. Delibera e linee approvate lette per passi mirati [F225]: i contenuti citati nel libro (studio di fattibilità sul recupero del calore, 60 giorni per l'istruttoria, dieci mesi dalla verifica di completezza prorogabili di tre, opere di rete escluse) coincidono con la bozza F014. Capitoli 3, 4, 8, 9 e 12 aggiornati; marcatori tolti.
+
+### A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026
+- Capitoli: 1, 8, 9
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
+- Assunzione provvisoria: citare le soglie solo come riportate da un commento legale, non come testo di legge.
+- Avanzamento (C1.2): BURL non letto (normelombardia rifiuta la richiesta, non aggirato). Punto principale ora: la grandezza delle soglie 5/10/50 MW, potenza termica dei gruppi secondo F054, "potenza di connessione" secondo F071; i 300 MW compaiono solo in F054. Parametro centrale per i capitoli 1, 8, 10. Art. 8 del DL 21/2026: attribuzione confermata solo da un commento legale non registrato (LCA, marzo 2026), testo GU non riletto. Tentativi: 2 di 3. Se il terzo fallisce: serve il PDF del BURL n. 23 del 5/6/2026 in `fonti/forniti/`.
+- Avanzamento (C8.2): la pagina GU (F108) riporta la conversione del DL 21/2026 con L. 49/2026; testo di conversione non letto.
+- Aggiornamento (C8.4): l'attribuzione dell'art. 8 al DL 21/2026 è confermata anche da F013, oltre che dal commento legale; il testo di legge resta non letto. Restano aperti BURL e grandezza delle soglie.
+- Avanzamento (C7.2): copia non ufficiale della L.R. 11/2026 [F173]: numerazione delle maggiorazioni e della soglia di 10 MW diversa da un commento di terzi; confermare sul BURL.
+- Nota (C5.4): la «DGR 6332/2026» della scheda F173 non compare nella copia della legge (riscontro mirato); le delibere attuative sono note solo da ANCE [F102]: DGR XII/6645 e XII/6646 del 3/8/2026, BURL n. 35 del 28/8/2026, da verificare sul BURL. La copia indica in calce la deliberazione consiliare n. XII/1532 del 26/05/2026; il voto era annunciato per il 12/05 [F180]: causa dello slittamento non indicata.
+- Esito (2026-12-05, interattivo): testo ufficiale trovato come allegato della pagina regionale F013: fascicolo del BURL, Supplemento n. 23 del 5/6/2026 [F224]. Le soglie di 5, 10 e 50 MW sono di potenza richiesta di connessione (art. 5, cc. 1 e 7); la potenza termica dei gruppi elettrogeni è solo un parametro indicativo (art. 5, c. 5); non c'è una soglia di 300 MW. Le soglie del c. 7 si riducono della potenza del fotovoltaico in sito (c. 12). La numerazione coincide con la copia F173. L'art. 8 del DL 21/2026 è confermato dal testo coordinato in GU (F055, rubrica «Procedimento unico...», durata massima di dieci mesi) e dalla legge regionale stessa (art. 5, c. 5). Capitoli 1, 3, 4, 5, 7, 8, 9, 12 e introduzione aggiornati; marcatori tolti.
+
+### A006 · Punta di carico 2026 e valori della Lombardia
+- Capitoli: 3
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: la punta annuale 2026 (usata quella di luglio) e la discordanza sulla Lombardia (46 o 49 GW ad agosto 2026) da fonte primaria.
+- Assunzione provvisoria: indicare entrambi i valori con la fonte.
+- Esito (2026-12-05, interattivo): il testo usa la punta di luglio 2026 (57,94 GW, F023) dichiarandola mensile, con nota in ogni capitolo; la punta annuale 2026 sarà pubblicata da Terna solo nel 2027 (dati statistici annuali). Marcatori A006 tolti (14). La parte sui valori lombardi delle richieste (46 o 49 GW) è una questione di serie delle richieste e passa ad A007.
 
 ### A062 · Date e testate mancanti nel registro delle fonti
 - Capitoli: tutti (bibliografia finale)

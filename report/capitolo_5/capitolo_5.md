@@ -71,15 +71,15 @@ Il voto, annunciato l'11 maggio per il 12 [F180], è avvenuto il 26 [F173, F192]
 
 ### La legge regionale di giugno
 
-Secondo il testo della legge [D, F173] ⟦DA CONFERMARE: A015⟧:[^c5-lr-copia]
+Secondo il testo della legge [D, F224]:[^c5-lr-copia]
 
 - i centri dati sono compresi tra gli insediamenti produttivi ai fini del contributo di costruzione, oneri di urbanizzazione inclusi (art. 5, c. 2);
 - per gli insediamenti fuori dalle aree prioritarie che consumano suolo agricolo il contributo dovuto aumenta del 100%, del 200% nelle aree protette della l.r. 86/1983 (art. 5, c. 4); le misure compensative si concordano con il Comune;
 - la componente rifiuti del contributo si riduce tra il 10% e il 30% e i parcheggi pertinenziali del 50%, fino al 75% (art. 3);
 - oltre 10 MW di potenza di connessione l'intervento ha rilevanza sovracomunale (art. 5, c. 7);
-- i criteri per perequazione e compensazione sono demandati alla Giunta (art. 5, c. 10).
+- i criteri per perequazione e compensazione sono demandati alla Giunta (art. 5, cc. 9-10).
 
-La legge non contiene importi in euro: l'effetto dipende dal contributo di base di ciascun Comune, non riportato dalle fonti. Assolombarda, associazione di imprese, riporta gli stessi +100% e +200% e una soglia di 5 MW per la destinazione produttiva [O, F015]. Un commento legale dà soglie di 5, 10, 50 e 300 MW riferite alla potenza termica dei gruppi elettrogeni [O, F054].[^c5-soglie] ⟦DA CONFERMARE: A015⟧ Gli oneri «raddoppiati o triplicati» di cui scrive un'autrice critica [O, F181] corrispondono nella sostanza a questi aumenti [F173].[^c5-numerazione]
+La legge non contiene importi in euro: l'effetto dipende dal contributo di base di ciascun Comune, non riportato dalle fonti. Assolombarda, associazione di imprese, riporta gli stessi +100% e +200% e una soglia di 5 MW per la destinazione produttiva [O, F015]. Un commento legale dà soglie di 5, 10, 50 e 300 MW riferite alla potenza termica dei gruppi elettrogeni [O, F054]; il testo ufficiale riferisce invece le soglie di 5, 10 e 50 MW alla potenza richiesta di connessione e non contiene una soglia di 300 MW [D, F224].[^c5-soglie] Gli oneri «raddoppiati o triplicati» di cui scrive un'autrice critica [O, F181] corrispondono nella sostanza a questi aumenti [F224].[^c5-numerazione]
 
 ### La Città metropolitana
 
@@ -97,8 +97,8 @@ IDA ha commentato il 27 ottobre 2026 modifiche «appena approvate» [O, F194].[^
 
 | Atto | Stato | Suolo e localizzazione | Soglia e grandezza | Etichetta e fonte |
 |---|---|---|---|---|
-| L.R. 11/2026 (giugno) | letta su copia non ufficiale | contributo +100% per suolo agricolo fuori dalle aree prioritarie, +200% nelle aree protette; nessun divieto | oltre 10 MW di potenza di connessione: rilevanza sovracomunale | [D, F173] ⟦DA CONFERMARE: A015⟧ |
-| Letture di terzi della stessa legge | commenti | +100% e +200% (Assolombarda) | 5 MW per la destinazione produttiva (Assolombarda); 5, 10, 50 e 300 MW di potenza termica dei gruppi elettrogeni (commento legale) | [O, F015, F054] ⟦DA CONFERMARE: A015⟧ |
+| L.R. 11/2026 (giugno) | testo ufficiale | contributo +100% per suolo agricolo fuori dalle aree prioritarie, +200% nelle aree protette; nessun divieto | oltre 10 MW di potenza di connessione: rilevanza sovracomunale | [D, F224] |
+| Letture di terzi della stessa legge | commenti | +100% e +200% (Assolombarda) | 5 MW per la destinazione produttiva (Assolombarda); 5, 10, 50 e 300 MW di potenza termica dei gruppi elettrogeni (commento legale) | [O, F015, F054] |
 | Variante STTM 3 | adottata, approvazione non verificata | data center in aree produttive; aree agricole non indicate tra i criteri delle aree idonee | oltre 50 MWt dei gruppi elettrogeni: linee guida MASE per VIA e VAS | [D, F178, F186] ⟦DA CONFERMARE: A057⟧ |
 | Modifiche del 30/11/2026 | approvate; testo non letto | in attesa del testo | in attesa del testo | [D via stampa, F021, F104] ⟦DA CONFERMARE: A005⟧ |
 
@@ -143,7 +143,7 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 
 - **Suolo:** consumo di suolo della Città metropolitana e del comune di Milano; metodo e periodo dei 37 ettari (A055).
 - **Superfici:** superficie coperta e impermeabilizzata, potenza IT e uso precedente dei siti della rassegna, da atti (A056); a nostro giudizio la lacuna che pesa di più, perché senza di essa non si stimano né la superficie per MW né la quota agricola.
-- **Regole:** testo ufficiale della L.R. 11/2026 e grandezza delle soglie (A015); testo delle modifiche di novembre e base del «300%» (A005); approvazione della variante STTM 3, perimetri delle aree idonee e norme del Parco Agricolo Sud (A057).
+- **Regole:** testo delle modifiche di novembre e base del «300%» (A005); approvazione della variante STTM 3, perimetri delle aree idonee e norme del Parco Agricolo Sud (A057).
 - **Prossimità:** norma sui limiti acustici, un secondo caso acustico, studi sul calore con misure dell'aria in clima temperato (A058).
 - **Reti:** superfici di sottostazioni e linee per i progetti lombardi.
 - **Posizioni:** testi originali di CIA, Legambiente e CGIL; Coldiretti (A059).
@@ -153,7 +153,7 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 - Almeno 37 ettari occupati dai data center negli interventi più significativi individuati da ISPRA: circa lo 0,44% del consumo lordo nazionale 2024 [D, F175; S, C5-dc-su-consumo-nazionale].[^c5-sintesi-minimo] ⟦DA CONFERMARE: A055⟧ La Lombardia fa circa il 10% del consumo lordo nazionale e ha la quota di suolo consumato più alta (12,22%) [D, F175; S, C5-lombardia-su-nazionale]. Il dato milanese non è verificato.
 - Le superfici dei siti hanno definizioni diverse e vengono in gran parte da stampa o da parti: nessun valore medio per MW; il caso di Settimo Milanese non è un parametro (§ 5.3) ⟦DA CONFERMARE: A056⟧.
 - Il suolo di origine è documentato solo per K2 (destinazione agricola) [D, F047, F171];[^c5-sintesi-k2] l'80% su aree urbanizzate o dismesse è dichiarato da IDA [O, F194].[^c5-sintesi-ida]
-- La legge regionale di giugno non vieta il suolo agricolo: fuori dalle aree prioritarie aumenta il contributo di costruzione del 100%, del 200% nelle aree protette [D, F173].[^c5-sintesi-copia] ⟦DA CONFERMARE: A015⟧ Le modifiche di novembre sono in attesa del testo.[^c5-sintesi-novembre] ⟦DA CONFERMARE: A005⟧ La variante metropolitana ammette i data center in aree produttive [F178].[^c5-sintesi-sttm] ⟦DA CONFERMARE: A057⟧
+- La legge regionale di giugno non vieta il suolo agricolo: fuori dalle aree prioritarie aumenta il contributo di costruzione del 100%, del 200% nelle aree protette [D, F224].[^c5-sintesi-copia] Le modifiche di novembre sono in attesa del testo.[^c5-sintesi-novembre] ⟦DA CONFERMARE: A005⟧ La variante metropolitana ammette i data center in aree produttive [F178].[^c5-sintesi-sttm] ⟦DA CONFERMARE: A057⟧
 - Il rumore ha un caso, non generalizzabile: a Brescia limiti previsti rispettati, con circa 0,6 dB(A) di margine sul differenziale notturno [D, F183; S, C5-margini-acustici-Brescia]. Per il calore c'è un solo studio, in clima desertico.[^c5-sintesi-phoenix] ⟦DA CONFERMARE: A058⟧
 - Operatori e critici concordano sulla priorità al riuso e divergono sullo strumento (maggiorazione o divieto); le fonti non dicono quale funzioni meglio, né se gli strumenti sovracomunali esistenti bastino per gli effetti cumulativi.
 
@@ -181,9 +181,9 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 [^c5-f104-data]: L'articolo F104 è senza data.
 [^c5-slittamento]: Il motivo dello slittamento è non verificato.
 [^c5-delibere]: Le delibere attuative sono note solo da ANCE. Gli articoli che ANCE indica come loro base corrispondono in gran parte a commi della copia della legge che rinviano alla Giunta (non verificato per l'art. 4, c. 5), e i sessanta giorni fissati dalla legge sono compatibili con la data del 3 agosto [F102, F173].
-[^c5-lr-copia]: Il testo letto è una copia non ufficiale su un sito privato (in calce: deliberazione consiliare n. XII/1532 del 26 maggio 2026); il BURL non è stato letto. L'etichetta [D] vale per il contenuto di questa copia, fino al riscontro sul testo pubblicato nel BURL (punto aperto A015).
-[^c5-soglie]: La copia della legge parla di potenza di connessione [F173], il commento legale di potenza termica dei gruppi elettrogeni [F054]: quale grandezza misurino le soglie è non verificato.
-[^c5-numerazione]: La numerazione degli articoli diverge tra la copia (art. 5) e un commento di terzi (artt. 2 e 4) [F173].
+[^c5-lr-copia]: Testo letto sul Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026 [F224]; in calce alla copia non ufficiale letta in precedenza [F173] è indicata la deliberazione consiliare n. XII/1532 del 26 maggio 2026.
+[^c5-soglie]: La potenza termica dei gruppi elettrogeni compare nella legge solo come parametro da indicare «con valenza indicativa» (art. 5, c. 5) [F224]; i 50-300 MWt della competenza regionale per l'AIA vengono dal Codice dell'ambiente [F043].
+[^c5-numerazione]: La numerazione è quella del testo ufficiale [F224]; un commento di terzi colloca le stesse norme negli artt. 2 e 4.
 [^c5-sttm-stato]: Lo stato dell'atto è incerto: il decreto di adozione è in bianco nel numero e nella data, l'approvazione definitiva non è verificata e non è chiaro come i parcheggi ridotti al 20% della variante si coordinino con la riduzione del 50-75% della legge regionale [F178, F173].
 [^c5-perimetri]: I perimetri delle aree idonee non sono stati letti.
 [^c5-novembre]: In attesa del testo: il testo approvato non è stato letto. Secondo due articoli di stampa, le modifiche porterebbero il contributo di costruzione «al 300%» su terreni agricoli e «al 500%» nelle aree protette; richiederebbero una variante al piano comunale per i data center oltre 5 MW di potenza di connessione incompatibili con la destinazione urbanistica, un piano attuativo sui terreni agricoli produttivi e, nella richiesta di connessione, una soluzione su stazioni elettriche esistenti o autorizzate [D via stampa, F021, F104]. «Al 300%» può indicare un contributo triplicato o aumentato del 300%: la base non è indicata, quindi non si può scrivere «triplicato» né confrontare la cifra con il +100% di giugno (punto aperto A005).
@@ -201,7 +201,7 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 [^c5-sintesi-minimo]: È un limite inferiore e non una quota: i 37 ettari sono una selezione degli interventi più significativi.
 [^c5-sintesi-k2]: I documenti sono comunali e non deliberativi.
 [^c5-sintesi-ida]: IDA non indica il campione.
-[^c5-sintesi-copia]: Il testo letto è una copia non ufficiale [F173].
+[^c5-sintesi-copia]: Art. 5, c. 4 della legge [F224].
 [^c5-sintesi-novembre]: Le modifiche («300%», «500%») sono note solo dalla stampa, con base non chiara [F021, F104].
 [^c5-sintesi-sttm]: L'approvazione della variante non è verificata.
 [^c5-sintesi-phoenix]: A Phoenix circa 0,5 °C di temperatura di superficie in più entro 1 km dai data center, senza causalità dimostrata [D, F184; S, C5-Phoenix-differenza-LST]; è un'ipotesi fino a studi in clima temperato.

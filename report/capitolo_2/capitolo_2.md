@@ -109,7 +109,7 @@ Versione migliore: la concentrazione è un'eredità, non un vantaggio da replica
 
 ### Valutazione
 
-Le fonti sostengono che a Milano ci sono già capacità e interconnessione e che lì si concentra la domanda di connessione: a maggio 2025 l'area di Milano valeva 12,93 GW su circa 44 GW di richieste nazionali (29% [S]) e la Lombardia 26,25 GW (circa 60%) [D, F002].[^c2-perimetro-milano] Per il 2026 la stampa attribuisce alla Lombardia 46 GW [O via stampa, F024] oppure 49 GW [O via stampa, F006].[^c2-terna-lombardia] ⟦DA CONFERMARE: A006⟧
+Le fonti sostengono che a Milano ci sono già capacità e interconnessione e che lì si concentra la domanda di connessione: a maggio 2025 l'area di Milano valeva 12,93 GW su circa 44 GW di richieste nazionali (29% [S]) e la Lombardia 26,25 GW (circa 60%) [D, F002].[^c2-perimetro-milano] Per il 2026 la stampa attribuisce alla Lombardia 46 GW [O via stampa, F024] oppure 49 GW [O via stampa, F006].[^c2-terna-lombardia] ⟦DA CONFERMARE: A007⟧
 
 Non sostengono ancora il *perché*. Nessuna fonte letta misura la latenza in millisecondi, i prezzi della zona di mercato Nord, il costo dei terreni, la disponibilità di nodi della rete elettrica o il confronto con i mercati FLAP-D ⟦DA CONFERMARE: A021⟧. Applicare a Milano lo studio statunitense è un'ipotesi nostra [S], non un risultato: la vicinanza ai clienti si adatta alla colocation, meno a campus di centinaia di MW come quello dichiarato a Zibido San Giacomo e Lacchiarella, «fino a circa 400 MW» [D, F025].[^c2-zibido]
 
@@ -150,7 +150,7 @@ Che cosa le prove sostengono [S]:
 
 ## 2.10 Che cosa non è stato possibile verificare
 
-- **Dati.** Consumo attuale dei data center italiani da fonte primaria; serie Terna 2026 delle richieste, con le pratiche ritirate ⟦DA CONFERMARE: A007⟧ e i valori lombardi ⟦DA CONFERMARE: A006⟧; fattori di localizzazione misurati per Milano ⟦DA CONFERMARE: A021⟧; perimetro di «Milano» nelle cifre su potenza IT e richieste; cifre MIX da riscontrare sulla tabella originale (F085); efficienza algoritmica ed effetto rimbalzo, che nessuna fonte letta quantifica.
+- **Dati.** Consumo attuale dei data center italiani da fonte primaria; serie Terna 2026 delle richieste, con le pratiche ritirate e i valori lombardi ⟦DA CONFERMARE: A007⟧; fattori di localizzazione misurati per Milano ⟦DA CONFERMARE: A021⟧; perimetro di «Milano» nelle cifre su potenza IT e richieste; cifre MIX da riscontrare sulla tabella originale (F085); efficienza algoritmica ed effetto rimbalzo, che nessuna fonte letta quantifica.
 - **Documenti.** Rapporto BCG, nota metodologica del Politecnico, tabella Eurostat sul cloud ⟦DA CONFERMARE: A019⟧. Per gli investimenti in Italia nel 2023-2025 le fonti lette danno due cifre: 10,5 mld EUR secondo l'Osservatorio Data Center del Politecnico [D, F091] e 7 mld EUR secondo un articolo sull'edizione precedente dello stesso Osservatorio [D via stampa, F156] (cap. 7 §7.2).[^c2-investimenti] Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
 - **Norme.** Regolamento dell'Agenzia per la cybersicurezza nazionale, capo V del GDPR per intero, parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧; capacità del Polo Strategico Nazionale e CLOUD Act per la colocation ⟦DA CONFERMARE: A022⟧.
 - **Letture parziali.** Diverse fonti del capitolo sono state lette solo in parte.[^c2-letture-parziali]
@@ -175,7 +175,7 @@ Che cosa le prove sostengono [S]:
 [^c2-lei]: Il rapporto di London Economics [F080] non è stato letto e la conversione da chip a potenza non è dichiarata.
 [^c2-qualenergia]: Articolo senza autore né data, non verificato su fonti primarie [O, F090].
 [^c2-qualenergia-fonti]: [S] L'articolo attribuisce la stima anche al Politecnico e ad «analisti», senza riferimenti [F090]: neppure questa stima è sicuramente indipendente da quelle del Politecnico.
-[^c2-terna-stampa]: Le cifre sono riferite dalla stampa a Terna [F006, F024, F035, F088]; la cifra esatta non ha una fonte primaria tra quelle lette (A006, A007). L'etichetta [O] indica che sono riportate come affermazioni attribuite, non come dato verificato sul gestore. L'audizione di Terna non ha una data esplicita, probabilmente settembre 2026 [F105]. Altre cifre, di fonti e date diverse, sono dello stesso ordine di grandezza ma non formano una serie: 68,5 GW al 30/11/2025 [D via stampa, F156], 95,9 GW al 31/7/2026 [O, F079], 95,38 GW al 21/8/2026 [O via stampa, F006, F024].
+[^c2-terna-stampa]: Le cifre sono riferite dalla stampa a Terna [F006, F024, F035, F088]; la cifra esatta non ha una fonte primaria tra quelle lette (A007). L'etichetta [O] indica che sono riportate come affermazioni attribuite, non come dato verificato sul gestore. L'audizione di Terna non ha una data esplicita, probabilmente settembre 2026 [F105]. Altre cifre, di fonti e date diverse, sono dello stesso ordine di grandezza ma non formano una serie: 68,5 GW al 30/11/2025 [D via stampa, F156], 95,9 GW al 31/7/2026 [O, F079], 95,38 GW al 21/8/2026 [O via stampa, F006, F024].
 [^c2-ida-definizione]: IDA non dichiara la definizione della grandezza che stima [F009].
 [^c2-bcg-denominatore]: Da verificare sul rapporto BCG, letto finora solo nel comunicato [F079] (A019).
 [^c2-masanet-sintesi]: Dell'articolo [F089] abbiamo letto solo la pagina di sintesi.
@@ -185,7 +185,7 @@ Che cosa le prove sostengono [S]:
 [^c2-studio-usa]: Dello studio [F086] è stato letto il comunicato.
 [^c2-bcg-costo]: La nostra scheda del comunicato attribuisce a BCG anche un «vantaggio di costo energetico» [F079]: se la contraddizione con i prezzi riportati sia del comunicato o della scheda va verificato sul testo e sul rapporto (A019).
 [^c2-perimetro-milano]: Non è verificato che l'«area di Milano» di Terna [F002] abbia lo stesso perimetro della «Milano» delle cifre sulla potenza IT [F091, F018].
-[^c2-terna-lombardia]: Le cifre sono riferite dalla stampa a Terna, senza una fonte primaria di Terna tra quelle lette (A006, A007) [F006, F024]; le due testate riportano valori diversi. L'etichetta [O] indica affermazioni attribuite, non un dato verificato sul gestore.
+[^c2-terna-lombardia]: Le cifre sono riferite dalla stampa a Terna, senza una fonte primaria di Terna tra quelle lette (A007) [F006, F024]; le due testate riportano valori diversi. L'etichetta [O] indica affermazioni attribuite, non un dato verificato sul gestore.
 [^c2-zibido]: La fonte [F025] non indica la definizione dei «circa 400 MW» dichiarati.
 [^c2-acn]: Il regolamento dell'Agenzia per la cybersicurezza nazionale non è stato letto (A020).
 [^c2-gdpr]: Lettura parziale del capo V [F092], in sintesi e con l'art. 44 troncato: è un argomento dall'assenza.

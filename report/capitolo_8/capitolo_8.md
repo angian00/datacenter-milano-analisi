@@ -31,7 +31,7 @@ Ogni regola citata porta uno di quattro stati:
 
 ![Figura 8.1. Atti, termini e previsioni citati nel capitolo, 2024-2027, per livello (UE, Italia, Lombardia). La forma del segno indica lo stato a dicembre 2026; il trattino indica una scadenza o una previsione. Etichette [D]; il 17/9/2024, il 16/11/2024 e il 21/11/2026 sono calcoli [S]. Spaziatura non in scala. Fonti: F004, F008, F013, F021, F052, F055, F094, F095, F096, F097, F098, F099, F102, F103, F107, F110, F111.](../grafici/cap8_atti.png)
 
-La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A008⟧ ⟦DA CONFERMARE: A005⟧ ⟦DA CONFERMARE: A015⟧.[^c8-fig81]
+La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A005⟧.[^c8-fig81]
 
 ## 8.2 Grandezze e soglie: scale da non convertire
 
@@ -47,12 +47,13 @@ Le soglie che decidono quale regola si applica sono espresse in grandezze divers
 | | oltre 300 MWt | competenza statale | F013 |
 | | da 50 a 150 MWt | verifica di assoggettabilità a VIA, di competenza statale | F099 |
 | | oltre 150 MWt | VIA statale | F099 |
-| Potenza di connessione (MW)[^c8-tab-connessione] | oltre 5 MW | variante al piano di governo del territorio se la destinazione è incompatibile (modifiche votate) | F104 |
-| | oltre 10 MW | rilevanza sovracomunale, L.R. 11/2026 | F173 |
-| Grandezza controversa (MW) | 5 e 50 MW | regole urbanistiche e ruolo della Regione nella L.R. 11/2026 | F054, F071, F015[^c8-tab-controversa] |
+| Potenza richiesta di connessione (MW) | oltre 5 MW | destinazione urbanistica produttiva, L.R. 11/2026, art. 5, c. 1 | F224 |
+| | oltre 5 MW[^c8-tab-connessione] | variante al piano di governo del territorio se la destinazione è incompatibile (modifiche votate) | F104 |
+| | oltre 10 MW | rilevanza sovracomunale, L.R. 11/2026, art. 5, c. 7 | F224 |
+| | oltre 50 MW | conferenza convocata dalla Regione, L.R. 11/2026, art. 5, c. 7 | F224 |
 | Tensione di connessione (kV) | oltre 220 kV | autorità competente regionale | F055[^c8-tab-220kv] |
 
-Le soglie di 5 e 50 MW della legge lombarda stanno in una riga a sé perché i commenti legali le riferiscono a grandezze diverse [S] ⟦DA CONFERMARE: A015⟧.[^c8-soglie-lr11]
+Le soglie di 5, 10 e 50 MW della legge lombarda sono tutte di potenza richiesta di connessione [D, F224].[^c8-soglie-lr11]
 
 ## 8.3 Regole europee in vigore e recepimento italiano
 
@@ -82,7 +83,7 @@ Tre iniziative sono in corso; nessuna risulta in vigore dalle schede.
 
 ## 8.5 Il procedimento unico nazionale e le valutazioni ambientali
 
-**Il procedimento unico (in vigore).** L'art. 8 del decreto-legge 21/2026, convertito dalla legge 49/2026, stabilisce che l'autorizzazione per realizzazione, ampliamento ed esercizio dei centri dati è rilasciata «nell'ambito di un procedimento unico» dall'autorità competente per l'AIA [D, F055]. Il procedimento dura al massimo dieci mesi (comma 4); la funzione non può essere delegata a enti sotto il livello provinciale nei casi previsti dal Codice dell'ambiente (comma 2); per connessioni oltre 220 kV l'autorità è la Regione interessata (comma 8) [D, F055].[^c8-comma8] Il titolo del decreto richiama anche la «risoluzione della saturazione virtuale delle reti elettriche» e l'«integrazione dei centri di elaborazione dati nel sistema elettrico» [D, F108] ⟦DA CONFERMARE: A010⟧.[^c8-dl21-rete] L'appartenenza dell'art. 8 al DL 21/2026 è indicata dalla pagina regionale sul procedimento unico [D, F013] ⟦DA CONFERMARE: A015⟧.[^c8-art8-gu]
+**Il procedimento unico (in vigore).** L'art. 8 del decreto-legge 21/2026, convertito dalla legge 49/2026, stabilisce che l'autorizzazione per realizzazione, ampliamento ed esercizio dei centri dati è rilasciata «nell'ambito di un procedimento unico» dall'autorità competente per l'AIA [D, F055]. Il procedimento dura al massimo dieci mesi (comma 4); la funzione non può essere delegata a enti sotto il livello provinciale nei casi previsti dal Codice dell'ambiente (comma 2); per connessioni oltre 220 kV l'autorità è la Regione interessata (comma 8) [D, F055].[^c8-comma8] Il titolo del decreto richiama anche la «risoluzione della saturazione virtuale delle reti elettriche» e l'«integrazione dei centri di elaborazione dati nel sistema elettrico» [D, F108] ⟦DA CONFERMARE: A010⟧.[^c8-dl21-rete] L'appartenenza dell'art. 8 al DL 21/2026 risulta dal testo coordinato in Gazzetta [D, F055] e dalla legge regionale [D, F224].[^c8-art8-gu]
 
 **A chi si applica.** L'art. 8 non contiene una soglia di potenza propria né una definizione di centro dati [D, F055]. Rinvia alle tre tipologie dell'art. 2, punti 1-3, del Reg. 2024/1364 (aziendale, in coubicazione, in co-hosting) [D, F055]. Leggendo insieme i due testi, il rinvio non porta con sé la soglia di 500 kW, che sta nell'art. 1 del regolamento e riguarda l'obbligo di comunicazione [S; D, F055, F008]. Se questa lettura è corretta, il procedimento unico non ha una soglia d'ingresso in kW IT; la competenza dipende invece dalle soglie dell'AIA.
 
@@ -100,15 +101,15 @@ La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una val
 
 ![Figura 8.2. Autorità per fascia di potenza termica nominale dei gruppi elettrogeni (MWt): AIA [D], verifica di assoggettabilità e VIA [D]; la colonna «livelli coinvolti» è una nostra lettura [S]. Fonti: F013, F043, F055, F099.](../grafici/cap8_competenze.png)
 
-Il procedimento unico è rilasciato dall'autorità competente per l'AIA [D, F055]; le potenze IT non sono convertibili in MWt (§8.2) ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A026⟧ ⟦DA CONFERMARE: A015⟧.[^c8-fig82]
+Il procedimento unico è rilasciato dall'autorità competente per l'AIA [D, F055]; le potenze IT non sono convertibili in MWt (§8.2) ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A026⟧.[^c8-fig82]
 
-**Che cosa misura il tetto dei dieci mesi.** La bozza delle linee di indirizzo lombarde lo fa decorrere dalla verifica di completezza dell'istanza, da concludere entro 60 giorni [D, F014] ⟦DA CONFERMARE: A008⟧. Nessuna fonte riporta durate effettive (§8.9) ⟦DA CONFERMARE: A027⟧.
+**Che cosa misura il tetto dei dieci mesi.** Le linee di indirizzo lombarde approvate lo fanno decorrere dalla verifica di completezza della documentazione; l'istruttoria si conclude entro 60 giorni dalla presentazione dell'istanza [D, F225]. Nessuna fonte riporta durate effettive (§8.9) ⟦DA CONFERMARE: A027⟧.
 
 ## 8.6 Lombardia: una legge, due delibere, una modifica
 
-**La legge regionale (in vigore).** La Lombardia ha approvato la L.R. 3 giugno 2026, n. 11, sull'insediamento dei centri dati [D, F013], pubblicata sul BURL n. 23 del 5 giugno 2026 [D via fonte secondaria, F054, F071].[^c8-lr11-testo] L'art. 1 riporta una definizione propria di «centro dati» e un rinvio alle definizioni del Reg. 2024/1364 [D via fonte secondaria, F054].[^c8-lr11-art1] Nella copia letta, oltre 10 MW di potenza di connessione l'insediamento ha rilevanza sovracomunale (art. 5, c. 7) [D, F173] ⟦DA CONFERMARE: A015⟧.[^c8-lr11-copia] Le soglie di 5 e 50 MW (insediamento produttivo, ruolo diretto della Regione) sono riportate da commenti [F054, F071, F015].[^c8-lr11-soglie] La legge aumenta il contributo di costruzione del 100% su suolo agricolo fuori dalle aree prioritarie e del 200% nelle aree protette (art. 5, c. 4) [D, F173]; Assolombarda riporta gli stessi valori [O, F015].[^c8-assolombarda-contributo]
+**La legge regionale (in vigore).** La Lombardia ha approvato la L.R. 3 giugno 2026, n. 11, sull'insediamento dei centri dati [D, F013], pubblicata sul BURL, Supplemento n. 23 del 5 giugno 2026 [D, F224].[^c8-lr11-testo] L'art. 1 riporta una definizione propria di «centro dati» e un rinvio alle definizioni del Reg. 2024/1364 [D, F224].[^c8-lr11-art1] Oltre 5 MW di potenza richiesta di connessione il centro dati ha destinazione produttiva (art. 5, c. 1); oltre 10 MW l'insediamento ha rilevanza sovracomunale e oltre 50 MW la conferenza è convocata dalla Regione (art. 5, c. 7) [D, F224].[^c8-lr11-copia] La legge aumenta il contributo di costruzione del 100% su suolo agricolo fuori dalle aree prioritarie e del 200% nelle aree protette (art. 5, c. 4) [D, F224]; Assolombarda riporta gli stessi valori [O, F015].[^c8-assolombarda-contributo]
 
-**Le delibere attuative (approvate ma non riscontrate).** Secondo l'associazione dei costruttori ANCE, la Giunta ha approvato il 3 agosto 2026 due delibere: la XII/6645 su priorità insediative, misure premiali e contenuti della relazione energetica, e la XII/6646 con le linee di indirizzo per i procedimenti unici, pubblicate sul BURL, Serie Ordinaria n. 35, del 28 agosto 2026 [D via fonte secondaria, F102, F103] ⟦DA CONFERMARE: A008⟧.[^c8-dgr-fonti] Le istanze presentate da quella data ricadono nella nuova disciplina [D via fonte secondaria, F103]. La bozza delle linee di indirizzo prevede [D, F014]: relazione energetica nell'istruttoria, massima produzione rinnovabile nel sito, studio di fattibilità sul recupero del calore; l'autorizzazione comprende l'impianto e le reti di utenza, non le opere di rete indicate da Terna o dal distributore.[^c8-dgr-bozza]
+**Le delibere attuative.** La Giunta ha approvato il 3 agosto 2026 due delibere: la XII/6645 su priorità insediative, misure premiali e contenuti della relazione energetica, e la XII/6646 con le linee di indirizzo per i procedimenti unici, pubblicate sul BURL, Serie Ordinaria n. 35, del 28 agosto 2026 [D, F013, F225].[^c8-dgr-fonti] Le istanze presentate da quella data ricadono nella nuova disciplina [D via fonte secondaria, F103]. La bozza delle linee di indirizzo prevede [D, F014]: relazione energetica nell'istruttoria, massima produzione rinnovabile nel sito, studio di fattibilità sul recupero del calore; l'autorizzazione comprende l'impianto e le reti di utenza, non le opere di rete indicate da Terna o dal distributore.[^c8-dgr-bozza]
 
 **Le modifiche votate dal Consiglio (approvate ma non riscontrate).** Il Consiglio regionale ha approvato modifiche con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021], nella seduta del 30 novembre 2026 [F021].[^c8-modifiche-stampa] Le modifiche prevedono [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧:
 
@@ -156,7 +157,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 
 ## 8.10 Che cosa non è stato possibile verificare
 
-- **Testi ufficiali.** BURL della L.R. 11/2026 e grandezza delle sue soglie ⟦DA CONFERMARE: A015⟧; modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; DGR XII/6645 e XII/6646 su BURL ⟦DA CONFERMARE: A008⟧; articoli del DL 21/2026 su connessione e saturazione virtuale ⟦DA CONFERMARE: A010⟧; testo coordinato del DL 131/2024, versione vigente delle linee guida MASE, stato al Senato della delega ⟦DA CONFERMARE: A025⟧; art. 2 della direttiva 2023/1791 ⟦DA CONFERMARE: A016⟧; parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
+- **Testi ufficiali.** modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; articoli del DL 21/2026 su connessione e saturazione virtuale ⟦DA CONFERMARE: A010⟧; testo coordinato del DL 131/2024, versione vigente delle linee guida MASE, stato al Senato della delega ⟦DA CONFERMARE: A025⟧; art. 2 della direttiva 2023/1791 ⟦DA CONFERMARE: A016⟧; parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
 - **Documenti citati e non letti.** Nota MASE 155457 del 21 luglio 2026 sulle opere di rete [F014]; risposta MASE del 20 dicembre 2023 sul calcolo dei gruppi di riserva [F099]; DGR XII/6332 sullo sportello regionale [F103].
 - **Applicazione.** Durate effettive dei procedimenti unici; numero di gestori italiani che hanno comunicato i dati; esito del controllo sul rating europeo.
 - **Letture indirette**: F054, F071, F102, F103 (fonti secondarie); F016, F017, F021, F022, F052, F104 (stampa).
@@ -176,9 +177,8 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-500kw]: [S] L'atto UE scrive «pari ad almeno 500 kW» [D, F008], il comunicato sul rating «superiore a 500 kW» [D, F096]: qui si usa la formulazione dell'atto.
 [^c8-aia-50]: [S] La pagina regionale scrive «pari o superiore a 50 MW» [D, F043], la copia delle linee guida MASE «superiore a 50 MW» [D, F099]: la differenza non è verificata sui testi di legge.
 [^c8-tab-connessione]: La fonte non specifica se si tratti di MW elettrici o termici. La soglia viene dalle modifiche votate dal Consiglio regionale, note solo dalla stampa [F104].
-[^c8-tab-controversa]: Le soglie 5 e 50 MW sono in F054 e F071; F021 e F015 riportano 5 MW, senza indicare la grandezza.
 [^c8-tab-220kv]: Soglia letta in un'estrazione frammentaria del testo, da riscontrare sull'originale.
-[^c8-soglie-lr11]: Un commento legale riferisce le soglie di 5 e 50 MW alla potenza termica dei gruppi elettrogeni [F054], un altro alla «potenza di connessione» [F071].
+[^c8-soglie-lr11]: Prima della lettura del testo ufficiale un commento legale le riferiva alla potenza termica dei gruppi elettrogeni [O, F054], un altro alla «potenza di connessione» [O, F071]; il testo conferma il secondo.
 [^c8-dir-art2]: L'art. 2 della direttiva (definizioni) non è stato letto.
 [^c8-reg-estrazione]: Gli artt. 1-2 sono gli unici letti per questo punto. Le citazioni vengono da estrazione automatica, in parte da un testo trasmesso al Consiglio [F073].
 [^c8-dl131-letto]: È stata letta solo una parte del decreto [F111]; il testo coordinato con la legge di conversione non è stato letto (A025). La scheda del decreto non trova nel testo letto i destinatari della pubblicazione indicati dalla FAQ [F111].
@@ -188,15 +188,14 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-cada-letto]: La numerazione degli articoli e lo stato dell'iter non sono verificati, e una parte del testo non è stata letta (A020).
 [^c8-comma8]: Estrazione frammentaria: il contenuto del comma 8 è da riscontrare sul testo.
 [^c8-dl21-rete]: Gli articoli del decreto corrispondenti a questi temi non sono stati letti (A010).
-[^c8-art8-gu]: L'appartenenza dell'art. 8 al DL 21/2026 non è stata confermata nell'estrazione del testo in Gazzetta [F055] (A015).
+[^c8-art8-gu]: Nel testo coordinato l'articolo ha la rubrica «Procedimento unico per il rilascio delle autorizzazioni ai progetti di centri dati» [F055]; la legge regionale lo richiama come «articolo 8 del decreto-legge 21/2026 convertito dalla legge 49/2026» (art. 5, c. 5) [F224].
 [^c8-mase-copia]: Le linee guida sono lette su una copia ospitata da un sito terzo, non sulla versione ufficiale; non è verificato se siano state aggiornate né quale sia la versione vigente (A025).
 [^c8-risposta-2023]: La risposta ministeriale del dicembre 2023 non è stata letta: il dimezzamento è riferito dalla copia delle linee guida [F099].
 [^c8-vis-300]: L'unità è scritta «MW» senza indicare se termici; la soglia non va confusa con i 300 MWt della competenza AIA.
-[^c8-lr11-testo]: Il testo ufficiale della legge non è stato letto; il numero del bollettino è riportato da fonti secondarie [F054, F071] (A015).
-[^c8-lr11-art1]: La fonte è una riproduzione parziale e troncata dell'art. 1, che non indica quali punti del regolamento siano richiamati [F054].
-[^c8-lr11-soglie]: Le soglie di 5 e 50 MW sono note da due commenti legali che ne danno grandezze diverse (§8.2) [F054, F071], e in parte da Assolombarda e dalla stampa (5 MW) [F015, F021], senza indicazione della grandezza.
+[^c8-lr11-testo]: Fascicolo del Bollettino pubblicato sulla pagina regionale del procedimento unico [F013].
+[^c8-lr11-art1]: La legge rinvia alle definizioni del regolamento senza indicare a quali punti (art. 1, c. 3) [F224].
 [^c8-assolombarda-contributo]: Descrizione di una fonte di parte, non confermata sul testo di legge.
-[^c8-dgr-fonti]: Le delibere sono note da fonti secondarie [F102, F103]; il testo pubblicato sul BURL non è stato letto (A008).
+[^c8-dgr-fonti]: Le delibere e la loro pubblicazione sul BURL sono indicate dalla pagina regionale, che ne allega i testi [F013]; della XII/6646 sono stati letti la delibera e le linee approvate [F225], della XII/6645 solo il titolo. Le stesse date erano riferite dall'associazione dei costruttori ANCE [F102, F103].
 [^c8-dgr-bozza]: Il contenuto noto viene dalla bozza [F014]: le differenze dal testo approvato non sono verificate.
 [^c8-modifiche-stampa]: Il voto è riferito dalla stampa; F021 indica la seduta del 30 novembre 2026, F104 non indica la data. Il testo approvato non è stato letto (A005).
 [^c8-contributo-confronto]: [S] Il confronto con i valori precedenti (100% e 200%) non è possibile con le fonti lette: un aumento del 100% [F015] e un contributo al 300% [F104, F021] possono indicare basi diverse.
@@ -209,7 +208,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-mimit]: Notizia di agenzia: il testo della proposta non è stato letto e nessuna soglia è nota.
 [^c8-modifiche-contatto]: Contenuto delle modifiche lombarde per quanto riferito dalla stampa [F104, F021].
 [^c8-squilibrio]: Comitati e Cgil sono noti solo dalla stampa (A011). La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla legge regionale e al DL 21/2026 [F114]. Mancano singoli operatori e la Regione come attore politico (solo una dichiarazione in F022).
-[^c8-fig81]: La data del 15/5/2024 è da verificare sul testo della direttiva [D, F097]. Il 17/9/2024 è ricavato dall'art. 18 del decreto [S; D, F111]. Le date delle delibere regionali [F102, F103] e del voto regionale [F021] non sono state lette su atti ufficiali. Esito del controllo sul rating, stato al Senato della delega dopo febbraio 2026 e vigenza attuale delle linee guida MASE non sono verificati. Il capitolo non dà una data al DL 21/2026 [F055] né alla proposta CADA [F094].
+[^c8-fig81]: La data del 15/5/2024 è da verificare sul testo della direttiva [D, F097]. Il 17/9/2024 è ricavato dall'art. 18 del decreto [S; D, F111]. Le date delle delibere regionali sono quelle della pagina regionale [F013]; la data del voto regionale [F021] non è stata letta su atti ufficiali. Esito del controllo sul rating, stato al Senato della delega dopo febbraio 2026 e vigenza attuale delle linee guida MASE non sono verificati. Il capitolo non dà una data al DL 21/2026 [F055] né alla proposta CADA [F094].
 [^c8-fig82]: La soglia AIA è «pari o superiore a 50 MW» in una fonte [D, F043] e «superiore a 50 MW» in un'altra [D, F099]: la differenza non è verificata; la figura non mostra quindi la fascia fino a 50 MWt. Le linee guida MASE sono lette su una copia non ufficiale [D, F099]. Il calcolo della potenza comprende i gruppi di riserva, con il dimezzamento riferito al §8.5. Nei siti di interesse strategico nazionale la competenza AIA è statale [D, F013, F043]. Non è verificato se l'art. 8 assorba, affianchi o sostituisca la valutazione ambientale. Il comma 8 viene da un'estrazione frammentaria [F055]. La soglia di 300 MW per la valutazione d'impatto sanitario non è mostrata e non va confusa con i 300 MWt dell'AIA.
 [^c8-fig83]: «Non indicato» non significa che l'attore sia contrario. La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla L.R. 11/2026 e al DL 21/2026 [O, F114]. Comitati e Cgil sono documentati solo dalla stampa. Mancano singoli operatori e la Regione come attore politico.
-[^c8-lr11-copia]: Il testo letto è una copia non ufficiale della legge [F173]; il BURL non è stato letto. Le soglie di 5 e 50 MW sono note solo da commenti legali, che le riferiscono a grandezze diverse [F054, F071], e da Assolombarda [F015]; i capitoli 5 e 9 non le riportano dalla copia.
+[^c8-lr11-copia]: Testo letto sul Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026 [F224]; sui punti citati coincide con la copia non ufficiale letta in precedenza [F173]. Le soglie del c. 7 si riducono della potenza del fotovoltaico installato nell'area, se l'area è tra quelle prioritarie (art. 5, c. 12).

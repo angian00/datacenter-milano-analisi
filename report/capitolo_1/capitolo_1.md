@@ -13,16 +13,16 @@ In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizi
 | Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022[^c1-reg2022-vigenza]; ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D][^c1-reg2022-traduzione][^c1-citazioni] | nessuna [D] |
 | Reg. delegato (UE) 2024/1364, artt. 1-2 [F008, letto su F073] | vigente | nessuna definizione generale; tre tipologie: centro dati aziendale, in coubicazione, in co-hosting [D] | 500 kW di potenza IT installata, solo per l'obbligo di comunicazione (art. 1) [D] |
 | Dir. (UE) 2023/1791, art. 2 e art. 12 [F070] | pubblicata nella GUUE il 20/9/2023[^c1-dir2023-vigore] | —[^c1-dir2023-tabella] ⟦DA CONFERMARE: A016⟧ | — |
-| DL 21/2026, art. 8 [F055] | vigente | nessuna definizione propria; rinvio all'art. 2, nn. 1-3, del Reg. 2024/1364, cioè alle tre tipologie [D] ⟦DA CONFERMARE: A015⟧ | nessuna soglia in MW; per le connessioni oltre 220 kV l'autorità competente è la regione (c. 8) [D] |
-| L.R. Lombardia 11/2026, art. 1 [F054, F071] | vigente[^c1-lr-testo] | testo riportato da un sito tecnico: «il complesso costituito dalla struttura fisica e dall'infrastruttura tecnologica…» [D via fonte secondaria, F054][^c1-lr-troncata]; rinvio al Reg. 2024/1364 (c. 3)[^c1-lr-rinvio] ⟦DA CONFERMARE: A015⟧ | vedi §1.5 |
+| DL 21/2026, art. 8 [F055] | vigente | nessuna definizione propria; rinvio all'art. 2, nn. 1-3, del Reg. 2024/1364, cioè alle tre tipologie [D] | nessuna soglia in MW; per le connessioni oltre 220 kV l'autorità competente è la regione (c. 8) [D] |
+| L.R. Lombardia 11/2026, art. 1 [F224] | vigente | «il complesso costituito dalla struttura fisica e dall'infrastruttura tecnologica per la progettazione, la produzione, lo sviluppo e l'implementazione di applicazioni e di servizi informatici, nonché per l'archiviazione, l'elaborazione, il trattamento e la gestione dei dati digitali associati a tali applicazioni e servizi» (c. 2) [D, F224]; rinvio alle definizioni del Reg. 2024/1364 (c. 3)[^c1-lr-rinvio] | vedi §1.5 |
 | Proposta di legge C. 1928, XIX legislatura [F072] | **non vigente**[^c1-c1928-iter] | «centri di elaborazione dati» come insieme di risorse umane, fisiche, architetturali, elettroniche e tecnologiche [D][^c1-c1928-parafrasi] | nessuna nel testo letto [D] |
 
 Quattro osservazioni [S].
 
 1. **L'unica definizione europea generale letta è statistica.** Serve a classificare i consumi di energia [F053] e include anche le «attività connesse»; non è stata scritta per autorizzare impianti.
 2. **Il regolamento del 2024 classifica per gestione, non per dimensione.** Un centro dati *aziendale* è «gestito da un'azienda, il cui unico scopo è soddisfare e gestire le esigenze dell'azienda stessa»; *in coubicazione* è un centro in cui i clienti installano e gestiscono propri server, reti e apparecchiature di archiviazione; *in co-hosting* è un centro in cui il gestore fornisce come servizio sia le apparecchiature informatiche sia l'infrastruttura di sostegno [D, F008, F073].[^c1-reg2024-testo]
-3. **Il rinvio del DL 21/2026 non porta con sé la soglia di 500 kW.** La soglia sta nell'art. 1 del regolamento e riguarda la comunicazione dei dati; l'art. 8 del DL 21/2026 rinvia invece all'art. 2 [S, F055, F008].[^c1-dl-lettura] ⟦DA CONFERMARE: A015⟧
-4. **Sulla definizione della legge lombarda le due fonti secondarie che ne parlano non concordano.** Il sito tecnico Certifico riporta un testo dell'art. 1 [F054]; il commento dello studio Osborne Clarke afferma che la legge «non riporta la definizione letterale» [O, F054]. Decide solo il Bollettino ufficiale (BURL n. 23 del 5 giugno 2026).[^c1-burl] ⟦DA CONFERMARE: A015⟧
+3. **Il rinvio del DL 21/2026 non porta con sé la soglia di 500 kW.** La soglia sta nell'art. 1 del regolamento e riguarda la comunicazione dei dati; l'art. 8 del DL 21/2026 rinvia invece all'art. 2 [S, F055, F008].[^c1-dl-lettura]
+4. **La legge lombarda ha una definizione propria e rinvia anche a quelle europee.** Il testo ufficiale dell'art. 1 (c. 2) coincide con quello riportato dal sito tecnico Certifico [D, F224, F054]. Il commento dello studio Osborne Clarke afferma che la legge «non riporta la definizione letterale» [O, F054]: la frase si può riferire alla definizione del regolamento europeo, che la legge richiama solo con un rinvio (c. 3) [S].[^c1-burl]
 
 La proposta C. 1928 [F072] è un esempio di definizione italiana più ampia di quelle europee lette, perché comprende anche le risorse umane [S]; non è una norma in vigore.[^c1-c1928-iter]
 
@@ -30,7 +30,7 @@ La proposta C. 1928 [F072] è un esempio di definizione italiana più ampia di q
 
 Le fonti usano due classificazioni diverse, che conviene tenere separate.
 
-**Per modello di gestione (giuridica).** Sono le tre tipologie del regolamento del 2024 descritte sopra [D, F008]. Il DL 21/2026 richiama solo queste tre tipologie [D, F055] ⟦DA CONFERMARE: A015⟧. Anche la legge lombarda rinvia al regolamento [D via fonte secondaria, F054] (§1.2).
+**Per modello di gestione (giuridica).** Sono le tre tipologie del regolamento del 2024 descritte sopra [D, F008]. Il DL 21/2026 richiama solo queste tre tipologie [D, F055]. Anche la legge lombarda rinvia al regolamento [D via fonte secondaria, F054] (§1.2).
 
 **Per modello di mercato (descrittiva).** Uno studio esterno commissionato dall'organismo europeo dei regolatori delle comunicazioni elettroniche (BEREC), redatto da PwC e PSNC [F056],[^c1-berec-tipo] descrive queste categorie:
 
@@ -118,18 +118,17 @@ La Figura 1.3 colloca le grandezze di potenza dalla rete alla sala computer; la 
 
 **Dalla potenza all'energia.** Il fattore di utilizzo è il rapporto tra energia consumata in un anno e una potenza di riferimento moltiplicata per 8.760 ore [S]; il valore cambia a seconda che la potenza di riferimento sia la potenza IT o la potenza di prelievo, e va sempre detto quale si usa.[^c1-utilizzo-misura] Il rapporto statunitense LBNL del 2024, per convertire le sue proiezioni in TWh in GW, lo **assume** pari al 50% («Assuming an average capacity utilization rate of 50%» (ipotizzando un utilizzo medio della capacità del 50%)) [D, F019, p. 7].[^c1-utilizzo-50]
 
-**Le soglie lombarde.** Sulle soglie della L.R. 11/2026 abbiamo solo due commenti di studi legali, che non concordano sulla grandezza ⟦DA CONFERMARE: A015⟧:
+**Le soglie lombarde.** Il testo ufficiale della L.R. 11/2026 riferisce tutte le sue soglie alla potenza richiesta di connessione [D, F224]:
 
-| Soglia riportata | Effetto riportato | Grandezza secondo Osborne Clarke [O, F054] | Grandezza secondo un'altra newsletter legale [O, F071] |
-|---|---|---|---|
-| oltre 5 MW | insediamento produttivo | potenza termica dei gruppi elettrogeni | «potenza di connessione»[^c1-f071-mw] |
-| oltre 10 MW | rilevanza sovracomunale | idem | idem |
-| oltre 50 MW | ruolo diretto della Regione | idem | idem |
-| 50-300 MW | autorizzazione integrata ambientale regionale | idem | non riportata |
+| Soglia | Effetto | Articolo |
+|---|---|---|
+| oltre 5 MW | destinazione urbanistica produttiva (fino a 5 MW anche terziaria e direzionale) | art. 5, c. 1 |
+| oltre 10 MW | rilevanza sovracomunale: conferenza consultiva di concertazione e accordo territoriale | art. 5, c. 7 |
+| oltre 50 MW | la conferenza è convocata dalla Regione | art. 5, c. 7 |
 
-La copia non ufficiale della legge riferisce la soglia di 10 MW alla potenza di connessione (art. 5, c. 7) [D, F173] ⟦DA CONFERMARE: A015⟧.[^c1-lr11-copia]
+Le soglie dell'art. 5, c. 7 si riducono della potenza nominale del fotovoltaico installato nell'area, se l'area è tra quelle prioritarie (art. 5, c. 12) [D, F224]. La potenza termica dei gruppi elettrogeni compare solo come parametro da indicare «con valenza indicativa» (art. 5, c. 5) [D, F224].
 
-Le due grandezze non sono equivalenti né convertibili con le fonti lette [S]. Nessuna soglia è stata letta sul BURL. Una fonte primaria esiste per un intervallo simile, ma in un'altra norma: la pagina della Regione assegna alla competenza regionale i centri dati con gruppi elettrogeni di potenza termica nominale totale compresa tra 50 (incluso) e 300 MWt (escluso), in base al Codice dell'ambiente (D.Lgs. 152/2006, All. VIII, Parte II, cat. 1.1) [D, F043].[^c1-f043-mwt] Lo stesso commento Osborne Clarke collega l'intervallo 50-300 all'autorizzazione integrata ambientale regionale prevista dal Codice dell'ambiente (art. 7, c. 4-ter, D.Lgs. 152/2006) [O, F054]. È quindi probabile che i 50-300 MW vengano da questa norma ambientale e non dall'articolo urbanistico della legge [S].[^c1-50-300] ⟦DA CONFERMARE: A015⟧ Fino alla lettura del BURL, nel libro le soglie 5 e 50 MW restano «riportate da commenti», con la grandezza indicata come incerta; la soglia di 10 MW è letta sulla copia non ufficiale.
+Prima della lettura del testo ufficiale due commenti di studi legali davano letture diverse: Osborne Clarke riferiva le soglie alla potenza termica dei gruppi elettrogeni e aggiungeva un intervallo di 50-300 MW [O, F054]; un'altra newsletter le riferiva alla potenza di connessione [O, F071]. Il testo conferma la seconda lettura.[^c1-lr11-copia] L'intervallo 50-300 non compare nella legge. Viene da un'altra norma: in base al Codice dell'ambiente la pagina della Regione assegna alla competenza regionale i centri dati con gruppi elettrogeni di potenza termica nominale totale compresa tra 50 (incluso) e 300 MWt (escluso) (D.Lgs. 152/2006, All. VIII, Parte II, cat. 1.1) [D, F043].[^c1-f043-mwt] Lo stesso commento Osborne Clarke collega l'intervallo all'autorizzazione integrata ambientale regionale (art. 7, c. 4-ter, D.Lgs. 152/2006) [O, F054]. Le due grandezze, potenza di connessione e potenza termica dei gruppi elettrogeni, non sono equivalenti né convertibili con le fonti lette [S].
 
 ## 1.6 Indicatori di prestazione
 
@@ -166,7 +165,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 ## 1.8 Che cosa non è stato possibile verificare
 
 - **Citazioni.** Le citazioni tra virgolette sono state confrontate con i documenti originali, salvo quelle di due pagine web non raggiungibili (vedi la prima nota sulle citazioni).
-- **Testi ufficiali.** La L.R. Lombardia 11/2026 sul BURL: definizione dell'art. 1 e grandezza delle soglie (art. 5 secondo F071) ⟦DA CONFERMARE: A015⟧. L'art. 8 del DL 21/2026 non è stato riletto sulla Gazzetta Ufficiale ⟦DA CONFERMARE: A015⟧. Il Reg. 2024/1364 è stato letto sul testo trasmesso al Consiglio, non sulla Gazzetta dell'UE [F073].
+- **Testi ufficiali.** Il Reg. 2024/1364 è stato letto sul testo trasmesso al Consiglio, non sulla Gazzetta dell'UE [F073].
 - **Direttiva (UE) 2023/1791.** Abbiamo letto solo i considerando: la definizione di centro di dati (art. 2) e l'art. 12 non sono verificati, come le linee guida JRC del Codice di condotta europeo [F058] ⟦DA CONFERMARE: A016⟧.
 - **Definizioni di potenza.** Mancano la potenza totale della struttura, la «potenza richiesta» nel TICA e la revisione vigente del Codice di rete (letta la versione 2013) ⟦DA CONFERMARE: A017⟧. La «potenza media standard» di Terna resta non definita [F062].
 - **Componenti.** Funzionamento di UPS, trasformatori, gruppi elettrogeni e raffreddamento ad aria: nessuna fonte letta li descrive.
@@ -182,14 +181,12 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-reg2022-traduzione]: Traduzione nostra dal testo spagnolo.
 [^c1-dir2023-vigore]: Entrata in vigore non verificata.
 [^c1-dir2023-tabella]: Gli articoli 2 e 12 non sono stati letti [F070]: definizione e soglia non verificate.
-[^c1-lr-testo]: Testo ufficiale non letto.
-[^c1-lr-troncata]: Citazione troncata.
 [^c1-c1928-iter]: Lo stato del suo iter non è verificato.
 [^c1-c1928-parafrasi]: Parafrasi da estrazione automatica, non verificata.
 [^c1-reg2024-testo]: Il testo letto è quello italiano trasmesso al Consiglio, non la Gazzetta ufficiale dell'UE [F073].
-[^c1-dl-lettura]: Lettura da confermare con un commento giuridico. L'attribuzione dell'art. 8 al DL 21/2026 è confermata per ora solo da un commento legale non registrato.
-[^c1-lr-rinvio]: Per la legge lombarda non sappiamo a quali punti del regolamento rinvii [F054].
-[^c1-burl]: Il BURL non l'abbiamo letto.
+[^c1-dl-lettura]: È una lettura nostra del testo. L'art. 8 è letto nel testo coordinato con la legge di conversione 49/2026 pubblicato in Gazzetta Ufficiale [F055]; anche la legge regionale lo richiama come «articolo 8 del decreto-legge 21/2026» [F224].
+[^c1-lr-rinvio]: La legge rinvia alle definizioni del regolamento senza indicare a quali punti [F224].
+[^c1-burl]: Testo letto sul Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026, pubblicato sulla pagina regionale del procedimento unico [F224, F013].
 [^c1-berec-tipo]: Lo studio è classificato nel registro come fonte secondaria.
 [^c1-hyperscale-ordine]: Ordine di grandezza, non soglia.
 [^c1-hyperscale-def]: Definizione non data dalla fonte.
@@ -208,9 +205,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-rendimento]: Nessuna fonte letta fornisce il rendimento dei gruppi elettrogeni.
 [^c1-utilizzo-misura]: Nessuna fonte letta misura il fattore di utilizzo.
 [^c1-utilizzo-50]: È un'ipotesi della fonte, non una misura, e riguarda gli Stati Uniti. La fonte non dice a quale potenza si riferisca il 50% [F019].
-[^c1-f071-mw]: La newsletter non dice se si tratti di MW elettrici o termici.
 [^c1-f043-mwt]: Nella pagina regionale il primo estremo è scritto «50 MW», senza «t», e il secondo «300 MWt» (riscontrato sull'originale il 5 dicembre 2026).
-[^c1-50-300]: Non verificato.
 [^c1-iso30134]: Abbiamo letto solo la pagina di catalogo, quindi la formula della norma e il periodo di misura non sono verificati [F060].
 [^c1-indagine]: Indagine su rispondenti volontari, con valori autodichiarati.
 [^c1-uptime-fonte]: Non abbiamo letto la fonte primaria: la descrizione viene da un articolo di stampa specializzata [F061].
@@ -221,4 +216,4 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-fig13]: Le grandezze non sono annidate né sottraibili tra loro. La potenza di connessione è letta nella versione 2013 del Codice di rete [F069]; le definizioni ARERA riguardano i clienti delle reti di distribuzione e la loro applicazione ai data center è una nostra estensione [F067]. Il valore di Terna sulla «potenza media standard» è discusso nel testo [F062].
 [^c1-quote2006]: Quote calcolate da noi sui valori della Fig. 2-1 di F065.
 [^c1-convenzione]: Definizione nostra, coerente con la decisione A002.
-[^c1-lr11-copia]: Il testo letto è una copia non ufficiale della legge [F173]; il BURL non è stato letto. Le soglie di 5 e 50 MW sono note solo da commenti legali, che le riferiscono a grandezze diverse [F054, F071], e da Assolombarda [F015]; i capitoli 5 e 9 non le riportano dalla copia.
+[^c1-lr11-copia]: La copia non ufficiale della legge letta in precedenza [F173] coincide su questi punti con il testo ufficiale [F224]; il commento dello studio RPLT, che collocava le stesse norme negli artt. 2 e 4, non coincide.

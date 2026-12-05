@@ -81,7 +81,7 @@ Le tre fonti concordano sulla direzione. Nessuna misura l'effetto per MW o rigua
 
 **IMU.** Dal 2016 la rendita catastale dei fabbricati di categoria D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo" (i cosiddetti imbullonati); restano nella stima gli elementi che caratterizzano il fabbricato [D via fonte secondaria, F162, F172].[^c7-imu-secondarie] Sui grandi trasformatori le due fonti divergono ⟦DA CONFERMARE: A053⟧: la relazione IFEL li cita come esempio di elemento incluso [F172]; il riassunto BibLus della circolare 2/E li elenca tra le esclusioni, con turbine, aerogeneratori e linee produttive, e indica come inclusi gli impianti elettrici e di climatizzazione "strutturalmente connessi" alla costruzione [F162].[^c7-imu-datacenter] Nessuna fonte dà una rendita o un gettito per un data center: il gettito IMU è **non stimato** ⟦DA CONFERMARE: A048⟧.
 
-**Contributo di costruzione.** Secondo la L.R. Lombardia 11/2026, i centri dati sono assimilati agli insediamenti produttivi ai fini del contributo; fuori dalle aree prioritarie e con consumo di suolo agricolo il contributo aumenta del 100% (del 200% in aree della l.r. 86/1983); la componente rifiuti si riduce del 10-30% e i parcheggi pertinenziali del 50-75% [D, F173] ⟦DA CONFERMARE: A015⟧.[^c7-lr-copia] La legge non contiene importi in euro.
+**Contributo di costruzione.** Secondo la L.R. Lombardia 11/2026, i centri dati sono assimilati agli insediamenti produttivi ai fini del contributo; fuori dalle aree prioritarie e con consumo di suolo agricolo il contributo aumenta del 100% (del 200% in aree della l.r. 86/1983); la componente rifiuti si riduce del 10-30% e i parcheggi pertinenziali del 50-75% [D, F224].[^c7-lr-copia] La legge non contiene importi in euro.
 
 **Casi lombardi.**
 
@@ -140,7 +140,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 - **Investimenti**: definizione e metodo dell'Osservatorio (A046); atti dei programmi strategici (A014); un denominatore macroeconomico (A053).
 - **Contenuto locale**: ripartizione del costo per MW e quota di spesa in Italia (A051). A nostro giudizio è la lacuna che pesa di più per valutare gli investimenti.
 - **Lavoro**: addetti per sito e per fase da atti (A047); cifre K2 (A050); metodo di IDA e TEHA (A049); tabelle JLARC; occupati locali (A053).
-- **Gettito**: circolare 2/E e classificazione degli impianti, atti comunali con importi, testo ufficiale della legge regionale (A048, A015).
+- **Gettito**: circolare 2/E e classificazione degli impianti, atti comunali con importi (A048).
 - **Incentivi**: perimetro dell'iperammortamento rispetto ai beni dei data center (A052).
 - **Costi alternativi**: valore del suolo, usi alternativi della capacità di rete, garanzie di ripristino.
 
@@ -184,7 +184,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-luiss]: Gli autori chiedono di non citare il lavoro, che è preliminare: lo usiamo solo come indicazione qualitativa e non ne riportiamo le cifre.
 [^c7-imu-secondarie]: Le fonti sono secondarie (riassunti e relazioni); la circolare 2/E non è stata letta.
 [^c7-imu-datacenter]: Nessuna delle due fonti secondarie tratta i data center: se gruppi di continuità, gruppi elettrogeni e raffreddamento siano impianti dell'edificio o di processo non è verificato.
-[^c7-lr-copia]: Il testo della legge è stato letto su una copia non ufficiale.
+[^c7-lr-copia]: Artt. 3 e 5 della legge, testo del Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026 [F224].
 [^c7-rho-fonte]: Le cifre del Comune sono riportate in un articolo su un esposto alla Corte dei Conti, non lette negli atti.
 [^c7-opera-rapporto]: L'importo dell'investimento non viene dal proponente ma da un consigliere di opposizione: il rapporto è solo indicativo.
 [^c7-rho-convenzione]: Senza la convenzione, non letta, il disaccordo non si può valutare.

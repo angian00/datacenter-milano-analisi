@@ -691,7 +691,7 @@
             "frazione_realizzata": 0.026,
             "tipo_frazione": "osservata a fine 2024 [F012]",
             "potenza_richiesta_realizzata_GW": 2.48,
-            "etichetta_richieste": "O via stampa (A006, A007)",
+            "etichetta_richieste": "O via stampa (A007)",
             "quota_punta_luglio_2026_pct": 4.3
           },
           {
@@ -700,7 +700,7 @@
             "frazione_realizzata": 0.1,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 9.54,
-            "etichetta_richieste": "O via stampa (A006, A007)",
+            "etichetta_richieste": "O via stampa (A007)",
             "quota_punta_luglio_2026_pct": 16.5
           },
           {
@@ -709,7 +709,7 @@
             "frazione_realizzata": 0.25,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 23.84,
-            "etichetta_richieste": "O via stampa (A006, A007)",
+            "etichetta_richieste": "O via stampa (A007)",
             "quota_punta_luglio_2026_pct": 41.2
           },
           {
@@ -718,7 +718,7 @@
             "frazione_realizzata": 0.5,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 47.69,
-            "etichetta_richieste": "O via stampa (A006, A007)",
+            "etichetta_richieste": "O via stampa (A007)",
             "quota_punta_luglio_2026_pct": 82.3
           }
         ]
