@@ -1,0 +1,16 @@
+variabile,parametro,basso_pct_su_base,alto_pct_su_base,rapporto_max_min,nota
+energia,utilizzo,-40.0,100.0,3.33,
+energia,carico IT,-33.3,86.7,2.8,
+energia,PUE,-15.4,18.5,1.4,
+energia,potenza letta come prelievo,-23.1,0.0,1.3,"due letture, non un intervallo"
+CO2 per localizzazione,utilizzo,-40.0,100.0,3.33,
+CO2 per localizzazione,carico IT,-33.3,86.7,2.8,
+CO2 per localizzazione,PUE,-15.4,18.5,1.4,
+CO2 per localizzazione,potenza letta come prelievo,-23.1,0.0,1.3,"due letture, non un intervallo"
+CO2 per localizzazione,fattore di emissione (anno),,,1.04,nessun valore base: 2024 e 2025 preliminare
+acqua diretta,utilizzo,-40.0,100.0,3.33,
+acqua diretta,carico IT,-33.3,86.7,2.8,
+acqua diretta,"WUE dentro la classe liquido, torre a circuito chiuso",,,6.92,nessun valore base (A030)
+acqua diretta,WUE dentro la classe ibrido,,,5.0,nessun valore base (A030)
+acqua diretta,WUE dentro la classe evaporativo a torre,,,2.01,nessun valore base (A030)
+acqua diretta,WUE tra le classi che consumano acqua,,,13.33,il secco (circa 0) e' escluso dal rapporto

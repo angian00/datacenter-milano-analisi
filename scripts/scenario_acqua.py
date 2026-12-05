@@ -52,7 +52,7 @@ def r2(x):
 res = {}
 
 res["C4-energia-IT"] = {
-    f"{mw}_MW": {k: r2(e_it(mw, U[k])) for k in ("min", "centrale", "max")} | {"unita": "GWh/anno"}
+    f"{mw}_MW": {k: r2(e_it(mw, U[k])) for k in ("min", "base", "max")} | {"unita": "GWh/anno"}
     for mw in PIT
 }
 
@@ -62,8 +62,8 @@ for mw in PIT:
     for cl, w in WUE.items():
         dir_[f"{mw}_MW"][cl] = {
             "minimo": r0(m3(mw, U["min"], w["min"])),
-            "centrale_da": r0(m3(mw, U["centrale"], w["min"])),
-            "centrale_a": r0(m3(mw, U["centrale"], w["max"])),
+            "base_da": r0(m3(mw, U["base"], w["min"])),
+            "base_a": r0(m3(mw, U["base"], w["max"])),
             "massimo": r0(m3(mw, U["max"], w["max"])),
             "unita": "m3/anno",
         }
@@ -71,7 +71,7 @@ res["C4-acqua-diretta"] = dir_
 
 c117 = p["WUE_controllo_F117"]
 res["C4-controllo-F117"] = {
-    f"{mw}_MW": {k: r0(m3(mw, U["centrale"], c117[k])) for k in ("basso", "alto")} | {"unita": "m3/anno"}
+    f"{mw}_MW": {k: r0(m3(mw, U["base"], c117[k])) for k in ("basso", "alto")} | {"unita": "m3/anno"}
     for mw in PIT
 }
 
@@ -82,8 +82,8 @@ for mw in PIT:
     for cl in ("evaporativo_torre", "ibrido"):
         w, r = WUE[cl], RC[cl]
         v = {
-            "centrale_da": m3(mw, U["centrale"], w["min"]) / r["max"],
-            "centrale_a": m3(mw, U["centrale"], w["max"]) / r["min"],
+            "base_da": m3(mw, U["base"], w["min"]) / r["max"],
+            "base_a": m3(mw, U["base"], w["max"]) / r["min"],
             "massimo": m3(mw, U["max"], w["max"]) / r["min"],
         }
         prel[k][cl] = {a: r0(b) for a, b in v.items()} | {"unita": "m3/anno"}
@@ -103,13 +103,13 @@ cent100 = dir_["100_MW"]
 res["C4-riempimento"] = {
     "m3_min": rf["min"] / 1000,
     "m3_max": rf["max"] / 1000,
-    "percento_del_consumo_annuo_centrale_ibrido_da_a": [
-        r2(100 * rf["min"] / 1000 / cent100["ibrido"]["centrale_a"]),
-        r2(100 * rf["max"] / 1000 / cent100["ibrido"]["centrale_da"]),
+    "percento_del_consumo_annuo_base_ibrido_da_a": [
+        r2(100 * rf["min"] / 1000 / cent100["ibrido"]["base_a"]),
+        r2(100 * rf["max"] / 1000 / cent100["ibrido"]["base_da"]),
     ],
-    "percento_del_consumo_annuo_centrale_evaporativo_da_a": [
-        r2(100 * rf["min"] / 1000 / cent100["evaporativo_torre"]["centrale_a"]),
-        r2(100 * rf["max"] / 1000 / cent100["evaporativo_torre"]["centrale_da"]),
+    "percento_del_consumo_annuo_base_evaporativo_da_a": [
+        r2(100 * rf["min"] / 1000 / cent100["evaporativo_torre"]["base_a"]),
+        r2(100 * rf["max"] / 1000 / cent100["evaporativo_torre"]["base_da"]),
     ],
 }
 

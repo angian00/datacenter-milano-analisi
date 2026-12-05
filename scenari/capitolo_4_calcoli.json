@@ -34,14 +34,14 @@
     },
     "utilizzo": {
       "min": 0.3,
-      "centrale": 0.5,
+      "base": 0.5,
       "max": 1.0,
-      "unita": "frazione dell'energia IT massima",
+      "unita": "frazione 0-1: energia IT annua / (carico IT x 8.760) (A065)",
       "etichetta": "S",
       "fonte": [
         "F019"
       ],
-      "note": "Stesso intervallo del capitolo 3 (scenari/pilota_energia.json), per coerenza del libro. Il valore centrale 0,5 coincide con un'ipotesi di LBNL per i data center USA al 2028 (F019): non e' una misura, non e' italiano e il suo denominatore non e' definito (dai numeri: capacita' totale). 0,3 e' una scelta propria per impianti in riempimento; 1,0 e' un limite fisico di calcolo, non un esercizio ordinario. Il 60% citato da una testata (F090, capitolo 2) cade nell'intervallo."
+      "note": "Stesso intervallo del capitolo 3 (scenari/pilota_energia.json), per coerenza del libro. Il valore base 0,5 coincide con un'ipotesi di LBNL per i data center USA al 2028 (F019): non e' una misura, non e' italiano e il suo denominatore non e' definito (dai numeri: capacita' totale). 0,3 e' una scelta propria per impianti in riempimento; 1,0 e' un limite fisico di calcolo, non un esercizio ordinario. Il 60% citato da una testata (F090, capitolo 2) cade nell'intervallo."
     },
     "WUE_classi_L_per_kWh_IT": {
       "secco": {
@@ -188,13 +188,13 @@
       "risultati": {
         "10_MW": {
           "min": 26.28,
-          "centrale": 43.8,
+          "base": 43.8,
           "max": 87.6,
           "unita": "GWh/anno"
         },
         "100_MW": {
           "min": 262.8,
-          "centrale": 438.0,
+          "base": 438.0,
           "max": 876.0,
           "unita": "GWh/anno"
         }
@@ -209,34 +209,34 @@
         "F129",
         "F019"
       ],
-      "avvertenze": "minimo = u_min x WUE_min; centrale_da/a = u_centrale x WUE_min/WUE_max; massimo = u_max x WUE_max. L'intervallo centrale e' quello da citare; minimo e massimo sono estremi di calcolo.",
+      "avvertenze": "minimo = u_min x WUE_min; base_da/a = u_base x WUE_min/WUE_max; massimo = u_max x WUE_max. L'intervallo centrale e' quello da citare; minimo e massimo sono estremi di calcolo.",
       "risultati": {
         "10_MW": {
           "secco": {
             "minimo": 0,
-            "centrale_da": 0,
-            "centrale_a": 0,
+            "base_da": 0,
+            "base_a": 0,
             "massimo": 0,
             "unita": "m3/anno"
           },
           "ibrido": {
             "minimo": 7884,
-            "centrale_da": 13140,
-            "centrale_a": 65700,
+            "base_da": 13140,
+            "base_a": 65700,
             "massimo": 131400,
             "unita": "m3/anno"
           },
           "liquido_torre_circuito_chiuso": {
             "minimo": 9986,
-            "centrale_da": 16644,
-            "centrale_a": 115194,
+            "base_da": 16644,
+            "base_a": 115194,
             "massimo": 230388,
             "unita": "m3/anno"
           },
           "evaporativo_torre": {
             "minimo": 52297,
-            "centrale_da": 87162,
-            "centrale_a": 175200,
+            "base_da": 87162,
+            "base_a": 175200,
             "massimo": 350400,
             "unita": "m3/anno"
           }
@@ -244,29 +244,29 @@
         "100_MW": {
           "secco": {
             "minimo": 0,
-            "centrale_da": 0,
-            "centrale_a": 0,
+            "base_da": 0,
+            "base_a": 0,
             "massimo": 0,
             "unita": "m3/anno"
           },
           "ibrido": {
             "minimo": 78840,
-            "centrale_da": 131400,
-            "centrale_a": 657000,
+            "base_da": 131400,
+            "base_a": 657000,
             "massimo": 1314000,
             "unita": "m3/anno"
           },
           "liquido_torre_circuito_chiuso": {
             "minimo": 99864,
-            "centrale_da": 166440,
-            "centrale_a": 1151940,
+            "base_da": 166440,
+            "base_a": 1151940,
             "massimo": 2303880,
             "unita": "m3/anno"
           },
           "evaporativo_torre": {
             "minimo": 522972,
-            "centrale_da": 871620,
-            "centrale_a": 1752000,
+            "base_da": 871620,
+            "base_a": 1752000,
             "massimo": 3504000,
             "unita": "m3/anno"
           }
@@ -298,7 +298,7 @@
     {
       "id": "C4-prelievo-diretto",
       "descrizione": "Prelievo stimato per le classi con rapporto di consumo noto (evaporativo, ibrido)",
-      "formula": "W_prel = W_dir / r; centrale_da = u_c x WUE_min / r_max; centrale_a = u_c x WUE_max / r_min; massimo = u_max x WUE_max / r_min",
+      "formula": "W_prel = W_dir / r; base_da = u_base x WUE_min / r_max; base_a = u_base x WUE_max / r_min; massimo = u_max x WUE_max / r_min",
       "fonti": [
         "F129",
         "F019"
@@ -307,28 +307,28 @@
       "risultati": {
         "10_MW": {
           "evaporativo_torre": {
-            "centrale_da": 96847,
-            "centrale_a": 250286,
+            "base_da": 96847,
+            "base_a": 250286,
             "massimo": 500571,
             "unita": "m3/anno"
           },
           "ibrido": {
-            "centrale_da": 18771,
-            "centrale_a": 164250,
+            "base_da": 18771,
+            "base_a": 164250,
             "massimo": 328500,
             "unita": "m3/anno"
           }
         },
         "100_MW": {
           "evaporativo_torre": {
-            "centrale_da": 968467,
-            "centrale_a": 2502857,
+            "base_da": 968467,
+            "base_a": 2502857,
             "massimo": 5005714,
             "unita": "m3/anno"
           },
           "ibrido": {
-            "centrale_da": 187714,
-            "centrale_a": 1642500,
+            "base_da": 187714,
+            "base_a": 1642500,
             "massimo": 3285000,
             "unita": "m3/anno"
           }
@@ -348,28 +348,28 @@
       "risultati": {
         "10_MW": {
           "evaporativo_torre": {
-            "centrale_da": 0.007,
-            "centrale_a": 0.018,
+            "base_da": 0.007,
+            "base_a": 0.018,
             "massimo": 0.035,
             "unita": "% dei prelievi potabili lombardi 2024"
           },
           "ibrido": {
-            "centrale_da": 0.001,
-            "centrale_a": 0.012,
+            "base_da": 0.001,
+            "base_a": 0.012,
             "massimo": 0.023,
             "unita": "% dei prelievi potabili lombardi 2024"
           }
         },
         "100_MW": {
           "evaporativo_torre": {
-            "centrale_da": 0.068,
-            "centrale_a": 0.176,
+            "base_da": 0.068,
+            "base_a": 0.176,
             "massimo": 0.353,
             "unita": "% dei prelievi potabili lombardi 2024"
           },
           "ibrido": {
-            "centrale_da": 0.013,
-            "centrale_a": 0.116,
+            "base_da": 0.013,
+            "base_a": 0.116,
             "massimo": 0.231,
             "unita": "% dei prelievi potabili lombardi 2024"
           }
@@ -389,28 +389,28 @@
       "risultati": {
         "10_MW": {
           "evaporativo_torre": {
-            "centrale_da": 646,
-            "centrale_a": 1669,
+            "base_da": 646,
+            "base_a": 1669,
             "massimo": 3337,
             "unita": "abitanti equivalenti (150 m3/ab)"
           },
           "ibrido": {
-            "centrale_da": 125,
-            "centrale_a": 1095,
+            "base_da": 125,
+            "base_a": 1095,
             "massimo": 2190,
             "unita": "abitanti equivalenti (150 m3/ab)"
           }
         },
         "100_MW": {
           "evaporativo_torre": {
-            "centrale_da": 6456,
-            "centrale_a": 16686,
+            "base_da": 6456,
+            "base_a": 16686,
             "massimo": 33371,
             "unita": "abitanti equivalenti (150 m3/ab)"
           },
           "ibrido": {
-            "centrale_da": 1251,
-            "centrale_a": 10950,
+            "base_da": 1251,
+            "base_a": 10950,
             "massimo": 21900,
             "unita": "abitanti equivalenti (150 m3/ab)"
           }
@@ -430,15 +430,15 @@
       "risultati": {
         "10_MW": {
           "evaporativo_torre": {
-            "centrale_da": 3.07,
-            "centrale_a": 7.94,
+            "base_da": 3.07,
+            "base_a": 7.94,
             "massimo": 15.87,
             "unita": "l/s medi annui",
             "soglia_l_s": 100
           },
           "ibrido": {
-            "centrale_da": 0.6,
-            "centrale_a": 5.21,
+            "base_da": 0.6,
+            "base_a": 5.21,
             "massimo": 10.42,
             "unita": "l/s medi annui",
             "soglia_l_s": 100
@@ -446,15 +446,15 @@
         },
         "100_MW": {
           "evaporativo_torre": {
-            "centrale_da": 30.71,
-            "centrale_a": 79.37,
+            "base_da": 30.71,
+            "base_a": 79.37,
             "massimo": 158.73,
             "unita": "l/s medi annui",
             "soglia_l_s": 100
           },
           "ibrido": {
-            "centrale_da": 5.95,
-            "centrale_a": 52.08,
+            "base_da": 5.95,
+            "base_a": 52.08,
             "massimo": 104.17,
             "unita": "l/s medi annui",
             "soglia_l_s": 100
@@ -474,11 +474,11 @@
       "risultati": {
         "m3_min": 468.0,
         "m3_max": 1500.0,
-        "percento_del_consumo_annuo_centrale_ibrido_da_a": [
+        "percento_del_consumo_annuo_base_ibrido_da_a": [
           0.07,
           1.14
         ],
-        "percento_del_consumo_annuo_centrale_evaporativo_da_a": [
+        "percento_del_consumo_annuo_base_evaporativo_da_a": [
           0.03,
           0.17
         ]
