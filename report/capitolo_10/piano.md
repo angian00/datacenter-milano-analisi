@@ -37,6 +37,10 @@ Confine con il capitolo 9: là il quadro territoriale e gli attori; qui i proget
 
 **C. Dopo il congelamento del dataset.** Rigenerare `scripts/sintesi_progetti.py`, `scripts/calcoli_capitolo_9.py` e `scripts/figure_cap9.py` e riallineare nel capitolo 9 i conteggi (oggi riportano 21 righe lombarde con 4 istanze e 5 non verificate; dopo C10.1 sono 5 e 4), una volta sola, spiegandolo nel rapporto.
 
+## Esito C10.2 (2026-12-05)
+
+Fatti A e B (fonti F204, F205, F207, F208, F210-F212; non coperte: regioni mancanti, atti dei programmi A014, K2 A050). Dataset: 33 righe, congelato per C10.3a. Cederna: novità di stampa del 10/11/2026 [F208], nessuna istanza riportata. Il punto C resta da fare (blocco C10.3a). La tabella delle domande sopra descrive la situazione prima di C10.2.
+
 ## Struttura proposta (da confermare nella bozza)
 
 1. Criterio di ricerca, data e limiti. 2. Come leggere la tabella: stati, tipi di prova, grandezze di potenza. 3. Lombardia: Milano, Pavia, Lodi, altre province. 4. Altre regioni. 5. Programmi multi-sito e sovrapposizioni. 6. Il caso Cederna, una riga tra le altre. 7. Dove controllare. 8. Cosa non si sa.

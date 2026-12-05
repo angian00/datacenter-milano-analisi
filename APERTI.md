@@ -120,6 +120,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
 - Avanzamento (R4): controllo cifre eseguito (sotto-agenti opus), correzioni applicate; sintesi in `report/capitolo_10/sintesi_progetti.md` con le lacune dichiarate. La rassegna resta aperta per aggiornamenti in sede di scrittura del capitolo 10.
 - Avanzamento (C10.1): aggiornate P001, P002 (stato «istanza» da stampa), P006, P007, P009 da schede esistenti; piano e lacune in `report/capitolo_10/piano.md`. Restano non verificati gli stati di P003-P005.
+- Avanzamento (C10.2): 33 righe (P028-P033 da schede esistenti, con possibili sovrapposizioni non provate); fonti F204, F205, F207, F208, F210-F212. Stato di P003-P005 non trovato (tentativo con fonti web: fascicoli sul portale MASE non letto); Casalpusterlengo senza esito VAS; Adriatic DC e Trino senza atti 2026.
 
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna

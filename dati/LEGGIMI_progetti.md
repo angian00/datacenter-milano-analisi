@@ -32,3 +32,7 @@ P013-P016 sono programmi multi-sito: possono sovrapporsi alle righe dei singoli 
 - `note`.
 
 Valore mancante: `non verificato`.
+
+## Criterio di ricerca (R5 = blocco C10.2, 2026-12-05)
+
+Righe P028-P033 aggiunte da schede già esistenti (siti letti per altri capitoli, quindi non frutto di una ricerca sistematica). Nuove fonti F204, F205, F207, F208, F210-F212 (tre sotto-agenti; F206 e F209 erano duplicati di F013 e F195 e sono stati eliminati): stato di P003-P005 non trovato (fascicoli sul portale MASE non letto); Adriatic DC e Trino senza atti 2026. Possibili sovrapposizioni, non provate: P028/P013, P029-P030/P005, P032/P016. Il sito di Rho, area ATU4 [F163], non è una riga: proponente e potenza ignoti, può coincidere con P027.
