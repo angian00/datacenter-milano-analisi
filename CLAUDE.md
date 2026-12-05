@@ -44,6 +44,8 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 - Dopo l'assemblaggio l'utente fa a mano, sul suo PC, la revisione editoriale e il fine-tuning: il blocco di assemblaggio deve lasciare nel repository tutto ciò che serve (capitoli in markdown, sorgenti `.typ`, script, elenco dei font e come installarli, istruzioni di compilazione in `libro/LEGGIMI.md`) e un PDF di bozza.
 - Le etichette [D], [S], [O] restano nel testo; le fonti vanno in nota a piè pagina e non come codici nel testo.
 - Nelle note i codici Fxxx sono espansi in riferimenti leggibili (ente, «titolo», data), costruiti dal registro con `scripts/riferimenti.py`; a fine capitolo c'è l'elenco completo (con indirizzo e tipo di fonte). Per questo `fonti/registro.csv` deve avere sempre ente, titolo e data corretti (A062). Nei capitoli (markdown) si continua a scrivere il codice `[D, F091]`.
+- Note: quando un riferimento bibliografico in nota è uguale a quello della nota immediatamente precedente si scrive «ibid.» (decisione dell'utente, 2026-12-05).
+- Copertina e apparati iniziali (decisione dell'utente, 2026-12-05): in copertina il marchio di Claude (`libro/risorse/claude-logo.svg`) e un'avvertenza breve «realizzato con Claude», che chiarisce che Claude è lo strumento usato e che il libro non è materiale ufficiale Anthropic né approvato da Anthropic; l'avvertenza, in forma estesa, si ripete negli apparati iniziali. Prove in `scripts/typst/prova_copertina.typ`.
 
 ## Note, avvertenze e chiarimenti (decisione dell'utente, 2026-12-04)
 

@@ -89,20 +89,20 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: tutti
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risolto
 - Serve: decidere se accettare le lunghezze attuali o ridurre i capitoli al tetto di 3.500 parole in assemblaggio. Parole oggi (conteggio `wc -w` dei file, con tabelle, titoli e codici): cap. 1 circa 4.060; cap. 2 circa 3.860 (di cui §2.6 circa 450 di valutazioni: tenerle o ridurle con una tabella); cap. 3 circa 4.040 (da accorciare); cap. 4 circa 3.750; cap. 5 circa 3.910; cap. 6 circa 3.940; cap. 7 circa 3.790; cap. 8 circa 4.260; cap. 9 circa 3.660. Il tetto di 3.500 si riferisce al testo senza tabelle e codici; il conteggio qui è più alto.
 - Assunzione provvisoria: nessuna riduzione ora; la decisione resta all'utente e si prende all'assemblaggio (onda 4). Le note a piè pagina previste dalla decisione del 2026-12-04 non contano nel tetto.
-- Risposta: (in attesa)
+- Risposta (2026-12-05, utente, in chat): teniamo i capitoli lunghi per ora; la riduzione si può fare più avanti. Nessun accorciamento in assemblaggio.
 
 ### A064 · Controllo dei marcatori prima del PDF di bozza
 - Capitoli: tutti (assemblaggio)
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risposto
 - Serve: confermare che il PDF di bozza per la revisione manuale può essere generato anche con marcatori `⟦DA CONFERMARE⟧` ancora aperti (la regola di `CLAUDE.md` oggi vieta ogni PDF finché `controlla_aperti.py --blocca` fallisce, e alcuni punti, come A029, aspettano documenti che solo tu puoi fornire).
 - Perché: senza una bozza, la revisione che farai sul tuo PC non ha materiale; con la regola attuale l'assemblaggio si fermerebbe.
 - Assunzione provvisoria: il blocco di assemblaggio genera il PDF di bozza con marcatori visibili e scritta «BOZZA PER REVISIONE», dichiarandolo nel rapporto; l'edizione pulita resta vincolata al controllo. Se non confermi, si fa così.
-- Risposta: (in attesa)
+- Risposta (2026-12-05, utente, in chat): sì, generare il PDF di bozza con i marcatori aperti (scritta «BOZZA PER REVISIONE»).
 
 ## Chiudibili dall'agente
 
@@ -185,12 +185,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 3, 6, 11
 - Tipo: non bloccante
 - Chi: umano (fornire le tavole regionali Terna in `fonti/forniti/` o approvare download.terna.it)
-- Stato: umano
+- Stato: risposto
 - Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
 - Assunzione provvisoria: nessuna quota senza denominatore con fonte.
 - Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
 - Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
 - Avanzamento (C11.1): tentativo 3 di 3. Dato regionale non ottenuto (la ricerca porta a download.terna.it, da approvare; dati.terna.it dà solo il nazionale, F215). Resta il dato da stampa [F147].
+- Risposta (2026-12-05, utente, in chat): provare da qui (sessione interattiva) tutti i domini di `fonti/domini_da_approvare.md`: l'utente concede il permesso.
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
@@ -513,10 +514,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Capitoli: 4, 10, 11
 - Tipo: non bloccante
 - Chi: umano
-- Stato: umano
+- Stato: risolto
 - Serve: testo ufficiale di EN 50600-4-9 o ISO/IEC 30134-9 (oggi solo anteprima, F115); definizione normativa di prelievo. La pagina ISO è stata bloccata dai permessi, non aggirata.
 - Assunzione provvisoria: definizioni operative di F117 e F115, dichiarate; WIN del Reg. 2024/1364 (F008) tenuto distinto.
 - Aggiornamento (C4.2): Serve: PDF di EN 50600-4-9 o ISO/IEC 30134-9 in `fonti/forniti/`. Assunzione provvisoria: definizioni di F117; WUE di consumo [F115] e WUE in ingresso [F008] tenuti distinti; la definizione di F127 non si usa.
+- Risposta (2026-12-05, utente, in chat): le copie della norma sono a pagamento e non si acquistano. Restano le definizioni operative dichiarate (F117, F115) con nota.
 
 ### A030 · PUE e WUE per tecnologia di raffreddamento
 - Capitoli: 4, 11
@@ -667,16 +669,18 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Capitoli: 11
 - Tipo: non bloccante
 - Chi: umano (l'agente porta le domande nel riepilogo di chiusura, C11.6)
-- Stato: umano
+- Stato: risposto
 - Serve: (1) nel §11.10 la lettura «di rischio» sui consumi non cita attori, quella «gestibile» ne cita due: cercare una posizione [O] nei capitoli precedenti? (2) le posizioni riportate dalla stampa vanno sempre etichettate «[O via stampa]»? (3) togliere il paragrafo iniziale «Bozza del...» nella versione finale?
 - Assunzione provvisoria: testo invariato su tutti e tre i punti; in C11.6 l'agente può chiudere il punto 1 se una posizione già schedata esiste nei capitoli precedenti, senza fonti nuove.
 - Esito (C11.6, 2026-12-05): punto 1 chiuso: aggiunta in §11.10 la posizione di un comitato sui consumi (F016, già usata nel §3.7), con nota. Restano all'utente i punti 2 e 3, inviati nel riepilogo di chiusura.
+- Risposta (2026-12-05, utente, in chat): (2) sempre «via stampa»: conta che l'espressione sia sempre la stessa; (3) togliere la riga «Bozza del...». Punto 1 già chiuso in C11.6.
 
 ### A069 · Scelte editoriali del capitolo 12
 - Capitoli: 12 (punti 3-5: anche 11 e gli altri capitoli)
 - Tipo: non bloccante
 - Chi: umano (l'agente porta le domande nel riepilogo di chiusura, C12.4)
-- Stato: umano
+- Stato: risposto
 - Serve: (1) cinque righe della Tabella 12.2 hanno condizioni «regge se» ricavate dal capitolo 12, non formulate dai capitoli di origine: tenerle come [S] o scrivere «non formulate dal capitolo»? (2) le 15 note che rinviano ad A068 descrivono divergenze interne: toglierle dopo l'allineamento? (3) allineare apertura e §11.10 del capitolo 11 («Il singolo sito pesa poco») alla formulazione con le quote del §12.8? (4) usare ovunque «via stampa» e «via fonte secondaria»? (5) togliere da tutti i capitoli la riga «Bozza del...» (vedi A067, punto 3)?
 - Assunzione provvisoria: (1) restano [S] con nota `c12-condizioni-ricavate`; (2) restano finché A068 è aperta; (3), (4), (5) si applicano in assemblaggio come indicato in `report/capitolo_12/revisione.md`.
 - Invio (C12.4, 2026-12-05): domande portate nel riepilogo di chiusura insieme a A064 e A063; in attesa di risposta.
+- Risposta (2026-12-05, utente, in chat): (1) restano [S]; (2) «non so»: vale l'assunzione provvisoria (le note restano finché A068 è aperta; dopo l'allineamento l'agente valuta caso per caso e lo scrive nel rapporto); (3) decide l'agente; (4) sempre «via stampa» (e «via fonte secondaria»), espressione uniforme; (5) togliere da tutti i capitoli la riga «Bozza del...».
