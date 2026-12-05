@@ -95,15 +95,15 @@ casi = [("Sito: minimo", q["min"], q["min_a"], "S"),
         ("Sito: massimo", q["max_da"], q["max"], "S"),
         ("Tutti i data center 2030\n(previsione Terna)", terna[0], terna[1], "O")]
 scrivi("cap6_quote.csv", ["caso", "percento_da", "percento_a", "etichetta", "calcolo", "fonti"],
-       [(a.replace("\n", " "), lo, hi, "S" if e == "S" else "S su O", "C6-quote" if e == "S" else "C6-Terna-2030",
+       [(a.replace("\n", " "), lo, hi, "S" if e == "S" else "S su D (proiezione)", "C6-quote" if e == "S" else "C6-Terna-2030",
          "F135" if e == "S" else "F003 F135") for a, lo, hi, e in casi])
 fig, ax = assi(5.0, 0.32, 4.4, range(0, 5), [c[0] for c in casi], "% delle emissioni dell'elettricità italiana 2024 (56,4 Mt CO2)")
 for i, (_, lo, hi, e) in enumerate(casi):
-    c = S if e == "S" else O
+    c = S
     ax.plot([lo, hi], [i, i], color=c, lw=2.2, marker="|", ms=7, mew=1.0)
     if e == "O":
-        ax.plot([(lo + hi) / 2], [i], "D", ms=6, mfc="white", mec=O, mew=1.2)
-        ax.text(lo - 0.12, i, f"{num(lo, 1)}-{num(hi, 1)}% [S su O]", ha="right", va="center", color=INK, fontsize=6.7)
+        ax.plot([(lo + hi) / 2], [i], "D", ms=6, mfc="white", mec=S, mew=1.2)
+        ax.text(lo - 0.12, i, f"{num(lo, 1)}-{num(hi, 1)}% [S su proiezione]", ha="right", va="center", color=INK, fontsize=6.7)
     else:
         n = 3 if hi < 0.1 else 2
         lab = f"circa {num(lo, n)}" if num(lo, n) == num(hi, n) else f"{num(lo, n)}-{num(hi, n)}"

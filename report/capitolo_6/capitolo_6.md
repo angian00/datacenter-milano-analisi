@@ -20,7 +20,7 @@ Tre gruppi di emissioni; lo schema è nostro [S]:[^c6-ghg-scope]
 
 L'unico studio letto sul ciclo di vita dei server è di autori di Google sui propri acceleratori per l'intelligenza artificiale (TPU): le emissioni operative, in gran parte elettriche, varrebbero circa il 90% del ciclo di vita con l'elettricità contata per localizzazione, circa il 70% con il metodo di mercato [O, F143].[^c6-google-quote]
 
-**CO2 o CO2 equivalente.** I fattori elettrici ISPRA [F135] comprendono la sola anidride carbonica, non metano e protossido di azoto; anche il mix residuo europeo [F151] è in gCO2/kWh.[^c6-aib-gas] Inventari [F145, F146] e studi sul ciclo di vita [F143, F154] sono in CO2 equivalente. Gli scenari sono in **t CO2**; ogni rapporto con un totale in CO2eq è un'approssimazione dichiarata.
+**CO2 o CO2 equivalente.** I fattori elettrici ISPRA [F135] comprendono la sola anidride carbonica, non metano e protossido di azoto; anche il mix residuo calcolato da AIB [F151] è in gCO2/kWh.[^c6-aib-gas] Inventari [F145, F146] e studi sul ciclo di vita [F143, F154] sono in CO2 equivalente. Gli scenari sono in **t CO2**; ogni rapporto con un totale in CO2eq è un'approssimazione dichiarata.
 
 ![Figura 6.1. Quali emissioni di un data center le fonti lette permettono di quantificare, con quale unità e quale gas. Matrice qualitativa: nessuna grandezza è rappresentata. Calcoli [S] su dati [D] (F135, F151, F154), dichiarazioni [O] (F142, F143, F153), norma [D] (F144).](../grafici/cap6_conti.png)
 
@@ -88,9 +88,9 @@ I gruppi a gasolio entrano in funzione se manca la rete e vanno provati periodic
 | Elettricità italiana, 2024 | 56,4 Mt | CO2; produzione nazionale | [D, F135] |
 | Gas serra della Lombardia, 2023 | 60,5 Mt (57,3 con LULUCF) | CO2eq, escluso uso del suolo (LULUCF) | [D, F145] |
 | Gas serra dell'Italia, 2024 | «poco più di 360» Mt | CO2eq[^c6-tab-italia] | [D, F146] |
-| Consumo elettrico lombardo, 2023 | 63.123,9 GWh | energia elettrica[^c6-tab-consumo] | [D via stampa, F147] |
+| Consumo elettrico lombardo, 2023 | 63.123,9 GWh | energia elettrica[^c6-tab-consumo] | [D, F223] |
 
-Il totale lombardo viene da un rapporto regionale su dati ARPA;[^c6-inemar] del totale italiano si conosce solo la cifra arrotondata ⟦DA CONFERMARE: A038⟧. Il consumo lombardo viene da un quotidiano che cita Terna ⟦DA CONFERMARE: A009⟧. Dal criterio con cui l'inventario lombardo attribuisce le emissioni elettriche, al luogo di produzione o di consumo, dipende quanto dell'elettricità di un data center lombardo entri nel denominatore regionale.[^c6-attribuzione]
+Il totale lombardo viene da un rapporto regionale su dati ARPA;[^c6-inemar] del totale italiano si conosce solo la cifra arrotondata ⟦DA CONFERMARE: A038⟧. Il consumo lombardo è il dato Terna per categoria di utilizzazione [D, F223]. Dal criterio con cui l'inventario lombardo attribuisce le emissioni elettriche, al luogo di produzione o di consumo, dipende quanto dell'elettricità di un data center lombardo entri nel denominatore regionale.[^c6-attribuzione]
 
 **Obiettivi.** Il programma regionale PREAC fissa al 2030 una riduzione del 43,8% rispetto alle 86,5 Mt CO2eq del 2005 [D, F145]. Nel 2023 la riduzione era circa del 30%; l'obiettivo corrisponde a circa 48,6 Mt, la distanza da colmare a circa 11,9 Mt [S, C6-PREAC; F145].[^c6-preac] Per l'Italia il dossier della Camera riporta per il PNIEC 2024 un obiettivo del 63,4% di consumi elettrici coperti da rinnovabili al 2030 [D, F138];[^c6-pniec] non lo confrontiamo con il 49,9% del 2024 [F135] ⟦DA CONFERMARE: A043⟧.[^c6-pniec-metodo]
 
@@ -106,7 +106,7 @@ con fattore 192,6 (2024) e 199,6 (2025 preliminare) gCO2/kWh [D, F135]. Un GWh p
 |---|---|---|---|---|
 | Minimo | 145 GWh | 27.800-28.900 t | 0,05% | 0,05% |
 | Base | 427 GWh | 82.200-85.200 t | 0,15% | 0,14% |
-| Base, 75 MW letti come prelievo | 329 GWh | 63.300-65.600 t | 0,11-0,12% | 0,10-0,11% |
+| Base, 75 MW letti come prelievo | 328,5 GWh | 63.300-65.600 t | 0,11-0,12% | 0,10-0,11% |
 | Massimo | 1.889 GWh | 363.800-377.000 t | 0,65-0,67% | 0,60-0,62% |
 
 Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; F135, F145]. Minimo e massimo combinano tutti gli estremi: casi limite senza probabilità. L'ultima colonna è un'approssimazione ⟦DA CONFERMARE: A038⟧.[^c6-col-lombardia] Rispetto al totale nazionale di gas serra («poco più di 360» Mt) il caso base vale al più circa lo 0,024%, il massimo al più circa lo 0,10-0,11% [S, C6-quote; F146].[^c6-quota-italia]
@@ -116,10 +116,10 @@ Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; F135, F145]. Min
 **Altri confronti.**
 
 - Il caso base equivale a circa lo 0,7% della distanza tra le emissioni lombarde del 2023 e l'obiettivo PREAC 2030 [S, C6-PREAC; F145, F135]: un ordine di grandezza.[^c6-preac-quota]
-- In energia, il caso base è lo 0,68% del consumo elettrico lombardo del 2023 (0,23-2,99% nell'intervallo) [S, C6-energia-Lombardia; D via stampa, F147] ⟦DA CONFERMARE: A009⟧.
-- La previsione di Terna di 11 TWh di consumo dei data center italiani al 2030 [O, F003], con il fattore 2024-2025 invariato, darebbe circa 2,1-2,2 Mt di CO2: il 3,8-3,9% delle emissioni dell'elettricità italiana del 2024, pari a circa 26 siti come il caso base [S, C6-Terna-2030; F003, F135]. È un ordine di grandezza.[^c6-fattore-2030]
+- In energia, il caso base è lo 0,68% del consumo elettrico lombardo del 2023 (0,23-2,99% nell'intervallo) [S, C6-energia-Lombardia; D, F223].
+- La previsione di Terna di 11 TWh di consumo dei data center italiani al 2030 [D, proiezione della fonte, F003],[^c6-previsione-terna] con il fattore 2024-2025 invariato, darebbe circa 2,1-2,2 Mt di CO2: il 3,8-3,9% delle emissioni dell'elettricità italiana del 2024, pari a circa 26 siti come il caso base [S, C6-Terna-2030; F003, F135]. È un ordine di grandezza.[^c6-fattore-2030]
 
-![Figura 6.3. Emissioni elettriche per localizzazione del sito ipotetico e dei consumi dei data center previsti da Terna al 2030, in percentuale delle emissioni dell'elettricità italiana 2024 (56,4 Mt CO2). Intervalli tra fattore 2024 e 2025 preliminare; minimo e massimo sono casi limite senza probabilità. [S] (C6-quote, C6-Terna-2030) su dati [D] (F135) e previsione [O] (F003).](../grafici/cap6_quote.png)
+![Figura 6.3. Emissioni elettriche per localizzazione del sito ipotetico e dei consumi dei data center previsti da Terna al 2030, in percentuale delle emissioni dell'elettricità italiana 2024 (56,4 Mt CO2). Intervalli tra fattore 2024 e 2025 preliminare; minimo e massimo sono casi limite senza probabilità. [S] (C6-quote, C6-Terna-2030) su dati [D] (F135) e previsione del gestore [D, proiezione della fonte] (F003).](../grafici/cap6_quote.png)
 
 ⟦DA CONFERMARE: A044⟧[^c6-fig63]
 
@@ -157,7 +157,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 
 - **Effetto marginale** di un nuovo carico sul sistema elettrico italiano: nessuna fonte (A044). È, a nostro giudizio, l'incertezza che pesa di più sulla lettura degli scenari.
 - **Consumi di progetti lombardi**: nessuno dichiarato tra le fonti lette; gli scenari usano un sito ipotetico.
-- **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo da fonte primaria (A009); metodo dell'obiettivo PNIEC (A043).
+- **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]); metodo dell'obiettivo PNIEC (A043).
 - **Gruppi elettrogeni**: ore autorizzate ed effettive, t/anno per sito, densità e fattore vigente del gasolio (A039).
 - **Conto di mercato**: esito della revisione Scope 2 (A040); dati di operatori in Lombardia ed efficacia delle garanzie d'origine italiane (A041); testo delle modifiche regionali (A005).
 - **Altre emissioni**: obblighi sui refrigeranti e perdite (A042); incorporate di server generici, GPU ed edifici italiani, con dati verificati da terzi.
@@ -192,7 +192,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-tesi-unita]: Il confronto mette insieme CO2eq (tesi) e CO2 (emissioni elettriche); unità e perimetro della tesi sono in parte incoerenti.
 [^c6-fgas]: Il testo giuridico del regolamento non è stato letto.
 [^c6-tab-italia]: Il perimetro non è indicato nella fonte; la cifra è arrotondata.
-[^c6-tab-consumo]: Il perimetro del consumo non è indicato nella fonte.
+[^c6-tab-consumo]: Consumo per categoria di utilizzazione di Terna, nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]; conferma la cifra riferita dalla stampa [F147]. Non comprende le perdite di rete e non è la domanda nazionale di 312 TWh [F003]: sullo stesso perimetro l'Italia vale 287.372,0 GWh nel 2023 [F223]. Il dato per Milano non è disponibile.
 [^c6-inemar]: L'inventario INEMAR non è stato letto.
 [^c6-attribuzione]: Non è verificato quale criterio usi l'inventario lombardo. La Lombardia produce parte dell'elettricità che consuma: 34.458 GWh termoelettrici nella stessa fonte di stampa, con anno non esplicito [D via stampa, F147].
 [^c6-preac]: Il calcolo è un'approssimazione: valgono le avvertenze sul totale lombardo (criterio di attribuzione delle emissioni elettriche non verificato, inventario INEMAR non letto; A038).
@@ -216,3 +216,4 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-fig61]: La matrice riassume ciò che contengono le fonti lette, non ciò che esiste: «nessuna quantità» vuol dire non trovata. CO2 e CO2eq non sono sommabili tra le righe. Per il conto di mercato si calcola solo la quota non coperta da strumenti contrattuali, al mix residuo.
 [^c6-fig62]: Il fattore medio attribuisce al consumatore la media del sistema; il mix residuo vale solo per l'energia senza certificati nel conto di mercato. La distanza tra i punti non è una riduzione di emissioni. Il perimetro dei gas AIB non è verificato; nessuno dei due è un fattore marginale (A044).
 [^c6-fig63]: Fattore medio, non marginale; il fattore al 2030 non è noto e nel calcolo resta invariato. Il denominatore esclude le importazioni, mentre il fattore sul consumato le include. Il carico del massimo deriva da potenze di prelievo lette come IT ed è sovrastimato.
+[^c6-previsione-terna]: È una previsione del gestore della rete pubblicata nel Piano di sviluppo 2025, con dati a marzo 2025: verificata come previsione, non come misura [F003].

@@ -213,7 +213,7 @@ def g_riga(variabile, unita, v, den=None, nome_den=""):
 
 comb = list(itertools.product(CASI, repeat=3))
 en = [e_tot(CAR[a], UT[b], PUE[c]) for a, b, c in comb]
-g_riga("energia", "GWh/anno", en, CONS_LOM, "consumo elettrico Lombardia 2023, GWh [F147]")
+g_riga("energia", "GWh/anno", en, CONS_LOM, "consumo elettrico Lombardia 2023, GWh [F223; F147]")
 g_riga("prelievo a pieno carico", "MW", [CAR[a] * PUE[c] for a, c in itertools.product(CASI, CASI)], PUNTA,
        "punta di luglio 2026, MW [F023]")
 for fe, anno in zip(FE, ("2024", "2025 preliminare")):
@@ -226,7 +226,7 @@ for cl, nome in NOMI.items():
            [acqua(CAR[a], UT[b], WUE[cl][w]) for a, b, w in itertools.product(CASI, CASI, ("min", "max"))])
 scrivi("griglia", griglia)
 aggiungi("C11-griglia", "Estremi e mediana delle combinazioni", "come C11-tecnologie, PUE del capitolo 3",
-         ["F147", "F023", "F135", "F145", "F128", "F129"],
+         ["F147", "F223", "F023", "F135", "F145", "F128", "F129"],
          "La mediana descrive la griglia scelta, non il caso piu' probabile. Griglia acqua: estremi di WUE, 18 combinazioni.",
          {"righe": griglia})
 

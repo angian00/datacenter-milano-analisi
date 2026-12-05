@@ -12,7 +12,7 @@ In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo
 
 ## 4.2 Che cosa si misura
 
-**Prelievo, ingresso, consumo.** Un preprint di ricercatori dell'Università della California distingue tre grandezze [D, F117] ⟦DA CONFERMARE: A029⟧:
+**Prelievo, ingresso, consumo.** Un preprint di ricercatori dell'Università della California distingue tre grandezze [D, F117]:[^c4-definizioni-acqua]
 
 - **prelievo**: acqua estratta direttamente da fonti naturali (falda, fiumi, laghi);
 - **ingresso** (*input*): acqua immessa dal sistema di approvvigionamento; differisce dal prelievo per le perdite di rete;
@@ -24,7 +24,7 @@ Le tre grandezze non si sommano né si confrontano senza dirlo: un impianto può
 
 ![Figura 4.1. Prelievo, ingresso e consumo d'acqua, e quale grandezza misura ciascun WUE (acqua rispetto all'energia IT). Schema senza valori [D], fonti F117, F115, F008.](../grafici/cap4_grandezze.png)
 
-⟦DA CONFERMARE: A029⟧[^c4-fig41]
+[^c4-fig41]
 
 **Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica della generazione (EWIF, litri per kWh generato) [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
 
@@ -169,7 +169,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 ## 4.10 Che cosa non si sa
 
 - Fabbisogni idrici dei progetti lombardi: prelievo, consumo, fonte e scarico (A031).
-- Testo normativo di EN 50600-4-9 o ISO/IEC 30134-9 e definizione di prelievo (A029).
+- Testo normativo di EN 50600-4-9 o ISO/IEC 30134-9 e definizione di prelievo: norme a pagamento, non consultate (si usano le definizioni operative dichiarate).
 - WUE e PUE per tecnologia in clima padano; dati europei misurati (A030).
 - Prelievi lombardi per tutti gli usi; volume annuo di Milano con anno; livello della falda (A032).
 - Limiti termici allo scarico, delibera sulle deroghe, versione vigente del regolamento 2/2006 (A033); testo delle modifiche alla legge regionale (A005).
@@ -185,7 +185,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 - Falda per scambio termico prevista dalle norme, limiti termici non verificati; recupero del calore a Milano solo come previsione dei proponenti.
 
 [^c4-letture]: Quasi tutte le schede vengono da letture parziali; le norme tecniche sono state lette solo in anteprima.
-[^c4-en50600]: La definizione è letta solo da un'anteprima ospitata da un terzo; la definizione normativa di prelievo non è stata trovata (A029).
+[^c4-en50600]: La definizione è letta solo da un'anteprima ospitata da un terzo; la definizione normativa di prelievo non è stata consultata, perché le norme sono a pagamento.
 [^c4-wwf]: Il rapporto non dice se il kWh sia di energia IT o totale: per questo la sua definizione non si usa.
 [^c4-aggregato]: Non è stato letto alcun aggregato italiano sull'acqua, né le linee guida tecniche del Centro comune di ricerca (JRC) collegate.
 [^c4-coc-denominatore]: Il denominatore di questa tabella (su quanti siti si calcola lo 0,4%) non è indicato nella scheda.
@@ -225,3 +225,4 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-fig42]: I perimetri non coincidono: la barra vuota è una simulazione del solo raffreddamento di un modulo da 10 kW IT [D, F128]; le barre piene sono una sintesi di fonti diverse, prevalentemente statunitensi [D, F129]; i rombi sono esempi illustrativi degli autori [D, F117]. Per il raffreddamento a secco «circa 0» esclude i servizi per il personale e altri usi minori. È un consumo, non l'acqua in ingresso del regolamento europeo, e non comprende l'acqua indiretta. Nessun valore è misurato in clima padano.
 [^c4-fig43]: Le temperature dei sistemi a liquido, dell'aria di ritorno e della mandata sono riprese da una rassegna che cita studi originali, non letti [D, F123]; il valore di circa 38 °C riguarda un solo sito di calcolo statunitense [D, F057]. Sotto la temperatura di mandata servono pompe di calore, che consumano elettricità [D, F123].
 [^c4-fig44]: Medie annue: nei periodi caldi la portata può essere più alta. Non è verificato se la soglia si riferisca alla portata media o massima [D, F121]; il confronto vale per una derivazione diretta da falda o acque superficiali, non per l'allacciamento all'acquedotto. Il prelievo è ricavato dal consumo con rapporti statunitensi assunti costanti [S, F129]; la torre a circuito chiuso manca perché il rapporto non è nelle fonti. Il modulo da 10 MW IT vale un decimo.
+[^c4-definizioni-acqua]: Si usano le definizioni operative dichiarate in un preprint accademico [F117] e nell'anteprima della norma [F115]: il testo di EN 50600-4-9 e ISO/IEC 30134-9 non è stato consultato perché disponibile solo a pagamento.

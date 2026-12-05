@@ -44,7 +44,7 @@ Nessuna coppia di righe ha le stesse definizioni. I 132 MWt di Segrate coincidon
 
 ⟦DA CONFERMARE: A056⟧[^c5-fig52]
 
-Per questo il capitolo non dà un valore medio di superficie per MW. L'unico rapporto calcolabile su un documento del proponente è quello di Settimo Milanese: 48.281 m² di lotto per 25 MWe, circa 1.930 m² per MWe [S, C5-F182-lotto-per-MWe].[^c5-settimo] Mostra l'ordine di grandezza di un caso: non è un parametro e non si estende ad altri siti ⟦DA CONFERMARE: A056⟧.
+Per questo il capitolo non dà un valore medio di superficie per MW. L'unico rapporto calcolabile su un documento del proponente è quello di Settimo Milanese: 48.281 m² di lotto per 25 MWe, circa 1.931 m² per MWe [S, C5-F182-lotto-per-MWe].[^c5-settimo] Mostra l'ordine di grandezza di un caso: non è un parametro e non si estende ad altri siti ⟦DA CONFERMARE: A056⟧.
 
 Anche dentro un sito le cifre divergono: a Segrate l'autore di parte segnala che la SLP massima del piano di governo del territorio (79.028 m²) e quella della valutazione ambientale strategica (36.915 m²) differiscono di circa 42.000 m² [O, F189].[^c5-segrate-slp]
 

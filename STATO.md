@@ -1,6 +1,6 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C12.4: chiusura del capitolo 12)
+Ultimo aggiornamento: 2026-12-05 (ASM-1, sessione interattiva)
 
 ## Pianificazione sospesa (2026-12-05, utente)
 
@@ -8,7 +8,7 @@ Le due attività pianificate («Data center Milano libro A» e «B») sono state
 
 ## Esecuzione in corso
 
-dal 2026-12-05 (sessione interattiva con l'utente, blocco ASM-1)
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -95,7 +95,9 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C12.3 (2026-12-05): controllo cifre (`report/capitolo_12/controllo_cifre.md`, quattro correzioni) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; Tabella 12.2 corretta, criterio dell'ordine delle lacune dichiarato, «pesa poco» sostituito con le quote; 108 marcatori, 18 note; nessuna fonte nuova; voce A069 (scelte editoriali, non bloccante).
 - [x] VIS-12 (2026-12-05): Figure 12.1 (tipi di prova) e 12.2 (condizioni), Tabella 12.1 (un sito e l'insieme), `scripts/figure_cap12.py`, `dati/cap12_*.csv`; controllo `opus` applicato.
 - [x] C12.4 (2026-12-05): verifica del capitolo 12 (18 note allineate, ID fonte tutti nel registro, due figure presenti, nessun marcatore sconosciuto o risolto, 0 voci bloccanti) e riepilogo di fine capitolo inviato. CAPITOLO 12 CHIUSO, con marcatori aperti (non bloccanti). Tutti i capitoli 1-12 sono scritti: inizia l'onda 4 (assemblaggio).
-- **Prossimo: blocco ASM-1** (assemblaggio, primo passo: allineamento tra capitoli di A068, elenco in `report/capitolo_12/piano.md` §4; prima leggere eventuali risposte a A063, A064, A067, A069). Poi, un blocco per lancio: ASM-2 (A069 punti 3-5 e note di revisione qui sotto: etichette «via stampa»/«via fonte secondaria», riga «Bozza del…», A005, A008); ASM-3 (sorgenti Typst T3 da markdown in `libro/`, note e riferimenti espansi, bibliografie, figure); ASM-4 (`libro/LEGGIMI.md`, elenco dei punti aperti in appendice, PDF di bozza secondo A064, controllo visivo).
+- [x] Sessione interattiva (2026-12-05): risposte dell'utente su A009, A029, A063, A064, A066 (decisa dall'agente), A067, A069; copertina C1 con marchio di Claude e formula di indipendenza (`report/prove_impaginazione/copertina.pdf`, sorgente `scripts/typst/prova_copertina.typ`); regola «ibid.» nelle note; prova dei domini web (esito in `fonti/domini_da_approvare.md`); A009 chiusa con F223 (Lombardia e Italia 2023; Milano non disponibile); prove di impaginazione superate rimosse.
+- [x] ASM-1 (2026-12-05, interattivo): tabella `report/assemblaggio/allineamento.md` (sotto-agente `opus`), applicata da tre sotto-agenti `opus` in parallelo (capp. 1-5, 6-9 con scenari e Figura 7.1, 11-12); ritocchi del coordinatore (Opus 5.5): rinvii a voci chiuse nei capp. 4, 6, 12, §12.6 punto 3, Figure 6.3 e 11.1 con etichetta «proiezione», fonti F223 negli script dei calcoli (valori invariati, verificato rilanciando gli script). Controlli: note tutte definite e non annidate in 12 capitoli, codici fonte tutti nel registro, nessun marcatore di voce risolta nei capitoli. A068 risolta. Per ASM-3: (a) l'etichetta nuova `[D, proiezione della fonte, Fxxx]` va provata nel build delle note; (b) `controlla_aperti.py` sull'intero `report/` segnala marcatori di voci risolte nei documenti di lavoro (`capitolo_2/confronto.md`, `capitolo_11/confronto.md`, `capitolo_11/piano.md`): per il PDF eseguire il controllo su `libro/` e sui `capitolo_N.md`; (c) matplotlib non è installato nel sistema: usato un venv temporaneo.
+- **Prossimo: blocco ASM-2** (A069 punti 3-5 e A067: espressione uniforme «via stampa» / «via fonte secondaria»; togliere la riga «Bozza del…» da tutti i capitoli; frase «Il singolo sito pesa poco» del cap. 11 allineata alle quote del §12.8 (A069 punto 3, decide l'agente); note di revisione qui sotto: A005, A008, etichetta [S] per giudizi senza calcolo, «ibid.»). Poi ASM-3 (sorgenti Typst T3 in `libro/` con copertina C1 e nota sulla realizzazione, note e riferimenti espansi con «ibid.», bibliografie, figure) e ASM-4 (`libro/LEGGIMI.md`, appendice dei punti aperti, PDF di bozza secondo A064, controllo visivo).
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).

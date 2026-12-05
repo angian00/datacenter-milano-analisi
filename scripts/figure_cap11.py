@@ -42,7 +42,7 @@ def punto(ax, x, y, forma, pieno):
     ax.plot(x, y, forma, ms=4.2, mfc=S if pieno else "white", mec=S, mew=0.9, ls="none", zorder=3)
 
 # 1. Siti equivalenti alle previsioni di consumo al 2030 (scala logaritmica).
-attori = {"10": "BCG, 10 TWh [O]", "11": "Terna, 11 TWh [O]", "14": "QualEnergia, 14 TWh [O]", "20": "BCG, 20 TWh [O]"}
+attori = {"10": "BCG, 10 TWh [O]", "11": "Terna, 11 TWh [D, proiezione]", "14": "QualEnergia, 14 TWh [O]", "20": "BCG, 20 TWh [O]"}
 righe = leggi("cap11_siti_equivalenti.csv")
 fig, ax = telaio(4.9, 3.1, 0.35, 1.7, 0.15,
                  "Cerchio pieno: caso base. Triangolo a destra: se ogni sito fosse come\n"

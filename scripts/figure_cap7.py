@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Scopo: figure del capitolo 7 (economia e lavoro) nello stile V2 (blocco VIS-7): periodi e natura delle cifre
 #        sugli investimenti; matrice dei costi per MW; matrice delle cifre sull'occupazione.
-# Input: testo di §7.2-§7.4 (F025, F041, F079, F155-F157, F159, F161, F164-F166, F169) e
+# Input: testo di §7.2-§7.4 (F025, F041, F079, F091, F155-F157, F159, F161, F164-F166, F169) e
 #        scenari/capitolo_7_calcoli.json. Nessun valore nuovo.
 # Output: report/grafici/cap7_{investimenti,costi_mw,lavoro}.png (300 dpi, 11,7 cm),
 #         dati/cap7_{investimenti,costi_mw,lavoro}.csv.
@@ -40,19 +40,20 @@ T = dict(ha="left", va="center", color=INK, linespacing=1.25)
 inv = [("Italia, realizzati", 2023, 2024, "5 mld EUR", "realizzato", "D", "F155"),
        ("Italia, previsti", 2025, 2026, "10,1 mld EUR", "previsto", "D", "F155"),
        ("Lombardia, previsti", 2023, 2026, "8-12 mld EUR", "previsto", "D", "F155"),
-       ("Italia, realizzati\n(edizione successiva)", 2023, 2025, "7 mld EUR", "realizzato", "D via stampa", "F156"),
+       ("Italia, realizzati\n(Osservatorio, ott. 2026)", 2023, 2025, "10,5 mld EUR", "realizzato", "D", "F091"),
+       ("Italia, realizzati\n(articolo gen. 2026)", 2023, 2025, "7 mld EUR", "realizzato", "D via stampa", "F156"),
        ("Italia, 2025 implicito", 2025, 2025, "circa 2 mld EUR", "derivato", "S", "C7-invest-2025-implicito"),
        ("Italia, annunci\n(83 progetti)", 2026, 2028, "25,4 mld EUR", "annunciato", "D via stampa", "F156"),
        ("BCG, capex aggiuntivo,\n«pieno potenziale»", None, 2030, "5-7 mld EUR, al 2030", "dichiarato", "O", "F079"),
        ("Sette programmi\nstrategici", None, None, "«oltre 25 mld EUR»", "dichiarato", "O", "F025")]
 scrivi("cap7_investimenti.csv", ["voce", "anno_da", "anno_a", "importo", "natura", "etichetta", "fonte_o_calcolo"],
        [(a.replace("\n", " "), b or "", c or "", d, e, f, g) for a, b, c, d, e, f, g in inv])
-H = 8.6
+H = 9.4
 fig, ax = tela(H)
 X0, PASSO = 3.55, 1.0  # 2023 inizia in X0; un anno = 1 cm
 def x(anno): return X0 + (anno - 2023) * PASSO
 for a in range(2023, 2031):
-    ax.plot([x(a), x(a)], [0.5, 7.0], color=GRID, lw=0.6, zorder=0)
+    ax.plot([x(a), x(a)], [0.5, 7.8], color=GRID, lw=0.6, zorder=0)
     ax.text(x(a) + PASSO / 2, 0.28, str(a), ha="center", va="center", color=INK, fontsize=6.7)
 for j, (voce, da, a, imp, nat, et, _) in enumerate(inv):
     y = 0.9 + j * 0.8
@@ -71,7 +72,7 @@ for j, (voce, da, a, imp, nat, et, _) in enumerate(inv):
     else:
         ax.text(x(2023) + 0.1, y, testo + "\nnessun anno indicato: non collocata sull'asse", fontsize=6.3, **T,
                 bbox=dict(fc="white", ec="none", pad=1.5))
-yl = 7.45
+yl = 8.25
 for k, (lab, st) in enumerate((("realizzato", dict(fc=INK, ec=INK)), ("previsto", dict(fc="white", ec=INK, hatch="//////")),
                                ("annunciato", dict(fc="white", ec=INK, hatch="\\\\\\\\\\\\")), ("derivato da noi", dict(fc="white", ec=INK, hatch="....")))):
     px = 0.15 + k * 2.55

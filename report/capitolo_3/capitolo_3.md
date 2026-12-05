@@ -26,11 +26,11 @@ Lo stesso regolamento obbliga i data center con almeno 500 kW di potenza IT inst
 
 L'Agenzia internazionale dell'energia (IEA) stima che nel 2024 i data center abbiano consumato nel mondo circa 415 TWh, circa l'1,5% dell'elettricità, e proietta nello scenario centrale circa 945 TWh nel 2030, meno del 3% del totale [D per la stima 2024, scenario IEA per il 2030, F001]. Gli scenari al 2035 vanno da circa 700 a oltre 1.700 TWh [F001]: l'ampiezza segnala quanto dipenda dalle ipotesi su domanda ed efficienza. Per l'Europa lo scenario centrale indica 45 TWh in più tra 2024 e 2030, pari a un aumento del 70% [scenario IEA, F001]. A livello mondiale, i data center spiegherebbero meno del 10% della crescita della domanda elettrica nello stesso periodo [F001]. Una quota globale contenuta non esclude effetti locali, che vanno misurati dove gli impianti si concentrano [S].
 
-In Italia il fabbisogno elettrico è stato di circa 312 TWh nel 2024 [D, F003]; Terna, il gestore della rete di trasmissione, prevedeva nel 2025 che salisse a 362 TWh nel 2030 [O, F003]. Nello stesso documento attribuisce ai data center 11 TWh nel 2030, il 3% del fabbisogno [O, F003]. Sono previsioni. Come ordine di grandezza, 11 TWh l'anno equivalgono a circa 1,26 GW prelevati in continuo [S, C01], e la crescita totale del fabbisogno attesa tra 2024 e 2030 è di circa 50 TWh [S, C14].
+In Italia il fabbisogno elettrico è stato di circa 312 TWh nel 2024 [D, F003]; Terna, il gestore della rete di trasmissione, prevede 362 TWh di fabbisogno nel 2030 e 11 TWh di consumo dei data center, il 3% [D, proiezione della fonte, F003].[^c3-previsione-terna] Sono previsioni. Come ordine di grandezza, 11 TWh l'anno equivalgono a circa 1,26 GW prelevati in continuo [S, C01], e la crescita totale del fabbisogno attesa tra 2024 e 2030 è di circa 50 TWh [S, C14].
 
-E oggi? Non abbiamo trovato un dato primario. L'associazione di settore IDA scrive di valori tra 0,5 e 2-3 TWh al massimo [O, F009].[^c3-ida-fonte] Un rapporto del centro studi I-Com riporta circa 3,91 TWh per il 2024 [D via I-Com, F010].[^c3-icom-perimetro] Il consumo reale italiano è quindi **non verificato** ⟦DA CONFERMARE: A009⟧, e non usiamo nessuna delle due cifre nei calcoli.
+E oggi? Non abbiamo trovato un dato primario. L'associazione di settore IDA scrive di valori tra 0,5 e 2-3 TWh al massimo [O, F009].[^c3-ida-fonte] BCG indica circa 4 TWh l'anno [O, F079] (cap. 2 §2.3). Un rapporto del centro studi I-Com riporta circa 3,91 TWh per il 2024 [D via fonte secondaria, F010].[^c3-icom-perimetro] Il consumo reale italiano è quindi **non verificato**,[^c3-consumo-dc] e non usiamo nessuna di queste cifre nei calcoli.
 
-Anche sulla potenza installata le cifre non sono omogenee: 287 MW nel 2024 secondo IDA, riportata da I-Com [O, F010]; circa 414 MW nominali attivi nella sola Città metropolitana di Milano secondo il Politecnico di Milano, pari al 68% del totale nazionale [D, F018], da cui si ricava un totale italiano di circa 609 MW [S, C07]; circa 800 MW nominali connessi in Lombardia secondo dati Terna riportati dalla stampa [D via stampa, F007].[^c3-potenza-installata]
+In Italia la potenza IT installata era di 609 MW a fine 2025, di cui 414 MW a Milano, il 68% [D, F091].[^c3-potenza-it]
 
 ## 3.4 Le richieste di allacciamento
 
@@ -41,12 +41,13 @@ Chi vuole realizzare un grande impianto chiede a Terna una connessione per una c
 | fine 2024 | circa 30 GW, 198 richieste | 18,59 GW | Terna [D, F012] |
 | marzo 2025 | circa 42 GW | non indicato | Terna [D, F003] |
 | maggio 2025 | circa 44 GW | 26,25 GW | Terna [D, F002] |
-| agosto 2026 | 95,38 GW | 46 o 49 GW, secondo la testata | stampa che cita Terna [O, F006, F024] |
+| 21/8/2026 | 95,38 GW | 46 o 49 GW, secondo la testata | stampa che cita Terna [O via stampa, F006, F024] |
+| audizione ARERA (data non esplicita) | circa 100 GW | non indicato | Terna [D, F105] |
 | novembre 2026 | non indicato | 48,6 GW, 316 richieste | stampa su dati Terna [D via stampa, F007] |
 
 Le cifre di agosto 2026 sono quelle che la stampa attribuisce a Terna.[^c3-terna-agosto] ⟦DA CONFERMARE: A007⟧ ⟦DA CONFERMARE: A006⟧
 
-**Dove.** A maggio 2025 la Lombardia raccoglieva circa il 60% della potenza richiesta in Italia [S, C03, su F002] e l'area di Milano 12,93 GW, circa il 29% [S, C04, su F002]; seguivano, tra le province, Lodi (2,94 GW) e Pavia (2,93 GW) [D, F002]. A fine 2024 la provincia di Milano contava circa 9,2 GW su 30, circa il 31% [S, C05, su F012].
+**Dove.** A maggio 2025 la Lombardia raccoglieva circa il 60% della potenza richiesta in Italia [S, C03, su F002] e l'area di Milano 12,93 GW, circa il 29% [S, C04, su F002]; seguivano, tra le province, Lodi (2,94 GW) e Pavia (2,93 GW) [D, F002]. A fine 2024 la provincia di Milano contava circa 9,2 GW su 30, circa il 31% [S, C05, su F012].[^c3-perimetri-milano]
 
 **Quanto grandi.** La taglia media delle richieste era di circa 140 MW a fine 2024 [D, F012]. A maggio 2025 la classe più frequente era quella tra 50 e 100 MW, con il 42% delle richieste; quattro superavano i 500 MW, una arrivava a 1.500 MW [D, F002].
 
@@ -56,9 +57,9 @@ Le cifre di agosto 2026 sono quelle che la stampa attribuisce a Terna.[^c3-terna
 
 **Che cosa non sono.** Le richieste non sono consumi, né impianti autorizzati. Terna stessa definisce «non realistici» i valori complessivi, senza indicare quale quota lo sia [O, F002]. Un calcolo limite aiuta a vedere la distanza: 44 GW prelevati senza interruzione per un anno farebbero circa 385 TWh [S, C02], più dell'intero fabbisogno italiano del 2024. Non è uno scenario: mostra che potenza richiesta, potenza realizzata ed energia consumata vanno tenute separate.
 
-**Perché contano comunque.** La rete va dimensionata e programmata anche in base alle domande di connessione. Terna indica che ogni 10 GW di data center corrisponderebbero a circa il 20-25% in più del carico nazionale [O, F002].[^c3-quale-carico] 10 GW sono circa il 17% della punta di domanda del mese di luglio 2026, 57,94 GW [S, C15, su F023], e circa il 28% del carico medio del 2024 [S, C16]. Secondo la stampa, in audizione regionale Terna ha anche osservato che i data center non prelevano subito tutta la potenza richiesta [O, F007]. Lo stesso articolo, con parole del giornalista, afferma che per accogliere i 48,6 GW bisognerebbe «quadruplicare la capacità» [stampa, F007];[^c3-quadruplicare] rispetto ai 15 GW citati sopra, 48,6 GW sono circa 3,2 volte [S, C20].
+**Perché contano comunque.** La rete va dimensionata e programmata anche in base alle domande di connessione. Terna indica che ogni 10 GW di data center corrisponderebbero a circa il 20-25% in più del carico nazionale [D, proiezione della fonte, F002].[^c3-quale-carico] 10 GW sono circa il 17% della punta di domanda del mese di luglio 2026, 57,94 GW [S, C15, su F023] ⟦DA CONFERMARE: A006⟧, e circa il 28% del carico medio del 2024 [S, C16]. Secondo la stampa, in audizione regionale Terna ha anche osservato che i data center non prelevano subito tutta la potenza richiesta [O, F007]. Lo stesso articolo, con parole del giornalista, afferma che per accogliere i 48,6 GW bisognerebbe «quadruplicare la capacità» [stampa, F007];[^c3-quadruplicare] rispetto ai 15 GW citati sopra, 48,6 GW sono circa 3,2 volte [S, C20].
 
-**Che cosa si vede sul territorio.** Il Politecnico conta 33 data center attivi nella Città metropolitana di Milano sui 49 della Lombardia, con potenze medie sotto i 10 MW; quelli in costruzione sono tra 20 e 60 MW e quelli in valutazione tra 24 e 300 MW. Indica altri 318 MW con apertura prevista nel 2028 e circa 600 MW in valutazione con orizzonte 2030 [D, F018].[^c3-polimi-comunicato] Il passaggio a impianti più grandi è l'elemento che collega il dibattito di oggi allo scenario che segue.
+**Che cosa si vede sul territorio.** Il Politecnico conta 33 data center attivi nella Città metropolitana di Milano sui 49 della Lombardia, con potenze medie sotto i 10 MW; quelli in costruzione sono tra 20 e 60 MW e quelli in valutazione tra 24 e 300 MW. Indica altri 318 MW con apertura prevista nel 2028 e circa 600 MW in valutazione con orizzonte 2030 [D via fonte secondaria, F018].[^c3-polimi-comunicato] Il passaggio a impianti più grandi è l'elemento che collega il dibattito di oggi allo scenario che segue.
 
 ## 3.5 Quanto consumerebbe un grande sito
 
@@ -94,18 +95,18 @@ Con altri denominatori [S]:
 
 - il caso base vale lo 0,12% del fabbisogno previsto da Terna per il 2030 [F003];
 - vale circa il 3,9% degli 11 TWh previsti per tutti i data center italiani nel 2030 [C08]: circa 26 siti così esaurirebbero quella previsione [C09];
-- il suo prelievo a pieno carico, 98 MW, è lo 0,17% della punta di domanda di luglio 2026 (intervallo 0,09-0,37%) [S, su F023].[^c3-punta-luglio]
+- il suo prelievo a pieno carico, 98 MW, è lo 0,17% della punta di domanda di luglio 2026 (intervallo 0,09-0,37%) [S, su F023].[^c3-punta-luglio] ⟦DA CONFERMARE: A006⟧
 
 **Tabella 3.1.** Il sito ipotetico rispetto a quattro denominatori nazionali, in percentuale del denominatore [S]. Le prime tre righe confrontano energie annue, l'ultima potenze.
 
 | Denominatore | Minimo | Base | Massimo |
 |---|---|---|---|
 | Fabbisogno elettrico 2024, circa 312 TWh [D, F003] | 0,05% | 0,14% | 0,61% |
-| Fabbisogno previsto 2030, 362 TWh [O, F003] | 0,04% | 0,12% | 0,52% |
-| Consumo previsto 2030 di tutti i data center, 11 TWh [O, F003] | 1,3% | 3,9% | 17,2% |
-| Punta di domanda di luglio 2026, 57,94 GW [F023], contro il prelievo a pieno carico del sito | 0,09% | 0,17% | 0,37% |
+| Fabbisogno previsto 2030, 362 TWh [D, proiezione della fonte, F003] | 0,04% | 0,12% | 0,52% |
+| Consumo previsto 2030 di tutti i data center, 11 TWh [D, proiezione della fonte, F003] | 1,3% | 3,9% | 17,2% |
+| Punta di domanda di luglio 2026, 57,94 GW [F023] ⟦DA CONFERMARE: A006⟧, contro il prelievo a pieno carico del sito | 0,09% | 0,17% | 0,37% |
 
-Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Non abbiamo un denominatore verificato per i consumi elettrici di Milano o della Lombardia, quindi non facciamo confronti a quella scala; il denominatore scelto per il libro è la Lombardia, e il dato primario è ancora da trovare ⟦DA CONFERMARE: A009⟧.
+Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Per la Lombardia il consumo elettrico 2023 è di 63.123,9 GWh [D, F223]: il caso base ne vale circa lo 0,68% [S, C6-energia-Lombardia] (cap. 6 §6.8).[^c3-consumo-lombardia] Per Milano non abbiamo un denominatore, quindi non facciamo confronti a quella scala.
 
 ### Che cosa sposta il risultato
 
@@ -116,15 +117,15 @@ Cambiando un parametro per volta rispetto al base [S]:
 - il fattore di utilizzo porta il consumo tra 256 e 854 GWh;
 - il carico IT tra 285 e 797 GWh;
 - il PUE tra 361 e 506 GWh;
-- leggere i 75 MW come prelievo anziché come IT lo riduce a 328 GWh.
+- leggere i 75 MW come prelievo anziché come IT lo riduce a 328,5 GWh.
 
 L'ordine dipende dagli intervalli che abbiamo scelto. Con questi, sapere quanto è grande e quanto lavora un impianto conta più dell'efficienza degli ausiliari. Ne segue un'indicazione pratica: per valutare un progetto servono almeno potenza IT, prelievo massimo richiesto, profilo di utilizzo atteso e PUE di progetto, dichiarati separatamente.
 
 ## 3.6 Regole e autorizzazioni
 
-In Lombardia la legge regionale 3 giugno 2026, n. 11 disciplina l'insediamento dei centri dati, nel quadro del procedimento unico previsto dal D.L. 21/2026 [D, F013]. L'autorizzazione integrata ambientale spetta alla Regione per generatori da 50 a meno di 300 MW termici e allo Stato da 300 MW in su o per i siti di interesse strategico nazionale [D, F013]. Sono soglie sulla potenza termica dei generatori, non sul prelievo elettrico.
+In Lombardia la legge regionale 3 giugno 2026, n. 11 disciplina l'insediamento dei centri dati, nel quadro del procedimento unico previsto dal D.L. 21/2026 [D, F013]. L'autorizzazione integrata ambientale spetta alla Regione per generatori da 50 a meno di 300 MW termici e allo Stato da 300 MW in su o per i siti di interesse strategico nazionale [D, F013]. Secondo la copia non ufficiale della legge, oltre 10 MW di potenza di connessione un data center ha rilevanza sovracomunale (art. 5, c. 7); il contributo di costruzione aumenta del 100% su suolo agricolo fuori dalle aree prioritarie e del 200% nelle aree protette (art. 5, c. 4) [D, F173] ⟦DA CONFERMARE: A015⟧.[^c3-lr11-copia] Sono soglie sulla potenza termica dei generatori, non sul prelievo elettrico.
 
-Le linee di indirizzo regionali[^c3-linee-giunta] ⟦DA CONFERMARE: A008⟧ prevedono una relazione energetica nell'istruttoria, la massimizzazione delle rinnovabili nel sito, la valutazione delle possibilità di recupero del calore e una durata non superiore a dieci mesi dalla verifica di completezza, prorogabile di non oltre tre mesi in casi eccezionali. L'autorizzazione unica comprende le reti di utenza, ma non le opere di rete indicate da Terna o dal distributore [D sul contenuto del documento, F014].
+Le linee di indirizzo regionali, approvate con DGR XII/6646 del 3/8/2026 secondo ANCE [D via fonte secondaria, F102, F103] ⟦DA CONFERMARE: A008⟧,[^c3-linee-giunta] prevedono una relazione energetica nell'istruttoria, la massimizzazione delle rinnovabili nel sito, la valutazione delle possibilità di recupero del calore e una durata non superiore a dieci mesi dalla verifica di completezza, prorogabile di non oltre tre mesi in casi eccezionali. L'autorizzazione unica comprende le reti di utenza, ma non le opere di rete indicate da Terna o dal distributore [D sul contenuto del documento, F014].
 
 Il 30 novembre 2026 il Consiglio regionale ha approvato modifiche alla legge. Secondo la stampa includono: almeno il 60% del fabbisogno elettrico annuo da fonti rinnovabili, con autoproduzione o garanzie d'origine; connessione alla rete di trasmissione su stazioni esistenti, autorizzate o con progetto già depositato per l'autorizzazione; concertazione oltre i 10 MW di potenza di connessione richiesta [F021; F022 per il contesto precedente al voto].[^c3-burl] ⟦DA CONFERMARE: A005⟧
 
@@ -150,7 +151,7 @@ Per ciascun gruppo presentiamo la tesi nella forma più solida che riusciamo a r
 
 **La tesi.** Le autorizzazioni procedono progetto per progetto, mentre gli effetti si sommano. La rete «Stop Data Center»[^c3-nome-rete] chiede di sospendere le autorizzazioni fino a un piano nazionale che stabilisca quanti impianti servono e dove, richiesta inviata il 9 ottobre 2026 a Governo e Ministero dell'Ambiente [O, F016]; i comitati pongono anche il tema delle garanzie e di chi paga le opere di rete [O, F011]. Nella nostra ricostruzione, la sospensione serve a decidere prima che le scelte diventino difficili da invertire. Il Comitato Salviamo il Suolo chiede di valutare gli effetti cumulativi [O, F007], come i comitati tra Milano e Pavia, che chiedono anche studi su inquinanti e calore [O, F017]. Legambiente Lombardia non chiede la moratoria:[^c3-legambiente] propone una norma nazionale, il contributo degli operatori a fotovoltaico e accumuli e di evitare il diesel di riserva [O, F022].
 
-**La valutazione.** La concentrazione territoriale che motiva la preoccupazione è documentata [D, F002, F018]. La richiesta di una valutazione cumulativa non dipende dall'esattezza delle cifre più contestate: gli impianti che condividono nodi di rete e territorio possono avere effetti che l'esame separato non coglie. Sono invece da dimostrare i singoli effetti quantitativi. Un comitato, citato dalla stampa, afferma che i 30 data center lombardi in valutazione ambientale consumerebbero il 10% del «fabbisogno energetico» italiano [O, F016].[^c3-comitato-calcolo] Se si intende il fabbisogno elettrico, sono circa 31 TWh [S, C10], cioè in media circa 1.040 GWh per sito, pari a 119 MW prelevati in continuo [S, C12, C13]: un valore compreso nell'intervallo del nostro sito ipotetico, pari a circa 2,4 volte il caso base [S, C21]. Il totale è quasi tre volte la previsione Terna per tutti i data center italiani al 2030 [S, C11].[^c3-perimetro-c11] È possibile in via aritmetica, non dimostrato. Sulla moratoria, la scelta dipende anche da come si pesano il rischio di decidere male e il costo di rinviare: le fonti lette non quantificano né l'uno né l'altro.
+**La valutazione.** La concentrazione territoriale che motiva la preoccupazione è documentata [D, F002; D via fonte secondaria, F018]. La richiesta di una valutazione cumulativa non dipende dall'esattezza delle cifre più contestate: gli impianti che condividono nodi di rete e territorio possono avere effetti che l'esame separato non coglie. Sono invece da dimostrare i singoli effetti quantitativi. Un comitato, citato dalla stampa, afferma che i 30 data center lombardi in valutazione ambientale consumerebbero il 10% del «fabbisogno energetico» italiano [O via stampa, F016].[^c3-comitato-calcolo] Se si intende il fabbisogno elettrico, sono circa 31 TWh [S, C10], cioè in media circa 1.040 GWh per sito, pari a 119 MW prelevati in continuo [S, C12, C13]: un valore compreso nell'intervallo del nostro sito ipotetico, pari a circa 2,4 volte il caso base [S, C21]. Il totale è quasi tre volte la previsione Terna per tutti i data center italiani al 2030 [S, C11].[^c3-perimetro-c11] È possibile in via aritmetica, non dimostrato. Sulla moratoria, la scelta dipende anche da come si pesano il rischio di decidere male e il costo di rinviare: le fonti lette non quantificano né l'uno né l'altro.
 
 ### La ricerca
 
@@ -177,15 +178,15 @@ Le fonti raccolte non permettono di stabilire quale insieme di condizioni si sti
 
 ## 3.9 Che cosa non sappiamo
 
-Mancano: il consumo effettivo dei data center in Italia e a Milano; il consumo elettrico di riferimento per Milano e Lombardia; fattore di utilizzo e PUE misurati in Italia; tempi e quota di trasformazione delle richieste in prelievi; la capacità dei singoli nodi di rete; la ripartizione dei costi di rete; la flessibilità disponibile; gli effetti sui prezzi; il testo definitivo delle modifiche regionali.
+Mancano: il consumo effettivo dei data center in Italia e a Milano; il consumo elettrico di riferimento per Milano; fattore di utilizzo e PUE misurati in Italia; tempi e quota di trasformazione delle richieste in prelievi; la capacità dei singoli nodi di rete; la ripartizione dei costi di rete; la flessibilità disponibile; gli effetti sui prezzi; il testo definitivo delle modifiche regionali.
 
 Alcune di queste lacune potrebbero essere colmate con fonti pubbliche non ancora lette; altre richiedono dati che oggi, per quanto risulta dalle fonti raccolte, non sono pubblicati.
 
 [^c3-aggregato-ue]: Per questo capitolo non abbiamo consultato l'aggregato italiano della banca dati europea.
 [^c3-ida-fonte]: IDA indica questi valori senza precisare la fonte.
 [^c3-icom-perimetro]: Perimetro non chiaro: I-Com riporta la cifra citando un'altra fonte, e il testo non permette di capire se si riferisca a tutti i data center o alla sola intelligenza artificiale.
-[^c3-potenza-installata]: Date e definizioni delle tre cifre differiscono: non è corretto sommare o confrontare direttamente questi numeri.
-[^c3-terna-agosto]: Le cifre sono riferite dalla stampa a Terna, senza una fonte primaria di Terna tra quelle lette (A006, A007): in particolare la cifra di 95 GW non è confermata da una fonte primaria. La data (21 agosto) è riportata da una sola delle due testate [F024]; sulla Lombardia le due testate non coincidono. L'etichetta [O] indica affermazioni attribuite, non un dato verificato sul gestore.
+[^c3-potenza-it]: Altre cifre hanno date, definizioni o fonti diverse e non si confrontano direttamente: 513 MW IT nel 2024 nell'edizione precedente dell'Osservatorio [D, F155]; circa 600 MW a fine 2024 e circa 760 MW a fine 2025 secondo l'associazione di settore IDA [O, F161]; 287 MW nel 2024 secondo IDA riportata da I-Com [D via fonte secondaria, F010]; circa 800 MW «nominali connessi» in Lombardia, altra grandezza [D via stampa, F007]. I 414 MW «nominali» del comunicato del Politecnico [F018] divisi per 0,68 danno circa 609 MW [S, C07].
+[^c3-terna-agosto]: Le cifre sono riferite dalla stampa a Terna; la cifra esatta non ha una fonte primaria; Terna indica circa 100 GW in un'audizione presso ARERA [D, F105]. La data (21 agosto) è riportata da una sola delle due testate [F024]; sulla Lombardia le due testate non coincidono. L'etichetta [O] indica affermazioni attribuite, non un dato verificato sul gestore.
 [^c3-15gw]: L'articolo non definisce tecnicamente la grandezza.
 [^c3-quale-carico]: La presentazione non specifica quale carico. I due denominatori che seguono sono nostri; la punta del mese di luglio 2026 non è necessariamente la punta annuale.
 [^c3-quadruplicare]: Le parole sono del giornalista, che non precisa rispetto a quale grandezza andrebbe quadruplicata la capacità.
@@ -193,7 +194,7 @@ Alcune di queste lacune potrebbero essere colmate con fonti pubbliche non ancora
 [^c3-lbnl-utilizzo]: Il valore non è una misura, non è italiano e il rapporto non definisce con precisione il denominatore.
 [^c3-uptime]: Gli operatori partecipano su base volontaria e i valori sono autodichiarati.
 [^c3-punta-luglio]: Il denominatore è la punta di luglio 2026, non necessariamente la punta annuale.
-[^c3-linee-giunta]: Il testo ne prevede l'approvazione con delibera di Giunta; non abbiamo verificato se sia avvenuta.
+[^c3-linee-giunta]: Le delibere sono note da ANCE [F102, F103]; il contenuto citato viene dalla bozza [F014] e le differenze dal testo approvato non sono verificate.
 [^c3-burl]: Il contenuto è riferito dalla stampa: il testo pubblicato sul Bollettino ufficiale non è stato verificato.
 [^c3-asimmetria]: Per i comitati dipendiamo dalla stampa, per l'associazione di settore da un suo documento: è un'asimmetria da tenere presente.
 [^c3-assolombarda]: Abbiamo letto solo la parte pubblica della nota informativa; quella parte non esprime un giudizio argomentato.
@@ -203,3 +204,8 @@ Alcune di queste lacune potrebbero essere colmate con fonti pubbliche non ancora
 [^c3-legambiente]: Il «non chiede» si riferisce alle fonti lette.
 [^c3-comitato-calcolo]: La cifra è riportata senza un calcolo.
 [^c3-perimetro-c11]: La previsione Terna è riferita però a un orizzonte e a un perimetro che possono differire.
+[^c3-previsione-terna]: È una previsione del gestore della rete pubblicata nel Piano di sviluppo 2025, con dati a marzo 2025: verificata come previsione, non come misura [F003].
+[^c3-consumo-dc]: Nessuna fonte primaria letta dà il consumo dei data center italiani; le statistiche Terna per categoria di utilizzazione non li distinguono [F223].
+[^c3-perimetri-milano]: Le quote milanesi delle richieste hanno perimetri e denominatori diversi: l'«area di Milano» vale 12,93 GW a maggio 2025, circa il 29% dei circa 44 GW nazionali [S, C04, su F002] e circa il 49% dei 26,25 GW lombardi [S, C9-F002-province]; la provincia di Milano circa 9,2 GW su circa 30 a fine 2024, circa il 31% [S, C05, su F012]; l'«area milanese» estesa ai comuni limitrofi 31,1 su 68,5 GW al 30/11/2025, circa il 45% [S, C7-Terna-quote, su F156]. Non è verificato che questi perimetri coincidano con la «Milano» delle cifre di potenza IT [F091, F018].
+[^c3-consumo-lombardia]: Consumo per categoria di utilizzazione di Terna, nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]; conferma la cifra riferita dalla stampa [F147]. Non comprende le perdite di rete e non è la domanda nazionale di 312 TWh [F003]: sullo stesso perimetro l'Italia vale 287.372,0 GWh nel 2023 [F223]. Il dato per Milano non è disponibile.
+[^c3-lr11-copia]: Il testo letto è una copia non ufficiale della legge [F173]; il BURL non è stato letto. Le soglie di 5 e 50 MW sono note solo da commenti legali, che le riferiscono a grandezze diverse [F054, F071], e da Assolombarda [F015]; i capitoli 5 e 9 non le riportano dalla copia.

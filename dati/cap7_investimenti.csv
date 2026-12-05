@@ -2,7 +2,8 @@ voce,anno_da,anno_a,importo,natura,etichetta,fonte_o_calcolo
 "Italia, realizzati",2023,2024,5 mld EUR,realizzato,D,F155
 "Italia, previsti",2025,2026,"10,1 mld EUR",previsto,D,F155
 "Lombardia, previsti",2023,2026,8-12 mld EUR,previsto,D,F155
-"Italia, realizzati (edizione successiva)",2023,2025,7 mld EUR,realizzato,D via stampa,F156
+"Italia, realizzati (Osservatorio, ott. 2026)",2023,2025,"10,5 mld EUR",realizzato,D,F091
+"Italia, realizzati (articolo gen. 2026)",2023,2025,7 mld EUR,realizzato,D via stampa,F156
 "Italia, 2025 implicito",2025,2025,circa 2 mld EUR,derivato,S,C7-invest-2025-implicito
 "Italia, annunci (83 progetti)",2026,2028,"25,4 mld EUR",annunciato,D via stampa,F156
 "BCG, capex aggiuntivo, «pieno potenziale»",,2030,"5-7 mld EUR, al 2030",dichiarato,O,F079

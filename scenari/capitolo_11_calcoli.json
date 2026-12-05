@@ -322,6 +322,7 @@
       "formula": "come C11-tecnologie, PUE del capitolo 3",
       "fonti": [
         "F147",
+        "F223",
         "F023",
         "F135",
         "F145",
@@ -339,7 +340,7 @@
             "minimo": 144.5,
             "mediana": 481.8,
             "massimo": 1888.7,
-            "denominatore": "consumo elettrico Lombardia 2023, GWh [F147]",
+            "denominatore": "consumo elettrico Lombardia 2023, GWh [F223; F147]",
             "quota_pct_min": 0.229,
             "quota_pct_max": 2.992
           },

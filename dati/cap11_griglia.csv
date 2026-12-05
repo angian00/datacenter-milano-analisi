@@ -1,5 +1,5 @@
 variabile,unita,combinazioni,minimo,mediana,massimo,denominatore,quota_pct_min,quota_pct_max
-energia,GWh/anno,27,144.5,481.8,1888.7,"consumo elettrico Lombardia 2023, GWh [F147]",0.229,2.992
+energia,GWh/anno,27,144.5,481.8,1888.7,"consumo elettrico Lombardia 2023, GWh [F223; F147]",0.229,2.992
 prelievo a pieno carico,MW,9,55.0,97.5,215.6,"punta di luglio 2026, MW [F023]",0.095,0.372
 "CO2 localizzazione, fattore 2024",t CO2/anno,27,27838.4,92794.7,363755.1,CO2 elettrica Italia 2024 [F135],0.049,0.645
 "CO2 localizzazione, fattore 2024",t CO2/anno,27,27838.4,92794.7,363755.1,"gas serra Lombardia 2023, CO2eq [F145] (CO2 su CO2eq: approssimato)",0.046,0.601

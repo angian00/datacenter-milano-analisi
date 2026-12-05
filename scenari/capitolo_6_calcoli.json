@@ -371,18 +371,19 @@
     },
     {
       "id": "C6-energia-Lombardia",
-      "descrizione": "Energia del sito rispetto al consumo elettrico lombardo 2023 (dato di stampa)",
+      "descrizione": "Energia del sito rispetto al consumo elettrico lombardo 2023 (Terna, consumi per categoria)",
       "formula": "quota [%] = E [GWh] / 63.123,9 GWh x 100",
       "fonti": [
-        "F147"
+        "F147",
+        "F223"
       ],
-      "avvertenze": "Denominatore da stampa, perimetro non specificato (A009).",
+      "avvertenze": "Denominatore: consumi per categoria Terna 2023 [F223], che conferma il dato di stampa [F147]; non è l'energia richiesta (include le perdite di rete).",
       "risultati": {
         "min": 0.23,
         "base": 0.68,
         "max": 2.99,
         "base_lettura_prelievo": 0.52,
-        "unita": "% del consumo elettrico lombardo 2023 (stampa)"
+        "unita": "% del consumo elettrico lombardo 2023 (Terna, F223)"
       }
     },
     {

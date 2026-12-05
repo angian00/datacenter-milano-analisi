@@ -117,7 +117,7 @@ res["C6-PREAC"] = {
 }
 
 res["C6-energia-Lombardia"] = {k: quota(v, CONS_LOM, 2) for k, v in casi.items()} | {
-    "unita": "% del consumo elettrico lombardo 2023 (stampa)"}
+    "unita": "% del consumo elettrico lombardo 2023 (Terna, F223)"}
 
 t30 = [TERNA * 1000 * FE_LO / 1e6, TERNA * 1000 * FE_HI / 1e6]
 res["C6-Terna-2030"] = {
