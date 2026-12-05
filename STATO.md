@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (VIS-6 completato: figure del capitolo 6)
+Ultimo aggiornamento: 2026-12-05 (VIS-7 completato: figure del capitolo 7)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 04:04
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -71,7 +71,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] VIS-4 (2026-12-05): quattro figure V2 nel capitolo 4 (4.1 prelievo, ingresso, consumo e i due WUE; 4.2 WUE diretto per classe; 4.3 temperature del calore e della rete; 4.4 portata media del prelievo stimato e soglia di 100 l/s), script `scripts/figure_cap4.py`, dati `dati/cap4_*.csv`; scelta con sotto-agente `opus`; note c4-fig41 ... c4-fig44; marcatori in più presso le figure (A029; A030 due volte; A031). Nessun valore nuovo; testo del capitolo invariato. Per la revisione: la figura 4.2 ripete in parte la tabella del §4.3 (aggiunge sovrapposizione e perimetri).
 - [x] VIS-5 (2026-12-05): due figure V2 e una tabella nel capitolo 5 (5.1 suolo consumato nel 2024 e superficie minima dei data center; 5.2 matrice delle definizioni dichiarate per sette siti; Tabella 5.1 regole sulla localizzazione), script `scripts/figure_cap5.py`, dati `dati/cap5_*.csv`; scelta con sotto-agente `opus`; note c5-fig51, c5-fig52, c5-tab51. Nessun valore nuovo; le cifre di novembre «300%/500%» non sono nella tabella (A060, punto 2). Per la revisione: la figura 5.2 e la Tabella 5.1 ripetono in parte la tabella dei siti e il testo del §5.4; le altre tabelle del capitolo non sono numerate; la tabella ha celle lunghe, da provare in Typst.
 - [x] VIS-6 (2026-12-05): tre figure V2 nel capitolo 6 (6.1 matrice di ciò che le fonti permettono di quantificare; 6.2 fattori ISPRA e mix residuo AIB; 6.3 quote sulle emissioni elettriche italiane 2024), script `scripts/figure_cap6.py`, dati `dati/cap6_*.csv`; scelta con sotto-agente `opus`; note c6-fig61 ... c6-fig63; marcatori ripetuti presso le figure (A039, A040 due volte, A042, A044 due volte). Corretti: quota massima sul totale nazionale dei gas serra «0,10-0,11%» (era «al più circa 0,10%»); la quota A1-A3 su 60 anni (§6.9) ora ha il calcolo in C6-incorporate-edificio. Per la revisione: al §6.2 la quota operativa 70% (flotta TPU) e al §6.6 la quota incorporata del 24% (singola macchina) hanno perimetri diversi, da esplicitare.
-- **Prossimo: blocco VIS-7**; poi VIS-8, VIS-9.
+- [x] VIS-7 (2026-12-05): tre figure V2 nel capitolo 7 (7.1 anni coperti e natura delle cifre sugli investimenti; 7.2 matrice dei costi per MW; 7.3 matrice delle cifre sull'occupazione), script `scripts/figure_cap7.py`, dati `dati/cap7_*.csv`; scelta con sotto-agente `opus`.
+- **Prossimo: blocco VIS-8**; poi VIS-9.
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -169,6 +170,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 02:34 (VIS-4): repo già nel workspace (riallineato con `git checkout -B main origin/main`, che ha segnalato un aggiornamento forzato di `origin/main` rispetto alla copia locale), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 76k token, 4 chiamate strumento. Skill `dataviz` caricata, palette D/S/O validata. Un comando del coordinatore è andato in timeout (redirezione in attesa di input), senza effetti sul capitolo. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 03:06 (VIS-5): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 72k token, 2 chiamate strumento. Skill `dataviz` caricata. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 03:35 (VIS-6): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 82k token, 6 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. Palette V2 riusata, validatore dello skill `dataviz` non rieseguito.
+- [x] 2026-12-05 04:07 (VIS-7): fetch e push riusciti. Un sotto-agente richiesto con `opus` (dichiara claude-opus-5-5; non verificabile dal coordinatore), circa 90k token, 8 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. Validatore della palette non rieseguito.
 
 ## Note
 

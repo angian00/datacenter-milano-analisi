@@ -1,0 +1,5 @@
+caso,valore,perimetro_costo,definizione_MW,tipo_e_fonte
+"Milano, costo di costruzione","9,79 mln USD/MW (9,79 USD/W)",costruzione; perimetro e anno non indicati,non definito,[D via stampa] F165
+"Stati Uniti, sviluppo greenfield (2026)","17,6 mln USD/MW",costo di sviluppo; perimetro non letto,non definito,[D] F166
+Campus K2,"13,3-17,7 mln EUR/MW",investimento dichiarato; apparati IT inclusi o no: non noto,300 o 400 MW; IT o allacciamento: non noto,"[S] su [O] F025, F169"
+"BCG, al 2030","7,1-14 mln EUR/MW IT",capex «aggiuntivo»; base non dichiarata,"0,5-0,7 GW IT aggiuntivi",[S] su [O] F079

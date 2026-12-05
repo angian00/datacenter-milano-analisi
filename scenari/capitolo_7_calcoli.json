@@ -190,7 +190,8 @@
    "descrizione": "Rapporto tra ULA annue di cantiere e addetti diretti di esercizio (K2)",
    "formula": "r = 2.000 / 200",
    "fonti": [
-    "F025"
+    "F025",
+    "F169"
    ],
    "avvertenze": "Grandezze non omogenee: ULA contro addetti.",
    "risultati": {
@@ -203,7 +204,8 @@
    "descrizione": "Addetti di indotto per addetto diretto di esercizio (K2)",
    "formula": "m = 1.300 / 200",
    "fonti": [
-    "F025"
+    "F025",
+    "F169"
    ],
    "avvertenze": "Metodo di stima dell'indotto non pubblicato.",
    "risultati": {

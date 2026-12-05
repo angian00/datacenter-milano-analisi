@@ -1,0 +1,9 @@
+soggetto,cifra,unita,fase_componenti,orizzonte,tipo_e_fonte
+K2: cantiere,circa 2.000 ULA per 4 anni; oppure «fino a 8.000 occupati a tempo pieno»,ULA; occupati,cantiere; componenti non indicate,4 anni,"[O] F025, F169"
+K2: esercizio,circa 200 diretti; circa 1.300 indotto,addetti,"esercizio; diretti, indotto",non indicato,"[O] F025, F169"
+Opera (60 MW),«400 posti di lavoro»,posti,fase e componenti non indicate,non indicato,[D via stampa] F041
+"IDA, Italia: esercizio","circa 26.000: 11.900 diretti, circa 11.000 indiretti, circa 3.000 indotti",FTE ricorrenti,"esercizio; diretti, indiretti, indotti",al 2036,[O] F161
+"IDA, Italia: cantiere",circa 20.000,FTE annui medi,progettazione e costruzione,fino al 2036,[O] F161
+"TEHA con A2A, Italia",77.000 (base); 150.000 («pieno potenziale»),addetti,"fasi non distinte; diretti, indiretti, indotti",al 2035,[O] F157
+"JLARC, Virginia","circa 39.400 diretti (35.000 cantiere, 4.400 esercizio); circa 74.000 con indiretti e indotti",posti (modello IMPLAN),cantiere ed esercizio; diretti e totale,FY23,[D] F164
+"PwC per DCC, Stati Uniti",1.005.080 diretti; 4.490.020 indiretti e indotti,"posti, non FTE","fasi non distinte; diretti, indiretti, indotti",2024,[O] F159

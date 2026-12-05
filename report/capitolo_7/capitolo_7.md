@@ -22,6 +22,8 @@ Un articolo di gennaio 2026 riporta i dati dell'edizione successiva: 7 mld EUR r
 
 **Scenari.** BCG associa allo scenario di "pieno potenziale" (1,7-1,9 GW IT al 2030, contro 1,2 GW IT di quello tendenziale) 5-7 mld EUR di capex aggiuntivo [O, F079].[^c7-bcg-capex]
 
+![Figura 7.1. Cifre sugli investimenti in data center: anni coperti e natura della cifra (realizzato, previsto, annunciato, derivato, dichiarato), importi in mld EUR; le cifre non si sommano; nessun denominatore macroeconomico disponibile; [D], [S], [O] come indicato; fonti F155, F156, F025, F079.](../grafici/cap7_investimenti.png)[^c7-fig71] ⟦DA CONFERMARE: A046⟧ ⟦DA CONFERMARE: A014⟧ ⟦DA CONFERMARE: A053⟧
+
 **Perché non si sommano.** I 25,4 mld di F156 e gli "oltre 25" di F025 hanno lo stesso ordine di grandezza, ma 83 progetti su un triennio non sono sette programmi senza orizzonte temporale. Nessuna fonte letta le rapporta al PIL o agli investimenti fissi lordi italiani o lombardi: il denominatore macroeconomico è **non verificato** ⟦DA CONFERMARE: A053⟧. L'unico termine di confronto disponibile è la potenza: l'Osservatorio stima 513 MW IT in Italia nel 2024 [D, F155], IDA circa 600 MW a fine 2024 e circa 760 a fine 2025 [O, F161], BCG 0,6 GW IT [O, F079].[^c7-bcg-anno] La quota milanese del 68% su 414 MW [D via stampa, F156] implica circa 609 MW nazionali [S, C7-pot-implicita]; quella del 46% [O, F157] corrisponde al rapporto 238/513 MW delle slide del 2024 [S, C7-quota-milano-F155].[^c7-quote-milano]
 
 ## 7.3 Quanto della spesa resta in Italia
@@ -36,6 +38,8 @@ I pochi valori unitari non sono confrontabili tra loro:
 - BCG: 5-7 mld per 0,5-0,7 GW IT aggiuntivi, cioè 7,1-14 mln EUR/MW IT [S, C7-BCG-capex-MW; F079].[^c7-bcg-capex-mw]
 
 Valute diverse, perimetri diversi e MW non definiti impediscono il confronto, e le fonti non dicono dove siano prodotti gli apparati IT.[^c7-valute] L'unica indicazione sulla filiera viene dall'articolo su Turner & Townsend: il mercato locale fatica a fornire trasformatori e raffreddamento avanzato, e l'83% dei developer intervistati si dice preoccupato per la filiera locale [D via stampa, F165].[^c7-tt-indagine]
+
+![Figura 7.2. Valori di costo per MW disponibili, con valuta, perimetro del costo e definizione dei MW: le differenze impediscono il confronto; [D], [S] su [O] come indicato; fonti F165, F166, F025, F169, F079.](../grafici/cap7_costi_mw.png)[^c7-fig72] ⟦DA CONFERMARE: A017⟧ ⟦DA CONFERMARE: A051⟧
 
 ## 7.4 Posti di lavoro: fasi e perimetri
 
@@ -62,6 +66,8 @@ Tutte le cifre sono [O]: dichiarazioni del proponente riportate dal ministero.[^
 Orizzonti e perimetri diversi le rendono non confrontabili tra loro né con i dati di sito. Controllo di ordine di grandezza: gli 11.900 diretti di IDA, divisi per la potenza visibile al 2031 (circa 2.299 MW) o per il totale potenziale (circa 3.400 MW), danno 3,5-5,2 FTE per MW, circa 5-10 volte gli 0,5-0,67 di K2 [S, C7-IDA-FTE-MW]. Il confronto suggerisce solo che i "diretti" di IDA comprendano più categorie di quelli di K2, e non lo usiamo come parametro.[^c7-ida-potenza]
 
 **Fuori dall'Italia.** In Virginia la commissione di audit legislativo (JLARC) stima per il FY23 circa 39.400 posti diretti, di cui 35.000 in costruzione e 4.400 in esercizio, e circa 74.000 con indiretti e indotti (modello input-output IMPLAN) [D, F164], cioè circa 8 diretti di costruzione per diretto di esercizio [S, C7-Virginia-costruzione-esercizio].[^c7-jlarc-ripartizione] Negli Stati Uniti PwC, per la Data Center Coalition, conta 1.005.080 posti diretti e 4.490.020 indiretti e indotti nel 2024 (posti, non FTE), cioè circa 4,5 per diretto [O, studio commissionato dall'industria, F159; S, C7-PwC-moltiplicatore].[^c7-pwc-dichiarate] Il settore è definito in modo funzionale e lo studio stesso avverte che descrive attività sostenuta, non nuova: un moltiplicatore input-output non misura l'effetto aggiuntivo di un sito [F159].
+
+![Figura 7.3. Cifre sull'occupazione per fase, componenti, unità (posti, ULA, FTE, addetti) e orizzonte: misurano oggetti diversi e non si sommano; denominatore occupazionale locale non disponibile; [D], [O] come indicato; fonti F025, F169, F041, F161, F157, F164, F159.](../grafici/cap7_lavoro.png)[^c7-fig73] ⟦DA CONFERMARE: A050⟧ ⟦DA CONFERMARE: A047⟧ ⟦DA CONFERMARE: A049⟧ ⟦DA CONFERMARE: A053⟧
 
 **Denominatori mancanti.** Nessuna fonte letta riporta gli occupati della città metropolitana di Milano o della Lombardia, né gli addetti delle costruzioni: il peso di 200 addetti di esercizio o 2.000 ULA di cantiere sull'occupazione locale è **non verificato** ⟦DA CONFERMARE: A053⟧.
 
@@ -111,7 +117,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ### Lavoro
 
-**La tesi dei benefici, nella versione migliore.** Un campus richiede per anni migliaia di addetti di cantiere: 8.000 ULA-anno per K2 secondo il proponente [O, F025; S, C7-K2-cantiere-ULA]. In esercizio sostiene lavoro qualificato e una filiera di manutenzione, energia e servizi: 1.300 addetti di indotto per K2 secondo il proponente [O, F025], circa 26.000 FTE ricorrenti in Italia al 2036 secondo IDA [O, F161]. Gli studi causali statunitensi trovano effetti positivi e persistenti [D, F158], concentrati nelle contee metropolitane, il tipo di area più vicino a quella milanese [D, F168].
+**La tesi dei benefici, nella versione migliore.** Un campus richiede per anni migliaia di addetti di cantiere: circa 2.000 ULA l'anno per quattro anni a K2 secondo il proponente [O, F025], cioè 8.000 ULA-anno [S, C7-K2-cantiere-ULA]. In esercizio sostiene lavoro qualificato e una filiera di manutenzione, energia e servizi: 1.300 addetti di indotto per K2 secondo il proponente [O, F025], circa 26.000 FTE ricorrenti in Italia al 2036 secondo IDA [O, F161]. Gli studi causali statunitensi trovano effetti positivi e persistenti [D, F158], concentrati nelle contee metropolitane, il tipo di area più vicino a quella milanese [D, F168].
 
 **La tesi critica, nella versione migliore.** In esercizio il lavoro per unità di capitale è basso: circa 26,5 mln EUR per addetto diretto a K2 [S, C7-K2-capitale-per-addetto].[^c7-k2-capitale-tesi] Il cantiere è temporaneo e, in Virginia, i posti di costruzione sono circa l'89% dei diretti [S, C7-Virginia-costruzione-esercizio].[^c7-virginia-89] I moltiplicatori input-output misurano attività sostenuta, non aggiuntiva [F159], e il costo principale di esercizio è l'elettricità, con legami locali ridotti [O, LeRoy, F160].
 
@@ -144,7 +150,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ## 7.11 In breve
 
-- Spesa realizzata (5-7 mld EUR), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F156, F025] ⟦DA CONFERMARE: A014⟧.[^c7-breve-a014]
+- Spesa realizzata (5 mld EUR nel 2023-2024; 7 mld nel 2023-2025, edizione successiva), annunci (25,4 mld) e programmi strategici (oltre 25 mld) sono grandezze diverse: non si sommano [F155, F156, F025] ⟦DA CONFERMARE: A014⟧.[^c7-breve-a014]
 - Quanta spesa resti in Italia è non verificato; i costi per MW disponibili (9,79 mln USD/MW a Milano; 13,3-17,7 mln EUR/MW per K2) hanno perimetri diversi e non si confrontano [D via stampa, F165; S, C7-K2-costo-MW].
 - K2, cifre del proponente: circa 200 addetti diretti di esercizio, 0,5-0,67 per MW e circa 26,5 mln EUR di investimento per addetto; cantiere di 2.000 ULA annue per quattro anni o "fino a 8.000" occupati [O, F025, F169; S, C7-K2-diretti-MW, C7-K2-capitale-per-addetto].[^c7-breve-k2]
 - Uno studio causale statunitense trova +3,5% di occupazione di contea (IC 95% 1,5-5,4%), concentrato nelle contee metropolitane [D, F168]; un secondo trova effetti positivi, di grandezza non letta [D, F158]. Le stime nazionali di IDA e TEHA sono di parte e senza metodo letto [O, F161, F157].
@@ -196,3 +202,6 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-importi-natura]: Gli importi sono voci di natura diversa: per K2 la sola bonifica, per Rho monetizzazione più contributo compensativo.
 [^c7-breve-a014]: I sette programmi strategici e gli "oltre 25 mld" vengono da un'integrazione non riscontrata della scheda F025 (punto aperto A014) e sono importi dichiarati dai proponenti.
 [^c7-breve-k2]: I 26,5 mln EUR per addetto sono un nostro calcolo [S] su cifre dichiarate dal proponente (intero investimento diviso per gli addetti diretti di esercizio).
+[^c7-fig71]: La definizione di «investimento» dell'Osservatorio non è dichiarata. I circa 2 mld del 2025 valgono solo se le due edizioni hanno lo stesso perimetro. I 25,4 mld sono un valore potenziale da annunci. I sette programmi strategici vengono da un'integrazione non riscontrata della scheda F025. BCG non indica la base del capex «aggiuntivo» né l'anno di inizio.
+[^c7-fig72]: Nessun tasso di cambio è nel registro, quindi i valori non sono convertiti. La fonte F166 è commerciale. L'importo di K2 è dichiarato dal proponente. Il calcolo su BCG vale solo se il capex riguarda la differenza tra i due scenari (C7-K2-costo-MW, C7-BCG-capex-MW).
+[^c7-fig73]: Le cifre di K2 sono del proponente, riportate dal ministero in due comunicati diversi. Per Opera i 60 MW non sono definiti. Il metodo di IDA e TEHA non è stato letto. Per JLARC la ripartizione tra cantiere ed esercizio non è chiarita (la scheda riporta anche «oltre 8.000» posti di esercizio). PwC è uno studio commissionato dall'industria, con definizione funzionale del settore, e descrive attività sostenuta, non aggiuntiva.
