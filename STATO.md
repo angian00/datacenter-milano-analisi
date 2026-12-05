@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C11.4: bozza del capitolo 11)
+Ultimo aggiornamento: 2026-12-05 (C11.5: controllo cifre e revisione del capitolo 11)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 10:04 (C11.5)
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -83,7 +83,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C11.1 (2026-12-05): piano in `report/capitolo_11/piano.md` (sotto-agente `opus`); 10 fonti F213-F222 (tre sotto-agenti `haiku`, al tetto); voci nuove A065 (convenzione di sito) e A066 (griglia sulle richieste, `umano`, non bloccante); A009 passata a `umano` dopo tre tentativi. Lacune su utilizzo misurato, PUE-WUE per tecnologia ed EWIF non chiuse.
 - [x] C11.3 (2026-12-05): `scripts/scenari_capitolo_11.py`, `scenari/capitolo_11_calcoli.json`, sei `dati/cap11_*.csv`, `report/capitolo_11/confronto.md`; A065 risolta.
 - [x] C11.4 (2026-12-05): bozza `report/capitolo_11/capitolo_11.md` (sotto-agente `opus`): circa 6.300 parole nel file (corpo circa 5.300; indicazione 4.000-5.000, lunghezze in A063), 6 tabelle, 25 note, nessuna immagine; note e riferimenti allineati, nessun ID di punto aperto sconosciuto o risolto.
-- **Prossimo: blocco C11.5**: controllo cifre e revisione (due sotto-agenti `opus`). Da verificare: (a) in `dati/cap11_soglie.csv` i casi «prelievo alto/basso» variano insieme WUE e rapporto consumo/prelievo: aggiungere una legenda; (b) il valore a utilizzo 0,6 e taglia minima (341,6 GWh) coincide con l'esempio F117 a liquido (spiegato in nota); (c) conto di mercato con PUE 1,30 e tabella per tecnologia con PUE 1,10-1,54; (d) CO2 delle previsioni a 10, 14 e 20 TWh senza quota sulla CO2 elettrica; (e) 1.931 m² (calcolo) nel capitolo, «circa 1.930» in `confronto.md`. Poi VIS-11, C11.6, capitolo 12, assemblaggio.
+- [x] C11.5 (2026-12-05): controllo cifre (`report/capitolo_11/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza. Cifre coerenti con calcoli, schede e registro; chiusi i cinque punti da verificare (legenda in `dati/LEGGIMI_cap11.md`, note corrette, nuova nota `c11-quote-previsioni`); correzioni puntuali di formulazione. 26 note, nessun accesso web, nessuna fonte nuova; voce nuova A067 (scelte editoriali, non bloccante).
+- **Prossimo: blocco VIS-11** (almeno due elementi visuali per il capitolo 11, dai `dati/cap11_*.csv` esistenti, senza numeri nuovi; specifiche in `CLAUDE.md`). Poi C11.6 (chiusura del capitolo con riepilogo all'utente, incluse le domande di A067), capitolo 12, assemblaggio.
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -122,6 +123,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 | P1 (1/2) | 2026-12-02 20:35-20:50 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | 7 fonti, ~10 chiamate web |
 
 ## Verifiche aperte (da chiarire nel pilota)
+
+- [x] 2026-12-05 10:04 (C11.5): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 209k token, 34 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 - [x] 2026-12-05 06:34 (C10.3a): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente richiesto con `opus` per il controllo (circa 98k token, 8 chiamate strumento; modello effettivo non verificabile). 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 

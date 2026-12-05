@@ -241,7 +241,11 @@ for cl in ("evaporativo_torre", "ibrido"):
         u_alta, u_bassa = (m3_soglia / (CAR[caso] * H * q) for q in (q_lo, q_hi))
         sopra = [portata(acqua(CAR[caso], UT[k], w[x]) / r[y]) > SOGLIA
                  for k in CASI for x in ("min", "max") for y in ("min", "max")]
+        # Legenda (vedi dati/LEGGIMI_cap11.md): «prelievo alto» = WUE massimo e rapporto consumo/prelievo minimo;
+        # «prelievo basso» = WUE minimo e rapporto massimo. Le due ipotesi variano insieme WUE e rapporto.
         soglie.append({"tecnologia": NOMI[cl], "carico_IT_MW": CAR[caso], "soglia_l_s": SOGLIA,
+                       "WUE_prelievo_alto_L_kWh_IT": w["max"], "rapporto_consumo_prelievo_alto": r["min"],
+                       "WUE_prelievo_basso_L_kWh_IT": w["min"], "rapporto_consumo_prelievo_basso": r["max"],
                        "utilizzo_di_soglia_con_prelievo_alto": round(u_bassa, 2),
                        "utilizzo_di_soglia_con_prelievo_basso": round(u_alta, 2),
                        "combinazioni_sopra_soglia": sum(sopra), "combinazioni_totali": len(sopra)})
@@ -256,7 +260,10 @@ aggiungi("C11-soglie", "Utilizzo al quale la portata media annua di prelievo rag
          "u* = 100 l/s x 31.536.000 s / 1.000 / (P_IT x 8.760 x WUE / rapporto consumo)",
          ["F121", "F129"],
          "Non verificato se la soglia valga sulla portata media o massima; la portata media annua e' inferiore alla "
-         "punta. Presuppone che tutta l'acqua venga da una sola derivazione e non dall'acquedotto. Utilizzo di soglia "
+         "punta. 'Prelievo alto' = WUE massimo della classe e rapporto consumo/prelievo minimo; 'prelievo basso' = "
+         "WUE minimo e rapporto massimo: le due ipotesi variano insieme WUE e rapporto (colonne WUE_* e rapporto_*). "
+         "Le colonne *_lettura_prelievo leggono la taglia come prelievo (carico IT = taglia / PUE base). "
+         "Presuppone che tutta l'acqua venga da una sola derivazione e non dall'acquedotto. Utilizzo di soglia "
          "sopra 1 = soglia non raggiungibile. Per energia, CO2 e prelievo di rete non c'e' una soglia con fonte: "
          "si riportano solo le quote (C11-griglia). La classe a liquido con torre non ha rapporto di consumo.",
          {"righe": soglie})

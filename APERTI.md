@@ -653,3 +653,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: umano
 - Serve: scelta se mostrare scenari «se si realizzasse una frazione delle richieste di connessione», dato che le frazioni non hanno fonte (unico dato osservato: quota in realizzazione o in esercizio a fine 2024, F012).
 - Assunzione provvisoria: griglia mostrata come [S] dichiarata, senza valore centrale, confrontata con la punta di domanda (F023).
+
+### A067 · Scelte editoriali del capitolo 11
+- Capitoli: 11
+- Tipo: non bloccante
+- Chi: umano (l'agente porta le domande nel riepilogo di chiusura, C11.6)
+- Stato: umano
+- Serve: (1) nel §11.10 la lettura «di rischio» sui consumi non cita attori, quella «gestibile» ne cita due: cercare una posizione [O] nei capitoli precedenti? (2) le posizioni riportate dalla stampa vanno sempre etichettate «[O via stampa]»? (3) togliere il paragrafo iniziale «Bozza del...» nella versione finale?
+- Assunzione provvisoria: testo invariato su tutti e tre i punti; in C11.6 l'agente può chiudere il punto 1 se una posizione già schedata esiste nei capitoli precedenti, senza fonti nuove.

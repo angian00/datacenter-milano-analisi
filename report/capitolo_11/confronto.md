@@ -44,7 +44,7 @@ Non è la bozza. Base: `scenari/capitolo_11_calcoli.json`, `dati/cap11_*.csv`, c
 
 ## 5. Suolo (in breve)
 
-**«Gestibile».** I data center valgono almeno lo 0,44% del consumo lordo di suolo nazionale 2024 [S, C5-dc-su-consumo-nazionale; D, F175] ⟦DA CONFERMARE: A055⟧; IDA dichiara l'80% delle superfici su aree già urbanizzate o dismesse [O, F194]. **«Di rischio».** Lo 0,44% è un limite inferiore; almeno due casi lombardi, Arcene e K2, sono su suolo agricolo [D via stampa, F188; D, F047, F171]; anche in area dismessa servono linee e cabine [O, CIA Lombardia, F192]. **Non decidibile:** non c'è una superficie per MW con definizioni omogenee; l'unico rapporto, circa 1.930 m² di lotto per MWe a Settimo Milanese [S, C5-F182-lotto-per-MWe], è un caso e usa una terza grandezza di potenza (MWe), non convertibile in carico IT o prelievo ⟦DA CONFERMARE: A056⟧. Nessuno scenario sul suolo è possibile.
+**«Gestibile».** I data center valgono almeno lo 0,44% del consumo lordo di suolo nazionale 2024 [S, C5-dc-su-consumo-nazionale; D, F175] ⟦DA CONFERMARE: A055⟧; IDA dichiara l'80% delle superfici su aree già urbanizzate o dismesse [O, F194]. **«Di rischio».** Lo 0,44% è un limite inferiore; almeno due casi lombardi, Arcene e K2, sono su suolo agricolo [D via stampa, F188; D, F047, F171]; anche in area dismessa servono linee e cabine [O, CIA Lombardia, F192]. **Non decidibile:** non c'è una superficie per MW con definizioni omogenee; l'unico rapporto, circa 1.931 m² di lotto per MWe a Settimo Milanese [S, C5-F182-lotto-per-MWe], è un caso e usa una terza grandezza di potenza (MWe), non convertibile in carico IT o prelievo ⟦DA CONFERMARE: A056⟧. Nessuno scenario sul suolo è possibile.
 
 ## 6. Economia (in breve)
 
