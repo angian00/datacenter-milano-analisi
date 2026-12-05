@@ -3,7 +3,7 @@
 #        il file principale libro/libro.typ e il PDF di bozza. Etichette [D]/[S]/[O] come segni nel testo,
 #        fonti in nota a piè pagina con i codici Fxxx espansi dal registro, «ibid.» quando una nota ripete la
 #        precedente, fonti complete a fine capitolo, marcatori ⟦DA CONFERMARE⟧ visibili (bozza, voce A064).
-# Input: report/capitolo_N/capitolo_N.md (N = 1..12); libro/apparati/come_leggere.md; fonti/registro.csv;
+# Input: report/capitolo_N/capitolo_N.md (N = 1..12); report/introduzione/introduzione.md; libro/apparati/come_leggere.md; fonti/registro.csv;
 #        APERTI.md; libro/typst/stile.typ (stile, copertina, nota sulla realizzazione); figure in report/grafici/.
 # Output: libro/typst/capitoli/*.typ, libro/apparati/punti_aperti.md (generato da APERTI.md: voci non risolte
 #        citate nei capitoli), libro/libro.typ, libro/libro_bozza.pdf (con --solo-sorgenti niente PDF).
@@ -220,9 +220,11 @@ def capitolo(n, pandoc):
 def apparato(md, nome, pandoc):
     t = md.read_text(encoding="utf-8").split("\n")
     titolo = t[0].lstrip("# ").strip()
-    corpo = pandoc_typst(trasforma("\n".join(t[1:]), md.parent, set()), pandoc)
+    citati = set()
+    corpo = pandoc_typst(trasforma("\n".join(t[1:]), md.parent, citati), pandoc)
+    fonti = "#fonti(%s)\n" % bibliografia(citati) if citati else ""
     dest = CAPS / f"{nome}.typ"
-    dest.write_text('#import "../stile.typ": *\n#apparato(%s)\n%s\n' % (strtyp(titolo), corpo), encoding="utf-8")
+    dest.write_text('#import "../stile.typ": *\n#apparato(%s)\n%s\n%s' % (strtyp(titolo), corpo, fonti), encoding="utf-8")
     return dest
 
 
@@ -267,7 +269,8 @@ if __name__ == "__main__":
     a = ap.parse_args()
     exe = strumenti()
     CAPS.mkdir(parents=True, exist_ok=True)
-    file = [apparato(LIBRO / "apparati" / "come_leggere.md", "00_come_leggere", exe["pandoc"])]
+    file = [apparato(LIBRO / "apparati" / "come_leggere.md", "00_come_leggere", exe["pandoc"]),
+            apparato(RADICE / "report" / "introduzione" / "introduzione.md", "00_introduzione", exe["pandoc"])]
     numeri = [int(x) for x in a.capitoli.split(",") if x.strip()]
     for n in numeri:
         file.append(capitolo(n, exe["pandoc"]))

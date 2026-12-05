@@ -14,7 +14,7 @@ Questa cartella contiene il libro «Data center in Italia e a Milano» in Typst,
 | `apparati/punti_aperti.md` | appendice dei punti da confermare, generata da `APERTI.md` | no, si rigenera |
 | `risorse/claude-logo.svg` | marchio di Claude per copertina e nota sulla realizzazione | no |
 
-I testi dei capitoli sono in markdown in `report/capitolo_N/capitolo_N.md` (N = 1-12). Le figure sono in `report/grafici/capN_*.png`, con i dati in `dati/capN_*.csv` e gli script in `scripts/figure_capN.py`. Le fonti sono in `fonti/registro.csv`, i calcoli [S] in `scenari/`.
+I testi dei capitoli sono in markdown in `report/capitolo_N/capitolo_N.md` (N = 1-12); l'introduzione è in `report/introduzione/introduzione.md`. Le figure sono in `report/grafici/capN_*.png`, con i dati in `dati/capN_*.csv` e gli script in `scripts/figure_capN.py`. Le fonti sono in `fonti/registro.csv`, i calcoli [S] in `scenari/`.
 
 ## Requisiti
 

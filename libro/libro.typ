@@ -3,6 +3,7 @@
 #let m = (titolo: "Data center in Italia e a Milano", sotto: "Che cosa dicono i dati", temi: "Domanda, energia, acqua, territorio, norme", nota: "Titolo e sottotitolo provvisori", filigrana: "BOZZA PER REVISIONE · dicembre 2026", edizione: "Bozza per revisione, dicembre 2026.")
 #show: libro.with(m)
 #include "typst/capitoli/00_come_leggere.typ"
+#include "typst/capitoli/00_introduzione.typ"
 #include "typst/capitoli/capitolo_01.typ"
 #include "typst/capitoli/capitolo_02.typ"
 #include "typst/capitoli/capitolo_03.typ"
