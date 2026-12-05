@@ -185,13 +185,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 3, 6, 11
 - Tipo: non bloccante
 - Chi: umano (fornire le tavole regionali Terna in `fonti/forniti/` o approvare download.terna.it)
-- Stato: risposto
+- Stato: risolto
 - Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
 - Assunzione provvisoria: nessuna quota senza denominatore con fonte.
 - Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
 - Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
 - Avanzamento (C11.1): tentativo 3 di 3. Dato regionale non ottenuto (la ricerca porta a download.terna.it, da approvare; dati.terna.it dà solo il nazionale, F215). Resta il dato da stampa [F147].
 - Risposta (2026-12-05, utente, in chat): provare da qui (sessione interattiva) tutti i domini di `fonti/domini_da_approvare.md`: l'utente concede il permesso.
+- Esito (2026-12-05, sessione interattiva): consumi per regione Terna 2022-2023 letti nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]: Lombardia 63.123,9 GWh e Italia 287.372,0 GWh nel 2023 (conferma F147). Milano non disponibile (Istat capoluoghi 2024 solo in grafici, tep/100 ab.). Dati regionali 2024 non trovati (dati.terna.it solo grafici interattivi). Da applicare in assemblaggio (ASM-1): sostituire nei capitoli 3, 6, 11 il dato da stampa con F223 e togliere i marcatori A009 dove il denominatore è ora coperto; resta «non verificato» per Milano.
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
