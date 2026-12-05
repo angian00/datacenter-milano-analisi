@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C11.6: capitolo 11 chiuso)
+Ultimo aggiornamento: 2026-12-05 (C12.1: piano del capitolo 12)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 11:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -86,7 +86,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C11.5 (2026-12-05): controllo cifre (`report/capitolo_11/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza. Cifre coerenti con calcoli, schede e registro; chiusi i cinque punti da verificare (legenda in `dati/LEGGIMI_cap11.md`, note corrette, nuova nota `c11-quote-previsioni`); correzioni puntuali di formulazione. 26 note, nessun accesso web, nessuna fonte nuova; voce nuova A067 (scelte editoriali, non bloccante).
 - [x] VIS-11 (2026-12-05): tre figure V2 nel capitolo 11 (11.1 siti equivalenti alle previsioni 2030; 11.2 portata media di prelievo e soglia di 100 l/s; 11.3 sensibilità dell'energia), script `scripts/figure_cap11.py`, dai `dati/cap11_*.csv` esistenti; scelta del coordinatore, senza sotto-agenti; note c11-fig111 ... c11-fig113; marcatori ripetuti presso le figure 11.2 (A029, A030, A033) e 11.3 (A017, A030). Nessun valore nuovo, testo preesistente invariato. Per la revisione: le tre figure ripetono in parte il testo dei §11.3 e §11.5 e la Tabella 11.4.
 - [x] C11.6 (2026-12-05): chiusura del capitolo 11; punto 1 di A067 chiuso (posizione di un comitato, F016, in §11.10 con nota c11-comitato); riepilogo di fine capitolo inviato. CAPITOLO 11 CHIUSO, con marcatori aperti (non bloccanti).
-- **Prossimo: blocco C12.1** (capitolo 12, "Sintesi: cosa dicono le prove": piano in `report/capitolo_12/piano.md`, solo dai capitoli 1-11, nessuna cifra nuova). Poi bozza, controllo, VIS-12 (almeno due elementi), chiusura; quindi assemblaggio.
+- [x] C12.1 (2026-12-05): piano in `report/capitolo_12/piano.md` (domande, matrice dei risultati, tesi opposte, incoerenze tra capitoli, VIS-12).
+- **Prossimo: blocco C12.2** (bozza del capitolo 12, sotto-agente `opus`: dai §1-4 del piano, rileggendo solo i paragrafi citati; avvertenze e divergenze in nota; marcatori ereditati; nessuna cifra nuova). Poi C12.3 (controllo cifre e revisione), VIS-12, C12.4 (chiusura); quindi assemblaggio.
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -237,3 +238,4 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-04 13:11 (C9.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Quattro sotto-agenti richiesti con `haiku` (dichiarano Haiku 5.5) e uno con `opus` (dichiara Opus 5.5); non verificabile dal coordinatore; circa 436k token, 75 chiamate strumento. 3 fonti nuove. Due schede doppie di fonti già registrate eliminate (stessi URL di F013 e F104: riaperte per errore da un sotto-agente; integrazione accodata a F013). `client_error` su due pagine del Comune di Milano e un errore del proxy su una ricerca, non aggirati. Nessun errore di limite.
 - [x] 2026-12-04 13:35 (C9.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito; `add_repo`/`register_repo_root` non necessari. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 176k token, 36 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 00:07 (NOTE-3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 80k token, 31 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-05 11:38 (C12.1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (dichiara Opus 5.5; non verificabile dal coordinatore); circa 215k token, 20 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.

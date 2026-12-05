@@ -170,6 +170,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Aggiornamento (C2.2): valori vicini ma diversi per le richieste totali (95,38, 95,9, 96 GW a date diverse; vedi `report/capitolo_2/confronto.md`). Serve la serie primaria di Terna, con le richieste ritirate.
 - Avanzamento (C8.2): Terna, in un documento di audizione presso ARERA, indica circa 100 GW di richieste per data center (F105, data non esplicita). È una fonte diretta del gestore, ma non la serie con le richieste ritirate.
 - Nota (C8.4): nel capitolo 8 il punto riguarda anche la data del valore di circa 100 GW (F105).
+- Nota (C12.1): i capitoli 3 e 11 dicono «senza fonte primaria» senza richiamare F105 (circa 100 GW, usato nel capitolo 8): allineare (vedi A068).
 
 ### A008 · Approvazione delle linee di indirizzo regionali (F014)
 - Capitoli: 8, 9
@@ -476,6 +477,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: completare `data_pubblicazione` (e per la stampa la testata in `ente`) per le 38 fonti senza data (per esempio F006, F014, F026-F029, F034, F038, F044, F047, F050, F061, F068, F071, F082, F085, F090, F095, F098, F105, F106, F109, F117, F128, F131, F140, F141, F144-F146, F153, F162, F170, F178, F181, F182, F185, F199; 5 sono articoli di stampa). Prima dalle schede in `fonti/schede/`, poi con una WebFetch mirata solo se il dominio non è in `fonti/domini_da_approvare.md` come "da approvare".
 - Perché: i riferimenti nelle note del PDF sono costruiti dal registro (`scripts/riferimenti.py`: ente, titolo, data); senza data compare "senza data".
 - Assunzione provvisoria: nelle note e nella bibliografia la fonte appare con "senza data"; nessuna data dedotta.
+
+### A068 · Allineamento delle cifre e dei testi superati tra capitoli
+- Capitoli: 1, 2, 3, 5, 7, 8, 9, 11, 12
+- Tipo: non bloccante
+- Chi: agente (in assemblaggio)
+- Stato: agente
+- Serve: risolvere le divergenze elencate in `report/capitolo_12/piano.md` §4 (serie delle richieste; potenza IT installata; etichetta delle previsioni Terna; L.R. 11/2026 e linee di indirizzo; cifra del comitato sul 10%; investimenti; differenze minori).
+- Assunzione provvisoria: il capitolo 12 usa la versione più recente e documentata e cita l'altra in nota; gli altri capitoli restano invariati fino all'assemblaggio.
 
 ## Risolti
 
