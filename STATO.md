@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (VIS-1 completato: figure del capitolo 1)
+Ultimo aggiornamento: 2026-12-05 (VIS-2 completato: figure del capitolo 2)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 02:04
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -67,7 +67,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] NOTE-9 (2026-12-05): avvertenze del capitolo 9 spostate in 33 note (sotto-agente `opus`); marcatori invariati (30 occorrenze, stessi ID), nessuna cifra, etichetta o codice perso, nessuna nota annidata. BLOCCHI NOTE CONCLUSI.
 - [x] VIS-3 (2026-12-05): tre figure V2 (`cap3_connessioni`, `cap3_scenari`, `cap3_sensibilita`, script `scripts/figure_cap3.py`, dati `dati/cap3_*.csv`) e Tabella 3.1 sui denominatori, inserite nel capitolo 3; scelta con sotto-agente `opus`; nota c3-arrotondamento rimossa (il grafico ora riporta 145 GWh come il testo). Le figure `energia_*.png` del pilota restano nel repository ma non sono più usate nel capitolo. Per la revisione: la Tabella 3.1 ripete valori dell'elenco che la precede.
 - [x] VIS-1 (2026-12-05): tre figure V2 nel capitolo 1 (1.1 componenti e confini EDC/EIT; 1.2 quote USA 2006; 1.3 grandezze di potenza), script `scripts/figure_cap1.py`, dati `dati/cap1_*.csv`; scelta con sotto-agente `opus`; tre note (c1-fig11, -fig12, -fig13); un marcatore A017 in più, presso la figura 1.3. Nessun valore nuovo. La quarta figura proposta (curva 1 − 1/PUE) non è stata prodotta perché ripete il testo del §1.6.
-- **Prossimo: blocco VIS-2** (inserire anche `cap2_stime_consumi.png`); poi VIS-4 ... VIS-9.
+- [x] VIS-2 (2026-12-05): due figure V2 nel capitolo 2 (2.1 potenza IT rilevata e prevista; 2.2 stime di consumo, la prova corretta: anno delle stime attuali, quote [S] marcate, forma dei segni), script `scripts/figura_cap2_stime_consumi.py`, dati `dati/cap2_*.csv`; scelta con sotto-agente `opus`; note c2-fig21 e c2-fig22, un marcatore A019 e uno A009 in più. Nessun valore nuovo. Scartata la figura sulle richieste di connessione perché vicina alla figura del capitolo 3. La cartella `report/prove_impaginazione/` conserva la versione di prova del testo.
+- **Prossimo: blocco VIS-4**; poi VIS-5 ... VIS-9.
 - Da fare (agente, capitolo 10): aggiornare il dataset: P001 (F171, F191, F202), P002 (F191), P007 (F195, F203: VAS in corso tra giugno e agosto, parere del Comune riferito dalla stampa), refuso in P009, spazio nelle fonti di P006, potenza IT di P014 (F049).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -161,6 +162,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 - [x] 2026-12-05 01:06 (VIS-3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 62k token, 3 chiamate strumento. Skill `dataviz` caricato, palette D/S/O validata (tutti i controlli superati). 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 01:34 (VIS-1): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 65k token, 3 chiamate strumento. Skill `dataviz` caricata, palette D/S/O validata. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-05 02:06 (VIS-2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente richiesto con `opus` per la scelta degli elementi (circa 74k token; modello non verificabile dal coordinatore). 0 fonti nuove.
 
 ## Note
 

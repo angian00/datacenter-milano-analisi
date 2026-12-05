@@ -77,11 +77,19 @@ Versione migliore: le previsioni di domanda si sono già rivelate eccessive in p
 
 **1. La divergenza principale è tra grandezze, non tra previsioni.** In potenza IT, le stime italiane al 2030 stanno tra 1,2 GW (BCG tendenziale) e circa 2 GW (IDA, F009; QualEnergia, F090) [O].[^c2-ida-definizione] In energia, tra 10 e 20 TWh (BCG), con 11 TWh di Terna e circa 14 TWh di QualEnergia al loro interno. Le richieste di connessione sono un'altra grandezza e non sono una previsione: al 31 dicembre 2024 la potenza degli impianti in realizzazione o in esercizio valeva circa il 2,6% della potenza richiesta [S, (0,6 + 0,17) / 30; F012], e il gestore stesso considera il totale non realistico [O, F002]. Non confrontiamo quindi le richieste con le previsioni in GW IT o in TWh.
 
+La Figura 2.1 mette sullo stesso asse, in GW IT, la potenza rilevata o di partenza e le previsioni; non comprende le richieste di connessione, che sono un'altra grandezza [S].[^c2-fig21] ⟦DA CONFERMARE: A019⟧
+
+![Figura 2.1. Potenza IT in Italia, rilevata o di partenza e prevista al 2028 e al 2030, GW IT; confronto con i 0,609 GW IT di fine 2025; [D], proiezione di fonte [D], [O]; fonti F091, F079, F090.](../grafici/cap2_potenza_it.png)
+
 **2. BCG presenta un'incongruenza interna.** Se 10-20 TWh valgono il 5-10% della domanda nazionale, il denominatore implicito è 200 TWh [S, 10/0,05], mentre Terna prevede 362 TWh al 2030 [D, F003]. Sul denominatore di Terna le stesse cifre darebbero il 2,8-5,5% [S]. Il dato attuale (4 TWh = 1,3%) implica invece circa 308 TWh [S], vicino ai 312 TWh del 2024: il problema riguarda il 2030.[^c2-bcg-denominatore] ⟦DA CONFERMARE: A019⟧
 
 **3. Le cause documentate della divergenza sono sei** [S]: grandezze e anni base diversi (GW assorbiti dal 2023 in F077, GW IT da un anno non indicato in F079, TWh dal 2024 in F001: i moltiplicatori al 2030 non vanno confrontati); richieste multiple, documentate per gli Stati Uniti da atti regolatori riportati (F078) e per l'Italia solo da opinioni (F002, F088, F090); l'efficienza, sostenuta da una fonte accademica (F089);[^c2-masanet-sintesi] i vincoli di chip e di rete, invocati da entrambe le tesi (F080, F077); metodi non dichiarati (F079, F091); interessi diversi degli autori: banca d'investimento (F077), consulenza (F079), associazione di settore (F009), advocacy per la transizione energetica e ambientale (F078, F080).
 
 **4. Che cosa le prove non sostengono.** Per l'Italia nessuna delle due tesi estreme ha un dato primario: né che le richieste anticipino la domanda reale, né che la crescita sia in gran parte una bolla. Manca una serie di Terna sulle richieste ritirate o decadute ⟦DA CONFERMARE: A007⟧. Le prove sostengono un'affermazione più limitata: i consumi italiani al 2030 resterebbero, in tutte le stime lette espresse in TWh, tra circa il 2,8% e il 5,5% del fabbisogno nazionale previsto [S, da 10/362 a 20/362; F003, F079, F090], con un massimo del 10% solo nel calcolo di BCG che abbiamo segnalato come incongruente.
+
+La Figura 2.2 riunisce le stime di consumo, attuali e al 2030, con la quota sul consumo o fabbisogno elettrico nazionale dove disponibile.[^c2-fig22] ⟦DA CONFERMARE: A009⟧
+
+![Figura 2.2. Consumo elettrico dei data center in Italia, stime attuali e previsioni al 2030, TWh/anno; denominatori 312 TWh (domanda 2024) e 362 TWh (fabbisogno 2030 previsto da Terna); proiezione di fonte [D], [O], quote [S]; fonti F003, F009, F079, F090.](../grafici/cap2_stime_consumi.png)
 
 ## 2.7 Perché Milano
 
@@ -191,3 +199,5 @@ Che cosa le prove sostengono [S]:
 [^c2-sintesi-perimetro]: I perimetri di «Milano» nelle due cifre non sono verificati come identici [F091, F002].
 [^c2-investimenti]: La cifra di 7 miliardi del comunicato precedente è nota solo da un articolo secondario, citato nella scheda [F091].
 [^c2-letture-parziali]: Lette in parte: F019, F063, F077, F079, F080, F086, F087, F089, F091, F092, F094; F074 è un dato Eurostat letto su un sito di notizie.
+[^c2-fig21]: Le previsioni non sono omogenee né indipendenti: il «best case» del Politecnico si riferisce al 2028 e la fonte non ne descrive il metodo [F091]; BCG, letta solo nel comunicato (A019), cita le proiezioni del Politecnico e non indica l'anno degli 0,6 GW IT [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090]. La figura non include la stima di circa 2 GW di IDA, che non dichiara la definizione della grandezza [O, F009].
+[^c2-fig22]: I due gruppi non formano una serie storica. Per il consumo attuale manca un dato primario (A009); le cifre di BCG sono lette solo nel comunicato e il loro 5-10% al 2030 implica un denominatore diverso da quello di Terna, come discusso al punto 2 (A019) [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090].
