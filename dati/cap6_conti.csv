@@ -1,0 +1,8 @@
+voce,stato,descrizione,unita,etichetta,fonti
+Elettriche per localizzazione,calcolato,"sito ipotetico, fattore medio",t CO2,[S] su [D],F135
+Elettriche di mercato,parziale,solo la quota non coperta,t CO2,[S] su [D],F151 F021
+Gruppi elettrogeni: CO2,non calcolato,non calcolabile con le fonti lette,—,—,F152
+Gruppi: NOx e particolato,parziale,dichiarazioni per due progetti,t/anno o g/s,[O],F142 F153
+Gas refrigeranti,non calcolato,nessuna quantità; solo la regola UE,—,[D] regola,F144
+Incorporate: edificio,parziale,ordine di grandezza da un caso USA,t CO2eq,[S] su [D],F154
+Incorporate: server,parziale,solo acceleratori TPU di Google,kg CO2eq,[O],F143

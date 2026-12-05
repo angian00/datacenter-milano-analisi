@@ -132,6 +132,8 @@ res["C6-incorporate-edificio"] = {
     "anni_equivalenti_immersione": [r(INC["immersione"] / per_mw[1], 2), r(INC["immersione"] / per_mw[0], 2)],
     "anni_equivalenti_evaporativo": [r(INC["evaporativo"] / per_mw[1], 2), r(INC["evaporativo"] / per_mw[0], 2)],
     "A1A3_sito_base_t_CO2eq": [round(INC["immersione"] * CAR["base"]), round(INC["evaporativo"] * CAR["base"])],
+    # F154, p. 58: totale su 60 anni (con energia operativa) in t CO2eq per MW
+    "A1A3_quota_ciclo_60anni_pct": [r(100 * INC["immersione"] / 9780.293, 2), r(100 * INC["evaporativo"] / 22045.568, 2)],
 }
 
 res["C6-controlli"] = {

@@ -22,6 +22,10 @@ L'unico studio letto sul ciclo di vita dei server è di autori di Google sui pro
 
 **CO2 o CO2 equivalente.** I fattori elettrici ISPRA [F135] comprendono la sola anidride carbonica, non metano e protossido di azoto; anche il mix residuo europeo [F151] è in gCO2/kWh.[^c6-aib-gas] Inventari [F145, F146] e studi sul ciclo di vita [F143, F154] sono in CO2 equivalente. Gli scenari sono in **t CO2**; ogni rapporto con un totale in CO2eq è un'approssimazione dichiarata.
 
+![Figura 6.1. Quali emissioni di un data center le fonti lette permettono di quantificare, con quale unità e quale gas. Matrice qualitativa: nessuna grandezza è rappresentata. Calcoli [S] su dati [D] (F135, F151, F154), dichiarazioni [O] (F142, F143, F153), norma [D] (F144).](../grafici/cap6_conti.png)
+
+⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧ ⟦DA CONFERMARE: A042⟧ ⟦DA CONFERMARE: A044⟧[^c6-fig61]
+
 ## 6.3 Quanto emette un kWh in Italia
 
 Fattori di emissione del settore elettrico secondo ISPRA [D, F135]:
@@ -45,6 +49,10 @@ Il GHG Protocol, standard volontario di contabilità aziendale delle emissioni, 
 - **di mercato** (*market-based*): l'energia per i fattori degli strumenti contrattuali acquistati (garanzie d'origine, contratti di acquisto a lungo termine o PPA); per l'energia non coperta si usa il mix residuo [D, F151].
 
 Il **mix residuo** è il fattore dell'energia che resta dopo aver tolto quella venduta con certificati. Per l'Italia 2025 l'associazione europea degli enti di emissione dei certificati (AIB) lo calcola in 420,2 gCO2/kWh, contro una media europea di 435 [D, F151]: più del doppio del fattore medio ISPRA sul consumato dello stesso anno (199,6, preliminare) [D, F135]. Non è una contraddizione: tolta l'energia rinnovabile già «venduta» con le garanzie d'origine, resta un mix più ricco di fossili [S].
+
+![Figura 6.2. Fattore medio dell'energia elettrica consumata in Italia (ISPRA, 2024 e 2025 preliminare) e mix residuo dell'energia non coperta da garanzie d'origine (AIB, Italia e media europea 2025), in grammi di CO2 per kWh. Due grandezze diverse, non due stime della stessa. [D], fonti F135, F151.](../grafici/cap6_fattori.png)
+
+⟦DA CONFERMARE: A040⟧[^c6-fig62]
 
 **Lo stato delle regole.** Nel luglio 2025 il consiglio indipendente del GHG Protocol ha avviato la consultazione su una revisione dei due metodi, con criteri di abbinamento regionale e orario (quello orario obbligatorio solo per le dichiarazioni volontarie di energia pulita); il testo era atteso «entro la metà del 2026» [D, F139]. Il 6 ottobre 2026 il consiglio non ha preso una decisione formale, ha espresso un orientamento favorevole (10 su 10) al cosiddetto «Metodo 1» e ha previsto la nuova consultazione nel secondo trimestre 2027 [D, F148]. Restano aperti il ruolo del metodo di mercato negli acquisti volontari e il requisito di addizionalità, cioè che il contratto finanzi impianti che altrimenti non sarebbero costruiti [D, F148].
 
@@ -101,7 +109,7 @@ con fattore 192,6 (2024) e 199,6 (2025 preliminare) gCO2/kWh [D, F135]. Un GWh p
 | Base, 75 MW letti come prelievo | 329 GWh | 63.300-65.600 t | 0,11-0,12% | 0,10-0,11% |
 | Massimo | 1.889 GWh | 363.800-377.000 t | 0,65-0,67% | 0,60-0,62% |
 
-Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; F135, F145]. Minimo e massimo combinano tutti gli estremi: casi limite senza probabilità. L'ultima colonna è un'approssimazione ⟦DA CONFERMARE: A038⟧.[^c6-col-lombardia] Rispetto al totale nazionale di gas serra («poco più di 360» Mt) il caso base vale al più circa lo 0,024%, il massimo al più circa lo 0,10% [S, C6-quote; F146].[^c6-quota-italia]
+Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; F135, F145]. Minimo e massimo combinano tutti gli estremi: casi limite senza probabilità. L'ultima colonna è un'approssimazione ⟦DA CONFERMARE: A038⟧.[^c6-col-lombardia] Rispetto al totale nazionale di gas serra («poco più di 360» Mt) il caso base vale al più circa lo 0,024%, il massimo al più circa lo 0,10-0,11% [S, C6-quote; F146].[^c6-quota-italia]
 
 **Sensibilità.** Variando un parametro per volta rispetto al caso base, con i due fattori, l'utilizzo porta le emissioni tra circa 49.000 e 170.000 t, il carico IT tra 55.000 e 159.000 t, il PUE tra 70.000 e 101.000 t [S, C6-sensibilita; F135]. Come per l'energia nel capitolo 3, dimensione e utilizzo dell'impianto contano più dell'efficienza degli ausiliari; il passaggio dal fattore 2024 al 2025 sposta il risultato del 3,6% [S, su F135].
 
@@ -110,6 +118,10 @@ Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; F135, F145]. Min
 - Il caso base equivale a circa lo 0,7% della distanza tra le emissioni lombarde del 2023 e l'obiettivo PREAC 2030 [S, C6-PREAC; F145, F135]: un ordine di grandezza.[^c6-preac-quota]
 - In energia, il caso base è lo 0,68% del consumo elettrico lombardo del 2023 (0,23-2,99% nell'intervallo) [S, C6-energia-Lombardia; D via stampa, F147] ⟦DA CONFERMARE: A009⟧.
 - La previsione di Terna di 11 TWh di consumo dei data center italiani al 2030 [O, F003], con il fattore 2024-2025 invariato, darebbe circa 2,1-2,2 Mt di CO2: il 3,8-3,9% delle emissioni dell'elettricità italiana del 2024, pari a circa 26 siti come il caso base [S, C6-Terna-2030; F003, F135]. È un ordine di grandezza.[^c6-fattore-2030]
+
+![Figura 6.3. Emissioni elettriche per localizzazione del sito ipotetico e dei consumi dei data center previsti da Terna al 2030, in percentuale delle emissioni dell'elettricità italiana 2024 (56,4 Mt CO2). Intervalli tra fattore 2024 e 2025 preliminare; minimo e massimo sono casi limite senza probabilità. [S] (C6-quote, C6-Terna-2030) su dati [D] (F135) e previsione [O] (F003).](../grafici/cap6_quote.png)
+
+⟦DA CONFERMARE: A044⟧[^c6-fig63]
 
 **La grandezza di mercato, a parte.** Se il gestore non acquistasse garanzie d'origine né contratti, nel conto di mercato tutta l'energia prenderebbe il mix residuo: circa 179.000 t nel caso base, 61.000-794.000 t nell'intervallo [S, C6-mercato-quota-non-coperta; F151]. Come ipotesi di scenario [S] usiamo una copertura del 60% dell'energia con garanzie d'origine o autoproduzione rinnovabile: è la soglia minima che compare nelle modifiche regionali del 30 novembre 2026 [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c6-soglia-60] Con questa ipotesi il restante 40% varrebbe circa 72.000 t nel caso base [S, C6-mercato-quota-non-coperta; F151], più la quota attribuita all'energia coperta, che dipende dallo strumento e non calcoliamo.[^c6-fattore-coperta] Queste cifre non vanno confrontate con la colonna per localizzazione come se la differenza fosse CO2 evitata: sono due modi di attribuire le stesse emissioni di sistema ⟦DA CONFERMARE: A040⟧.[^c6-mix-anno]
 
@@ -135,7 +147,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 
 ### Quanto pesa un data center sul bilancio climatico
 
-**La tesi del peso contenuto, nella versione migliore.** Un singolo grande sito vale, nel caso base, circa lo 0,15% delle emissioni dell'elettricità italiana [S, C6-quote; F135], e nel 2024 circa metà della produzione elettrica italiana era rinnovabile (49,9%) [D, F135]. Le emissioni incorporate dell'edificio pesano poco sul ciclo di vita: la costruzione del data center varrebbe meno del 5% per le TPU di Google [O, F143],[^c6-google-ciclo] le fasi A1-A3 circa lo 0,6-0,7% su 60 anni nella tesi di Harvard [S, calcolo sulla scheda, F154].
+**La tesi del peso contenuto, nella versione migliore.** Un singolo grande sito vale, nel caso base, circa lo 0,15% delle emissioni dell'elettricità italiana [S, C6-quote; F135], e nel 2024 circa metà della produzione elettrica italiana era rinnovabile (49,9%) [D, F135]. Le emissioni incorporate dell'edificio pesano poco sul ciclo di vita: la costruzione del data center varrebbe meno del 5% per le TPU di Google [O, F143],[^c6-google-ciclo] le fasi A1-A3 circa lo 0,6-0,7% su 60 anni nella tesi di Harvard [S, C6-incorporate-edificio; F154].
 
 **La tesi del peso rilevante, nella versione migliore.** Non si tratta di un solo sito: la previsione di Terna al 2030 corrisponderebbe, a fattore costante, al 3,8-3,9% delle emissioni attuali dell'elettricità italiana [S, C6-Terna-2030; F003, F135]. La Lombardia deve ancora ridurre di circa 11,9 Mt CO2eq per l'obiettivo 2030 [S, C6-PREAC; F145], e un nuovo carico può rallentare la riduzione delle emissioni del sistema se la nuova produzione rinnovabile va in parte a coprirlo invece di sostituire le fonti fossili.[^c6-carico-qualitativo]
 
@@ -201,3 +213,6 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-google-ciclo]: Dati di prima parte dichiarati da Google, non verificati da terzi: per questo l'etichetta è [O].
 [^c6-carico-qualitativo]: L'argomento è qualitativo e la formulazione è una nostra ricostruzione: le fonti lette non lo quantificano.
 [^c6-serie-ispra]: La serie storica del rapporto ISPRA non è stata letta.
+[^c6-fig61]: La matrice riassume ciò che contengono le fonti lette, non ciò che esiste: «nessuna quantità» vuol dire non trovata. CO2 e CO2eq non sono sommabili tra le righe. Per il conto di mercato si calcola solo la quota non coperta da strumenti contrattuali, al mix residuo.
+[^c6-fig62]: Il fattore medio attribuisce al consumatore la media del sistema; il mix residuo vale solo per l'energia senza certificati nel conto di mercato. La distanza tra i punti non è una riduzione di emissioni. Il perimetro dei gas AIB non è verificato; nessuno dei due è un fattore marginale (A044).
+[^c6-fig63]: Fattore medio, non marginale; il fattore al 2030 non è noto e nel calcolo resta invariato. Il denominatore esclude le importazioni, mentre il fattore sul consumato le include. Il carico del massimo deriva da potenze di prelievo lette come IT ed è sovrastimato.

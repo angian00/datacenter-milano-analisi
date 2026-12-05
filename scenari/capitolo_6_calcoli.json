@@ -409,7 +409,7 @@
     {
       "id": "C6-incorporate-edificio",
       "descrizione": "Incorporate dell'edificio (A1-A3, F154) espresse in anni di emissioni elettriche per localizzazione del caso base",
-      "formula": "anni = A1A3 [tCO2e/MW] / (CO2_base [t/anno] / carico_IT_base [MW])",
+      "formula": "anni = A1A3 [tCO2e/MW] / (CO2_base [t/anno] / carico_IT_base [MW]); quota sul ciclo di vita [%] = A1A3 / totale 60 anni con energia operativa (F154, p. 58) x 100",
       "fonti": [
         "F154",
         "F135"
@@ -431,6 +431,10 @@
         "A1A3_sito_base_t_CO2eq": [
           4650,
           11550
+        ],
+        "A1A3_quota_ciclo_60anni_pct": [
+          0.63,
+          0.7
         ]
       }
     },
