@@ -52,6 +52,8 @@ Le cifre di agosto 2026 sono quelle che la stampa attribuisce a Terna.[^c3-terna
 
 **Quanto avanzate.** A maggio 2025, dei circa 44 GW, 6,8 erano solo richiesti, 24,2 avevano una soluzione di connessione definita, 11,9 un progetto approvato e circa 0,8 un contratto firmato [D, F002]: quest'ultimo gruppo è meno del 2% del totale [S, C06]. A fine 2024 risultavano 0,6 GW in realizzazione e 170 MW in esercizio [D, F012]. Per la sola Lombardia, a novembre 2026 la stampa riporta, su dati Terna, 9 GW con il corrispettivo di progettazione accettato, 1,6 GW vicini alla connessione finale e 14 grandi data center in esercizio, sotto 1 GW complessivo; scrive inoltre che nei periodi di picco la regione riesce oggi a garantire al massimo 15 GW [stampa, F007].[^c3-15gw]
 
+![Figura 3.1. Richieste di connessione di data center in Italia per stadio della pratica, maggio 2025, GW su circa 44 GW totali; il contratto firmato è meno del 2% del totale. [D, F002; S sulla quota].](../grafici/cap3_connessioni.png)
+
 **Che cosa non sono.** Le richieste non sono consumi, né impianti autorizzati. Terna stessa definisce «non realistici» i valori complessivi, senza indicare quale quota lo sia [O, F002]. Un calcolo limite aiuta a vedere la distanza: 44 GW prelevati senza interruzione per un anno farebbero circa 385 TWh [S, C02], più dell'intero fabbisogno italiano del 2024. Non è uno scenario: mostra che potenza richiesta, potenza realizzata ed energia consumata vanno tenute separate.
 
 **Perché contano comunque.** La rete va dimensionata e programmata anche in base alle domande di connessione. Terna indica che ogni 10 GW di data center corrisponderebbero a circa il 20-25% in più del carico nazionale [O, F002].[^c3-quale-carico] 10 GW sono circa il 17% della punta di domanda del mese di luglio 2026, 57,94 GW [S, C15, su F023], e circa il 28% del carico medio del 2024 [S, C16]. Secondo la stampa, in audizione regionale Terna ha anche osservato che i data center non prelevano subito tutta la potenza richiesta [O, F007]. Lo stesso articolo, con parole del giornalista, afferma che per accogliere i 48,6 GW bisognerebbe «quadruplicare la capacità» [stampa, F007];[^c3-quadruplicare] rispetto ai 15 GW citati sopra, 48,6 GW sono circa 3,2 volte [S, C20].
@@ -78,7 +80,7 @@ Tre avvertenze. Primo, il **carico**: le taglie di Terna sono potenze in preliev
 
 ### I risultati
 
-![Consumo annuo di un sito in tre scenari](../grafici/energia_scenari.png)
+![Figura 3.2. Consumo elettrico annuo di un sito ipotetico in tre scenari, GWh per anno. Minimo e massimo combinano tutti gli estremi e non hanno una probabilità associata. [S], parametri da F002, F012, F019, F010, F005.](../grafici/cap3_scenari.png)
 
 | Scenario [S] | Energia annua | Quota del fabbisogno 2024 | Potenza media | Prelievo a pieno carico |
 |---|---|---|---|---|
@@ -86,7 +88,7 @@ Tre avvertenze. Primo, il **carico**: le taglie di Terna sono potenze in preliev
 | Base | 427 GWh | 0,14% | 49 MW | 98 MW |
 | Massimo | 1.889 GWh | 0,61% | 216 MW | 216 MW |
 
-Minimo e massimo combinano tutti gli estremi insieme: sono casi limite, senza una probabilità associata.[^c3-arrotondamento]
+Minimo e massimo combinano tutti gli estremi insieme: sono casi limite, senza una probabilità associata.
 
 Con altri denominatori [S]:
 
@@ -94,11 +96,20 @@ Con altri denominatori [S]:
 - vale circa il 3,9% degli 11 TWh previsti per tutti i data center italiani nel 2030 [C08]: circa 26 siti così esaurirebbero quella previsione [C09];
 - il suo prelievo a pieno carico, 98 MW, è lo 0,17% della punta di domanda di luglio 2026 (intervallo 0,09-0,37%) [S, su F023].[^c3-punta-luglio]
 
+**Tabella 3.1.** Il sito ipotetico rispetto a quattro denominatori nazionali, in percentuale del denominatore [S]. Le prime tre righe confrontano energie annue, l'ultima potenze.
+
+| Denominatore | Minimo | Base | Massimo |
+|---|---|---|---|
+| Fabbisogno elettrico 2024, circa 312 TWh [D, F003] | 0,05% | 0,14% | 0,61% |
+| Fabbisogno previsto 2030, 362 TWh [O, F003] | 0,04% | 0,12% | 0,52% |
+| Consumo previsto 2030 di tutti i data center, 11 TWh [O, F003] | 1,3% | 3,9% | 17,2% |
+| Punta di domanda di luglio 2026, 57,94 GW [F023], contro il prelievo a pieno carico del sito | 0,09% | 0,17% | 0,37% |
+
 Lo stesso numero si presta a due letture, entrambe corrette: un singolo sito è una frazione piccola del sistema nazionale; poche decine di siti di questa taglia hanno un peso pari alla previsione per l'intero settore. E nessuna delle due dice se il nodo di rete a cui il sito si collega possa reggerlo: per questo servono dati locali. Non abbiamo un denominatore verificato per i consumi elettrici di Milano o della Lombardia, quindi non facciamo confronti a quella scala; il denominatore scelto per il libro è la Lombardia, e il dato primario è ancora da trovare ⟦DA CONFERMARE: A009⟧.
 
 ### Che cosa sposta il risultato
 
-![Analisi di sensibilità](../grafici/energia_sensibilita.png)
+![Figura 3.3. Consumo annuo del sito ipotetico al variare di un parametro per volta, GWh per anno; la linea indica il caso base, 427 GWh. [S], parametri da F002, F012, F019, F010, F005.](../grafici/cap3_sensibilita.png)
 
 Cambiando un parametro per volta rispetto al base [S]:
 
@@ -181,7 +192,6 @@ Alcune di queste lacune potrebbero essere colmate con fonti pubbliche non ancora
 [^c3-polimi-comunicato]: Si tratta di un comunicato universitario, non di uno studio sottoposto a revisione.
 [^c3-lbnl-utilizzo]: Il valore non è una misura, non è italiano e il rapporto non definisce con precisione il denominatore.
 [^c3-uptime]: Gli operatori partecipano su base volontaria e i valori sono autodichiarati.
-[^c3-arrotondamento]: Il grafico arrotonda il minimo a 144 GWh (il valore calcolato è 144,5).
 [^c3-punta-luglio]: Il denominatore è la punta di luglio 2026, non necessariamente la punta annuale.
 [^c3-linee-giunta]: Il testo ne prevede l'approvazione con delibera di Giunta; non abbiamo verificato se sia avvenuta.
 [^c3-burl]: Il contenuto è riferito dalla stampa: il testo pubblicato sul Bollettino ufficiale non è stato verificato.

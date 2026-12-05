@@ -1,0 +1,5 @@
+parametro,basso_GWh,base_GWh,alto_GWh,tipo
+fattore_utilizzo,256.2,427.1,854.1,S
+carico_it_mw,284.7,427.1,797.2,S
+pue,361.4,427.1,505.9,S
+lettura_potenza,328.5,427.1,427.1,S

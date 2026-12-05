@@ -1,0 +1,4 @@
+scenario,carico_it_mw,fattore_utilizzo,pue,energia_GWh,tipo
+min,50,0.3,1.1,144.5,S
+base,75,0.5,1.3,427.1,S
+max,140,1.0,1.54,1888.7,S

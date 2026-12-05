@@ -205,7 +205,7 @@ def main():
              "unita": "GWh/anno", "quota_pct": round(100 * r["energia_totale_GWh"] / previsione_2030, 3), "fonti": "F003"},
             {"scenario": s, "confronto": "consumo data center Italia previsto 2030 (Terna)", "denominatore": terna,
              "unita": "GWh/anno", "quota_pct": round(100 * r["energia_totale_GWh"] / terna, 2), "fonti": "F003"},
-            {"scenario": s, "confronto": "picco di carico nazionale (prelievo max del sito)", "denominatore": picco,
+            {"scenario": s, "confronto": "punta di domanda di luglio 2026 (prelievo max del sito)", "denominatore": picco,
              "unita": "MW", "quota_pct": round(100 * r["prelievo_max_MW"] / picco, 3), "fonti": "F023"},
         ]
 
