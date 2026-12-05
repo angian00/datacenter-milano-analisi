@@ -12,7 +12,7 @@ Ogni affermazione che contiene una cifra, e ogni giudizio che non è nostro, por
 - **[O via stampa]** Posizione o cifra attribuita a un attore da un articolo di giornale.
 - **[S]** Stima, calcolo o deduzione nostra. Quando c'è un calcolo, l'etichetta porta il suo codice (per esempio C11-griglia): formula e parametri sono nel materiale che accompagna il libro.
 
-Le fonti sono in nota a piè di pagina, con ente, titolo e data; l'elenco completo, con indirizzo e tipo di fonte, è alla fine di ogni capitolo. Nelle note «ibid.» rimanda alla fonte della nota precedente.
+Le fonti sono in nota a piè di pagina, con ente, titolo e data; l'elenco completo, con indirizzo e tipo di fonte, è alla fine di ogni capitolo. Nelle note «ibid.» rimanda alla fonte della nota precedente. Nelle tabelle, e dove il testo nomina una fonte, compare il suo codice (per esempio F091): rimanda alla stessa voce dell'elenco di fine capitolo.
 
 ## Le note
 
