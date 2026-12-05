@@ -68,12 +68,6 @@ Che cosa manca: definizioni di potenza IT, potenza totale della struttura, poten
 
 Ipotesi usata nel testo: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
 
-**A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali.** Capitolo 1.
-
-Che cosa manca: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in report/capitolo_1/controllo_cifre.md.
-
-Ipotesi usata nel testo: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
-
 **A019 · Dati primari su adozione del cloud e dell'IA, e previsioni italiane oltre il comunicato.** Capitoli 2, 12.
 
 Che cosa manca: tabella Eurostat sul cloud 2025 (oggi solo F074, secondaria; la pagina Eurostat rimanda a un indirizzo di cortesia, non seguito); valore italiano sull'IA nella base Eurostat; rapporto BCG completo (F079) e proiezioni dell'Osservatorio Data Center del Politecnico di Milano come fonte diretta.
