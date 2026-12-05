@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C10.3a completato: capitolo 9 allineato al dataset a 33 righe)
+Ultimo aggiornamento: 2026-12-05 (C10.3 completato: bozza del capitolo 10)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 07:04 (blocco C10.3)
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -77,7 +77,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C10.1 (2026-12-05): dataset aggiornato (P001, P002 ora «istanza», P006, P007, P009) e piano in `report/capitolo_10/piano.md`. 0 fonti nuove, nessun sotto-agente (coordinatore claude-sonnet-5-5).
 - [x] C10.2 (2026-12-05): dataset a 33 righe (P028-P033 da schede esistenti; aggiornate P003-P007, P017, P021), fonti F204, F205, F207, F208, F210-F212 (F206 e F209 eliminati: duplicati di F013 e F195); stato di P003-P005 non trovato. Sotto-agenti: haiku (estrazione e tre ricerche), opus (controllo del dataset, 9 correzioni applicate). Dataset congelato.
 - [x] C10.3a (2026-12-05): capitolo 9, `calcoli_capitolo_9.py`, `figure_cap9.py`, `dati/cap9_*.csv` e sintesi allineati al dataset (27 righe lombarde: 8 annunci, 8 istanze, 7 non verificate, 3 ipotesi, 1 cantiere; MI 13, LO 5, MI+LO 2, PV 4, BS 3); aggiornato il riquadro Cederna con F208; note sulle possibili sovrapposizioni. Controllo `opus`: correzioni applicate. Per la revisione: `report/capitolo_9/confronto.md` conserva i conteggi vecchi (documento di lavoro); le posizioni su Segrate (F189) non sono nel §9.5; la didascalia 9.3 dice totale 26,25 e le province sommano 26,26 (già spiegato nel testo).
-- **Prossimo: blocco C10.3** (bozza del capitolo 10, piano in `report/capitolo_10/piano.md`, sotto-agente `opus`). Poi C10.4 (chiude A012), VIS-10.
+- [x] C10.3 (2026-12-05): bozza `report/capitolo_10/capitolo_10.md` (circa 2.870 parole di testo, 8 tabelle, 25 note, tutte le righe P001-P033; sotto-agente `opus`); calcoli [S] in `scripts/calcoli_capitolo_10.py` e `scenari/capitolo_10_calcoli.json`; nessuna fonte né voce nuova.
+- **Prossimo: blocco C10.4** (controllo cifre e revisione del capitolo 10 con due sotto-agenti `opus` in sequenza; chiude A012; poi riepilogo di fine capitolo all'utente), poi VIS-10. Da controllare: (1) P019, i 2 miliardi vengono da una consigliera di opposizione ma stanno in «investimento dichiarato»; (2) P023, «autorizzazione da ottenere» nel dataset contro «stato non verificato» nella scheda F038; (3) la scheda F204 rimanda a F206, eliminata; (4) capitolo 9: ordine dei codici [F026, F027, F028] presso i MWt e i 64 MWt di MIL03 dati come [O] (nel dataset prova D); (5) scheda F025, Gonnesa «fino a 30 MW»; (6) gli 11 legami tra righe (provato solo P024/P014); fonte ed etichetta di Trino 2027/2028; elenco dei programmi in F025 (A014); definizione di investimento (A046); il confronto aggiunto tra MW IT e potenza installata [F091] nei calcoli.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -181,6 +182,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 04:07 (VIS-7): fetch e push riusciti. Un sotto-agente richiesto con `opus` (dichiara claude-opus-5-5; non verificabile dal coordinatore), circa 90k token, 8 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. Validatore della palette non rieseguito.
 - [x] 2026-12-05 04:37 (VIS-8): fetch e push riusciti. Un sotto-agente richiesto con `opus` (modello effettivo non verificabile dal coordinatore), circa 72k token, 3 chiamate strumento. Skill `dataviz` caricata, palette V2 riusata (validatore non rieseguito). 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 05:05 (VIS-9): fetch e push del marcatore riusciti. Un sotto-agente richiesto con `opus` (modello effettivo non verificabile dal coordinatore), circa 78k token, 4 chiamate strumento. Skill `dataviz` caricata, palette V2 riusata (validatore non rieseguito). Un comando del coordinatore è andato in timeout (redirezione in attesa di input), senza effetti sul capitolo. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
+- [x] 2026-12-05 07:09 (C10.3): repo già nel workspace, riallineato con `git checkout -B main origin/main`, push del marcatore riuscito. Un sotto-agente `general-purpose` richiesto con `opus` (modello effettivo non verificabile dal coordinatore); circa 143k token, 21 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifacts).
 
 ## Note
 

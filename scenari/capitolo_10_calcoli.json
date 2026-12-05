@@ -1,0 +1,298 @@
+{
+ "capitolo": 10,
+ "generato_da": "scripts/calcoli_capitolo_10.py",
+ "calcoli": [
+  {
+   "id": "C10-righe-totali",
+   "descrizione": "Righe della rassegna, programmi multi-sito e singoli progetti",
+   "formula": "conteggio delle righe; programmi = P013-P016",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Righe, non siti: programmi e siti si sovrappongono.",
+   "risultati": {
+    "righe": 33,
+    "programmi": 4,
+    "altre_righe": 29
+   }
+  },
+  {
+   "id": "C10-stato-regione",
+   "descrizione": "Righe per stato e per regione",
+   "formula": "conteggio per coppia (stato, regione)",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Lo stato e'e quello attestato dalla fonte alla data indicata, spesso dalla sola stampa.",
+   "risultati": {
+    "per_regione": {
+     "Lombardia": 27,
+     "Piemonte": 2,
+     "Puglia": 3,
+     "Sardegna": 1
+    },
+    "per_stato": {
+     "annuncio": 14,
+     "in costruzione": 1,
+     "ipotesi": 3,
+     "istanza": 8,
+     "non verificato": 7
+    },
+    "per_stato_lombardia": {
+     "annuncio": 8,
+     "in costruzione": 1,
+     "ipotesi": 3,
+     "istanza": 8,
+     "non verificato": 7
+    },
+    "per_stato_altre_regioni": {
+     "annuncio": 6
+    }
+   }
+  },
+  {
+   "id": "C10-province",
+   "descrizione": "Righe lombarde per provincia (campo provincia del dataset)",
+   "formula": "conteggio per valore del campo provincia",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Due programmi sono registrati tra Milano e Lodi (MI; LO). I comuni lombardi non milanesi senza righe non sono progetti assenti.",
+   "risultati": {
+    "per_provincia_lombardia": {
+     "BS": 3,
+     "LO": 5,
+     "MI": 13,
+     "MI; LO": 2,
+     "PV": 4
+    },
+    "lombardia_in_MI_LO_PV": 24,
+    "per_provincia_altre_regioni": {
+     "BA": 1,
+     "BR": 1,
+     "SU": 1,
+     "TO": 1,
+     "VC": 1,
+     "non verificato": 1
+    }
+   }
+  },
+  {
+   "id": "C10-prova",
+   "descrizione": "Righe per tipo di prova (campo prova)",
+   "formula": "conteggio per valore del campo prova",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "D = fonte primaria letta (puo' essere una dichiarazione del proponente); D (solo titolo) = solo il titolo della pagina del procedimento.",
+   "risultati": {
+    "per_prova": {
+     "D": 11,
+     "D (dichiarazione operatore)": 1,
+     "D (solo titolo)": 3,
+     "D via stampa": 16,
+     "non verificato (lettera)": 1,
+     "non verificato (stampa non riletta)": 1
+    },
+    "per_prova_lombardia": {
+     "D": 9,
+     "D (dichiarazione operatore)": 1,
+     "D (solo titolo)": 3,
+     "D via stampa": 13,
+     "non verificato (lettera)": 1
+    }
+   }
+  },
+  {
+   "id": "C10-completezza",
+   "descrizione": "Righe con un valore diverso da \"non verificato\", per campo",
+   "formula": "conteggio delle righe con campo valorizzato",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Un valore presente non e' un valore verificato su atti: vedi il campo prova e le note.",
+   "risultati": {
+    "proponente": {
+     "righe_con_valore": 27,
+     "su": 33
+    },
+    "potenza IT": {
+     "righe_con_valore": 2,
+     "su": 33
+    },
+    "potenza di prelievo": {
+     "righe_con_valore": 0,
+     "su": 33
+    },
+    "altra grandezza di potenza": {
+     "righe_con_valore": 17,
+     "su": 33
+    },
+    "investimento dichiarato": {
+     "righe_con_valore": 11,
+     "su": 33
+    },
+    "stato": {
+     "righe_con_valore": 26,
+     "su": 33
+    },
+    "data dello stato": {
+     "righe_con_valore": 23,
+     "su": 33
+    },
+    "posizioni di enti locali": {
+     "righe_con_valore": 15,
+     "su": 33
+    },
+    "posizioni di comitati e altri": {
+     "righe_con_valore": 11,
+     "su": 33
+    }
+   }
+  },
+  {
+   "id": "C10-grandezze-potenza",
+   "descrizione": "Righe per grandezza di potenza registrata",
+   "formula": "classificazione per definizione della colonna potenza_altra_definizione (\"termic\" = MWt dei gruppi di emergenza)",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Grandezze diverse: non si sommano ne' si convertono. P023 ha sia una potenza IT sia una potenza totale di sito.",
+   "risultati": {
+    "potenza_IT": [
+     "P023",
+     "P024"
+    ],
+    "MWt_gruppi_emergenza": [
+     "P002",
+     "P003",
+     "P004",
+     "P005",
+     "P031"
+    ],
+    "MW_altra_o_non_definita": [
+     "P001",
+     "P017",
+     "P018",
+     "P019",
+     "P020",
+     "P021",
+     "P022",
+     "P023",
+     "P025",
+     "P026",
+     "P028",
+     "P030"
+    ],
+    "nessuna_potenza": [
+     "P006",
+     "P007",
+     "P008",
+     "P009",
+     "P010",
+     "P011",
+     "P012",
+     "P013",
+     "P014",
+     "P015",
+     "P016",
+     "P027",
+     "P029",
+     "P032",
+     "P033"
+    ],
+    "n_MWt": 5,
+    "n_altra": 12,
+    "n_nessuna": 15
+   }
+  },
+  {
+   "id": "C10-investimenti",
+   "descrizione": "Righe con investimento dichiarato, programmi e siti",
+   "formula": "conteggio; nessuna somma",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Gli importi non si sommano: i programmi possono includere siti con una riga propria (P014/P024, P014/P009, P015/P019).",
+   "risultati": {
+    "programmi": [
+     "P013",
+     "P014",
+     "P015",
+     "P016"
+    ],
+    "altre_righe": [
+     "P001",
+     "P009",
+     "P017",
+     "P019",
+     "P020",
+     "P023",
+     "P024"
+    ]
+   }
+  },
+  {
+   "id": "C10-date",
+   "descrizione": "Date dello stato: estremi e distribuzione per anno",
+   "formula": "minimo, massimo, conteggio per anno del campo data_stato",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "La data e' quella a cui la fonte attesta lo stato (spesso la data dell'articolo), non la data dell'atto.",
+   "risultati": {
+    "righe_con_data": 23,
+    "prima": "2023-02-20",
+    "ultima": "2026-11-26",
+    "per_anno": {
+     "2023": 1,
+     "2024": 1,
+     "2025": 5,
+     "2026": 16
+    },
+    "righe_2026_da_settembre": 7
+   }
+  },
+  {
+   "id": "C10-sovrapposizioni",
+   "descrizione": "Coppie di righe con possibile sovrapposizione segnalata nel dataset",
+   "formula": "elenco dalle note del dataset e da dati/LEGGIMI_progetti.md",
+   "fonti": [
+    "dati/progetti_data_center.csv"
+   ],
+   "avvertenze": "Nessuna sovrapposizione e' provata su atti, salvo P024 dichiarata parte di P014 dall'operatore e dal decreto (sigla MXP2).",
+   "risultati": {
+    "coppie": [
+     "P024/P014",
+     "P009/P014",
+     "P027/P013",
+     "P028/P013",
+     "P010/P015",
+     "P019/P015",
+     "P032/P016",
+     "P005/P029",
+     "P005/P030",
+     "P001/P002",
+     "P008/P009"
+    ],
+    "n": 11
+   }
+  },
+  {
+   "id": "C10-IT-su-installato",
+   "descrizione": "Potenze IT dichiarate dagli operatori rispetto alla potenza IT installata (F091, fine 2025)",
+   "formula": "q [%] = 100 * MW IT dichiarati / MW IT installati (414 per Milano, 609 per l'Italia)",
+   "fonti": [
+    "F049",
+    "F051",
+    "F091"
+   ],
+   "avvertenze": "Ordine di grandezza, non crescita: le potenze dichiarate sono di progetto (esercizio non verificato), 414 MW IT e' una ricostruzione (A017); il perimetro di \"Milano\" in F091 non e' precisato. Fonti: F049, F051, F091.",
+   "risultati": {
+    "P024_32_su_414_pct": 7.7,
+    "MXP1_MXP2_96_su_414_pct": 23.2,
+    "P023_30_su_609_pct": 4.9
+   }
+  }
+ ]
+}
