@@ -671,3 +671,11 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Serve: (1) nel §11.10 la lettura «di rischio» sui consumi non cita attori, quella «gestibile» ne cita due: cercare una posizione [O] nei capitoli precedenti? (2) le posizioni riportate dalla stampa vanno sempre etichettate «[O via stampa]»? (3) togliere il paragrafo iniziale «Bozza del...» nella versione finale?
 - Assunzione provvisoria: testo invariato su tutti e tre i punti; in C11.6 l'agente può chiudere il punto 1 se una posizione già schedata esiste nei capitoli precedenti, senza fonti nuove.
 - Esito (C11.6, 2026-12-05): punto 1 chiuso: aggiunta in §11.10 la posizione di un comitato sui consumi (F016, già usata nel §3.7), con nota. Restano all'utente i punti 2 e 3, inviati nel riepilogo di chiusura.
+
+### A069 · Scelte editoriali del capitolo 12
+- Capitoli: 12 (punti 3-5: anche 11 e gli altri capitoli)
+- Tipo: non bloccante
+- Chi: umano (l'agente porta le domande nel riepilogo di chiusura, C12.4)
+- Stato: umano
+- Serve: (1) cinque righe della Tabella 12.2 hanno condizioni «regge se» ricavate dal capitolo 12, non formulate dai capitoli di origine: tenerle come [S] o scrivere «non formulate dal capitolo»? (2) le 15 note che rinviano ad A068 descrivono divergenze interne: toglierle dopo l'allineamento? (3) allineare apertura e §11.10 del capitolo 11 («Il singolo sito pesa poco») alla formulazione con le quote del §12.8? (4) usare ovunque «via stampa» e «via fonte secondaria»? (5) togliere da tutti i capitoli la riga «Bozza del...» (vedi A067, punto 3)?
+- Assunzione provvisoria: (1) restano [S] con nota `c12-condizioni-ricavate`; (2) restano finché A068 è aperta; (3), (4), (5) si applicano in assemblaggio come indicato in `report/capitolo_12/revisione.md`.

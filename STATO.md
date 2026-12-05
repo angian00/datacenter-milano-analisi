@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C12.2: bozza del capitolo 12)
+Ultimo aggiornamento: 2026-12-05 (C12.3: controllo cifre e revisione del capitolo 12)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 12:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -88,7 +88,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C11.6 (2026-12-05): chiusura del capitolo 11; punto 1 di A067 chiuso (posizione di un comitato, F016, in §11.10 con nota c11-comitato); riepilogo di fine capitolo inviato. CAPITOLO 11 CHIUSO, con marcatori aperti (non bloccanti).
 - [x] C12.1 (2026-12-05): piano in `report/capitolo_12/piano.md` (domande, matrice dei risultati, tesi opposte, incoerenze tra capitoli, VIS-12).
 - [x] C12.2 (2026-12-05): bozza `report/capitolo_12/capitolo_12.md` (sotto-agente `opus`): struttura 12.1-12.8, Tabella 12.2 in due parti, 14 note, circa 5.750 parole nel file (corpo circa 4.650 contro 4.050 indicative; A063). Controllo: nessun marcatore sconosciuto o risolto, note allineate. Nessuna fonte né voce nuova.
-- **Prossimo: blocco C12.3** (controllo cifre e revisione, due sotto-agenti `opus` in sequenza; uscite `controllo_cifre.md` e `revisione.md`). Da guardare: (1) tre condizioni della Tabella 12.2 riformulate (calore, gruppi diesel B, valutazione A); (2) l'ordine delle lacune in §12.6 è un giudizio [S]; (3) A006 aggiunto sulla punta anche dove i capp. 3 e 9 non lo mettono; (4) marcatore A068 nel corpo di §12.1 e testo interno nel libro; (5) divergenze dal piano risolte a favore dell'origine: C10-completezza (non C10-grandezze-potenza) per le righe con potenza, 25,4 mld [D via stampa, F156], soglie 500 kW nel cap. 8 §8.2, 1.931 m², 95,38 GW [O, F006]; (6) il giudizio «pesa poco» in §12.8 punto 4 (nessun verdetto). Poi VIS-12, C12.4 (chiusura); quindi assemblaggio.
+- [x] C12.3 (2026-12-05): controllo cifre (`report/capitolo_12/controllo_cifre.md`, quattro correzioni) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; Tabella 12.2 corretta, criterio dell'ordine delle lacune dichiarato, «pesa poco» sostituito con le quote; 108 marcatori, 18 note; nessuna fonte nuova; voce A069 (scelte editoriali, non bloccante).
+- **Prossimo: blocco VIS-12** (specifiche in `report/capitolo_12/piano.md` e `CLAUDE.md`: almeno due elementi visuali, nessun numero nuovo; contare le tabelle già presenti). Poi C12.4 (chiusura, con riepilogo all'utente e domande di A069); quindi assemblaggio (considerare A068 e A069).
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -203,6 +204,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 - [x] 2026-12-05 07:34 (C10.4): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (modello effettivo non verificabile dal coordinatore); circa 319k token, 76 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifacts).
 - [x] 2026-12-05 08:34 (C11.1): repo già nel workspace, push del marcatore riuscito. Un sotto-agente richiesto con `opus` e tre con `haiku` (uno dichiara Haiku 5.5; non verificabile dal coordinatore). Nessun WebFetch respinto dai permessi; clok.uclan.ac.uk bloccato da anti-bot. Un sotto-agente ha letto F216-F217 su arera.it (senza www), mentre www.arera.it è «da approvare».
+- [x] 2026-12-05 12:34 (C12.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 332k token, 84 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifact).
 
 ## Note
 
