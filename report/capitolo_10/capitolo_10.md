@@ -198,7 +198,7 @@ Messo accanto alle altre righe, il caso ha tre caratteristiche. È l'unica riga 
 
 Per singolo progetto le fonti lette dicono poco. Nessuna riga ha un fabbisogno idrico dichiarato in un atto ⟦DA CONFERMARE: A031⟧; le citazioni sull'acqua sono contestazioni di comitati e cittadini, per esempio a Travagliato [O via stampa, F048] e a Gonnesa [O via stampa, F038]. Sul recupero di calore ci sono dichiarazioni: Noovle presenta per Rozzano la cessione di calore al teleriscaldamento [O, F190], il ministero cita il recupero di calore per il programma Equinix [O via stampa, F039] ⟦DA CONFERMARE: A034⟧. Sui gruppi di emergenza la rassegna ha le potenze termiche di cinque procedimenti e, per Apto, il numero di 160 gruppi secondo la stampa [D via stampa, F191]; ore di funzionamento ed emissioni annue autorizzate non sono note per nessun sito ⟦DA CONFERMARE: A039⟧.
 
-Anche i tempi effettivi delle procedure non si ricavano: per MIL03 il documento più recente letto è del 2023, per Rho e Pero del 2024, e l'esito non è verificato in nessuno dei due casi ⟦DA CONFERMARE: A027⟧.
+Anche i tempi effettivi delle procedure non si ricavano: per MIL03 il documento più recente letto è del 2023, per Rho e Pero del 2024, e l'esito non è verificato in nessuno dei due casi.
 
 ## 10.9 Le tesi a confronto
 

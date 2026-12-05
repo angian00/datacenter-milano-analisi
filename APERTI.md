@@ -283,23 +283,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
 - Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
 
-### A026 · VIA statale e procedimento unico regionale tra 150 e 300 MWt
-- Capitoli: 8
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: come si coordinano la VIA statale (oltre 150 MWt, F099) e il procedimento unico con AIA regionale (50-300 MWt, F013, F043).
-- Assunzione provvisoria: segnalare il punto come non chiarito dalle fonti lette.
-- Aggiornamento (C8.4): il punto va esteso a 50-300 MWt: secondo F099 anche la verifica di assoggettabilità (50-150 MWt) è di competenza statale.
-
-### A027 · Durate effettive dei procedimenti unici
-- Capitoli: 8, 10
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: dati su tempi effettivi di autorizzazione, da confrontare con i termini di legge.
-- Assunzione provvisoria: riportare solo i termini normativi, dichiarando che le durate effettive non sono note.
-
 ### A044 · Fattore di emissione marginale per l'Italia
 - Capitoli: 6, 11
 - Tipo: non bloccante
@@ -447,6 +430,25 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A027 · Durate effettive dei procedimenti unici
+- Capitoli: 8, 10
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: dati su tempi effettivi di autorizzazione, da confrontare con i termini di legge.
+- Assunzione provvisoria: riportare solo i termini normativi, dichiarando che le durate effettive non sono note.
+- Esito (2026-12-05, interattivo): il dato non esiste ancora. Il procedimento unico (art. 8 DL 21/2026) è in vigore da febbraio 2026; la pagina regionale F013 ha la tabella dei procedimenti in corso con data di avvio, ma nella versione letta non mostra righe né date di conclusione. Il libro dice già che le durate non sono note: marcatori tolti, aggiunta nota nel capitolo 8. Da riaprire quando ci saranno procedimenti conclusi.
+
+### A026 · VIA statale e procedimento unico regionale tra 150 e 300 MWt
+- Capitoli: 8
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: come si coordinano la VIA statale (oltre 150 MWt, F099) e il procedimento unico con AIA regionale (50-300 MWt, F013, F043).
+- Assunzione provvisoria: segnalare il punto come non chiarito dalle fonti lette.
+- Aggiornamento (C8.4): il punto va esteso a 50-300 MWt: secondo F099 anche la verifica di assoggettabilità (50-150 MWt) è di competenza statale.
+- Esito (2026-12-05, interattivo): le linee di indirizzo approvate con DGR XII/6646 [F225] riassumono le competenze per soglia di potenza termica dei gruppi elettrogeni: 50-150 MWt AIA e procedimento unico regionali, verifica di assoggettabilità a VIA del MASE; 150-300 MWt AIA regionale, VIA del MASE; oltre 300 MWt AIA statale. L'AIA determina l'autorità competente per l'intero procedimento; la documentazione VIA va trasmessa contestualmente sulla piattaforma del MASE; termini di VIA dimezzati (art. 8, c. 4, DL 21/2026, F055). Sotto 50 MWt il procedimento unico non si applica. Capitoli 8 e 12 aggiornati.
 
 ### A014 · Atti sui programmi strategici (Vantage e altri)
 - Capitoli: 10

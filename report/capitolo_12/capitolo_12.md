@@ -80,7 +80,7 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Dato.* Il procedimento unico nazionale dura al massimo dieci mesi [D, F055]. AIA e VIA usano soglie in MWt dei gruppi elettrogeni: 50-150 MWt verifica di assoggettabilità, oltre 150 MWt VIA statale [D, F099] ⟦DA CONFERMARE: A025⟧; AIA regionale tra 50 e 300 MWt, statale oltre [D, F013, F043]. La delibera ARERA 12/2026 sulla modulazione dei prelievi è sperimentale e non nomina i data center [D, F107]. La Giunta lombarda ha approvato il 3 agosto 2026 le delibere XII/6645 e XII/6646, quest'ultima con le linee di indirizzo per i procedimenti unici [D, F013, F225].[^c12-linee]
 - *Dato via fonte secondaria o stampa.* Le modifiche alla legge regionale del 30 novembre 2026, con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧.
 - *Opinione.* Terna propone connessioni «in overbooking» riservate ai progetti maturi [O, F105]; IDA corrispettivi e garanzie proporzionati ai MW [O, F106].
-- *Non si sa.* Durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧; il rapporto tra procedimento unico e VIA tra 150 e 300 MWt ⟦DA CONFERMARE: A026⟧; i testi ufficiali.
+- *Non si sa.* Durate effettive dei procedimenti; i testi ufficiali.
 
 **Milano, progetti e Cederna** (cap. 2 §2.7; cap. 9; cap. 10).
 - *Dato.* Nella Città metropolitana sono attivi 33 data center su 49 lombardi [D via fonte secondaria, F018];[^c12-f018] Milano ha 414 MW IT, il 68% del nazionale [D, F091] ⟦DA CONFERMARE: A017⟧; a maggio 2025 l'area di Milano valeva 12,93 GW di richieste [D, F002].
@@ -134,7 +134,7 @@ La Tabella 12.2 le riunisce. La colonna «regge se» riprende le condizioni indi
 | Gruppi diesel | A: uso limitato a prove ed emergenze, con limiti di ore e catalizzatori. B: rischio locale cumulato; alternative con fotovoltaico e accumulo | A: le ore effettive restano entro quelle dichiarate. B: le ore effettive superano quelle dichiarate, o più siti vicini sommano le emissioni. Oggi le ore non sono fissate da atti letti e le alternative non sono valutate | ore autorizzate ed effettive per sito (A039) | 6 §6.9 |
 | Lavoro | A: cantiere lungo e filiera. B: bassa intensità di lavoro | A: gli effetti causali osservati nelle contee metropolitane statunitensi valgono anche in Italia (non verificato); conta anche il cantiere. B: conta il lavoro diretto in esercizio, con capitale per addetto alto | addetti per sito e fase da atti; spesa locale (A047, A051) | 7 §7.9 |
 | Incentivi | A: attrarre investimenti contendibili. B: trasferimento ai privati | A: localizzazione contendibile tra Paesi. B: saldo fiscale negativo (misurato solo in Virginia) | valore delle agevolazioni italiane (A052) | 7 §7.9 |
-| Regole | A: semplificare con tempi certi. B: regole più strette | A: i tempi certi sono rispettati (durate non note). B: gli effetti cumulativi non sono valutati | durate effettive; rapporto con la VIA (A027, A026) | 8 §8.9 |
+| Regole | A: semplificare con tempi certi. B: regole più strette | A: i tempi certi sono rispettati (durate non note). B: gli effetti cumulativi non sono valutati | durate effettive (non ancora misurabili) | 8 §8.9 |
 
 *Tabella 12.2, seconda parte. Come la prima parte, per i capitoli 5-11 [S].*
 
@@ -154,7 +154,7 @@ Il capitolo 9 (§9.6) distingue due tipi di disaccordo.
 
 **Di valore, non risolvibili con dati.** Pianificare prima o autorizzare caso per caso: moratoria in attesa di un piano [O via stampa, F016; O, F201, F202] contro certezza e prevedibilità delle regole [O, F194]. Il livello di governo: Comune, Regione o Stato. Il peso del suolo agricolo rispetto agli investimenti: divieto, maggiorazioni o compensazioni. La distanza dalle case, che nel caso Cederna è un giudizio della redazione [O, F031] e di rappresentanti locali [O via stampa, F030, F208], senza un limite normativo trovato (cap. 9 §9.6). Anche il giudizio sulla moratoria dipende da come si pesano il rischio di decidere male e il costo di rinviare, che le fonti lette non quantificano (cap. 3 §3.7).
 
-Per il capitolo 10 (§10.9), quanto pesino suolo e investimenti è una questione di valore; quanta potenza arriverà e dove è di fatto, e richiede gli atti dei procedimenti, in gran parte non letti. Il capitolo 8 (§8.9) osserva che l'argomento dei tempi certi non è verificabile né smentibile con i dati letti, perché nessuna fonte riporta le durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧.
+Per il capitolo 10 (§10.9), quanto pesino suolo e investimenti è una questione di valore; quanta potenza arriverà e dove è di fatto, e richiede gli atti dei procedimenti, in gran parte non letti. Il capitolo 8 (§8.9) osserva che l'argomento dei tempi certi non è verificabile né smentibile con i dati letti, perché nessuna fonte riporta le durate effettive dei procedimenti.
 
 I dati possono restringere i disaccordi di fatto; quelli di valore restano una scelta.
 
@@ -169,7 +169,7 @@ L'ordine è un giudizio nostro [S], con questo criterio: al punto 1 la lacuna da
 5. **Tecnologia di raffreddamento e fabbisogni idrici dichiarati** dei progetti lombardi ⟦DA CONFERMARE: A031⟧, PUE e WUE misurati sugli stessi impianti ⟦DA CONFERMARE: A030⟧, intensità idrica del mix elettrico ⟦DA CONFERMARE: A035⟧.
 6. **Suolo di origine e superfici da atti** ⟦DA CONFERMARE: A056⟧, che il capitolo 5 (§5.8) indica come la lacuna che pesa di più sul suolo.
 7. **Contenuto locale della spesa e addetti per sito** ⟦DA CONFERMARE: A051⟧ ⟦DA CONFERMARE: A047⟧, che il capitolo 7 (§7.10) indica come la lacuna che pesa di più sugli investimenti.
-8. **Testi ufficiali e applicazione delle regole**: legge regionale e modifiche ⟦DA CONFERMARE: A005⟧, durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧, ore autorizzate dei gruppi elettrogeni ⟦DA CONFERMARE: A039⟧.
+8. **Testi ufficiali e applicazione delle regole**: legge regionale e modifiche ⟦DA CONFERMARE: A005⟧, durate effettive dei procedimenti, ore autorizzate dei gruppi elettrogeni ⟦DA CONFERMARE: A039⟧.
 9. **Milano e il Cederna**: fattori di localizzazione misurati ⟦DA CONFERMARE: A021⟧, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧, eventuali atti sul Cederna ⟦DA CONFERMARE: A013⟧.
 
 Alcune lacune si colmerebbero con documenti pubblici non ancora letti; altre richiedono dati che, per quanto risulta, non sono pubblicati (cap. 3 §3.9).
