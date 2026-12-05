@@ -15,3 +15,4 @@
 #include "typst/capitoli/capitolo_10.typ"
 #include "typst/capitoli/capitolo_11.typ"
 #include "typst/capitoli/capitolo_12.typ"
+#include "typst/capitoli/99_punti_aperti.typ"

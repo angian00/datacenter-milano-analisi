@@ -4,8 +4,9 @@
 #        fonti in nota a piè pagina con i codici Fxxx espansi dal registro, «ibid.» quando una nota ripete la
 #        precedente, fonti complete a fine capitolo, marcatori ⟦DA CONFERMARE⟧ visibili (bozza, voce A064).
 # Input: report/capitolo_N/capitolo_N.md (N = 1..12); libro/apparati/come_leggere.md; fonti/registro.csv;
-#        libro/typst/stile.typ (stile, copertina, nota sulla realizzazione); figure in report/grafici/.
-# Output: libro/typst/capitoli/*.typ, libro/libro.typ, libro/libro_bozza.pdf (con --solo-sorgenti niente PDF).
+#        APERTI.md; libro/typst/stile.typ (stile, copertina, nota sulla realizzazione); figure in report/grafici/.
+# Output: libro/typst/capitoli/*.typ, libro/apparati/punti_aperti.md (generato da APERTI.md: voci non risolte
+#        citate nei capitoli), libro/libro.typ, libro/libro_bozza.pdf (con --solo-sorgenti niente PDF).
 # Requisiti: typst >= 0.12 e pandoc >= 3.1.2 (cercati come in scripts/prova_typst.py); font IBM Plex Serif e
 #        IBM Plex Sans (installabili con: python3 scripts/prova_typst.py --installa-font --varianti T3).
 # Uso: python3 scripts/costruisci_libro.py [--capitoli 1,2,3] [--solo-sorgenti] [--font-path DIR]
@@ -204,6 +205,39 @@ def apparato(md, nome, pandoc):
     return dest
 
 
+def punti_aperti(numeri):
+    """Appendice: le voci di APERTI.md non risolte il cui marcatore compare nei capitoli costruiti."""
+    usati = {}
+    for n in numeri:
+        for i in re.findall(r"⟦DA CONFERMARE:\s*(A\d{3})", (RADICE / "report" / f"capitolo_{n}" / f"capitolo_{n}.md").read_text(encoding="utf-8")):
+            usati.setdefault(i, set()).add(n)
+    voci = re.split(r"\n(?=### A\d{3} )", (RADICE / "APERTI.md").read_text(encoding="utf-8"))
+    voci.sort(key=lambda v: v[4:8] if v.startswith("### A") else "")
+    righe = ["# Appendice. Punti da confermare", "",
+             "Questa appendice elenca i punti aperti a cui rimandano i segni «da confermare» nel testo. Per ciascuno: "
+             "che cosa manca e quale ipotesi provvisoria usa il testo nel frattempo. È generata dall'elenco di lavoro "
+             "dei punti aperti e riflette lo stato della bozza.", ""]
+    for v in voci:
+        m = re.match(r"### (A\d{3}) · (.+)", v)
+        if not m or m.group(1) not in usati:
+            continue
+        campo = lambda nome: (re.search(r"^- %s: (.+)$" % nome, v, re.M) or [None, ""])[1].strip()
+        if campo("Stato") == "risolto":
+            continue
+        pulisci = lambda t: re.sub(r"`([^`]*)`", r"\1", t)
+        capi = sorted(usati[m.group(1)])
+        righe.append("**%s · %s.** %s %s." % (m.group(1), m.group(2).strip().rstrip("."), "Capitolo" if len(capi) == 1 else "Capitoli",
+                                              ", ".join(map(str, capi))))
+        if campo("Serve"):
+            righe.append("Che cosa manca: " + pulisci(campo("Serve")))
+        if campo("Assunzione provvisoria"):
+            righe.append("Ipotesi usata nel testo: " + pulisci(campo("Assunzione provvisoria")))
+        righe.append("")
+    dest = LIBRO / "apparati" / "punti_aperti.md"
+    dest.write_text("\n\n".join(r for r in "\n".join(righe).split("\n") if r) + "\n", encoding="utf-8")
+    return dest
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Costruisce il libro in Typst")
     ap.add_argument("--capitoli", default=",".join(str(i) for i in range(1, 13)))
@@ -213,9 +247,11 @@ if __name__ == "__main__":
     exe = strumenti()
     CAPS.mkdir(parents=True, exist_ok=True)
     file = [apparato(LIBRO / "apparati" / "come_leggere.md", "00_come_leggere", exe["pandoc"])]
-    for n in [int(x) for x in a.capitoli.split(",") if x.strip()]:
+    numeri = [int(x) for x in a.capitoli.split(",") if x.strip()]
+    for n in numeri:
         file.append(capitolo(n, exe["pandoc"]))
         print("ok capitolo", n)
+    file.append(apparato(punti_aperti(numeri), "99_punti_aperti", exe["pandoc"]))
     princ = ['// Generato da scripts/costruisci_libro.py: non modificare a mano (si rigenera). Lo stile è in typst/stile.typ.',
              '#import "typst/stile.typ": *',
              "#let m = (%s)" % ", ".join("%s: %s" % (k, strtyp(v)) for k, v in META.items()),

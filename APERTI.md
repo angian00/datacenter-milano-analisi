@@ -98,11 +98,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: tutti (assemblaggio)
 - Tipo: non bloccante
 - Chi: umano
-- Stato: risposto
+- Stato: risolto
 - Serve: confermare che il PDF di bozza per la revisione manuale può essere generato anche con marcatori `⟦DA CONFERMARE⟧` ancora aperti (la regola di `CLAUDE.md` oggi vieta ogni PDF finché `controlla_aperti.py --blocca` fallisce, e alcuni punti, come A029, aspettano documenti che solo tu puoi fornire).
 - Perché: senza una bozza, la revisione che farai sul tuo PC non ha materiale; con la regola attuale l'assemblaggio si fermerebbe.
 - Assunzione provvisoria: il blocco di assemblaggio genera il PDF di bozza con marcatori visibili e scritta «BOZZA PER REVISIONE», dichiarandolo nel rapporto; l'edizione pulita resta vincolata al controllo. Se non confermi, si fa così.
 - Risposta (2026-12-05, utente, in chat): sì, generare il PDF di bozza con i marcatori aperti (scritta «BOZZA PER REVISIONE»).
+- Esito (2026-12-05, ASM-4): PDF di bozza `libro/libro_bozza.pdf` generato con i marcatori visibili, filigrana «BOZZA PER REVISIONE» e appendice dei punti aperti; l'edizione pulita resta vincolata a `controlla_aperti.py --blocca` (istruzioni in `libro/LEGGIMI.md`).
 
 ## Chiudibili dall'agente
 
