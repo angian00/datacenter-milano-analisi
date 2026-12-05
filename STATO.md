@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C10.2 completato: dataset dei progetti a 33 righe)
+Ultimo aggiornamento: 2026-12-05 (C10.3a completato: capitolo 9 allineato al dataset a 33 righe)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 06:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -76,7 +76,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] VIS-9 (2026-12-05): tre figure V2 nel capitolo 9 (9.1 richieste di connessione lombarde; 9.2 righe della rassegna per stato; 9.3 richieste per provincia e righe), script `scripts/figure_cap9.py`, dati `dati/cap9_*.csv`; proposta con sotto-agente `opus` (la tabella dei disaccordi proposta è stata sostituita dalla figura sugli stati, perché ripeteva il §9.6); note c9-fig91 ... c9-fig93; marcatori ripetuti presso le figure (A007, A012 due volte). Nessun valore nuovo; corretta al §9.5 una frase senza verbo (primato rivendicato [F199]). BLOCCHI VIS CONCLUSI. Per la revisione: al §9.2 e §9.3 12,93 GW è detto «area di Milano» e «Milano» provincia (uniformare); al §9.9 i 414 MW di F091 sono riferiti alla Città metropolitana, mentre la nota c9-f091-perimetro dice che il perimetro non è precisato; al §9.5-9.6 ANCI è citata via stampa [F022], il capitolo 8 usa il documento diretto [F114]; l'intestazione in corsivo cita file del repository (da togliere nell'assemblaggio).
 - [x] C10.1 (2026-12-05): dataset aggiornato (P001, P002 ora «istanza», P006, P007, P009) e piano in `report/capitolo_10/piano.md`. 0 fonti nuove, nessun sotto-agente (coordinatore claude-sonnet-5-5).
 - [x] C10.2 (2026-12-05): dataset a 33 righe (P028-P033 da schede esistenti; aggiornate P003-P007, P017, P021), fonti F204, F205, F207, F208, F210-F212 (F206 e F209 eliminati: duplicati di F013 e F195); stato di P003-P005 non trovato. Sotto-agenti: haiku (estrazione e tre ricerche), opus (controllo del dataset, 9 correzioni applicate). Dataset congelato.
-- **Prossimo: blocco C10.3a** (allineamento del capitolo 9 al dataset congelato): rigenerare `scripts/calcoli_capitolo_9.py` e `scripts/figure_cap9.py` (con `dati/cap9_*.csv`) e riallineare nel capitolo 9 testo, note, didascalie e conteggi (lombarde: 27 righe; annuncio 8, istanza 8, non verificato 7, ipotesi 3, in costruzione 1; verificare anche conteggi per provincia e controllare che le nuove righe, con possibili sovrapposizioni P028/P013, P029-P030/P005, P032/P016, non gonfino affermazioni), con controllo di un sotto-agente `opus`. Poi C10.3 (bozza del capitolo 10, piano in `report/capitolo_10/piano.md`), C10.4, VIS-10. A012 si chiude con il capitolo 10.
+- [x] C10.3a (2026-12-05): capitolo 9, `calcoli_capitolo_9.py`, `figure_cap9.py`, `dati/cap9_*.csv` e sintesi allineati al dataset (27 righe lombarde: 8 annunci, 8 istanze, 7 non verificate, 3 ipotesi, 1 cantiere; MI 13, LO 5, MI+LO 2, PV 4, BS 3); aggiornato il riquadro Cederna con F208; note sulle possibili sovrapposizioni. Controllo `opus`: correzioni applicate. Per la revisione: `report/capitolo_9/confronto.md` conserva i conteggi vecchi (documento di lavoro); le posizioni su Segrate (F189) non sono nel §9.5; la didascalia 9.3 dice totale 26,25 e le province sommano 26,26 (già spiegato nel testo).
+- **Prossimo: blocco C10.3** (bozza del capitolo 10, piano in `report/capitolo_10/piano.md`, sotto-agente `opus`). Poi C10.4 (chiude A012), VIS-10.
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
 - Ordine: onda 1: capitoli 1, 2, 8; onda 2: 4, 6, 7, 5; onda 3: 9, 10 (scrittura sulla base della rassegna), 11, 12; onda 4: assemblaggio.
@@ -114,6 +115,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 | P1 (1/2) | 2026-12-02 20:35-20:50 | claude-sonnet-5-5 (coordinatore, nessun sotto-agente) | n.d. | n.d. | n.d. | n.d. | 7 fonti, ~10 chiamate web |
 
 ## Verifiche aperte (da chiarire nel pilota)
+
+- [x] 2026-12-05 06:34 (C10.3a): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Un sotto-agente richiesto con `opus` per il controllo (circa 98k token, 8 chiamate strumento; modello effettivo non verificabile). 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 
 - [x] 2026-12-05 06:04 (C10.2): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Cinque sotto-agenti: quattro richiesti con `haiku` (tre in parallelo) e uno con `opus`: parametri accettati, tutti conclusi; modello effettivo non verificabile. Errore: `ROBOTS_UNREACHABLE` su regione.piemonte.it (aggiunto a `fonti/domini_da_approvare.md`, non aggirato). Due fonti registrate per errore perché già schedate (F206, F209), rilevate da `fonti_registro.py check` e rimosse: ai sotto-agenti di ricerca va dato l'elenco degli URL già nel registro. Nessun errore di limite.
 

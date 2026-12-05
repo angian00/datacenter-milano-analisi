@@ -63,17 +63,21 @@ fig, ax = barre("r", 5.3, 3.5, 4.4, [r[0] for r in ric], [r[1] for r in ric],
 salva(fig, "cap9_richieste.png")
 
 # 2. Stato delle righe lombarde della rassegna.
-stati = [("annuncio", 8), ("stato non verificato", 5), ("istanza", 4), ("ipotesi", 3), ("cantiere", 1)]
-assert sum(v for _, v in stati) == 21
+stati = [("annuncio", 8), ("istanza", 8), ("stato non verificato", 7), ("ipotesi", 3), ("cantiere", 1)]
+assert sum(v for _, v in stati) == 27
+_ds = [x for x in csv.DictReader(open(D_ / "progetti_data_center.csv", encoding="utf-8")) if x["regione"] == "Lombardia"]
+_nomi = {"non verificato": "stato non verificato", "in costruzione": "cantiere"}
+assert sorted(stati) == sorted((k, sum(_nomi.get(x["stato"], x["stato"]) == k for x in _ds)) for k, _ in stati)
+assert len(_ds) == 27
 scrivi("cap9_stati.csv", ["stato", "righe", "etichetta", "calcolo"], [(a, v, "S", "C9-conteggio-righe") for a, v in stati])
 fig, ax = barre("s", 5.1, 2.8, 1.4, [a for a, _ in stati], [v for _, v in stati],
-                [(S, True, 0.6)] * 5, [str(v) for _, v in stati], "righe della rassegna (21 lombarde) [S]",
+                [(S, True, 0.6)] * 5, [str(v) for _, v in stati], "righe della rassegna (27 lombarde) [S]",
                 "Righe, non siti: programmi e siti si sovrappongono.")
 salva(fig, "cap9_stati.png")
 
 # 3. Richieste per provincia (maggio 2025) e righe della rassegna in colonna di testo.
-prov = [("Milano", 12.93, "10"), ("Lodi", 2.94, "5"), ("Pavia", 2.93, "2"), ("Bergamo", 2.19, "nessuna"),
-        ("Monza", 1.83, "nessuna"), ("Mantova", 1.3, "nessuna"), ("Brescia", 1.18, "2"),
+prov = [("Milano", 12.93, "13"), ("Lodi", 2.94, "5"), ("Pavia", 2.93, "4"), ("Bergamo", 2.19, "nessuna"),
+        ("Monza", 1.83, "nessuna"), ("Mantova", 1.3, "nessuna"), ("Brescia", 1.18, "3"),
         ("Cremona", 0.7, "nessuna"), ("Varese", 0.26, "nessuna")]
 assert abs(sum(v for _, v, _ in prov) - 26.26) < 1e-9
 scrivi("cap9_province.csv", ["provincia", "richieste_GW_D_F002", "righe_rassegna_S"], prov)

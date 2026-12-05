@@ -173,19 +173,19 @@
    ],
    "avvertenze": "Programmi multi-sito e siti si sovrappongono; la rassegna non e' completa (A012).",
    "risultati": {
-    "righe_lombarde": 21,
+    "righe_lombarde": 27,
     "per_provincia": {
-     "MI": 10,
-     "PV": 2,
+     "MI": 13,
+     "PV": 4,
      "LO": 5,
      "MI; LO": 2,
-     "BS": 2
+     "BS": 3
     },
     "per_stato": {
      "annuncio": 8,
-     "non verificato": 5,
+     "istanza": 8,
+     "non verificato": 7,
      "ipotesi": 3,
-     "istanza": 4,
      "in costruzione": 1
     },
     "con_potenza_IT": [

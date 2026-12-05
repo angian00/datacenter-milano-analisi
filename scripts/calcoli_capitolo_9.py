@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Calcoli [S] del capitolo 9 (blocco C9.3; corretto nel controllo cifre C9.4).
+"""Calcoli [S] del capitolo 9 (blocco C9.3; corretto nel controllo cifre C9.4; rieseguito in C10.3a sul dataset a 33 righe).
 
 Scopo: ricalcolare le cifre derivate citate nel testo del capitolo 9.
 Input: valori dalle schede (F002, F006, F007, F018, F023, F091, F105, F155) e dati/progetti_data_center.csv.
