@@ -12,8 +12,8 @@ Righe totali: 27, di cui 4 programmi multi-sito.
 | annuncio | 8 | 2 | 3 | 1 | 14 |
 | in costruzione | 1 | 0 | 0 | 0 | 1 |
 | ipotesi | 3 | 0 | 0 | 0 | 3 |
-| istanza | 4 | 0 | 0 | 0 | 4 |
-| non verificato | 5 | 0 | 0 | 0 | 5 |
+| istanza | 5 | 0 | 0 | 0 | 5 |
+| non verificato | 4 | 0 | 0 | 0 | 4 |
 
 ## Completezza dei campi
 
@@ -23,18 +23,18 @@ Righe totali: 27, di cui 4 programmi multi-sito.
 | Potenza di prelievo | 0 su 27 |
 | Altra grandezza di potenza | 14 su 27 |
 | Investimento dichiarato | 11 su 27 |
-| Data dello stato | 20 su 27 |
+| Data dello stato | 21 su 27 |
 
 ## Elenco
 
 | ID | Progetto | Comune | Stato | Data | Prova | Fonti |
 |---|---|---|---|---|---|---|
-| P001 | Campus K2 | Zibido San Giacomo; Lacchiarella | annuncio | 2026-08-04 | D | [F025] [F046] [F047] |
-| P002 | Data center Lacchiarella (procedimento MASE 11503) | Lacchiarella | non verificato | non verificato | D (solo titolo) | [F027] [F043] |
+| P001 | Campus K2 | Zibido San Giacomo; Lacchiarella | annuncio | 2026-08-04 | D | [F025] [F046] [F047] [F171] [F191] [F202] |
+| P002 | Data center Lacchiarella, Campus Apto (procedimento MASE 11503) | Lacchiarella | istanza | 2026-09-01 | D via stampa | [F027] [F043] [F191] |
 | P003 | Data center area ex CISE (procedimento MASE 10977) | Segrate | non verificato | non verificato | D (solo titolo) | [F026] [F043] |
 | P004 | Ampliamento data center Noovle (procedimento MASE 11715) | Rozzano | non verificato | non verificato | D (solo titolo) | [F028] [F043] |
 | P005 | Data center Bornasco (procedimento MASE 8791) | Bornasco | non verificato | non verificato | D (solo titolo) | [F029] |
-| P006 | Ex cotonificio Cederna | Milano (Gratosoglio) | ipotesi | 2026-11-01 | D via stampa | [F030] [ F031] |
+| P006 | Ex cotonificio Cederna | Milano (Gratosoglio) | ipotesi | 2026-11-01 | D via stampa | [F030] [F031] |
 | P007 | Casalpusterlengo (area tra Unilever e ferrovia) | Casalpusterlengo | istanza | 2026-11-16 | D via stampa | [F032] [F203] [F195] |
 | P008 | Tavazzano 5.0 | Tavazzano con Villavesco | non verificato | non verificato | D via stampa | [F032] |
 | P009 | Campus Vantage (centrale EP) | Tavazzano con Villavesco; Montanaso Lombardo | annuncio | non verificato | D via stampa | [F032] |
@@ -59,9 +59,9 @@ Righe totali: 27, di cui 4 programmi multi-sito.
 
 ## Note di completezza
 
-- La rassegna non è completa: ricerca web del 2026-12-03 con tetto di 10 fonti per esecuzione (criteri in `dati/LEGGIMI_progetti.md`).
+- La rassegna non è completa: ricerca web del 2026-12-03, integrata il 2026-12-05 da schede esistenti, con tetto di 10 fonti per esecuzione (criteri in `dati/LEGGIMI_progetti.md`).
 - Nessun progetto trovato per l'area di Como né per Campania, Sicilia, Abruzzo; Veneto, Emilia-Romagna, Lazio e Toscana non coperte da letture. L'assenza di righe non indica assenza di progetti.
 - Tracce non aperte o non lette: Adriatic DC nel 2026, Trino dopo luglio 2026, atti EdgeConneX ed Equinix.
-- Non verificati: stato e contenuto di P002-P005 (solo titoli), relazione tra P001 e P002, dati di P026 (fonte non rileggibile).
+- Non verificati: stato e contenuto di P003-P005 (solo titoli), dati di P002 oltre il titolo (solo stampa, C10.1), dati di P026 (fonte non rileggibile). P001 e P002 sono distinti secondo la stampa [F191].
 - Non verificati: data del decreto di nomina per Vantage, base dell'inclusione di Tavazzano nel programma, date delle delibere per Amazon, EdgeConneX ed Equinix.
 - Documenti diretti dei comitati assenti: le loro posizioni vengono dalla stampa (A011).

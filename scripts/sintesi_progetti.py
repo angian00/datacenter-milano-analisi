@@ -40,10 +40,10 @@ for r in righe:
     fonti = " ".join(f"[{x}]" for x in r["fonti"].split(";"))
     out.append(f"| {r['id_progetto']} | {r['nome']} | {r['comune']} | {r['stato']} | {r['data_stato']} | {r['prova']} | {fonti} |")
 out += ["", "## Note di completezza", "",
-        "- La rassegna non è completa: ricerca web del 2026-12-03 con tetto di 10 fonti per esecuzione (criteri in `dati/LEGGIMI_progetti.md`).",
+        "- La rassegna non è completa: ricerca web del 2026-12-03, integrata il 2026-12-05 da schede esistenti, con tetto di 10 fonti per esecuzione (criteri in `dati/LEGGIMI_progetti.md`).",
         "- Nessun progetto trovato per l'area di Como né per Campania, Sicilia, Abruzzo; Veneto, Emilia-Romagna, Lazio e Toscana non coperte da letture. L'assenza di righe non indica assenza di progetti.",
         "- Tracce non aperte o non lette: Adriatic DC nel 2026, Trino dopo luglio 2026, atti EdgeConneX ed Equinix.",
-        "- Non verificati: stato e contenuto di P002-P005 (solo titoli), relazione tra P001 e P002, dati di P026 (fonte non rileggibile).",
+        "- Non verificati: stato e contenuto di P003-P005 (solo titoli), dati di P002 oltre il titolo (solo stampa, C10.1), dati di P026 (fonte non rileggibile). P001 e P002 sono distinti secondo la stampa [F191].",
         "- Non verificati: data del decreto di nomina per Vantage, base dell'inclusione di Tavazzano nel programma, date delle delibere per Amazon, EdgeConneX ed Equinix.",
         "- Documenti diretti dei comitati assenti: le loro posizioni vengono dalla stampa (A011).", ""]
 dest = BASE / "report/capitolo_10"

@@ -119,6 +119,8 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (R3): 27 righe (F043-F052); prime potenze IT, solo dichiarate dai proponenti (P023, P024). Nessuna potenza di prelievo. Restano non verificati lo stato di P002-P005 e la relazione P001-P002; Adriatic DC non aggiornato.
 - Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
 - Avanzamento (R4): controllo cifre eseguito (sotto-agenti opus), correzioni applicate; sintesi in `report/capitolo_10/sintesi_progetti.md` con le lacune dichiarate. La rassegna resta aperta per aggiornamenti in sede di scrittura del capitolo 10.
+- Avanzamento (C10.1): aggiornate P001, P002 (stato «istanza» da stampa), P006, P007, P009 da schede esistenti; piano e lacune in `report/capitolo_10/piano.md`. Restano non verificati gli stati di P003-P005.
+
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10
