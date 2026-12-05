@@ -679,3 +679,4 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: umano
 - Serve: (1) cinque righe della Tabella 12.2 hanno condizioni «regge se» ricavate dal capitolo 12, non formulate dai capitoli di origine: tenerle come [S] o scrivere «non formulate dal capitolo»? (2) le 15 note che rinviano ad A068 descrivono divergenze interne: toglierle dopo l'allineamento? (3) allineare apertura e §11.10 del capitolo 11 («Il singolo sito pesa poco») alla formulazione con le quote del §12.8? (4) usare ovunque «via stampa» e «via fonte secondaria»? (5) togliere da tutti i capitoli la riga «Bozza del...» (vedi A067, punto 3)?
 - Assunzione provvisoria: (1) restano [S] con nota `c12-condizioni-ricavate`; (2) restano finché A068 è aperta; (3), (4), (5) si applicano in assemblaggio come indicato in `report/capitolo_12/revisione.md`.
+- Invio (C12.4, 2026-12-05): domande portate nel riepilogo di chiusura insieme a A064 e A063; in attesa di risposta.

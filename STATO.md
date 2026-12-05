@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (VIS-12: figure e tabella del capitolo 12)
+Ultimo aggiornamento: 2026-12-05 (C12.4: chiusura del capitolo 12)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 13:34
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -90,7 +90,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C12.2 (2026-12-05): bozza `report/capitolo_12/capitolo_12.md` (sotto-agente `opus`): struttura 12.1-12.8, Tabella 12.2 in due parti, 14 note, circa 5.750 parole nel file (corpo circa 4.650 contro 4.050 indicative; A063). Controllo: nessun marcatore sconosciuto o risolto, note allineate. Nessuna fonte né voce nuova.
 - [x] C12.3 (2026-12-05): controllo cifre (`report/capitolo_12/controllo_cifre.md`, quattro correzioni) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; Tabella 12.2 corretta, criterio dell'ordine delle lacune dichiarato, «pesa poco» sostituito con le quote; 108 marcatori, 18 note; nessuna fonte nuova; voce A069 (scelte editoriali, non bloccante).
 - [x] VIS-12 (2026-12-05): Figure 12.1 (tipi di prova) e 12.2 (condizioni), Tabella 12.1 (un sito e l'insieme), `scripts/figure_cap12.py`, `dati/cap12_*.csv`; controllo `opus` applicato.
-- **Prossimo: blocco C12.4** (chiusura del capitolo 12: verifica, riepilogo di una pagina all'utente con le domande di A069, al massimo 5); quindi assemblaggio (considerare A068 e A069).
+- [x] C12.4 (2026-12-05): verifica del capitolo 12 (18 note allineate, ID fonte tutti nel registro, due figure presenti, nessun marcatore sconosciuto o risolto, 0 voci bloccanti) e riepilogo di fine capitolo inviato. CAPITOLO 12 CHIUSO, con marcatori aperti (non bloccanti). Tutti i capitoli 1-12 sono scritti: inizia l'onda 4 (assemblaggio).
+- **Prossimo: blocco ASM-1** (assemblaggio, primo passo: allineamento tra capitoli di A068, elenco in `report/capitolo_12/piano.md` §4; prima leggere eventuali risposte a A063, A064, A067, A069). Poi, un blocco per lancio: ASM-2 (A069 punti 3-5 e note di revisione qui sotto: etichette «via stampa»/«via fonte secondaria», riga «Bozza del…», A005, A008); ASM-3 (sorgenti Typst T3 da markdown in `libro/`, note e riferimenti espansi, bibliografie, figure); ASM-4 (`libro/LEGGIMI.md`, elenco dei punti aperti in appendice, PDF di bozza secondo A064, controllo visivo).
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -208,6 +209,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 12:34 (C12.3): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti `general-purpose` richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 332k token, 84 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py` senza `--blocca` (nessun PDF o Artifact).
 
 ## Note
+
+- 2026-12-05 (C12.4): push su main riuscito (marcatore); nessun sotto-agente, nessun accesso web, nessun errore.
 
 - 2026-12-05 (VIS-12): push su main riuscito all'avvio; un sotto-agente richiesto con `opus` (controllo, circa 95k token; modello effettivo non verificabile); nessun accesso web, nessun errore.
 
