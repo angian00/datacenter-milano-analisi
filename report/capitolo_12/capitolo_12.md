@@ -1,0 +1,199 @@
+# Capitolo 12. Sintesi: cosa dicono le prove
+
+*Bozza del 5 dicembre 2026. Il capitolo non introduce fonti, cifre o calcoli nuovi: riprende quelli dei capitoli 1-11, con il rinvio al paragrafo di origine. Le avvertenze sui limiti delle fonti e le differenze tra capitoli sono nelle note a piè pagina.*
+
+Etichette: [D] dato su fonte primaria letta; [D via stampa] dato riferito da un articolo, senza atto letto; [S] calcolo o giudizio nostro, con il codice del calcolo del capitolo di origine; [O] posizione o cifra dichiarata da un attore. ⟦DA CONFERMARE: Axxx⟧ rimanda all'elenco dei punti aperti.
+
+## 12.1 Come leggere la sintesi
+
+Il capitolo risponde a sei domande: che cosa è stabilito su fonte; che cosa dipende da ipotesi nostre, e quali; dove le posizioni divergono, e se per fatti o per valori; sotto quali condizioni regge ciascuna tesi; quali dati deciderebbero; che cosa vale per Milano e per il caso Cederna.
+
+Ogni cifra è copiata dal paragrafo indicato con «cap. N §N.k», con l'etichetta e il codice di fonte o di calcolo che ha lì; il calcolo e le avvertenze complete sono in quel paragrafo.
+
+Il capitolo non emette un verdetto. Per ciascun tema dice che cosa è dato [D], che cosa è stima nostra [S], che cosa è opinione di un attore [O] e che cosa non si sa; per ciascuna tesi riporta la versione migliore e le condizioni sotto cui regge, come i capitoli le hanno ricostruite. Una tesi che regge sotto certe condizioni è vera se quelle condizioni si verificano, e spesso le fonti lette non lo dicono.
+
+Dove due capitoli danno cifre o etichette diverse per la stessa cosa, si usa la versione più recente e documentata e si cita l'altra in nota ⟦DA CONFERMARE: A068⟧.
+
+## 12.2 Grandezze che non si sommano
+
+Molte divergenze apparenti tra fonti nascono da grandezze diverse chiamate con lo stesso nome.
+
+**Potenza.** La potenza IT (MW IT) misura la capacità delle apparecchiature informatiche; la potenza di connessione (P_rete) è quella per cui si chiede l'accesso alla rete, un tetto e non un consumo; le richieste di connessione (GW di richieste) contano domande presentate al gestore, non impianti; la potenza termica nominale (MWt) misura il combustibile in ingresso ai gruppi elettrogeni ed è la grandezza delle soglie ambientali (cap. 1 §1.5; cap. 2 §2.2) ⟦DA CONFERMARE: A017⟧. Le soglie che attivano regole diverse usano grandezze diverse: un centro con 500 kW di potenza IT e uno con gruppi elettrogeni da 50 MWt non sono due punti della stessa scala [S] (cap. 8 §8.2). L'energia (TWh/anno) è un'altra grandezza ancora, e il passaggio dalla potenza all'energia richiede un fattore di utilizzo, che va sempre riferito a una potenza dichiarata (cap. 1 §1.5). Anche le serie di potenza installata hanno definizioni, perimetri e date diversi (cap. 9 §9.1).
+
+**Acqua.** Prelievo (acqua estratta da fonti naturali), ingresso (acqua fornita dal sistema di approvvigionamento) e consumo (acqua che non torna, soprattutto per evaporazione) non si confrontano senza dirlo [D, F117] ⟦DA CONFERMARE: A029⟧. Il WUE della norma tecnica misura il consumo [D, F115], quello del Reg. 2024/1364 l'acqua in ingresso [D, F008]: i due non si confrontano (cap. 4 §4.2).
+
+**Emissioni.** I fattori elettrici ISPRA sono in CO2, gli inventari e gli studi sul ciclo di vita in CO2 equivalente: ogni rapporto tra i due è un'approssimazione dichiarata (cap. 6 §6.2). Il conto per localizzazione e quello di mercato rispondono a domande diverse e non si sottraggono: la loro differenza è un'attribuzione contrattuale, non una riduzione delle emissioni del sistema (cap. 6 §6.4) ⟦DA CONFERMARE: A040⟧.
+
+**Perimetri.** «Milano» indica in fonti diverse la Città metropolitana, l'«area di Milano» di Terna o un perimetro non precisato (cap. 2 §2.7; cap. 9 §9.1).[^c12-perimetri-milano]
+
+## 12.3 Che cosa dicono le prove, tema per tema
+
+Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
+
+**Definizioni e soglie** (cap. 1 §1.5-1.6; cap. 8 §8.2).
+- *Dato.* Sette grandezze di potenza ed energia sono definite da fonti primarie [D, F008, F067, F068, F069] ⟦DA CONFERMARE: A017⟧. L'obbligo di comunicare i dati riguarda i centri con almeno 500 kW di potenza IT installata [D, F008, F097, F111] ⟦DA CONFERMARE: A025⟧; il PUE è il rapporto EDC/EIT tra energia totale del centro ed energia IT [D, F008]. La legge regionale lombarda 11/2026, nella copia letta, dà rilevanza sovracomunale agli interventi oltre 10 MW di potenza di connessione [D, F173] ⟦DA CONFERMARE: A015⟧.
+- *Stima.* La convenzione del libro riporta sempre separate potenza IT e potenza di prelievo [S] (cap. 1 §1.5).
+- *Opinione.* Due commenti legali riferiscono le soglie di 5, 10 e 50 MW a grandezze diverse [O, F054, F071].[^c12-lr11]
+- *Non si sa.* La definizione di potenza totale della struttura; la grandezza della «potenza media standard» di oltre 100 MW indicata da Terna [D, F062] ⟦DA CONFERMARE: A017⟧; la definizione di centro dati della direttiva ⟦DA CONFERMARE: A016⟧.
+
+**Domanda e consumi** (cap. 2 §2.3, §2.6, §2.9; cap. 3 §3.3).
+- *Dato.* Nel mondo circa 415 TWh nel 2024, circa l'1,5% del consumo elettrico [D, F001]. In Italia 609 MW IT installati a fine 2025 [D, F091][^c12-potenza-it] e 312 TWh di domanda elettrica nel 2024 [D, F003]. Nello scenario «best case» del Politecnico la potenza IT nazionale arriva a 1.483 MW nel 2028 [D, proiezione della fonte, F091] ⟦DA CONFERMARE: A019⟧.
+- *Stima.* Le due stime del consumo attuale valgono tra circa lo 0,2% e circa l'1,3% della domanda 2024 [S, 0,5/312 e 4/312]. Le previsioni al 2030 espresse in TWh stanno tra circa il 2,8% e il 5,5% del fabbisogno previsto [S, da 10/362 a 20/362]. Le previsioni di BCG e del Politecnico non sono indipendenti [S] (cap. 2 §2.6).
+- *Opinione.* Terna prevede 11 TWh per i data center al 2030, il 3% di un fabbisogno di 362 TWh [O, F003].[^c12-etichetta-terna] IDA stima da 0,5 a «2-3 TWh max» di consumo attuale [O, F009]; BCG circa 4 TWh oggi e 10-20 TWh al 2030 [O, F079] ⟦DA CONFERMARE: A019⟧;[^c12-stime-attuali] QualEnergia circa 2 GW IT e circa 14 TWh al 2030 [O, F090].
+- *Non si sa.* Il consumo italiano attuale da fonte primaria ⟦DA CONFERMARE: A009⟧; il metodo delle previsioni italiane; il peso dell'efficienza fuori dagli scenari IEA ⟦DA CONFERMARE: A023⟧.
+
+**Richieste di connessione e rete** (cap. 3 §3.4; cap. 8 §8.7; cap. 9 §9.2; cap. 11 §11.4).
+- *Dato.* Circa 30 GW di richieste a fine 2024, di cui 0,6 GW in realizzazione e 170 MW in esercizio [D, F012]; circa 44 GW a maggio 2025, di cui circa 0,8 GW con contratto firmato, e 26,25 GW in Lombardia [D, F002]. In un'audizione presso ARERA Terna indica circa 100 GW «ad oggi» [D, F105] ⟦DA CONFERMARE: A007⟧.[^c12-serie-richieste] La punta di domanda di luglio 2026 è di 57,94 GW [D, F023] ⟦DA CONFERMARE: A006⟧.[^c12-a006]
+- *Dato via stampa.* In Lombardia 48,6 GW e 316 richieste a novembre 2026 [D via stampa, F007] ⟦DA CONFERMARE: A007⟧.
+- *Stima.* A fine 2024 era in realizzazione o in esercizio circa il 2,6% della potenza richiesta [S, C2-avanzamento-richieste-2024]; a maggio 2025 il contratto firmato riguardava meno del 2% [S, C06]. Applicando quel 2,6% alle tre serie, la potenza realizzata varrebbe l'1,3-4,3% della punta; con metà delle richieste realizzate, il 25,9-82,3% [S, C11-frazioni] ⟦DA CONFERMARE: A066⟧. I 48,6 GW lombardi sono circa l'84% della punta [S, C9-richieste-lombardia-su-punta]: non un carico atteso.
+- *Opinione.* Terna giudica «non realistico» il totale [O, F002] e indica che ogni 10 GW di data center corrisponderebbero a circa il 20-25% in più del carico nazionale [O, F002]; la stampa le attribuisce 95,38 GW [O, F006]; IDA parla di «connessioni fantasma» [O, F007].
+- *Non si sa.* Capacità dei nodi, costi delle opere di rete, flessibilità disponibile ⟦DA CONFERMARE: A010⟧, conversione delle richieste in prelievi, effetti sui prezzi (cap. 3 §3.9; cap. 11 §11.11).
+
+**Energia di un sito ipotetico** (cap. 3 §3.5; cap. 11 §11.3, §11.8).
+- *Dato.* PUE medio mondiale di 1,54 secondo un'indagine di settore [D via indagine di settore, F005]; l'utilizzo del 50% è un'ipotesi di LBNL, non una misura [D sulla frase, F019].
+- *Stima.* Il caso base (75 MW IT, utilizzo 0,5, PUE 1,30) consuma 427 GWh/anno, lo 0,14% del fabbisogno italiano 2024 [S] (cap. 3 §3.5). Nelle 27 combinazioni il consumo va da 144,5 a 1.888,7 GWh/anno, lo 0,229-2,992% del consumo elettrico lombardo 2023 [S, C11-griglia; D via stampa, F147] ⟦DA CONFERMARE: A009⟧. Le previsioni al 2030 equivalgono a 23,4-46,8 siti come il caso base per BCG, 25,8 per Terna e 32,8 per QualEnergia [S, C11-siti-equivalenti]. Con gli intervalli scelti, il rapporto tra estremi è 3,33 per l'utilizzo, 2,8 per la taglia e 1,4 per il PUE [S, C11-sensibilita]; leggere i 75 MW come prelievo riduce il consumo del 23,1% [S, C11-lettura-potenza] ⟦DA CONFERMARE: A017⟧.[^c12-lettura-prelievo] L'ordine riflette l'ampiezza degli intervalli, non l'importanza fisica dei parametri (cap. 11 §11.8).
+- *Non si sa.* Utilizzo e PUE misurati in Italia.
+
+**Acqua e calore** (cap. 4 §4.3-4.9; cap. 11 §11.5, §11.9).
+- *Dato.* WUE diretto per classe: aria a secco circa 0; ibrido 0,30-1,50; torre evaporativa 1,99-4,00 L/kWh IT [D, F129]; liquido con torre a circuito chiuso 0,38-2,63 L/kWh IT secondo il clima [D, F128] ⟦DA CONFERMARE: A030⟧. I prelievi per uso potabile in Lombardia nel 2024 sono 1,42 miliardi di m³ [D, F125]; la soglia di grande derivazione per gli altri usi è 100 l/s [D, F121]; tutta l'acqua dell'acquedotto di Milano viene dalla falda [D, F118]. Le temperature di uscita del calore sono sotto la mandata delle reti di teleriscaldamento [D, F123].
+- *Stima.* Per un modulo di 100 MW IT al 50% di utilizzo, la tecnologia sposta il consumo diretto da circa zero a 1,75 milioni di m³/anno [S, C4-acqua-diretta]; con torre evaporativa il prelievo stimato vale lo 0,07-0,18% dei prelievi potabili lombardi [S, C4-quota-potabile-Lombardia] ⟦DA CONFERMARE: A032⟧. Nel caso base evaporativo la portata media è di 23,0-59,5 l/s, sotto la soglia [S, C11-tecnologie]; a 140 MW IT con torre evaporativa la soglia si raggiunge da un utilizzo di 0,45 [S, C11-soglie]. Tra le classi che consumano acqua il rapporto tra estremi è 13,33 [S, C11-sensibilita].
+- *Opinione.* Residenti e associazioni contestano il consumo d'acqua a Lacchiarella-Zibido e Travagliato [O via stampa, F046, F048] ⟦DA CONFERMARE: A011⟧. Per Avalon 3 i proponenti annunciano 2,5 MW termici per il teleriscaldamento [O, F122] ⟦DA CONFERMARE: A034⟧; A2A ed Equinix «fino a 225 GWh/anno» a regime a Settimo Milanese [O, F133].
+- *Non si sa.* Fabbisogni idrici dichiarati dei progetti ⟦DA CONFERMARE: A031⟧; acqua indiretta del mix italiano ⟦DA CONFERMARE: A035⟧; limiti termici allo scarico in falda ⟦DA CONFERMARE: A033⟧; calore recuperato misurato.
+
+**Suolo e prossimità** (cap. 5).
+- *Dato.* Nel 2024 in Italia 8.370 ettari lordi di suolo consumato [D, F175]; in Lombardia il suolo consumato copre il 12,22% del territorio [D, F175, F177]; almeno 37 ettari occupati da data center negli interventi più significativi individuati da ISPRA [D, F175, F176] ⟦DA CONFERMARE: A055⟧. La legge regionale aumenta il contributo di costruzione del 100% su suolo agricolo fuori dalle aree prioritarie e del 200% nelle aree protette [D, F173] ⟦DA CONFERMARE: A015⟧. A Brescia l'immissione acustica prevista al ricettore più vicino è di 50,1 dB(A) di giorno e 44,7 di notte, contro limiti di 65 e 55 [D, F183].
+- *Stima.* I 37 ettari sono circa lo 0,44% del consumo lordo nazionale, un limite inferiore [S, C5-dc-su-consumo-nazionale]. A Settimo Milanese il lotto vale circa 1.931 m² per MW elettrico dichiarato, un caso singolo [S, C5-F182-lotto-per-MWe] ⟦DA CONFERMARE: A056⟧.[^c12-settimo] A Brescia il margine sul differenziale notturno è di circa 0,6 dB(A) [S, C5-margini-acustici-Brescia] ⟦DA CONFERMARE: A058⟧.
+- *Opinione.* IDA dichiara l'80% delle superfici su aree già urbanizzate o dismesse [O, F194]; ricercatori del Politecnico osservano che gli impianti più grandi si installano su aree ancora verdi [O, F018].
+- *Non si sa.* Il suolo di origine dei siti e la superficie per MW ⟦DA CONFERMARE: A056⟧; il consumo di suolo milanese ⟦DA CONFERMARE: A055⟧; il calore locale ⟦DA CONFERMARE: A058⟧; l'approvazione della variante metropolitana ⟦DA CONFERMARE: A057⟧.
+
+**Emissioni** (cap. 6; cap. 11 §11.6).
+- *Dato.* Fattore medio sull'energia consumata di 192,6 gCO2/kWh nel 2024 e 199,6 nel 2025 (preliminare) [D, F135]; mix residuo italiano 2025 di 420,2 gCO2/kWh [D, F151];[^c12-mix-residuo] 56,4 Mt di CO2 per l'elettricità italiana nel 2024, con il 49,9% della produzione da rinnovabili [D, F135]. Una revisione di studi modellistici trova che i certificati con abbinamento annuale non producono riduzioni significative delle emissioni di sistema [D, risultato di modelli, F149].
+- *Stima.* Il caso base emette 82.200-85.200 t CO2/anno per localizzazione, circa lo 0,15% della CO2 elettrica italiana [S, C6-localizzazione, C6-quote]; gli 11 TWh previsti da Terna, a fattore invariato, il 3,8-3,9% [S, C6-Terna-2030]. Con il metodo di mercato il caso base vale circa 179.000 t senza coperture e circa 72.000 t per la quota non coperta con il 60% di copertura [S, C6-mercato-quota-non-coperta] ⟦DA CONFERMARE: A005⟧ ⟦DA CONFERMARE: A040⟧. Alla Lombardia mancano circa 11,9 Mt CO2eq per l'obiettivo regionale 2030 [S, C6-PREAC] ⟦DA CONFERMARE: A038⟧.
+- *Opinione.* Per le TPU di Google le emissioni operative varrebbero circa il 90% o il 70% del ciclo di vita secondo il metodo [O, F143]; ore di funzionamento ed emissioni di NOx dei gruppi elettrogeni sono dichiarate dai proponenti [O, F142, F153] ⟦DA CONFERMARE: A039⟧.
+- *Non si sa.* Il fattore marginale per l'Italia ⟦DA CONFERMARE: A044⟧, la CO2 dei gruppi elettrogeni, l'addizionalità dei contratti in Italia ⟦DA CONFERMARE: A041⟧.
+
+**Economia e lavoro** (cap. 7).
+- *Dato.* 5 mld EUR investiti in Italia nel 2023-2024 [D, F155] ⟦DA CONFERMARE: A046⟧; 7 mld nel 2023-2025 secondo l'edizione successiva [D via stampa, F156].[^c12-investimenti] Negli Stati Uniti l'apertura di un data center è associata a +3,5% di occupazione della contea (intervallo di confidenza al 95% 1,5-5,4%), con l'effetto concentrato nelle contee metropolitane [D, F168; S, C7-F168-IC]. In Virginia lo Stato recupera 0,48 USD di gettito statale per dollaro di esenzione [D, F164].
+- *Dato via stampa.* I progetti annunciati valgono 25,4 mld EUR nel 2026-2028, un «valore potenziale» da annunci, non spesa deliberata [D via stampa, F156].
+- *Stima.* Per il campus K2, dalle cifre del proponente: 13,3-17,7 mln EUR/MW con MW non definiti [S, C7-K2-costo-MW] ⟦DA CONFERMARE: A017⟧, 0,5-0,67 addetti diretti per MW e circa 26,5 mln EUR di investimento per addetto diretto [S, C7-K2-diretti-MW, C7-K2-capitale-per-addetto] ⟦DA CONFERMARE: A050⟧.
+- *Opinione.* Per K2 il proponente dichiara circa 200 addetti diretti in esercizio e circa 2.000 ULA di cantiere per quattro anni [O, F025] ⟦DA CONFERMARE: A050⟧; i sette programmi strategici «oltre 25 mld» dichiarati [O, F025] ⟦DA CONFERMARE: A014⟧; IDA stima circa 26.000 FTE ricorrenti al 2036 [O, F161] e TEHA 77.000 addetti al 2035 [O, F157] ⟦DA CONFERMARE: A049⟧.
+- *Non si sa.* Contenuto locale della spesa ⟦DA CONFERMARE: A051⟧, addetti per sito da atti ⟦DA CONFERMARE: A047⟧, gettito locale ⟦DA CONFERMARE: A048⟧, denominatori economici ⟦DA CONFERMARE: A053⟧.
+
+**Regole** (cap. 8; cap. 5 §5.4; cap. 9 §9.4).
+- *Dato.* Il procedimento unico nazionale dura al massimo dieci mesi [D, F055] ⟦DA CONFERMARE: A015⟧. AIA e VIA usano soglie in MWt dei gruppi elettrogeni: 50-150 MWt verifica di assoggettabilità, oltre 150 MWt VIA statale [D, F099] ⟦DA CONFERMARE: A025⟧; AIA regionale tra 50 e 300 MWt, statale oltre [D, F013, F043]. La delibera ARERA 12/2026 sulla modulazione dei prelievi è sperimentale e non nomina i data center [D, F107].
+- *Dato via fonte secondaria o stampa.* Le delibere XII/6645 e XII/6646 del 3 agosto 2026 [D via fonte secondaria, F102] ⟦DA CONFERMARE: A008⟧;[^c12-linee] le modifiche alla legge regionale del 30 novembre 2026, con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧.
+- *Opinione.* Terna propone connessioni «in overbooking» riservate ai progetti maturi [O, F105]; IDA corrispettivi e garanzie proporzionati ai MW [O, F106].
+- *Non si sa.* Durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧; il rapporto tra procedimento unico e VIA tra 150 e 300 MWt ⟦DA CONFERMARE: A026⟧; i testi ufficiali.
+
+**Milano, progetti e Cederna** (cap. 2 §2.7; cap. 9; cap. 10).
+- *Dato.* Nella Città metropolitana sono attivi 33 data center su 49 lombardi [D, F018]; Milano ha 414 MW IT, il 68% del nazionale [D, F091] ⟦DA CONFERMARE: A017⟧; a maggio 2025 l'area di Milano valeva 12,93 GW di richieste [D, F002].
+- *Stima.* La rassegna conta 33 righe, 27 lombarde, una in costruzione [S, C10-stato-regione]; due righe su 33 hanno una potenza IT e nessuna la potenza in prelievo [S, C10-completezza]; 24 righe lombarde su 27 stanno nelle province di Milano, Lodi e Pavia [S, C10-province]. Tra richieste dell'area di Milano e potenza IT installata c'è un rapporto di circa 31 a 1 [S, C9-richieste-su-installato-Milano]: grandezze diverse, non un fattore di crescita.
+- *Dato via stampa.* Per il Cederna, area di circa 30.000 m² nel Municipio 5, la stampa riferisce una trattativa con un fondo straniero non nominato, senza istanze presentate [D via stampa, F031, F030, F208].
+- *Opinione.* Il presidente del Municipio 5 esprime preoccupazione per la collocazione tra le case [O, F030] e secondo un articolo successivo sono contrari anche il Municipio 5 e comitati di quartiere [O, F208].
+- *Non si sa.* Le cause della concentrazione milanese ⟦DA CONFERMARE: A021⟧; gli atti dei programmi strategici ⟦DA CONFERMARE: A014⟧; per il Cederna proponente, potenza, atti e posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧ ⟦DA CONFERMARE: A013⟧.
+
+**Sovranità** (cap. 2 §2.8).
+- *Dato.* Il diritto europeo vieta i requisiti nazionali di localizzazione dei dati non personali, salvo pubblica sicurezza [D, F081]; il CLOUD Act obbliga i fornitori soggetti alla giurisdizione statunitense a consegnare i dati ovunque si trovino [D, F093]; la Strategia Cloud Italia indica soluzioni localizzate in Italia per i dati strategici della pubblica amministrazione, come criterio e non come obbligo [D, F082] ⟦DA CONFERMARE: A020⟧.
+- *Stima.* Con le prove disponibili la sovranità non spiega la scala delle richieste di connessione [S] ⟦DA CONFERMARE: A022⟧.
+- *Non si sa.* La capacità richiesta dai dati della pubblica amministrazione.
+
+## 12.4 Le tesi a confronto e le condizioni
+
+I capitoli 2-11 hanno presentato, per ogni tema, due tesi opposte nella versione più solida che le fonti consentono. Molte sono ricostruzioni nostre che riuniscono argomenti di attori diversi: nessun attore sostiene necessariamente tutta la tesi come è formulata (cap. 11 §11.10).
+
+La Tabella 12.2 le riunisce. La colonna «regge se» copia le condizioni indicate nel capitolo di origine; la colonna «dato che deciderebbe» indica che cosa servirebbe per stabilire quale insieme di condizioni si stia verificando, con il punto aperto corrispondente.
+
+| Tema | Versione migliore (A / B) | Regge se | Dato che deciderebbe | Rinvio |
+|---|---|---|---|---|
+| Domanda | A: la capacità è quasi satura, il vincolo è la rete. B: le previsioni passate sottovalutavano l'efficienza; le code contano più volte gli stessi progetti | A: le richieste anticipano progetti reali. B: le richieste sono multiple; l'efficienza continua | richieste ritirate o decadute (A007); consumo italiano (A009) | 2 §2.6 |
+| Milano | A: clienti, reti e altri data center sono già lì. B: la concentrazione è un'eredità; l'energia costa di più | A: latenza, rete e clienti pesano (non misurati). B: costo dell'energia e suolo pesano di più | latenza, prezzi zonali, costo dei terreni, nodi (A021) | 2 §2.7 |
+| Sovranità | A: i dati pubblici sensibili richiedono capacità sul territorio. B: conta chi controlla il fornitore | A: dati strategici della PA. B: dati non personali; operatori soggetti a leggi estere | capacità richiesta dalla PA (A022) | 2 §2.8 |
+| Energia e rete | A: la nuova domanda è gestibile. B: il rischio è elevato | A: realizzata una quota limitata, prelievi graduali, rete programmata, flessibilità verificabile. B: molti progetti sugli stessi nodi, prima delle opere; costi su tutti gli utenti | conversione delle richieste in prelievi; capacità dei nodi (A010, A066) | 3 §3.8; 11 §11.10 |
+| Acqua | A: il consumo è rilevante. B: è contenibile con la tecnologia | A: torre evaporativa, taglia alta, utilizzo da 0,45. B: aria a secco o WUE basso; 50-75 MW IT | tecnologia dichiarata; punto di presa (A031) | 4 §4.8; 11 §11.9 |
+| Calore | A: il calore è continuo e recuperabile. B: le temperature sono sotto la rete | dipende dal bilancio netto tra calore utile ed elettricità delle pompe di calore, non calcolabile | calore misurato dei progetti milanesi (A034) | 4 §4.8 |
+| Suolo | A: maggiorazioni sul suolo agricolo. B: divieto | A: la maggiorazione orienta le scelte (effetto non misurato). B: prevalgono i casi agricoli (non censiti) | suolo di origine per sito (A056) | 5 §5.7 |
+
+*Tabella 12.2, prima parte. Tesi opposte per tema: versione migliore, condizioni sotto cui regge ciascuna, dato che deciderebbe e paragrafo di origine. Sintesi dei capitoli 2-5 e 11 [S].*[^c12-tab-versioni]
+
+| Tema | Versione migliore (A / B) | Regge se | Dato che deciderebbe | Rinvio |
+|---|---|---|---|---|
+| Valutazione | A: per progetto, con strumenti sovracomunali. B: cumulativa | A: gli strumenti sovracomunali considerano più progetti insieme (non detto dalle fonti). B: opere di rete e territori sono condivisi | valutazione per nodo di rete e per area; atti dei procedimenti | 5 §5.7; 9 §9.6; 10 §10.9 |
+| Emissioni | A: il peso è contenuto. B: è rilevante | A: sito singolo; fattore medio che scende. B: insieme dei siti; nuovo carico che assorbe produzione rinnovabile | fattore marginale italiano (A044) | 6 §6.9; 11 §11.10 |
+| Certificati | A: i contratti riducono le emissioni. B: non le riducono | A: impianti nuovi, abbinamento orario. B: abbinamento annuale, nessuna nuova capacità | strumento, età e luogo degli impianti, abbinamento (A041) | 6 §6.9 |
+| Gruppi diesel | A: uso limitato a prove ed emergenze. B: rischio locale | A: le ore dichiarate sono quelle effettive. B: conta il cumulo tra progetti; le ore non sono fissate da atti letti | ore autorizzate ed effettive per sito (A039) | 6 §6.9 |
+| Lavoro | A: cantiere lungo e filiera. B: bassa intensità di lavoro | A: effetti causali come nelle contee metropolitane statunitensi. B: capitale per addetto alto; cantiere temporaneo | addetti per sito e fase da atti; spesa locale (A047, A051) | 7 §7.9 |
+| Incentivi | A: attrarre investimenti contendibili. B: trasferimento ai privati | A: localizzazione contendibile tra Paesi. B: saldo fiscale negativo (misurato solo in Virginia) | valore delle agevolazioni italiane (A052) | 7 §7.9 |
+| Regole | A: semplificare con tempi certi. B: regole più strette | A: i tempi certi sono rispettati (durate non note). B: gli effetti cumulativi non sono valutati | durate effettive; rapporto con la VIA (A027, A026) | 8 §8.9 |
+
+*Tabella 12.2, seconda parte. Come la prima parte, per i capitoli 5-11 [S].*
+
+**Le tesi spesso misurano cose diverse.** Su energia ed emissioni entrambe le letture sono corrette sui propri denominatori: un sito è piccolo rispetto al sistema, l'insieme dei siti previsti non lo è (cap. 6 §6.9; cap. 11 §11.10). Sul lavoro le due tesi descrivono fasi e perimetri diversi e possono essere vere insieme (cap. 7 §7.9); sui progetti, righe diverse della stessa rassegna (cap. 10 §10.9).
+
+**Le condizioni decisive sono quelle non misurate.** Quota di richieste che diventa prelievo, utilizzo effettivo, fattore marginale, tecnologia dichiarata, suolo di origine: in quasi ogni riga la variabile che separerebbe le due tesi manca nelle fonti lette (§12.6).
+
+**Ci sono punti di contatto.** Industria, ambientalisti, Comuni e comitati chiedono tutti un quadro nazionale coordinato; il disaccordo riguarda il contenuto, accelerare o programmare (cap. 8 §8.9; cap. 9 §9.6). Terna e IDA riconoscono che le richieste di connessione sovrastimano la domanda reale [O, F002, F007] (cap. 9 §9.6). Sul suolo, operatori e critici concordano sul principio della priorità al riuso e divergono sullo strumento, un costo aggiuntivo o un divieto (cap. 5 §5.7). Sui certificati, fonti favorevoli e critiche concordano che l'effetto dipende dalla costruzione di impianti nuovi (cap. 6 §6.9).
+
+## 12.5 Disaccordi di fatto e di valore
+
+Il capitolo 9 (§9.6) distingue due tipi di disaccordo.
+
+**Di fatto, risolvibili con dati.** Quanta potenza verrà davvero richiesta alla rete, e quanta ne verrà prelevata ⟦DA CONFERMARE: A007⟧; quale quota dei progetti stia su suolo agricolo ⟦DA CONFERMARE: A056⟧; il contenuto delle modifiche regionali di novembre ⟦DA CONFERMARE: A005⟧; gli impatti locali di calore e gruppi elettrogeni citati dai comitati [O, F011, F017]; chi paghi le opere di rete. Per ciascuno esiste in linea di principio un documento o una misura che chiuderebbe la questione; il §12.6 dice quali.
+
+**Di valore, non risolvibili con dati.** Pianificare prima o autorizzare caso per caso: moratoria in attesa di un piano [O, F016, F201, F202] contro certezza e prevedibilità delle regole [O, F194]. Il livello di governo: Comune, Regione o Stato. Il peso del suolo agricolo rispetto agli investimenti: divieto, maggiorazioni o compensazioni. La distanza dalle case, che nel caso Cederna è un giudizio della redazione [O, F031] e di rappresentanti locali [O, F030, F208], senza un limite normativo trovato (cap. 9 §9.6). Anche il giudizio sulla moratoria dipende da come si pesano il rischio di decidere male e il costo di rinviare, che le fonti lette non quantificano (cap. 3 §3.7).
+
+Per il capitolo 10 (§10.9), quanto pesino suolo e investimenti è una questione di valore; quanta potenza arriverà e dove è di fatto, e richiede gli atti dei procedimenti, in gran parte non letti. Il capitolo 8 (§8.9) osserva che l'argomento dei tempi certi non è verificabile né smentibile con i dati letti, perché nessuna fonte riporta le durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧.
+
+I dati possono restringere i disaccordi di fatto; quelli di valore restano una scelta.
+
+## 12.6 Che cosa non si sa e quali dati deciderebbero
+
+L'ordine è nostro [S]: prima le lacune che toccano più temi o che, nell'analisi di sensibilità, allargano di più gli intervalli (cap. 11 §11.8).
+
+1. **Conversione delle richieste in prelievi e capacità dei nodi.** Decide tra le letture «gestibile» e «di rischio» per energia, rete ed emissioni dell'insieme. Servono una serie di Terna con le pratiche ritirate o decadute ⟦DA CONFERMARE: A007⟧, i dati per nodo e gli atti sulla flessibilità ⟦DA CONFERMARE: A010⟧. Oggi l'unico rapporto osservato è il 2,6% di fine 2024 [S, C2-avanzamento-richieste-2024].
+2. **Utilizzo e PUE misurati in Italia.** L'utilizzo ha l'intervallo più ampio perché nessuna misura italiana lo restringe (cap. 11 §11.8).
+3. **Consumo attuale dei data center e consumo elettrico lombardo da fonte primaria** ⟦DA CONFERMARE: A009⟧. Senza il primo non si sa da dove partono le previsioni; il secondo è il denominatore scelto per il libro.
+4. **Fattore di emissione marginale per l'Italia** ⟦DA CONFERMARE: A044⟧, che il capitolo 6 (§6.10) indica come l'incertezza che pesa di più sulla lettura degli scenari di emissione; e l'addizionalità delle garanzie d'origine italiane ⟦DA CONFERMARE: A041⟧.
+5. **Tecnologia di raffreddamento e fabbisogni idrici dichiarati** dei progetti lombardi ⟦DA CONFERMARE: A031⟧, PUE e WUE misurati sugli stessi impianti ⟦DA CONFERMARE: A030⟧, intensità idrica del mix elettrico ⟦DA CONFERMARE: A035⟧.
+6. **Suolo di origine e superfici da atti** ⟦DA CONFERMARE: A056⟧, che il capitolo 5 (§5.8) indica come la lacuna che pesa di più sul suolo.
+7. **Contenuto locale della spesa e addetti per sito** ⟦DA CONFERMARE: A051⟧ ⟦DA CONFERMARE: A047⟧, che il capitolo 7 (§7.10) indica come la lacuna che pesa di più sugli investimenti.
+8. **Testi ufficiali e applicazione delle regole**: legge regionale e modifiche ⟦DA CONFERMARE: A015⟧ ⟦DA CONFERMARE: A005⟧, durate effettive dei procedimenti ⟦DA CONFERMARE: A027⟧, ore autorizzate dei gruppi elettrogeni ⟦DA CONFERMARE: A039⟧.
+9. **Milano e il Cederna**: fattori di localizzazione misurati ⟦DA CONFERMARE: A021⟧, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧, eventuali atti sul Cederna ⟦DA CONFERMARE: A013⟧.
+
+Alcune lacune si colmerebbero con documenti pubblici non ancora letti; altre richiedono dati che, per quanto risulta, non sono pubblicati (cap. 3 §3.9).
+
+## 12.7 Limiti del libro
+
+**Un sito ipotetico, non un progetto.** Gli scenari dei capitoli 3, 4, 6 e 11 riguardano un sito con parametri scelti e ancorati alle fonti, non il Cederna né altri progetti. I casi minimo e massimo combinano tutti gli estremi e non hanno una probabilità (cap. 11 §11.1).
+
+**Fonti non equilibrate.** Operatori, associazioni d'impresa e istituzioni parlano con documenti propri; comitati, sindacati e agricoltori quasi solo attraverso la stampa, che sceglie frasi e titoli (cap. 9 §9.7) ⟦DA CONFERMARE: A011⟧. Le versioni migliori delle tesi critiche sono quindi ricostruite da fonti meno dirette. L'assenza di una posizione nelle fonti lette non indica che non esista.
+
+**Letture parziali.** Diverse fonti sono state lette solo in parte: rapporti noti dal comunicato (BCG, F079), presentazioni senza nota metodologica (F091), una copia non ufficiale della legge regionale (F173), regole note solo dalla stampa (F021, F104).[^c12-letture]
+
+**Dati di altri Paesi.** Molti valori su acqua, lavoro, incentivi ed effetti sui prezzi vengono dagli Stati Uniti; i capitoli li usano come intervalli o esempi e indicano che non si trasferiscono all'Italia senza verifica (cap. 4 §4.8; cap. 7 §7.5).
+
+**Denominatori.** Alcuni denominatori vengono dalla stampa o da anni diversi dal numeratore, come il consumo elettrico lombardo 2023 [D via stampa, F147] ⟦DA CONFERMARE: A009⟧.
+
+## 12.8 In breve
+
+1. Le grandezze di potenza, acqua ed emissioni hanno definizioni diverse; molte divergenze tra fonti si riducono a questo (§12.2).
+2. In Italia la potenza IT installata è rilevata, 609 MW IT a fine 2025 [D, F091]; il consumo attuale non ha un dato primario ⟦DA CONFERMARE: A009⟧. Le previsioni al 2030 in TWh valgono il 2,8-5,5% del fabbisogno previsto [S, da 10/362 a 20/362].
+3. Le richieste di connessione non sono consumi né impianti: a fine 2024 era in realizzazione o in esercizio il 2,6% della potenza richiesta [S, C2-avanzamento-richieste-2024]; il gestore giudica il totale non realistico [O, F002].
+4. Un sito ipotetico pesa poco sui denominatori regionali e nazionali; l'insieme dei siti previsti o richiesti può pesare di più, in misura che dipende da quote di realizzazione che nessuna fonte letta misura (cap. 11 §11.10).
+5. Per l'acqua conta soprattutto la tecnologia di raffreddamento; per il suolo, l'economia e il calore mancano i dati per mettere alla prova le tesi.
+6. Diversi disaccordi sono di fatto e si restringerebbero con dati identificati (§12.6); quelli su pianificazione, livello di governo e peso del suolo agricolo sono di valore.
+7. Per Milano le fonti documentano la concentrazione, non le sue cause ⟦DA CONFERMARE: A021⟧; per il Cederna esistono solo notizie di stampa su una trattativa, senza proponente, potenza né atti ⟦DA CONFERMARE: A061⟧.
+
+[^c12-perimetri-milano]: Tre quote milanesi delle richieste usano perimetri diversi: 29% del totale nazionale per l'«area di Milano» a maggio 2025 [S, C04, su F002] (cap. 3 §3.4); circa 45% per l'«area milanese» al 30/11/2025 [S, C7-Terna-quote, su F156] (cap. 7 §7.8); circa 49% delle richieste lombarde per la provincia di Milano [S, C9-F002-province] (cap. 9 §9.3). Non è verificato che coincidano con la «Milano» delle cifre di potenza IT [F091, F018] ⟦DA CONFERMARE: A068⟧.
+[^c12-lr11]: Le soglie e le maggiorazioni sono lette su una copia non ufficiale della legge [F173]; il BURL non è stato letto. Il capitolo 1 (§1.5) scrive che nessuna soglia della legge è confermata da fonte primaria e il capitolo 8 (§8.2, §8.6) tratta le soglie di 5, 10 e 50 MW come controverse e attribuisce le maggiorazioni ad Assolombarda [F015]: entrambi non usano la copia letta nei capitoli 5 e 9 ⟦DA CONFERMARE: A068⟧.
+[^c12-potenza-it]: Il capitolo 3 (§3.3) riporta 287 MW nel 2024 secondo IDA via I-Com [O, F010] e ricava 609 MW come calcolo [S, C07] dai 414 MW «nominali» [F018]; il capitolo 7 (§7.2) riporta 513 MW IT nel 2024 [D, F155] e 600-760 MW secondo IDA [O, F161]; il capitolo 9 (§9.1) legge la coincidenza tra le due cifre di 414 MW come ricostruzione ⟦DA CONFERMARE: A017⟧ ⟦DA CONFERMARE: A068⟧.
+[^c12-etichetta-terna]: Il capitolo 2 (§2.3, §2.6) etichetta 11 TWh e 362 TWh come [D, F003], previsione di una fonte primaria; i capitoli 3, 6 e 11 come [O, F003]. Qui si segue la versione più recente ⟦DA CONFERMARE: A068⟧.
+[^c12-stime-attuali]: Le cifre di BCG sono lette solo nel comunicato [F079]. Il capitolo 3 (§3.3) cita anche circa 3,91 TWh per il 2024 riportati da I-Com [D via I-Com, F010], con perimetro non chiaro; i capitoli 2 e 3 non si rimandano ⟦DA CONFERMARE: A068⟧.
+[^c12-serie-richieste]: L'audizione non ha una data esplicita [F105]. I capitoli 3 (§3.4) e 11 (§11.4) trattano solo i 95,38 GW riferiti dalla stampa [O, F006], datati «agosto 2026» nel capitolo 3 e senza data nel capitolo 11; il capitolo 7 (§7.8) riporta 68,5 GW al 30/11/2025 [D via stampa, F156] e 95,9 GW al 31/07/2026 [O, F079]. Le cifre non formano una serie ⟦DA CONFERMARE: A068⟧.
+[^c12-a006]: La punta è quella del 15 luglio 2026, una punta mensile [F023]. Il capitolo 11 lega i confronti con la punta al punto aperto A006; i capitoli 3 (§3.5) e 9 (§9.2) non lo fanno ⟦DA CONFERMARE: A068⟧.
+[^c12-lettura-prelievo]: Il consumo del caso base letto come prelievo è 328,5 GWh/anno nel capitolo 11 (§11.3), 328 nel capitolo 3 (§3.5) e 329 nel capitolo 6 (§6.8): differenze di arrotondamento ⟦DA CONFERMARE: A068⟧.
+[^c12-settimo]: Il capitolo 5 (§5.3) arrotonda a circa 1.930 m²; il valore registrato del calcolo è 1.931. Il dato viene da un documento del proponente con incongruenze, misura il lotto e non la superficie coperta, e i MW elettrici non sono convertibili in potenza IT o di prelievo ⟦DA CONFERMARE: A068⟧.
+[^c12-mix-residuo]: Il capitolo 11 (§11.6) chiama «europeo» il mix residuo usato; il valore di 420,2 gCO2/kWh è quello italiano, contro una media europea di 435 [D, F151] (cap. 6 §6.4) ⟦DA CONFERMARE: A068⟧.
+[^c12-investimenti]: Il valore realizzato nel solo 2025, circa 2 mld [S, C7-invest-2025-implicito], vale solo se le due edizioni dell'Osservatorio hanno lo stesso perimetro. Il capitolo 2 (§2.10) non usa né i 10,5 né i 7 mld riferiti all'Osservatorio [F091]; il capitolo 7 (§7.2) usa i 7 mld da un articolo [F156] ⟦DA CONFERMARE: A068⟧.
+[^c12-linee]: Il capitolo 3 (§3.6) tratta le linee di indirizzo regionali come bozza [F014]; i capitoli 8 (§8.6) e 9 (§9.4) le danno approvate con la DGR XII/6646 secondo l'associazione dei costruttori ANCE [F102] ⟦DA CONFERMARE: A068⟧.
+[^c12-tab-versioni]: Le versioni migliori sono riassunte in una riga; quelle complete, con le fonti e le etichette [O], sono nei paragrafi indicati. Nella riga «Energia e rete» le condizioni vengono dal capitolo 3 (§3.8) e dalla Tabella 11.6; nella riga «Acqua» la taglia alta è 140 MW IT (cap. 11 §11.9). La cifra di un comitato sul 10% del «fabbisogno energetico» italiano [O via stampa, F016] è calcolata come possibile in via aritmetica nel capitolo 3 (§3.7), dichiarata senza base nella fonte nel capitolo 8 (§8.9) e riportata come posizione nel capitolo 11 (§11.10): non entra nella tabella ⟦DA CONFERMARE: A068⟧.
+[^c12-letture]: Le letture parziali sono indicate nelle note dei singoli capitoli; qui se ne danno solo esempi.
