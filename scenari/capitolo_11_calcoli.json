@@ -70,7 +70,7 @@
         "F125"
       ],
       "etichetta": "S",
-      "avvertenze": "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo il secco (F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035).",
+      "avvertenze": "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo il secco ad aria (F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore 2024 e 2025. Il liquido con dry cooler [F128] ha consumo circa nullo ma nessun PUE nella scheda: non ha righe proprie. Il massimo della griglia non include gli esempi F117, che hanno PUE fuori intervallo.",
       "risultati": {
         "righe": 18,
         "file": "dati/cap11_tecnologie.csv"
@@ -130,6 +130,40 @@
           "max": 317445
         },
         "unita": "t CO2/anno"
+      }
+    },
+    {
+      "id": "C11-controllo-utilizzo",
+      "descrizione": "Controllo con utilizzo 0,6 (PUE base)",
+      "formula": "come C11-tecnologie, u = 0,6",
+      "fonti": [
+        "F090",
+        "F135"
+      ],
+      "etichetta": "S",
+      "avvertenze": "0,6 e' il valore citato da una testata [O, F090].",
+      "risultati": {
+        "carico_min": {
+          "energia_GWh": 341.6,
+          "CO2_t": [
+            65800,
+            68191
+          ]
+        },
+        "carico_base": {
+          "energia_GWh": 512.5,
+          "CO2_t": [
+            98700,
+            102287
+          ]
+        },
+        "carico_max": {
+          "energia_GWh": 956.6,
+          "CO2_t": [
+            184240,
+            190936
+          ]
+        }
       }
     },
     {
@@ -238,6 +272,14 @@
             "alto_pct_su_base": 86.7,
             "rapporto_max_min": 2.8,
             "nota": ""
+          },
+          {
+            "variabile": "acqua diretta",
+            "parametro": "potenza letta come prelievo",
+            "basso_pct_su_base": -23.1,
+            "alto_pct_su_base": 0.0,
+            "rapporto_max_min": 1.3,
+            "nota": "due letture, non un intervallo (PUE base)"
           },
           {
             "variabile": "acqua diretta",
@@ -422,7 +464,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 1.26,
             "utilizzo_di_soglia_con_prelievo_basso": 3.26,
             "combinazioni_sopra_soglia": 0,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 1.64,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 4.23
           },
           {
             "tecnologia": "evaporativo a torre",
@@ -431,7 +475,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 0.84,
             "utilizzo_di_soglia_con_prelievo_basso": 2.17,
             "combinazioni_sopra_soglia": 1,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 1.09,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 2.82
           },
           {
             "tecnologia": "evaporativo a torre",
@@ -440,7 +486,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 0.45,
             "utilizzo_di_soglia_con_prelievo_basso": 1.16,
             "combinazioni_sopra_soglia": 4,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 0.59,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 1.51
           },
           {
             "tecnologia": "ibrido",
@@ -449,7 +497,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 1.92,
             "utilizzo_di_soglia_con_prelievo_basso": 16.8,
             "combinazioni_sopra_soglia": 0,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 2.5,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 21.84
           },
           {
             "tecnologia": "ibrido",
@@ -458,7 +508,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 1.28,
             "utilizzo_di_soglia_con_prelievo_basso": 11.2,
             "combinazioni_sopra_soglia": 0,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 1.66,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 14.56
           },
           {
             "tecnologia": "ibrido",
@@ -467,7 +519,9 @@
             "utilizzo_di_soglia_con_prelievo_alto": 0.69,
             "utilizzo_di_soglia_con_prelievo_basso": 6.0,
             "combinazioni_sopra_soglia": 1,
-            "combinazioni_totali": 12
+            "combinazioni_totali": 12,
+            "utilizzo_di_soglia_con_prelievo_alto_lettura_prelievo": 0.89,
+            "utilizzo_di_soglia_con_prelievo_basso_lettura_prelievo": 7.8
           }
         ]
       }
@@ -482,29 +536,37 @@
         "F090"
       ],
       "etichetta": "S",
-      "avvertenze": "Le previsioni sono [O] a valore singolo e con perimetri diversi; nessuna e' una previsione di siti.",
+      "avvertenze": "Le previsioni sono [O] a valore singolo e con perimetri diversi; nessuna e' una previsione di siti. caso_min = sito piccolo, quindi piu' siti equivalenti. CO2 a fattore 2024-2025 invariato: ordine di grandezza.",
       "risultati": {
         "righe": [
           {
             "previsione_2030_TWh": 10,
+            "CO2_t_fattore_basso": 1926000,
+            "CO2_t_fattore_alto": 1996000,
             "siti_equivalenti_caso_min": 69.2,
             "siti_equivalenti_caso_base": 23.4,
             "siti_equivalenti_caso_max": 5.3
           },
           {
             "previsione_2030_TWh": 11,
+            "CO2_t_fattore_basso": 2118600,
+            "CO2_t_fattore_alto": 2195600,
             "siti_equivalenti_caso_min": 76.1,
             "siti_equivalenti_caso_base": 25.8,
             "siti_equivalenti_caso_max": 5.8
           },
           {
             "previsione_2030_TWh": 14,
+            "CO2_t_fattore_basso": 2696400,
+            "CO2_t_fattore_alto": 2794400,
             "siti_equivalenti_caso_min": 96.9,
             "siti_equivalenti_caso_base": 32.8,
             "siti_equivalenti_caso_max": 7.4
           },
           {
             "previsione_2030_TWh": 20,
+            "CO2_t_fattore_basso": 3852000,
+            "CO2_t_fattore_alto": 3992000,
             "siti_equivalenti_caso_min": 138.4,
             "siti_equivalenti_caso_base": 46.8,
             "siti_equivalenti_caso_max": 10.6
@@ -515,7 +577,7 @@
     {
       "id": "C11-frazioni",
       "descrizione": "Griglia su frazioni realizzate delle richieste di connessione (A066)",
-      "formula": "prelievo = richieste x frazione; quota = prelievo / punta",
+      "formula": "potenza realizzata = richieste x frazione; quota = potenza realizzata / punta",
       "fonti": [
         "F012",
         "F002",
@@ -531,7 +593,8 @@
             "fonte_richieste": "F012",
             "frazione_realizzata": 0.026,
             "tipo_frazione": "osservata a fine 2024 [F012]",
-            "prelievo_GW": 0.78,
+            "potenza_richiesta_realizzata_GW": 0.78,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 1.3
           },
           {
@@ -539,7 +602,8 @@
             "fonte_richieste": "F012",
             "frazione_realizzata": 0.1,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 3.0,
+            "potenza_richiesta_realizzata_GW": 3.0,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 5.2
           },
           {
@@ -547,7 +611,8 @@
             "fonte_richieste": "F012",
             "frazione_realizzata": 0.25,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 7.5,
+            "potenza_richiesta_realizzata_GW": 7.5,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 12.9
           },
           {
@@ -555,7 +620,8 @@
             "fonte_richieste": "F012",
             "frazione_realizzata": 0.5,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 15.0,
+            "potenza_richiesta_realizzata_GW": 15.0,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 25.9
           },
           {
@@ -563,7 +629,8 @@
             "fonte_richieste": "F002",
             "frazione_realizzata": 0.026,
             "tipo_frazione": "osservata a fine 2024 [F012]",
-            "prelievo_GW": 1.14,
+            "potenza_richiesta_realizzata_GW": 1.14,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 2.0
           },
           {
@@ -571,7 +638,8 @@
             "fonte_richieste": "F002",
             "frazione_realizzata": 0.1,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 4.4,
+            "potenza_richiesta_realizzata_GW": 4.4,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 7.6
           },
           {
@@ -579,7 +647,8 @@
             "fonte_richieste": "F002",
             "frazione_realizzata": 0.25,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 11.0,
+            "potenza_richiesta_realizzata_GW": 11.0,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 19.0
           },
           {
@@ -587,7 +656,8 @@
             "fonte_richieste": "F002",
             "frazione_realizzata": 0.5,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 22.0,
+            "potenza_richiesta_realizzata_GW": 22.0,
+            "etichetta_richieste": "D",
             "quota_punta_luglio_2026_pct": 38.0
           },
           {
@@ -595,7 +665,8 @@
             "fonte_richieste": "F006",
             "frazione_realizzata": 0.026,
             "tipo_frazione": "osservata a fine 2024 [F012]",
-            "prelievo_GW": 2.48,
+            "potenza_richiesta_realizzata_GW": 2.48,
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 4.3
           },
           {
@@ -603,7 +674,8 @@
             "fonte_richieste": "F006",
             "frazione_realizzata": 0.1,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 9.54,
+            "potenza_richiesta_realizzata_GW": 9.54,
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 16.5
           },
           {
@@ -611,7 +683,8 @@
             "fonte_richieste": "F006",
             "frazione_realizzata": 0.25,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 23.84,
+            "potenza_richiesta_realizzata_GW": 23.84,
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 41.2
           },
           {
@@ -619,7 +692,8 @@
             "fonte_richieste": "F006",
             "frazione_realizzata": 0.5,
             "tipo_frazione": "scelta [S]",
-            "prelievo_GW": 47.69,
+            "potenza_richiesta_realizzata_GW": 47.69,
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 82.3
           }
         ]

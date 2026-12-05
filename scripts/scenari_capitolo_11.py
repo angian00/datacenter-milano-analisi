@@ -132,7 +132,9 @@ aggiungi("C11-tecnologie", "Energia, acqua diretta e CO2 per classe di raffredda
          "E = P_IT x u x 8.760 x PUE / 1.000; A = P_IT x u x 8.760 x WUE; prelievo = A / rapporto consumo; CO2 = E x FE",
          ["F002", "F012", "F019", "F005", "F008", "F010", "F117", "F128", "F129", "F135", "F147", "F009", "F003", "F125"],
          "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo il secco "
-         "(F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035).",
+         "ad aria (F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore "
+         "2024 e 2025. Il liquido con dry cooler [F128] ha consumo circa nullo ma nessun PUE nella scheda: non ha righe "
+         "proprie. Il massimo della griglia non include gli esempi F117, che hanno PUE fuori intervallo.",
          {"righe": len(tec), "file": "dati/cap11_tecnologie.csv"})
 
 # 2. Lettura della potenza (IT contro prelievo) e regimi di esercizio
@@ -151,6 +153,13 @@ mercato = {f"copertura_{c:.1f}": {k: round(e_tot(CAR[k], UT[k], PUE[k]) * (1 - c
 aggiungi("C11-mercato", "CO2 attribuita alla sola energia non coperta da strumenti contrattuali",
          "E x (1 - copertura) x residual mix", ["F021", "F151"],
          "Non si somma ne' si sottrae alla CO2 per localizzazione (A040).", mercato | {"unita": "t CO2/anno"})
+
+ctrl = {}
+for k in CASI:
+    g = e_tot(CAR[k], 0.6, PUE["base"])
+    ctrl[f"carico_{k}"] = {"energia_GWh": round(g, 1), "CO2_t": [round(co2(g, f)) for f in sorted(FE)]}
+aggiungi("C11-controllo-utilizzo", "Controllo con utilizzo 0,6 (PUE base)", "come C11-tecnologie, u = 0,6",
+         ["F090", "F135"], "0,6 e' il valore citato da una testata [O, F090].", ctrl)
 
 # 3. Sensibilita' un parametro alla volta (modello moltiplicativo: conta solo l'ampiezza degli intervalli)
 sens = []
@@ -171,6 +180,10 @@ for var in ("energia", "CO2 per localizzazione", "acqua diretta"):
         pr = 1 / PUE["base"]
         sens.append({"variabile": var, "parametro": "potenza letta come prelievo", "basso_pct_su_base": round(100 * (pr - 1), 1),
                      "alto_pct_su_base": 0.0, "rapporto_max_min": round(1 / pr, 2), "nota": "due letture, non un intervallo"})
+    if var == "acqua diretta":
+        sens.append({"variabile": var, "parametro": "potenza letta come prelievo",
+                     "basso_pct_su_base": round(100 * (1 / PUE["base"] - 1), 1), "alto_pct_su_base": 0.0,
+                     "rapporto_max_min": round(PUE["base"], 2), "nota": "due letture, non un intervallo (PUE base)"})
     if var == "CO2 per localizzazione":
         s_riga(var, "fattore di emissione (anno)", min(FE), None, max(FE), "nessun valore base: 2024 e 2025 preliminare")
     if var == "acqua diretta":
@@ -232,6 +245,12 @@ for cl in ("evaporativo_torre", "ibrido"):
                        "utilizzo_di_soglia_con_prelievo_alto": round(u_bassa, 2),
                        "utilizzo_di_soglia_con_prelievo_basso": round(u_alta, 2),
                        "combinazioni_sopra_soglia": sum(sopra), "combinazioni_totali": len(sopra)})
+for r in soglie:
+    for k in ("utilizzo_di_soglia_con_prelievo_alto", "utilizzo_di_soglia_con_prelievo_basso"):
+        cl = next(c for c, n in NOMI.items() if n == r["tecnologia"])
+        w, rc = WUE[cl], RC[cl]
+        q = w["max"] / rc["min"] if k.endswith("alto") else w["min"] / rc["max"]
+        r[k + "_lettura_prelievo"] = round(SOGLIA * SEC / 1000 / (r["carico_IT_MW"] * H * q) * PUE["base"], 2)
 scrivi("soglie", soglie)
 aggiungi("C11-soglie", "Utilizzo al quale la portata media annua di prelievo raggiunge 100 l/s",
          "u* = 100 l/s x 31.536.000 s / 1.000 / (P_IT x 8.760 x WUE / rapporto consumo)",
@@ -245,22 +264,25 @@ aggiungi("C11-soglie", "Utilizzo al quale la portata media annua di prelievo rag
 # 6. Aggregati
 siti = []
 for twh in C2["C2-quote-2030-su-Terna"]["parametri"]["TWh_2030"]:
-    siti.append({"previsione_2030_TWh": twh} |
+    siti.append({"previsione_2030_TWh": twh, "CO2_t_fattore_basso": round(co2(twh * 1000, min(FE))),
+                 "CO2_t_fattore_alto": round(co2(twh * 1000, max(FE)))} |
                 {f"siti_equivalenti_caso_{k}": round(twh * 1000 / e_tot(CAR[k], UT[k], PUE[k]), 1) for k in CASI})
 scrivi("siti_equivalenti", siti)
 aggiungi("C11-siti-equivalenti", "Quanti siti ipotetici equivalgono alle previsioni di consumo 2030",
          "n = previsione [GWh] / energia del sito", ["F003", "F079", "F090"],
-         "Le previsioni sono [O] a valore singolo e con perimetri diversi; nessuna e' una previsione di siti.",
+         "Le previsioni sono [O] a valore singolo e con perimetri diversi; nessuna e' una previsione di siti. "
+         "caso_min = sito piccolo, quindi piu' siti equivalenti. CO2 a fattore 2024-2025 invariato: ordine di grandezza.",
          {"righe": siti})
 fraz = []
 for gw, fonte in zip((P3["richieste_connessione_dc_gw"][k] for k in CASI), ("F012", "F002", "F006")):
     for f in FRAZIONI:
         fraz.append({"richieste_GW": gw, "fonte_richieste": fonte, "frazione_realizzata": f,
                      "tipo_frazione": "osservata a fine 2024 [F012]" if f == FRAZIONI[0] else "scelta [S]",
-                     "prelievo_GW": round(gw * f, 2), "quota_punta_luglio_2026_pct": pct(gw * 1000 * f, PUNTA, 1)})
+                     "potenza_richiesta_realizzata_GW": round(gw * f, 2),
+                     "etichetta_richieste": "O via stampa (A006, A007)" if fonte == "F006" else "D", "quota_punta_luglio_2026_pct": pct(gw * 1000 * f, PUNTA, 1)})
 scrivi("frazioni", fraz)
 aggiungi("C11-frazioni", "Griglia su frazioni realizzate delle richieste di connessione (A066)",
-         "prelievo = richieste x frazione; quota = prelievo / punta", ["F012", "F002", "F006", "F023"],
+         "potenza realizzata = richieste x frazione; quota = potenza realizzata / punta", ["F012", "F002", "F006", "F023"],
          "Frazioni scelte senza fonte tranne la prima (rapporto riferito alle richieste di fine 2024, applicato qui "
          "per confronto anche alle altre date). Richieste di prelievo, non carico effettivo: la potenza connessa non "
          "coincide con il prelievo alla punta. Nessun valore centrale.", {"righe": fraz})

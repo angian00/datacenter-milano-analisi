@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (C11.1: piano e fonti del capitolo 11)
+Ultimo aggiornamento: 2026-12-05 (C11.3: scenari, sensibilità, soglie e confronto del capitolo 11)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 09:05
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -81,7 +81,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C10.3 (2026-12-05): bozza `report/capitolo_10/capitolo_10.md` (circa 2.870 parole di testo, 8 tabelle, 25 note, tutte le righe P001-P033; sotto-agente `opus`); calcoli [S] in `scripts/calcoli_capitolo_10.py` e `scenari/capitolo_10_calcoli.json`; nessuna fonte né voce nuova.
 - [x] C10.4 (2026-12-05): controllo cifre (`report/capitolo_10/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza; 2 miliardi di Opera tolti dalla colonna investimento (righe con importo 10 su 33); tolto il rapporto 96/414; Trino 2027/2028 da [D] a [O]; correzioni puntuali al capitolo 9 e alle schede F025, F038, F041, F204. A012 risolta (marcatori tolti dai capitoli 9 e 10). Circa 6.640 parole con tabelle e note. Riepilogo di fine capitolo inviato. CAPITOLO 10 CHIUSO, con marcatori aperti (non bloccanti).
 - [x] C11.1 (2026-12-05): piano in `report/capitolo_11/piano.md` (sotto-agente `opus`); 10 fonti F213-F222 (tre sotto-agenti `haiku`, al tetto); voci nuove A065 (convenzione di sito) e A066 (griglia sulle richieste, `umano`, non bloccante); A009 passata a `umano` dopo tre tentativi. Lacune su utilizzo misurato, PUE-WUE per tecnologia ed EWIF non chiuse.
-- **Prossimo: blocco C11.3** (C11.2 assorbito): `scripts/scenari_capitolo_11.py`, unificazione delle chiavi dei JSON (A065), sensibilità e soglie, `report/capitolo_11/confronto.md` (sotto-agente `opus`). Poi C11.4, C11.5, VIS-11, C11.6, capitolo 12, assemblaggio.
+- [x] C11.3 (2026-12-05): `scripts/scenari_capitolo_11.py`, `scenari/capitolo_11_calcoli.json`, sei `dati/cap11_*.csv`, `report/capitolo_11/confronto.md`; A065 risolta.
+- **Prossimo: blocco C11.4**: bozza `report/capitolo_11/capitolo_11.md` (sotto-agente `opus`) da `confronto.md` (compresa la nota del coordinatore in coda), piano e dati `cap11_*`, con «Le tesi a confronto» e «Che cosa non si può quantificare»; avvertenze in nota. Poi C11.5, VIS-11, C11.6, capitolo 12, assemblaggio.
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -193,6 +194,8 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 - [x] 2026-12-05 08:34 (C11.1): repo già nel workspace, push del marcatore riuscito. Un sotto-agente richiesto con `opus` e tre con `haiku` (uno dichiara Haiku 5.5; non verificabile dal coordinatore). Nessun WebFetch respinto dai permessi; clok.uclan.ac.uk bloccato da anti-bot. Un sotto-agente ha letto F216-F217 su arera.it (senza www), mentre www.arera.it è «da approvare».
 
 ## Note
+
+- 2026-12-05 (C11.3): push su main riuscito; un sotto-agente richiesto con `opus` (confronto, circa 151k token); nessun accesso web; nessun errore.
 
 - 2026-12-05 (C10.1): push su main riuscito all'avvio; nessun sotto-agente, nessun accesso web, nessun errore.
 

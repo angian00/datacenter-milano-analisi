@@ -1,13 +1,13 @@
-richieste_GW,fonte_richieste,frazione_realizzata,tipo_frazione,prelievo_GW,quota_punta_luglio_2026_pct
-30,F012,0.026,osservata a fine 2024 [F012],0.78,1.3
-30,F012,0.1,scelta [S],3.0,5.2
-30,F012,0.25,scelta [S],7.5,12.9
-30,F012,0.5,scelta [S],15.0,25.9
-44,F002,0.026,osservata a fine 2024 [F012],1.14,2.0
-44,F002,0.1,scelta [S],4.4,7.6
-44,F002,0.25,scelta [S],11.0,19.0
-44,F002,0.5,scelta [S],22.0,38.0
-95.38,F006,0.026,osservata a fine 2024 [F012],2.48,4.3
-95.38,F006,0.1,scelta [S],9.54,16.5
-95.38,F006,0.25,scelta [S],23.84,41.2
-95.38,F006,0.5,scelta [S],47.69,82.3
+richieste_GW,fonte_richieste,frazione_realizzata,tipo_frazione,potenza_richiesta_realizzata_GW,etichetta_richieste,quota_punta_luglio_2026_pct
+30,F012,0.026,osservata a fine 2024 [F012],0.78,D,1.3
+30,F012,0.1,scelta [S],3.0,D,5.2
+30,F012,0.25,scelta [S],7.5,D,12.9
+30,F012,0.5,scelta [S],15.0,D,25.9
+44,F002,0.026,osservata a fine 2024 [F012],1.14,D,2.0
+44,F002,0.1,scelta [S],4.4,D,7.6
+44,F002,0.25,scelta [S],11.0,D,19.0
+44,F002,0.5,scelta [S],22.0,D,38.0
+95.38,F006,0.026,osservata a fine 2024 [F012],2.48,"O via stampa (A006, A007)",4.3
+95.38,F006,0.1,scelta [S],9.54,"O via stampa (A006, A007)",16.5
+95.38,F006,0.25,scelta [S],23.84,"O via stampa (A006, A007)",41.2
+95.38,F006,0.5,scelta [S],47.69,"O via stampa (A006, A007)",82.3

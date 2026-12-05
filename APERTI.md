@@ -641,9 +641,10 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Capitoli: 3, 4, 11
 - Tipo: non bloccante
 - Chi: agente (l'utente può correggere)
-- Stato: agente
+- Stato: risolto
 - Serve: un solo sito di riferimento e una sola definizione di utilizzo tra i capitoli.
 - Assunzione provvisoria: sito del capitolo 3 (50-75-140 MW IT; utilizzo 0,3-0,5-1,0; PUE 1,10-1,30-1,54, `scenari/pilota_energia.json`); moduli del capitolo 4 letti per MW IT; utilizzo = energia IT annua / (carico IT × 8.760); nei JSON la chiave è `base`.
+- Esito (C11.3): convenzione applicata in `scripts/scenari_capitolo_11.py` e nei JSON (chiave `base`, definizione di utilizzo nel capitolo 4). Per la bozza del capitolo 11 non servono marcatori. L'utente può correggere.
 
 ### A066 · Griglia su frazioni realizzate delle richieste di connessione
 - Capitoli: 11, 12
