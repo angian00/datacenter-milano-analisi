@@ -110,7 +110,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 9, 10, 11
 - Tipo: bloccante per il capitolo 10
 - Chi: agente
-- Stato: agente
+- Stato: risolto
 - Serve: dataset `dati/progetti_data_center.csv` con una riga per progetto (Italia; priorità Lombardia e Milano; Cederna inclusa): proponente, località, potenza dichiarata con definizione (IT, prelievo o connessione) e unità, investimento dichiarato, stato (annuncio, istanza, autorizzato, in costruzione, operativo, sospeso, ritirato), data dello stato, posizioni di enti locali e comitati, fonte con ID e tipo (primaria o stampa). Fatti [D] solo da fonte primaria; il resto è [D via stampa] o [O].
 - Perché: sostituisce il caso singolo Cederna (A001, risolta). L'utente non può chiedere accessi agli atti; si usano elenchi pubblici dei procedimenti (per esempio F013), albi, comunicati e stampa.
 - Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
@@ -122,6 +122,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C10.1): aggiornate P001, P002 (stato «istanza» da stampa), P006, P007, P009 da schede esistenti; piano e lacune in `report/capitolo_10/piano.md`. Restano non verificati gli stati di P003-P005.
 - Avanzamento (C10.2): 33 righe (P028-P033 da schede esistenti, con possibili sovrapposizioni non provate); fonti F204, F205, F207, F208, F210-F212. Stato di P003-P005 non trovato (tentativo con fonti web: fascicoli sul portale MASE non letto); Casalpusterlengo senza esito VAS; Adriatic DC e Trino senza atti 2026.
 - Avanzamento (C10.3): bozza del capitolo 10 scritta; la voce si chiude in C10.4.
+- Chiusura (C10.4, 2026-12-05): dataset a 33 righe e capitolo 10 controllati e rivisti. La completezza non è garantita: criterio, data e lacune sono dichiarati in §10.1 e §10.10. Marcatori A012 tolti dai capitoli 9 e 10; i dati mancanti restano scritti come «non verificato».
 
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
@@ -220,6 +221,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
 - Assunzione provvisoria: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
 - Nota (C7.4): anche il conteggio dei sette programmi e «oltre 25 mld» dipendono da un'aggiunta alla scheda F025 non riscontrata.
+- Nota (C10.4): conferme parziali da altre schede (Amazon a Rho/Pero e Zibido F046; Equinix e Trino F039; Trino F036; siti Vantage F044; Tavazzano e Bertonico strategici F032; Rho/Pero richiamato all'art. 13 DL 104/2023 da F174). Senza conferma esterna: 8 mld Vantage, circa 3 mld e siti di Opera e Pieve Emanuele per EdgeConneX, numero dei programmi e totale. Dettaglio in `report/capitolo_10/controllo_cifre.md`.
 
 ### A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026
 - Capitoli: 1, 8, 9
@@ -346,6 +348,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: rapporto dell'Osservatorio PoliMi (non slide o stampa) con definizione di investimento, perimetro e metodo; confronto con la potenza IT di IDA (F161).
 - Assunzione provvisoria: riportare le cifre come dell'Osservatorio via stampa o slide [F155, F156], distinguendo realizzati e annunciati, senza costruire serie.
 - Avanzamento (C7.2): nessuna fonte nuova sul rapporto PoliMi. Tentativo 1 di 3.
+- Nota (C10.4): il marcatore nel capitolo 10 riguarda anche la definizione degli investimenti dichiarati per singolo progetto o programma (F025, F032, F037, F049): nessuna scheda indica perimetro, anni o inclusione delle apparecchiature IT. Le cifre citate da terzi non stanno nella colonna dell'investimento del dataset (P019).
 
 ### A047 · Occupazione per MW o per sito (cantiere ed esercizio)
 - Capitoli: 7

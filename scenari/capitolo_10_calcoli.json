@@ -129,7 +129,7 @@
      "su": 33
     },
     "investimento dichiarato": {
-     "righe_con_valore": 11,
+     "righe_con_valore": 10,
      "su": 33
     },
     "stato": {
@@ -213,7 +213,7 @@
    "fonti": [
     "dati/progetti_data_center.csv"
    ],
-   "avvertenze": "Gli importi non si sommano: i programmi possono includere siti con una riga propria (P014/P024, P014/P009, P015/P019).",
+   "avvertenze": "Gli importi non si sommano: i programmi possono includere siti con una riga propria (P014/P024, P014/P009). C10.4: P019 senza importo (i 2 mld erano citati da una consigliera di opposizione, non dichiarati).",
    "risultati": {
     "programmi": [
      "P013",
@@ -225,7 +225,6 @@
      "P001",
      "P009",
      "P017",
-     "P019",
      "P020",
      "P023",
      "P024"
@@ -256,11 +255,11 @@
   {
    "id": "C10-sovrapposizioni",
    "descrizione": "Coppie di righe con possibile sovrapposizione segnalata nel dataset",
-   "formula": "elenco dalle note del dataset e da dati/LEGGIMI_progetti.md",
+   "formula": "elenco dalle note del dataset e da dati/LEGGIMI_progetti.md; per ogni coppia che cosa dicono le fonti (controllo C10.4)",
    "fonti": [
     "dati/progetti_data_center.csv"
    ],
-   "avvertenze": "Nessuna sovrapposizione e' provata su atti, salvo P024 dichiarata parte di P014 dall'operatore e dal decreto (sigla MXP2).",
+   "avvertenze": "Nessuna sovrapposizione e' provata su atti, salvo P024 parte di P014 per la sigla MXP2 comune al decreto e al comunicato dell'operatore. \"Probabile\" = stesso proponente e stesso comune di un programma; non e' una prova.",
    "risultati": {
     "coppie": [
      "P024/P014",
@@ -275,22 +274,83 @@
      "P001/P002",
      "P008/P009"
     ],
-    "n": 11
+    "n": 11,
+    "per_grado": {
+     "provata": 1,
+     "probabile": 6,
+     "incerta": 4
+    },
+    "dettaglio": [
+     {
+      "coppia": "P024/P014",
+      "grado": "provata",
+      "fonti": "F044 colloca MXP2 a Settimo Milanese nel programma Vantage; F049 chiama MXP2 il secondo campus milanese dell'operatore (sigla comune)"
+     },
+     {
+      "coppia": "P009/P014",
+      "grado": "probabile",
+      "fonti": "F025 (integrazione R2 non riscontrata, A014) mette Tavazzano nel programma Vantage; F032 attribuisce a Vantage il campus della centrale EP con riconoscimento strategico; F044 non cita Tavazzano"
+     },
+     {
+      "coppia": "P027/P013",
+      "grado": "probabile",
+      "fonti": "F045: proponente Amazon Data Services Italy a Rho/Pero; F025 (R2) e F046 (stampa) mettono Rho/Pero nel programma Amazon; F174 (Comune di Rho) cita l'art. 13 DL 104/2023 per l'intervento Rho/Pero senza nominare Amazon"
+     },
+     {
+      "coppia": "P028/P013",
+      "grado": "probabile",
+      "fonti": "F191: Amazon a Zibido, via Longarone; F025 (R2) e F046 mettono Zibido nel programma Amazon; nessuna fonte collega la via Longarone al programma"
+     },
+     {
+      "coppia": "P010/P015",
+      "grado": "probabile",
+      "fonti": "F032: EdgeConneX a Bertonico, interesse strategico nazionale e autorizzazione 2025; F025 (R2) mette Bertonico nel programma EdgeConneX"
+     },
+     {
+      "coppia": "P019/P015",
+      "grado": "probabile",
+      "fonti": "F041: EdgeConneX a Opera; F025 (R2) mette Opera nel programma EdgeConneX; l'articolo non cita il programma"
+     },
+     {
+      "coppia": "P032/P016",
+      "grado": "probabile",
+      "fonti": "F153: Equinix Hyperscale 2 (ML9) a Settimo Milanese; F025 (R2) e F039 mettono Settimo Milanese nel programma Equinix; nessuna fonte cita ML9 nel programma"
+     },
+     {
+      "coppia": "P005/P029",
+      "grado": "incerta",
+      "fonti": "F029: titolo senza proponente; F207 (riepilogo di stampa senza atti, affidabilita' bassa) attribuisce a Microsoft i generatori di Bornasco, con una soglia diversa dal titolo"
+     },
+     {
+      "coppia": "P005/P030",
+      "grado": "incerta",
+      "fonti": "nessuna fonte collega Vld al procedimento MASE 8791; F188 da' per Vld meno di 50 MW indicativi, F029 oltre 50 MWt (grandezze diverse)"
+     },
+     {
+      "coppia": "P001/P002",
+      "grado": "incerta",
+      "fonti": "F191 tratta K2 e Apto come progetti distinti; F046 non cita il procedimento 11503; nessun atto letto"
+     },
+     {
+      "coppia": "P008/P009",
+      "grado": "incerta",
+      "fonti": "F032 tratta Tavazzano 5.0 e il campus Vantage come iniziative distinte senza escludere un collegamento"
+     }
+    ]
    }
   },
   {
    "id": "C10-IT-su-installato",
-   "descrizione": "Potenze IT dichiarate dagli operatori rispetto alla potenza IT installata (F091, fine 2025)",
+   "descrizione": "Potenze IT dichiarate dai proponenti per un sito rispetto alla potenza IT installata (F091, fine 2025)",
    "formula": "q [%] = 100 * MW IT dichiarati / MW IT installati (414 per Milano, 609 per l'Italia)",
    "fonti": [
     "F049",
     "F051",
     "F091"
    ],
-   "avvertenze": "Ordine di grandezza, non crescita: le potenze dichiarate sono di progetto (esercizio non verificato), 414 MW IT e' una ricostruzione (A017); il perimetro di \"Milano\" in F091 non e' precisato. Fonti: F049, F051, F091.",
+   "avvertenze": "Stessa grandezza (MW IT), ma il numeratore e' una capacita' di progetto dichiarata [O] (MXP2: due edifici, prima fase attesa nella primavera 2026; Sulcis: fase 1, \"fino a circa 30 MW\") e il denominatore lo stock installato a fine 2025 [D, F091]: ordine di grandezza, non crescita ne' quota futura. Il perimetro di \"Milano\" in F091 non e' precisato (A017). C10.4: tolto il rapporto 96/414 (MXP1+MXP2), perche' lo stato di esercizio di MXP1 a fine 2025 non e' verificato e il numeratore potrebbe essere gia' in parte nel denominatore. Fonti: F049, F051, F091.",
    "risultati": {
     "P024_32_su_414_pct": 7.7,
-    "MXP1_MXP2_96_su_414_pct": 23.2,
     "P023_30_su_609_pct": 4.9
    }
   }

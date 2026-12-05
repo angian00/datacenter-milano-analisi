@@ -36,7 +36,7 @@ Convenzione (A002, risolta): ogni potenza porta definizione e data; nessuna somm
 Tre livelli da tenere separati:
 1. **Richieste di connessione** (RIC): 26,25 GW a maggio 2025 [F002], 48,6 GW a novembre 2026 [F007]. Lo stato a livello nazionale (maggio 2025): 0,8 GW con contratto, 11,9 GW progetto approvato, 24,2 GW soluzione definita, 6,8 GW solo richiesti [F002]; in Lombardia (novembre 2026) 9 GW con corrispettivo accettato e 1,6 GW vicini alla connessione finale [F007, via stampa]. Date e perimetri diversi: non confrontare le fasi.
 2. **Pipeline degli operatori** (IT): +318 MW con apertura nel 2028 e circa 600 MW «in valutazione» al 2030 nella Città metropolitana [F018]; 874 MW IT in costruzione o pipeline in Italia; scenario «best case» per Milano di 1.109 MW IT nel 2028 (75% del nazionale) [F091]; 477 MW IT nel 2026 nello scenario migliore di F155. Lo scenario di F091 implica circa +695 MW al 2028, più del doppio dei 318 MW di F018 [S]: definizioni di scenario diverse, non dichiarate. F091 avverte che il 30% degli investimenti in pipeline potrebbe slittare [D, stima della fonte].
-3. **Progetti con nome** (dataset): 21 righe lombarde, solo una «in costruzione» (P010) e 2 potenze IT in tutto il dataset, entrambe dichiarate da operatori (P023 in Sardegna, P024 con 32 MW IT) ⟦DA CONFERMARE: A012⟧. Le altre potenze dei progetti (K2 «fino a circa 400 MW» [F025]; Apto 300 MW e Amazon Zibido 61,9 MW [F191]; Opera 60 MW [F041]; Travagliato 120 MW [F048]; Montirone 100 MW richiesti [F040]) hanno definizione non specificata e non si sommano tra loro né ai valori di §1. Per K2, F191 attribuisce i 400 MW a un decreto «del 5 agosto», mentre il comunicato MIMIT è del 4/8/2026 ⟦DA CONFERMARE: A050⟧.
+3. **Progetti con nome** (dataset): 21 righe lombarde, solo una «in costruzione» (P010) e 2 potenze IT in tutto il dataset, entrambe dichiarate da operatori (P023 in Sardegna, P024 con 32 MW IT). Le altre potenze dei progetti (K2 «fino a circa 400 MW» [F025]; Apto 300 MW e Amazon Zibido 61,9 MW [F191]; Opera 60 MW [F041]; Travagliato 120 MW [F048]; Montirone 100 MW richiesti [F040]) hanno definizione non specificata e non si sommano tra loro né ai valori di §1. Per K2, F191 attribuisce i 400 MW a un decreto «del 5 agosto», mentre il comunicato MIMIT è del 4/8/2026 ⟦DA CONFERMARE: A050⟧.
 
 ### Q3. Dove
 
@@ -121,7 +121,7 @@ Confine: nel capitolo 9 gli aggregati, le regole e gli attori; nel capitolo 10 s
 - Equivalenza tra «nominale» [F018] e IT [F091]; serie 2024-2025 non riconciliate; significato del «47%» [F155].
 - Definizione e perimetro degli 800 MW connessi; testo originale dell'audizione [F007].
 - Serie primaria Terna delle richieste, con quelle ritirate ⟦DA CONFERMARE: A007⟧.
-- Stato di P002-P005; relazione tra P002 e il campus Apto [F191]; potenze dei progetti ⟦DA CONFERMARE: A012⟧; data e potenza di K2 ⟦DA CONFERMARE: A050⟧; atti dei programmi strategici ⟦DA CONFERMARE: A014⟧.
+- Stato di P002-P005; relazione tra P002 e il campus Apto [F191]; potenze dei progetti; data e potenza di K2 ⟦DA CONFERMARE: A050⟧; atti dei programmi strategici ⟦DA CONFERMARE: A014⟧.
 - Testo ufficiale della L.R. 11/2026 e delle soglie ⟦DA CONFERMARE: A015⟧; data e testo delle modifiche di novembre ⟦DA CONFERMARE: A005⟧.
 - Data di adozione e approvazione della variante STTM 3 ⟦DA CONFERMARE: A057⟧.
 - Posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧; atti diretti di Tavazzano, Borgarello, Bertonico, Turano, Casalpusterlengo.

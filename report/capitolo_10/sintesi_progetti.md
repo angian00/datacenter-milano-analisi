@@ -22,7 +22,7 @@ Righe totali: 33, di cui 4 programmi multi-sito.
 | Potenza IT | 2 su 33 |
 | Potenza di prelievo | 0 su 33 |
 | Altra grandezza di potenza | 17 su 33 |
-| Investimento dichiarato | 11 su 33 |
+| Investimento dichiarato | 10 su 33 |
 | Data dello stato | 23 su 33 |
 
 ## Elenco

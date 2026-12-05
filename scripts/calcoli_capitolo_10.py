@@ -5,7 +5,7 @@ Scopo: contare le righe della rassegna per stato, regione, provincia, tipo di pr
 grandezza di potenza e completezza dei campi, per i conteggi citati nel capitolo 10.
 Non somma potenze ne' investimenti (grandezze e perimetri diversi; programmi e siti
 si sovrappongono): conta solo righe.
-Input: dati/progetti_data_center.csv (33 righe, congelato in C10.2).
+Input: dati/progetti_data_center.csv (33 righe; congelato in C10.2, corretto in C10.4: P019 senza investimento).
 Output: scenari/capitolo_10_calcoli.json.
 Uso: python3 scripts/calcoli_capitolo_10.py
 """
@@ -84,7 +84,7 @@ inv_prog = [r['id_progetto'] for r in righe if ha(r, 'investimento_mld_eur') and
 inv_siti = [r['id_progetto'] for r in righe if ha(r, 'investimento_mld_eur') and r['id_progetto'] not in PROGRAMMI]
 add('C10-investimenti', 'Righe con investimento dichiarato, programmi e siti',
     'conteggio; nessuna somma',
-    'Gli importi non si sommano: i programmi possono includere siti con una riga propria (P014/P024, P014/P009, P015/P019).',
+    'Gli importi non si sommano: i programmi possono includere siti con una riga propria (P014/P024, P014/P009). C10.4: P019 senza importo (i 2 mld erano citati da una consigliera di opposizione, non dichiarati).',
     {'programmi': inv_prog, 'altre_righe': inv_siti})
 
 date = sorted(r['data_stato'] for r in righe if ha(r, 'data_stato'))
@@ -95,16 +95,30 @@ add('C10-date', 'Date dello stato: estremi e distribuzione per anno',
      'per_anno': dict(sorted(collections.Counter(d[:4] for d in date).items())),
      'righe_2026_da_settembre': sum(d >= '2026-09-01' for d in date)})
 
+COPPIE = [
+    ('P024/P014', 'provata', 'F044 colloca MXP2 a Settimo Milanese nel programma Vantage; F049 chiama MXP2 il secondo campus milanese dell\'operatore (sigla comune)'),
+    ('P009/P014', 'probabile', 'F025 (integrazione R2 non riscontrata, A014) mette Tavazzano nel programma Vantage; F032 attribuisce a Vantage il campus della centrale EP con riconoscimento strategico; F044 non cita Tavazzano'),
+    ('P027/P013', 'probabile', 'F045: proponente Amazon Data Services Italy a Rho/Pero; F025 (R2) e F046 (stampa) mettono Rho/Pero nel programma Amazon; F174 (Comune di Rho) cita l\'art. 13 DL 104/2023 per l\'intervento Rho/Pero senza nominare Amazon'),
+    ('P028/P013', 'probabile', 'F191: Amazon a Zibido, via Longarone; F025 (R2) e F046 mettono Zibido nel programma Amazon; nessuna fonte collega la via Longarone al programma'),
+    ('P010/P015', 'probabile', 'F032: EdgeConneX a Bertonico, interesse strategico nazionale e autorizzazione 2025; F025 (R2) mette Bertonico nel programma EdgeConneX'),
+    ('P019/P015', 'probabile', 'F041: EdgeConneX a Opera; F025 (R2) mette Opera nel programma EdgeConneX; l\'articolo non cita il programma'),
+    ('P032/P016', 'probabile', 'F153: Equinix Hyperscale 2 (ML9) a Settimo Milanese; F025 (R2) e F039 mettono Settimo Milanese nel programma Equinix; nessuna fonte cita ML9 nel programma'),
+    ('P005/P029', 'incerta', 'F029: titolo senza proponente; F207 (riepilogo di stampa senza atti, affidabilita\' bassa) attribuisce a Microsoft i generatori di Bornasco, con una soglia diversa dal titolo'),
+    ('P005/P030', 'incerta', 'nessuna fonte collega Vld al procedimento MASE 8791; F188 da\' per Vld meno di 50 MW indicativi, F029 oltre 50 MWt (grandezze diverse)'),
+    ('P001/P002', 'incerta', 'F191 tratta K2 e Apto come progetti distinti; F046 non cita il procedimento 11503; nessun atto letto'),
+    ('P008/P009', 'incerta', 'F032 tratta Tavazzano 5.0 e il campus Vantage come iniziative distinte senza escludere un collegamento'),
+]
 add('C10-sovrapposizioni', 'Coppie di righe con possibile sovrapposizione segnalata nel dataset',
-    'elenco dalle note del dataset e da dati/LEGGIMI_progetti.md',
-    'Nessuna sovrapposizione e' "'" ' provata su atti, salvo P024 dichiarata parte di P014 dall\'operatore e dal decreto (sigla MXP2).',
-    {'coppie': ['P024/P014', 'P009/P014', 'P027/P013', 'P028/P013', 'P010/P015', 'P019/P015', 'P032/P016',
-                'P005/P029', 'P005/P030', 'P001/P002', 'P008/P009'], 'n': 11})
+    'elenco dalle note del dataset e da dati/LEGGIMI_progetti.md; per ogni coppia che cosa dicono le fonti (controllo C10.4)',
+    'Nessuna sovrapposizione e' "'" ' provata su atti, salvo P024 parte di P014 per la sigla MXP2 comune al decreto e al comunicato dell\'operatore. "Probabile" = stesso proponente e stesso comune di un programma; non e' "'" ' una prova.',
+    {'coppie': [c[0] for c in COPPIE], 'n': len(COPPIE),
+     'per_grado': dict(collections.Counter(c[1] for c in COPPIE)),
+     'dettaglio': [dict(coppia=c[0], grado=c[1], fonti=c[2]) for c in COPPIE]})
 
-add('C10-IT-su-installato', 'Potenze IT dichiarate dagli operatori rispetto alla potenza IT installata (F091, fine 2025)',
+add('C10-IT-su-installato', 'Potenze IT dichiarate dai proponenti per un sito rispetto alla potenza IT installata (F091, fine 2025)',
     'q [%] = 100 * MW IT dichiarati / MW IT installati (414 per Milano, 609 per l\'Italia)',
-    'Ordine di grandezza, non crescita: le potenze dichiarate sono di progetto (esercizio non verificato), 414 MW IT e' "'" ' una ricostruzione (A017); il perimetro di "Milano" in F091 non e' "'" ' precisato. Fonti: F049, F051, F091.',
-    {'P024_32_su_414_pct': round(100 * 32 / 414, 1), 'MXP1_MXP2_96_su_414_pct': round(100 * 96 / 414, 1),
+    'Stessa grandezza (MW IT), ma il numeratore e' "'" ' una capacita' "'" ' di progetto dichiarata [O] (MXP2: due edifici, prima fase attesa nella primavera 2026; Sulcis: fase 1, "fino a circa 30 MW") e il denominatore lo stock installato a fine 2025 [D, F091]: ordine di grandezza, non crescita ne' "'" ' quota futura. Il perimetro di "Milano" in F091 non e' "'" ' precisato (A017). C10.4: tolto il rapporto 96/414 (MXP1+MXP2), perche' "'" ' lo stato di esercizio di MXP1 a fine 2025 non e' "'" ' verificato e il numeratore potrebbe essere gia' "'" ' in parte nel denominatore. Fonti: F049, F051, F091.',
+    {'P024_32_su_414_pct': round(100 * 32 / 414, 1),
      'P023_30_su_609_pct': round(100 * 30 / 609, 1)})
 calc[-1]['fonti'] = ['F049', 'F051', 'F091']
 
