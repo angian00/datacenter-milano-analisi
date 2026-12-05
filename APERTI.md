@@ -661,3 +661,4 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: umano
 - Serve: (1) nel §11.10 la lettura «di rischio» sui consumi non cita attori, quella «gestibile» ne cita due: cercare una posizione [O] nei capitoli precedenti? (2) le posizioni riportate dalla stampa vanno sempre etichettate «[O via stampa]»? (3) togliere il paragrafo iniziale «Bozza del...» nella versione finale?
 - Assunzione provvisoria: testo invariato su tutti e tre i punti; in C11.6 l'agente può chiudere il punto 1 se una posizione già schedata esiste nei capitoli precedenti, senza fonti nuove.
+- Esito (C11.6, 2026-12-05): punto 1 chiuso: aggiunta in §11.10 la posizione di un comitato sui consumi (F016, già usata nel §3.7), con nota. Restano all'utente i punti 2 e 3, inviati nel riepilogo di chiusura.

@@ -1,10 +1,10 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (VIS-11: tre figure del capitolo 11)
+Ultimo aggiornamento: 2026-12-05 (C11.6: capitolo 11 chiuso)
 
 ## Esecuzione in corso
 
-dal 2026-12-05 11:05 (C11.6)
+Nessuna
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
@@ -85,7 +85,8 @@ PILOTA CONCLUSO: tutti i blocchi P1-P7 completati. Rapporto finale: `report/rapp
 - [x] C11.4 (2026-12-05): bozza `report/capitolo_11/capitolo_11.md` (sotto-agente `opus`): circa 6.300 parole nel file (corpo circa 5.300; indicazione 4.000-5.000, lunghezze in A063), 6 tabelle, 25 note, nessuna immagine; note e riferimenti allineati, nessun ID di punto aperto sconosciuto o risolto.
 - [x] C11.5 (2026-12-05): controllo cifre (`report/capitolo_11/controllo_cifre.md`) e revisione (`revisione.md`), due sotto-agenti `opus` in sequenza. Cifre coerenti con calcoli, schede e registro; chiusi i cinque punti da verificare (legenda in `dati/LEGGIMI_cap11.md`, note corrette, nuova nota `c11-quote-previsioni`); correzioni puntuali di formulazione. 26 note, nessun accesso web, nessuna fonte nuova; voce nuova A067 (scelte editoriali, non bloccante).
 - [x] VIS-11 (2026-12-05): tre figure V2 nel capitolo 11 (11.1 siti equivalenti alle previsioni 2030; 11.2 portata media di prelievo e soglia di 100 l/s; 11.3 sensibilità dell'energia), script `scripts/figure_cap11.py`, dai `dati/cap11_*.csv` esistenti; scelta del coordinatore, senza sotto-agenti; note c11-fig111 ... c11-fig113; marcatori ripetuti presso le figure 11.2 (A029, A030, A033) e 11.3 (A017, A030). Nessun valore nuovo, testo preesistente invariato. Per la revisione: le tre figure ripetono in parte il testo dei §11.3 e §11.5 e la Tabella 11.4.
-- **Prossimo: blocco C11.6** (chiusura del capitolo 11 con riepilogo all'utente di una pagina, incluse le domande di A067, al massimo 5). Poi capitolo 12, assemblaggio.
+- [x] C11.6 (2026-12-05): chiusura del capitolo 11; punto 1 di A067 chiuso (posizione di un comitato, F016, in §11.10 con nota c11-comitato); riepilogo di fine capitolo inviato. CAPITOLO 11 CHIUSO, con marcatori aperti (non bloccanti).
+- **Prossimo: blocco C12.1** (capitolo 12, "Sintesi: cosa dicono le prove": piano in `report/capitolo_12/piano.md`, solo dai capitoli 1-11, nessuna cifra nuova). Poi bozza, controllo, VIS-12 (almeno due elementi), chiusura; quindi assemblaggio.
 - Per la revisione del libro: etichetta [S] usata per giudizi e deduzioni senza calcolo (capitoli 9 e 10); [D via stampa] come quarta etichetta; lunghezza delle note c10-tab-programmi e c10-tab-milano (dettagli in `report/capitolo_10/revisione.md`).
 - Da ricordare per la revisione del libro: le linee di indirizzo (F014) risultano approvate (A008) e le modifiche regionali approvate secondo la stampa (A005): aggiornare capitoli 1 e 3 dove dicono "non verificato".
 - Da ricordare per la revisione del libro: `scenari/pilota_energia.json` etichetta [O] gli 11 TWh di Terna (nel capitolo 2 sono previsione da fonte primaria).
@@ -125,6 +126,7 @@ Leggere in Impostazioni > Utilizzo la percentuale di sessione e di settimana pri
 
 ## Verifiche aperte (da chiarire nel pilota)
 
+- [x] 2026-12-05 11:05 (C11.6): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Nessun sotto-agente (coordinatore claude-sonnet-5-5), 0 fonti nuove, 0 chiamate web, nessun errore di limite.
 - [x] 2026-12-05 10:34 (VIS-11): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Nessun sotto-agente (coordinatore claude-sonnet-5-5), 0 fonti nuove, 0 chiamate web, nessun errore di limite. `controlla_aperti.py --blocca` fallisce per i marcatori aperti (atteso: nessun PDF né Artifact generato).
 
 - [x] 2026-12-05 10:04 (C11.5): repo già nel workspace (riallineato con `git checkout -B main origin/main`), push del marcatore riuscito. Due sotto-agenti richiesti con `opus`, in sequenza (entrambi dichiarano Opus 5.5; non verificabile dal coordinatore); circa 209k token, 34 chiamate strumento. 0 fonti nuove, 0 chiamate web, nessun errore di limite.
