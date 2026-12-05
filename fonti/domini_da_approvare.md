@@ -46,5 +46,6 @@ Elenco dei domini che i lanci pianificati non hanno potuto leggere (WebFetch res
 | startupitalia.eu | `client_error` (2026-12-04, C9.1) | caso Cederna; A061 | da verificare |
 | pgt.comune.milano.it e www.comune.milano.it (pagine /en/w/) | `client_error` (2026-12-04, C9.2); alcuni PDF su www.comune.milano.it sono leggibili | PGT, lavori del Consiglio; A061 | da verificare |
 | www.regione.piemonte.it (PDF del Bollettino ufficiale) | `ROBOTS_UNREACHABLE` (2026-12-05, C10.2) | P017; capitolo 10 | da verificare (non è un permesso; non aggirare) |
+| clok.uclan.ac.uk | pagina bloccata dal sistema anti-bot, «Access Denied» (2026-12-05, C11.1) | articolo su PUE/WUE; A030 | da verificare (non è un permesso; non aggirare) |
 
 Nota: l'elenco è ricostruito dalle note dei rapporti, non da un registro dei rifiuti; alcuni domini potrebbero mancare e alcuni nomi esatti (per esempio il sito IEA-4E) vanno confermati al prossimo rifiuto.

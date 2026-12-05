@@ -183,12 +183,13 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 ### A009 · Consumo reale italiano e denominatore elettrico Milano/Lombardia
 - Capitoli: 3, 6, 11
 - Tipo: non bloccante
-- Chi: agente
-- Stato: agente
+- Chi: umano (fornire le tavole regionali Terna in `fonti/forniti/` o approvare download.terna.it)
+- Stato: umano
 - Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
 - Assunzione provvisoria: nessuna quota senza denominatore con fonte.
 - Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
 - Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
+- Avanzamento (C11.1): tentativo 3 di 3. Dato regionale non ottenuto (la ricerca porta a download.terna.it, da approvare; dati.terna.it dà solo il nazionale, F215). Resta il dato da stampa [F147].
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
@@ -339,6 +340,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Stato: agente
 - Serve: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
 - Assunzione provvisoria: scenari solo con il fattore medio, dichiarato come non marginale.
+- Avanzamento (C11.1): trovato un fattore marginale zonale accademico (F218, dati 2018, manoscritto); F219 è attribuzionale. Usabile solo con questi limiti.
 
 ### A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni
 - Capitoli: 7, 10
@@ -515,6 +517,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
 - Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
 - Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
+- Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
 
 ### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
 - Capitoli: 4, 10
@@ -559,6 +562,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Stato: agente
 - Serve: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
 - Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
+- Avanzamento (C11.1): nessun EWIF del mix italiano; F222 riguarda il prelievo di impianti termoelettrici, grandezza diversa.
 
 ### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
 - Capitoli: 4
@@ -632,3 +636,19 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
 - Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
+
+### A065 · Convenzione unica di sito e fattore di utilizzo per gli scenari
+- Capitoli: 3, 4, 11
+- Tipo: non bloccante
+- Chi: agente (l'utente può correggere)
+- Stato: agente
+- Serve: un solo sito di riferimento e una sola definizione di utilizzo tra i capitoli.
+- Assunzione provvisoria: sito del capitolo 3 (50-75-140 MW IT; utilizzo 0,3-0,5-1,0; PUE 1,10-1,30-1,54, `scenari/pilota_energia.json`); moduli del capitolo 4 letti per MW IT; utilizzo = energia IT annua / (carico IT × 8.760); nei JSON la chiave è `base`.
+
+### A066 · Griglia su frazioni realizzate delle richieste di connessione
+- Capitoli: 11, 12
+- Tipo: non bloccante
+- Chi: umano
+- Stato: umano
+- Serve: scelta se mostrare scenari «se si realizzasse una frazione delle richieste di connessione», dato che le frazioni non hanno fonte (unico dato osservato: quota in realizzazione o in esercizio a fine 2024, F012).
+- Assunzione provvisoria: griglia mostrata come [S] dichiarata, senza valore centrale, confrontata con la punta di domanda (F023).
