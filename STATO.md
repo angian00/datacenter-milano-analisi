@@ -4,7 +4,7 @@ Ultimo aggiornamento: 2026-12-05 (VIS-9 completato: figure del capitolo 9; blocc
 
 ## Esecuzione in corso
 
-Nessuna
+dal 2026-12-05 05:34
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 
