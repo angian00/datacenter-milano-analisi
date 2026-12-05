@@ -2,6 +2,10 @@
 
 Ultimo aggiornamento: 2026-12-05 (C12.4: chiusura del capitolo 12)
 
+## Pianificazione sospesa (2026-12-05, utente)
+
+Le due attività pianificate («Data center Milano libro A» e «B») sono state disattivate dall'utente alle 15:06 (ora italiana). Il lavoro prosegue dal PC locale dell'utente. Nessun blocco era in corso. Ultimo blocco concluso: C12.4 (capitolo 12 chiuso). Il prossimo previsto era ASM-1 (vedi "Prossimo"), non avviato. Per riattivare i lanci: `update_trigger enabled true` sulle due attività (cron invariati) dopo aver letto questo stato.
+
 ## Esecuzione in corso
 
 Nessuna
