@@ -4,19 +4,25 @@
 <le-etichette>
 Ogni affermazione che contiene una cifra, e ogni giudizio che non è nostro, porta un'etichetta tra parentesi quadre. L'etichetta dice da dove viene l'affermazione e quanto ci si può appoggiare.
 
-- #strong[#chip("D");] Dato letto su una fonte primaria: un ente pubblico, un atto, il gestore della rete, una statistica ufficiale, un laboratorio pubblico, un articolo scientifico.
-- #strong[#chip("D", q: "proiezione della fonte");] Previsione o ipotesi di una fonte primaria, per esempio una previsione del gestore della rete. È un dato nel senso che la fonte la pubblica così, non nel senso che si è verificata.
-- #strong[#chip("D", q: "via stampa");] Dato riferito da un articolo di giornale, senza che il documento originale sia stato letto.
-- #strong[#chip("D", q: "via fonte secondaria");] Dato riferito da una fonte che non è primaria e non è un giornale: commenti di studi legali, siti tecnici, studi commissionati, indagini di settore, associazioni.
+- #strong[#chip("D");] Dato: un'affermazione che una fonte pubblica come fatto o come propria previsione.
 - #strong[#chip("O");] Opinione, valutazione, previsione o cifra dichiarata da un attore (un'impresa che propone un progetto, un'associazione, un comitato, un consulente, un partito). È attribuita a chi la sostiene e non è presentata come dato.
-- #strong[#chip("O", q: "via stampa");] Posizione o cifra attribuita a un attore da un articolo di giornale.
-- #strong[#chip("S");] Stima, calcolo o deduzione nostra. Quando c'è un calcolo, l'etichetta porta il suo codice (per esempio C11-griglia): formula e parametri sono nel materiale che accompagna il libro.
+- #strong[#chip("S");] Stima, calcolo o deduzione nostra. Quando c'è un calcolo, la nota ne riporta il codice (per esempio C11-griglia): formula e parametri sono nel materiale che accompagna il libro.
+
+La nota a piè di pagina dice da dove viene l'affermazione. Se non dice altro, la fonte è primaria: un ente pubblico, un atto, il gestore della rete, una statistica ufficiale, un laboratorio pubblico, un articolo scientifico. Altrimenti la nota lo dichiara in apertura:
+
+- «Dato riferito dalla stampa» o «Posizione riferita dalla stampa»: l'articolo di giornale è stato letto, il documento originale no.
+- «Dato da fonte secondaria»: commenti di studi legali, siti tecnici, studi commissionati, indagini di settore, associazioni.
+- «Proiezione della fonte»: una previsione o un'ipotesi pubblicata da una fonte primaria, per esempio dal gestore della rete. Non è un fatto che si è verificato.
 
 Le fonti sono in nota a piè di pagina, con ente, titolo e data; l'elenco completo, con indirizzo e tipo di fonte, è alla fine di ogni capitolo. Nelle note «ibid.» rimanda alla fonte della nota precedente. Nelle tabelle, e dove il testo nomina una fonte, compare il suo codice (per esempio F091): rimanda alla stessa voce dell'elenco di fine capitolo.
 
 == Le note
 <le-note>
 Le avvertenze sui limiti di una fonte (letta solo nel comunicato, copia non ufficiale, articolo senza data) e i chiarimenti sulle ambiguità sono nelle note, non nel testo. Il testo riporta ciò che la fonte sostiene, con la sua etichetta; la nota dice quanto vale.
+
+== Le tesi a confronto
+<le-tesi-a-confronto>
+Quasi ogni capitolo mette a confronto posizioni opposte (per esempio chi ritiene rilevante il consumo d'acqua e chi lo ritiene contenibile). Ogni posizione è presentata nella sua #emph[formulazione più solida]: con gli argomenti e le prove migliori a suo favore, non nella versione più debole o caricaturale che ne darebbe un avversario. Solo dopo si dice sotto quali condizioni regge.
 
 == I punti da confermare
 <i-punti-da-confermare>

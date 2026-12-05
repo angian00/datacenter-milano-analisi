@@ -74,10 +74,22 @@ def analizza(contenuto):
     return parti
 
 
+# le postille non compaiono accanto al segno (decisione dell'utente, 2026-12-05): il qualificatore apre la nota
+PREFISSO = {("D", "via stampa"): "Dato riferito dalla stampa: ", ("O", "via stampa"): "Posizione riferita dalla stampa: ",
+            ("D", "via fonte secondaria"): "Dato da fonte secondaria: ", ("O", "via fonte secondaria"): "Da fonte secondaria: ",
+            ("D", QUAL): "Proiezione della fonte: "}
+
+
 def testo_nota(parti, citati):
     pezzi = []
-    for lett, _, resto in parti:
+    for lett, q, resto in parti:
+        pre = PREFISSO.get((lett, q), "")
         if not resto:
+            if pre:
+                pezzi.append(pre.rstrip(": "))
+            continue
+        if pre:
+            pezzi.append(pre + riferimenti.espandi(intervalli(resto), REG, citati))
             continue
         if lett == "S" and not re.search(r"\bF\d{3}\b", resto):
             pezzi.append("Calcolo: " + resto)
@@ -102,7 +114,7 @@ class Note:
 
 
 def chips(parti):
-    return "".join(raw("#chip(%s%s)" % (strtyp(l), ", q: %s" % strtyp(q) if q else "")) for l, q, _ in parti)
+    return "".join(raw("#chip(%s)" % strtyp(l)) for l, _, _ in parti)
 
 
 def trasforma_riga(riga, note, citati, in_nota):
@@ -111,10 +123,15 @@ def trasforma_riga(riga, note, citati, in_nota):
     pezzi, pos = [], 0
     schema = re.compile("|".join(f"(?P<{n}>{r.pattern})" for n, r in
                                  (("et", ETICHETTA), ("nudo", NUDO), ("rif", RIFNOTA), ("mk", MARCATORE))))
+    fine_nota = -1  # posizione in cui finisce l'ultimo elemento che termina con un richiamo di nota
     for m in schema.finditer(riga):
         pezzi.append(riga[pos:m.start()])
         pos = m.end()
         g = m.group(0)
+        # due richiami consecutivi senza testo in mezzo: virgola in apice tra i numeri
+        if not in_nota and m.start() == fine_nota and (m.group("nudo") or m.group("rif")):
+            pezzi.append(raw("#super[,]"))
+        fine_nota = -1
         if m.group("et"):
             mm = ETICHETTA.fullmatch(g)
             parti = analizza(mm.group(1) + mm.group(2))
@@ -127,12 +144,16 @@ def trasforma_riga(riga, note, citati, in_nota):
                 pezzi.append(chips(parti) + (raw("#srcinline(%s)" % strtyp("(" + testo + ")")) if testo else ""))
             else:
                 pezzi.append(chips(parti) + (note.etichetta(testo) if testo else ""))
+                if testo:
+                    fine_nota = m.end()
         elif m.group("nudo"):
             testo = riferimenti.espandi(intervalli(NUDO.fullmatch(g).group(1)), REG, citati)
             pezzi.append(raw("#srcinline(%s)" % strtyp("(" + testo + ")")) if in_nota else note.etichetta(testo))
+            fine_nota = m.end()
         elif m.group("rif"):
             note.markdown(RIFNOTA.fullmatch(g).group(1))
             pezzi.append(g)
+            fine_nota = m.end()
         else:
             pezzi.append(raw("#daconf(%s)" % strtyp(MARCATORE.fullmatch(g).group(1).strip())))
     pezzi.append(riga[pos:])

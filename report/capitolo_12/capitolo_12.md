@@ -8,7 +8,7 @@ Il capitolo risponde a sei domande: che cosa è stabilito su fonte; che cosa dip
 
 Ogni cifra è copiata dal paragrafo indicato con «cap. N §N.k», con l'etichetta e il codice di fonte o di calcolo che ha lì; il calcolo e le avvertenze complete sono in quel paragrafo.
 
-Il capitolo non emette un verdetto. Per ciascun tema dice che cosa è dato [D], che cosa è stima nostra [S], che cosa è opinione di un attore [O] e che cosa non si sa; per ciascuna tesi riporta la versione migliore e le condizioni sotto cui regge, come i capitoli le hanno ricostruite. Una tesi che regge sotto certe condizioni vale se quelle condizioni si verificano; se si verifichino, spesso le fonti lette non lo dicono.
+Il capitolo non emette un verdetto. Per ciascun tema dice che cosa è dato [D], che cosa è stima nostra [S], che cosa è opinione di un attore [O] e che cosa non si sa; per ciascuna tesi riporta la formulazione più solida, cioè quella che usa le prove migliori a suo favore e non la sua versione più debole o caricaturale, e le condizioni sotto cui regge, come i capitoli le hanno ricostruite. Una tesi che regge sotto certe condizioni vale se quelle condizioni si verificano; se si verifichino, spesso le fonti lette non lo dicono.
 
 ## 12.2 Grandezze che non si sommano
 
@@ -124,7 +124,7 @@ La Tabella 12.2 le riunisce. La colonna «regge se» riprende le condizioni indi
 | Calore | A: il calore è continuo e recuperabile. B: per la rete servono pompe di calore che consumano elettricità; le quote di recupero della letteratura variano | A: quota recuperata alta e bilancio netto (calore utile meno elettricità delle pompe di calore) positivo. B: quota recuperata bassa o elettricità delle pompe che riduce il beneficio. Il bilancio netto non è calcolabile con le fonti lette | calore misurato dei progetti milanesi (A034) | 4 §4.8 |
 | Suolo | A: maggiorazioni sul suolo agricolo. B: divieto | A: la maggiorazione orienta le scelte (effetto non misurato). B: prevalgono i casi agricoli (non censiti) | suolo di origine per sito (A056) | 5 §5.7 |
 
-*Tabella 12.2, prima parte. Tesi opposte per tema: versione migliore, condizioni sotto cui regge ciascuna, dato che deciderebbe e paragrafo di origine. Sintesi dei capitoli 2-5 e 11 [S].*[^c12-tab-versioni]
+*Tabella 12.2, prima parte. Tesi opposte per tema: formulazione più solida, condizioni sotto cui regge ciascuna, dato che deciderebbe e paragrafo di origine. Sintesi dei capitoli 2-5 e 11 [S].*[^c12-tab-versioni]
 
 | Tema | Versione migliore (A / B) | Regge se | Dato che deciderebbe | Rinvio |
 |---|---|---|---|---|
