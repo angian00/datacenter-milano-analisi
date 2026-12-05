@@ -1,11 +1,13 @@
 // Scopo: prove della copertina T3 con il marchio di Claude e l'avvertenza «realizzato con Claude, non è materiale
 //        ufficiale Anthropic» (richiesta dell'utente, 2026-12-05), più la pagina degli apparati iniziali con l'avvertenza estesa.
 // Input: scripts/typst/prova.typ (stile T3), libro/risorse/claude-logo.svg (marchio monocromatico, colore impostato qui).
-// Output: report/prove_impaginazione/copertina_prove.pdf
+// Output: report/prove_impaginazione/copertina_prove.pdf (tre varianti); con --input scelta=1, report/prove_impaginazione/copertina.pdf (C1, scelta dall'utente il 2026-12-05)
 // Uso: typst compile --root . scripts/typst/prova_copertina.typ report/prove_impaginazione/copertina_prove.pdf
 
 #import "prova.typ": stili, titolo-cop
 
+// con --input scelta=1 esce solo la copertina scelta (C1) e la pagina degli apparati, senza etichette di variante
+#let scelta = sys.inputs.at("scelta", default: "0") == "1"
 #let st = stili.T3
 #let arancio-claude = rgb("#D97757")
 
@@ -52,8 +54,8 @@
   #text(font: st.sans, size: 15pt, weight: "light", fill: white.darken(15%), m.sotto)
 ]
 
-#let etichetta-variante(s) = place(top + right, dx: -0.6cm, dy: 0.5cm,
-  text(font: st.sans, size: 7pt, fill: white.darken(50%), s))
+#let etichetta-variante(s) = if not scelta { place(top + right, dx: -0.6cm, dy: 0.5cm,
+  text(font: st.sans, size: 7pt, fill: white.darken(50%), s)) }
 
 #set page(width: st.pagina.at(0), height: st.pagina.at(1), margin: 0pt)
 #set text(lang: "it", font: st.sans)
@@ -68,7 +70,7 @@
       logo(arancio-claude, 0.75cm),
       text(size: 10pt, weight: "medium", fill: white)[Realizzato con Claude])
     #v(0.2cm)
-    #text(size: 7pt, fill: white.darken(35%), [Non è materiale ufficiale Anthropic né è da essa approvato.])
+    #text(size: 7pt, fill: white.darken(35%), [Pubblicazione indipendente, non affiliata ad Anthropic né da essa approvata.])
   ])
   #place(bottom + left, dx: 2cm, dy: -0.9cm, block(width: 15cm)[
     #set text(size: 7pt, fill: white.darken(40%))
@@ -76,6 +78,7 @@
   ])
 ]
 
+#if not scelta [
 // ---------- C2: marchio grande nella trama, in alto a destra ----------
 #page(fill: st.scuro)[
   #etichetta-variante[C2 · marchio nella trama, in alto]
@@ -108,12 +111,14 @@
   #place(bottom + right, dx: -0.6cm, dy: -0.25cm, text(size: 5.5pt, fill: st.inchiostro.lighten(50%), m.filigrana))
 ]
 
+]
+
 // ---------- apparati iniziali: retro del frontespizio (colophon) ----------
 #page(fill: white, margin: st.margini)[
   #set text(font: st.serif, size: st.corpo, fill: st.inchiostro)
   #set par(justify: true, leading: st.interlinea, spacing: 1em)
   #place(top + right, dx: 1.6cm, dy: -1.9cm,
-    text(font: st.sans, size: 7pt, fill: rgb("#6B6B6B"), [apparati iniziali · retro del frontespizio]))
+    if not scelta { text(font: st.sans, size: 7pt, fill: rgb("#6B6B6B"), [apparati iniziali · retro del frontespizio]) })
   #v(1fr)
   #text(font: st.sans, size: 8.5pt, weight: "bold", tracking: 0.12em, fill: st.accento.darken(15%), upper[Nota sulla realizzazione])
   #v(0.5em)
