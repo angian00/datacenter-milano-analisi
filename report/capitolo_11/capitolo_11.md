@@ -205,7 +205,7 @@ Con le fonti lette le dimensioni seguenti non hanno un calcolo, e il capitolo no
 - **Gettito locale.** Nessuna fonte letta dà rendita catastale o gettito di un data center ⟦DA CONFERMARE: A048⟧, e mancano i denominatori economici locali ⟦DA CONFERMARE: A053⟧.
 - **Calore recuperabile.** Ci sono solo previsioni dei progetti, nessuna misura ⟦DA CONFERMARE: A034⟧.
 - **CO2 e ossidi di azoto dei gruppi elettrogeni di emergenza.** Le ore di funzionamento sono dichiarate dai proponenti e manca un parametro di conversione con fonte ⟦DA CONFERMARE: A039⟧.
-- **Rumore e calore locale.** Esiste un solo caso acustico e nessuna misura del calore disperso in clima temperato ⟦DA CONFERMARE: A058⟧.
+- **Rumore e calore locale.** Esiste un solo caso acustico e nessuna misura dell'aria sul calore disperso in clima temperato; c'è una stima mondiale sulla temperatura di superficie, in un preprint [O, F242].
 - **Utilizzo reale dei data center italiani.** La statistica ufficiale irlandese misura i consumi ma non la potenza installata, quindi non dà un utilizzo [F213]; per l'Italia nessuna misura è stata trovata.
 - **Quota delle richieste che diventerà prelievo.** L'unico dato è un rapporto a una data; le frazioni più alte sono scelte da noi.
 

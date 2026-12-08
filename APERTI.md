@@ -307,16 +307,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Note: C5.2: F186 (album cartografico, tav. 16 solo legenda; decreto con numero e data in bianco). Approvazione non verificata. Da chiarire anche il dato sui parcheggi: 20% (F178) rispetto a riduzione 50-75% (F173).
 - Risposta:
 
-### A058 · Rumore e calore locale: norme ed evidenze
-- Capitoli: 5
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: norma italiana sui limiti acustici citati in F183 (testo primario), un secondo caso di valutazione acustica, studi sul calore locale con misure dell'aria in climi temperati.
-- Assunzione provvisoria: presentare F183 e F184 come casi singoli, non generalizzabili.
-- Note: C5.2: nessuna fonte nuova.
-- Risposta:
-
 ### A059 · Posizioni dirette su suolo e localizzazione
 - Capitoli: 5
 - Tipo: non bloccante
@@ -340,6 +330,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A058 · Rumore e calore locale: norme ed evidenze
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: norma italiana sui limiti acustici citati in F183 (testo primario), un secondo caso di valutazione acustica, studi sul calore locale con misure dell'aria in climi temperati.
+- Assunzione provvisoria: presentare F183 e F184 come casi singoli, non generalizzabili.
+- Note: C5.2: nessuna fonte nuova.
+- Risposta:
+- Esito (2026-12-08): norma acustica letta (DPCM 14/11/1997, F241): i limiti della valutazione di Brescia coincidono con tabelle B-C e art. 4. Calore: aggiunto un preprint mondiale sulla temperatura di superficie (F242, stima [O]); nessuno studio con misure dell'aria in clima temperato trovato; nessun secondo caso acustico trovato (dichiarato nei capitoli 5, 11, 12).
 
 ### A052 · Agevolazioni: applicabilità ai beni dei data center
 - Capitoli: 7
