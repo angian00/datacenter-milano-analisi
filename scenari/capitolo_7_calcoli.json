@@ -119,9 +119,10 @@
    "descrizione": "Capex aggiuntivo BCG per MW IT aggiuntivo tra scenario tendenziale e di pieno potenziale",
    "formula": "c = (5..7 mld EUR) / ((1,7..1,9 - 1,2) GW x 1.000)",
    "fonti": [
-    "F079"
+    "F079",
+    "F232"
    ],
-   "avvertenze": "Ipotesi: capex riferito alla sola differenza tra scenari; non dichiarato nel comunicato.",
+   "avvertenze": "Il rapporto completo (F232) riferisce i 5-7 mld al differenziale tra i due scenari (0,5-0,7 GW IT).",
    "risultati": {
     "min": 7.14,
     "max": 14.0,

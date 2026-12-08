@@ -218,9 +218,10 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 2, 11
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: tabella Eurostat sul cloud 2025 (oggi solo F074, secondaria; la pagina Eurostat rimanda a un indirizzo di cortesia, non seguito); valore italiano sull'IA nella base Eurostat; rapporto BCG completo (F079) e proiezioni dell'Osservatorio Data Center del Politecnico di Milano come fonte diretta.
 - Assunzione provvisoria: citare F074 come dato riportato da terzi; presentare le cifre F079 come [O] di BCG.
+- Esito parziale (2026-12-08, interattivo): (1) tabella Eurostat sul cloud letta via API [F231]: 2025 Italia 75,6%, UE 52,74% (imprese con almeno 10 addetti), uguale a F074; valori IA coincidenti con F075/F084. (2) Rapporto BCG completo letto [F232]: cifre confermate; i 4 TWh sono attribuiti a uno studio UniPD-WWF; 116 EUR/MWh confermato; il «vantaggio» è di tempi, non di costo (errore della scheda del comunicato); BCG cita l'Osservatorio come input. Riporta anche che i 7,1 mld 2023-2025 dell'Osservatorio sono il 68% dei 10,5 mld «inizialmente pianificati» (vedi A046). Note dei capitoli 2, 11 e 12 aggiornate, marcatori BCG tolti. Resta: nota metodologica e proiezioni al 2030 dell'Osservatorio del Politecnico, non trovate pubblicamente (probabile registrazione su osservatori.net). Serve all'umano: se ha accesso, salvare il rapporto 2026 dell'Osservatorio in fonti/forniti/.
 
 ### A020 · Testi su sovranità e localizzazione dei dati
 - Capitoli: 2, 8
@@ -276,11 +277,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 7, 10
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: rapporto dell'Osservatorio PoliMi (non slide o stampa) con definizione di investimento, perimetro e metodo; confronto con la potenza IT di IDA (F161).
 - Assunzione provvisoria: riportare le cifre come dell'Osservatorio via stampa o slide [F155, F156], distinguendo realizzati e annunciati, senza costruire serie.
 - Avanzamento (C7.2): nessuna fonte nuova sul rapporto PoliMi. Tentativo 1 di 3.
 - Nota (C10.4): il marcatore nel capitolo 10 riguarda anche la definizione degli investimenti dichiarati per singolo progetto o programma (F025, F032, F037, F049): nessuna scheda indica perimetro, anni o inclusione delle apparecchiature IT. Le cifre citate da terzi non stanno nella colonna dell'investimento del dataset (P019).
+- Avanzamento (2026-12-08, interattivo): il rapporto BCG completo [F232], citando l'Osservatorio 2026, scrive «7,1 miliardi di euro di investimenti nel triennio 2023-2025 (pari al 68% dei 10,5 miliardi inizialmente pianificati)»: i 10,5 mld della presentazione F091 sarebbero quindi pianificati, non realizzati. Aggiunto in nota nei capitoli 2, 7 e 12 come dato da fonte secondaria; il corpo del testo (scelta dell'utente: tenere entrambe le cifre, 10,5 nel corpo) non è stato toccato. DA DECIDERE (utente): se riformulare nel corpo «10,5 mld investiti» come «10,5 mld pianificati, 7,1 realizzati». Resta il rapporto originale dell'Osservatorio con definizioni e perimetro, non pubblico tra le fonti trovate (vedi A019): serve all'umano salvarlo in fonti/forniti/ se vi ha accesso. La definizione degli investimenti dichiarati per progetto non è indicata da nessuna fonte (comunicati CdM F226-F229 compresi).
 
 ### A047 · Occupazione per MW o per sito (cantiere ed esercizio)
 - Capitoli: 7

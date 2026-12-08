@@ -29,7 +29,7 @@ La terza grandezza conta domande, non impianti, e molte non arrivano a un contra
 | Indicatore (imprese con almeno 10 addetti, 2025) | Unione europea | Italia |
 |---|---|---|
 | Usano almeno una tecnologia di IA | 20,0% (13,5% nel 2024) [D, F075][^c2-ia-settori] | 16,4% (8,2% nel 2024; 5,0% nel 2023) [D, F084] |
-| Usano servizi cloud | 52,7% «a pagamento» [D via fonte secondaria, F074][^c2-cloud-ue] | 75,6% «a pagamento» [D via fonte secondaria, F074] ⟦DA CONFERMARE: A019⟧; 68,1% «intermedi o avanzati» [D, F084][^c2-cloud-italia] |
+| Usano servizi cloud | 52,7% «a pagamento» [D, F231][^c2-cloud-ue] | 75,6% «a pagamento» [D, F231]; 68,1% «intermedi o avanzati» [D, F084][^c2-cloud-italia] |
 
 La quota di imprese italiane che usano l'IA è raddoppiata in un anno [S, 16,4/8,2], ma è una misura di *adozione*: non dice quanto calcolo ciascuna impresa usa, né dove quel calcolo viene svolto. Un'impresa milanese può usare un servizio erogato da un data center all'estero: l'adozione non misura la domanda di capacità sul territorio italiano [S].
 
@@ -48,10 +48,10 @@ Il peso dell'efficienza sulle previsioni è quantificato solo dagli scenari IEA:
 Versione migliore: la capacità esistente è quasi satura, gli investimenti richiedono anni e il vincolo è la rete, non la domanda; chi non costruisce ora perde quote di mercato a favore di altri paesi.
 
 - **Mondo.** Goldman Sachs prevede che la potenza assorbita dai data center cresca del 50% al 2027 e «fino al» 165% al 2030 rispetto al 2023, a partire da circa 55 GW nel 2023 (esclusi raffreddamento e altri servizi); l'occupazione della capacità passerebbe da circa l'85% nel 2023 a oltre il 95% a fine 2026 [O, F077]. Lo stesso articolo riconosce un rischio di sovraofferta dal 2027 e uno scostamento di 9-13 GW dallo scenario base in caso di rallentamento dell'IA, rispetto a 84 GW previsti al 2027, senza costruire uno scenario negativo completo [O, F077].[^c2-goldman]
-- **Italia, BCG.** Da 0,6 GW IT[^c2-bcg-anno] a 1,2 GW IT al 2030 nello scenario tendenziale e a 1,7-1,9 GW IT nello scenario di «pieno potenziale», cioè da 2 a circa 3,2 volte [S]; consumi da circa 4 TWh a 10-20 TWh l'anno [O, F079] ⟦DA CONFERMARE: A019⟧. L'argomento è che l'Italia ha una finestra di 12-24 mesi e che serve una regia nazionale (mappa dei nodi di rete, tariffe contro le richieste speculative) [O, F079].
+- **Italia, BCG.** Da 0,6 GW IT[^c2-bcg-anno] a 1,2 GW IT al 2030 nello scenario tendenziale e a 1,7-1,9 GW IT nello scenario di «pieno potenziale», cioè da 2 a circa 3,2 volte [S]; consumi da circa 4 TWh a 10-20 TWh l'anno [O, F079]. L'argomento è che l'Italia ha una finestra di 12-24 mesi e che serve una regia nazionale (mappa dei nodi di rete, tariffe contro le richieste speculative) [O, F079].
 - **Italia, Politecnico di Milano.** Nello scenario «best case» la potenza IT nazionale passa da 609 MW a fine 2025 a 1.483 MW nel 2028, circa 2,4 volte [D, proiezione della fonte, F091; S]. Milano ne avrebbe 1.109 MW IT, il 74,8% [S], coerente con il 75% indicato dalla fonte. La fonte riporta anche valori intermedi (823 e 1.171 MW IT)[^c2-polimi-anni] ⟦DA CONFERMARE: A019⟧. Secondo la stessa fonte, il 30% degli investimenti in programma potrebbe subire ritardi [D, F091].[^c2-polimi-metodo]
 
-BCG cita le proiezioni dell'Osservatorio tra i propri dati di ingresso [F079]: le due previsioni italiane non sono indipendenti [S].[^c2-bcg-polimi] ⟦DA CONFERMARE: A019⟧
+BCG cita le proiezioni dell'Osservatorio tra i propri dati di ingresso [F079]: le due previsioni italiane non sono indipendenti [S].[^c2-bcg-polimi]
 
 ### La tesi prudente
 
@@ -73,11 +73,11 @@ Versione migliore: le previsioni di domanda si sono già rivelate eccessive in p
 
 **1. La divergenza principale è tra grandezze, non tra previsioni.** In potenza IT, le stime italiane al 2030 stanno tra 1,2 GW (BCG tendenziale) e circa 2 GW (IDA, F009; QualEnergia, F090) [O].[^c2-ida-definizione] In energia, tra 10 e 20 TWh (BCG), con 11 TWh di Terna e circa 14 TWh di QualEnergia al loro interno. Le richieste di connessione sono un'altra grandezza e non sono una previsione: al 31 dicembre 2024 la potenza degli impianti in realizzazione o in esercizio valeva circa il 2,6% della potenza richiesta [S, (0,6 + 0,17) / 30; D, F012], e il gestore stesso considera il totale non realistico [O, F002]. Non confrontiamo quindi le richieste con le previsioni in GW IT o in TWh.
 
-La Figura 2.1 mette sullo stesso asse, in GW IT, la potenza rilevata o di partenza e le previsioni; non comprende le richieste di connessione, che sono un'altra grandezza [S].[^c2-fig21] ⟦DA CONFERMARE: A019⟧
+La Figura 2.1 mette sullo stesso asse, in GW IT, la potenza rilevata o di partenza e le previsioni; non comprende le richieste di connessione, che sono un'altra grandezza [S].[^c2-fig21]
 
 ![Figura 2.1. Potenza IT in Italia, rilevata o di partenza e prevista al 2028 e al 2030, GW IT; confronto con i 0,609 GW IT di fine 2025; [D], proiezione di fonte [D], [O]; fonti F091, F079, F090.](../grafici/cap2_potenza_it.png)
 
-**2. BCG presenta un'incongruenza interna.** Se 10-20 TWh valgono il 5-10% della domanda nazionale, il denominatore implicito è 200 TWh [S, 10/0,05], mentre Terna prevede 362 TWh al 2030 [D, proiezione della fonte, F003]. Sul denominatore di Terna le stesse cifre darebbero il 2,8-5,5% [S]. Il dato attuale (4 TWh = 1,3%) implica invece circa 308 TWh [S], vicino ai 312 TWh del 2024: il problema riguarda il 2030.[^c2-bcg-denominatore] ⟦DA CONFERMARE: A019⟧
+**2. BCG presenta un'incongruenza interna.** Se 10-20 TWh valgono il 5-10% della domanda nazionale, il denominatore implicito è 200 TWh [S, 10/0,05], mentre Terna prevede 362 TWh al 2030 [D, proiezione della fonte, F003]. Sul denominatore di Terna le stesse cifre darebbero il 2,8-5,5% [S]. Il dato attuale (4 TWh = 1,3%) implica invece circa 308 TWh [S], vicino ai 312 TWh del 2024: il problema riguarda il 2030.[^c2-bcg-denominatore]
 
 **3. Le cause documentate della divergenza sono sei** [S]: grandezze e anni base diversi (GW assorbiti dal 2023 in F077, GW IT da un anno non indicato in F079, TWh dal 2024 in F001: i moltiplicatori al 2030 non vanno confrontati); richieste multiple, documentate per gli Stati Uniti da atti regolatori riportati (F078) e per l'Italia solo da opinioni (F002, F088, F090); l'efficienza, sostenuta da una fonte accademica (F089);[^c2-masanet-sintesi] i vincoli di chip e di rete, invocati da entrambe le tesi (F080, F077); metodi non dichiarati (F079, F091); interessi diversi degli autori: banca d'investimento (F077), consulenza (F079), associazione di settore (F009), advocacy per la transizione energetica e ambientale (F078, F080).
 
@@ -104,7 +104,7 @@ Versione migliore: un data center si costruisce dove ci sono già clienti, reti 
 Versione migliore: la concentrazione è un'eredità, non un vantaggio da replicare senza limiti; l'energia in Italia costa più che nei paesi vicini; i nuovi impianti, più grandi, occupano suolo libero.
 
 - **Localizzazione alternativa.** L'associazione di settore IDA propone di localizzare nel Mezzogiorno o dove c'è produzione rinnovabile [O, F009].
-- **Costo dell'energia.** BCG riporta un prezzo all'ingrosso italiano di 116 €/MWh tra gennaio e ottobre 2025, contro 61 in Francia e 65 in Spagna [D via fonte secondaria, F079].[^c2-bcg-costo] ⟦DA CONFERMARE: A019⟧
+- **Costo dell'energia.** BCG riporta un prezzo all'ingrosso italiano di 116 €/MWh tra gennaio e ottobre 2025, contro 61 in Francia e 65 in Spagna [D via fonte secondaria, F079].[^c2-bcg-costo]
 - **Suolo.** Ricercatori del Politecnico osservano che gli impianti più grandi si installano su aree ancora verdi [O, F018] (il tema è nel capitolo 5).
 
 ### Valutazione
@@ -151,39 +151,39 @@ Che cosa le prove sostengono [S]:
 ## 2.10 Che cosa non è stato possibile verificare
 
 - **Dati.** Consumo attuale dei data center italiani da fonte primaria; serie Terna 2026 delle richieste, con le pratiche ritirate e i valori lombardi ⟦DA CONFERMARE: A007⟧; fattori di localizzazione misurati per Milano ⟦DA CONFERMARE: A021⟧; perimetro di «Milano» nelle cifre su potenza IT e richieste; cifre MIX da riscontrare sulla tabella originale (F085); efficienza algoritmica ed effetto rimbalzo, che nessuna fonte letta quantifica.
-- **Documenti.** Rapporto BCG, nota metodologica del Politecnico, tabella Eurostat sul cloud ⟦DA CONFERMARE: A019⟧. Per gli investimenti in Italia nel 2023-2025 le fonti lette danno due cifre: 10,5 mld EUR secondo l'Osservatorio Data Center del Politecnico [D, F091] e 7 mld EUR secondo un articolo sull'edizione precedente dello stesso Osservatorio [D via stampa, F156] (cap. 7 §7.2).[^c2-investimenti] Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
+- **Documenti.** Nota metodologica del Politecnico ⟦DA CONFERMARE: A019⟧. Per gli investimenti in Italia nel 2023-2025 le fonti lette danno due cifre: 10,5 mld EUR secondo l'Osservatorio Data Center del Politecnico [D, F091] e 7 mld EUR secondo un articolo sull'edizione precedente dello stesso Osservatorio [D via stampa, F156] (cap. 7 §7.2).[^c2-investimenti] Articolo integrale di Masanet e coautori ⟦DA CONFERMARE: A023⟧.
 - **Norme.** Regolamento dell'Agenzia per la cybersicurezza nazionale, capo V del GDPR per intero, parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧; capacità del Polo Strategico Nazionale e CLOUD Act per la colocation ⟦DA CONFERMARE: A022⟧.
 - **Letture parziali.** Diverse fonti del capitolo sono state lette solo in parte.[^c2-letture-parziali]
 
 [^c2-letture]: Diverse fonti sono state lette in parte (comunicati al posto dei rapporti, pagine di sintesi, porzioni di testi normativi): il limite è indicato in nota dove pesa sulla conclusione; l'elenco è al §2.10.
 [^c2-lbnl-edizioni]: [S] I due valori vengono da due edizioni diverse del rapporto LBNL (dicembre 2024 [F019] e giugno 2026 [F063]) e la scheda della seconda non riporta il valore 2023 rivisto: la differenza tra 176 e 192 TWh non va letta come crescita annua.
 [^c2-stime-italia]: Le due stime vengono da fonti non primarie con interessi nel settore: IDA è un'associazione di settore e indica la cifra senza fonte [O, F009]; BCG è una società di consulenza e indica i 4 TWh senza un anno esplicito [O, F079].
-[^c2-bcg-comunicato]: Le cifre di BCG sono lette solo nel comunicato, non nel rapporto (A019): valgono come posizione della società [O], non come dato verificato.
+[^c2-bcg-comunicato]: Le cifre sono le stesse nel comunicato e nel rapporto completo [F232]. Il rapporto attribuisce i 4 TWh (1,3%) a uno studio dell'Università di Padova con WWF, che non abbiamo letto; valgono come posizione della società [O], non come dato verificato.
 [^c2-polimi-presentazione]: Dato letto nella presentazione dell'Osservatorio [F091]; la nota metodologica non è stata letta (A019).
 [^c2-ia-settori]: [S] I dati sull'IA europeo [F075] e italiano [F084] coprono settori in parte diversi: il confronto tra le due colonne non è diretto.
-[^c2-cloud-ue]: Dato Eurostat letto su un sito di notizie, perché la pagina originale non era raggiungibile (A019); la fonte non indica la classe dimensionale delle imprese a cui si riferisce.
-[^c2-cloud-italia]: [S] Le due cifre italiane sul cloud misurano cose diverse (servizi «a pagamento» e servizi «intermedi o avanzati»). Il 75,6% è un dato Eurostat letto su un sito di notizie [D via fonte secondaria, F074], perché la pagina originale non era raggiungibile.
+[^c2-cloud-ue]: Imprese con almeno 10 addetti, esclusi agricoltura, estrattivo e settore finanziario; nel 2023 i valori erano 45,3% (UE) e 61,4% (Italia) [F231]. Gli stessi valori del 2025 erano riportati da un sito di notizie [F074].
+[^c2-cloud-italia]: [S] Le due cifre italiane sul cloud misurano cose diverse (servizi «a pagamento» e servizi «intermedi o avanzati»).
 [^c2-epoch]: Le stime di Epoch AI si basano su dati propri, non sottoposti a revisione paritaria [F076].
 [^c2-epoch-limite]: Che il calcolo di frontiera non rappresenti il consumo dei data center è un limite annotato da noi nella scheda [S, F076], non un avvertimento della fonte.
 [^c2-iea-scenari]: [S] I due scenari IEA (alta efficienza e Lift-Off) differiscono anche per ipotesi diverse dall'efficienza [F001]: la loro distanza non misura solo l'effetto dell'efficienza.
 [^c2-masanet]: Dell'articolo di Masanet e coautori [F089] abbiamo letto solo la pagina di sintesi: l'argomento è riportato, le cifre no.
 [^c2-goldman]: Letto l'articolo di Goldman Sachs [F077], non il rapporto.
-[^c2-bcg-anno]: Il comunicato di BCG non indica l'anno a cui si riferiscono gli 0,6 GW IT; la previsione è letta solo nel comunicato, non nel rapporto [O, F079] (A019).
+[^c2-bcg-anno]: Il rapporto parla di capacità «servita oggi» e non indica l'anno degli 0,6 GW IT [O, F232].
 [^c2-polimi-anni]: [S] Gli anni a cui si riferiscono i valori intermedi (823 e 1.171 MW IT) sono una nostra ricostruzione [F091].
 [^c2-polimi-metodo]: La fonte non descrive il metodo né scenari centrali o bassi [F091].
-[^c2-bcg-polimi]: Quali proiezioni dell'Osservatorio BCG abbia usato non è verificato, perché la presentazione letta non arriva al 2030 [F091].
+[^c2-bcg-polimi]: Il rapporto indica tra le fonti l'«Osservatorio Data Center 2026» del Politecnico [F232]; quali proiezioni abbia usato non è indicato, e la presentazione letta non arriva al 2030 [F091].
 [^c2-lei]: Il rapporto di London Economics [F080] non è stato letto e la conversione da chip a potenza non è dichiarata.
 [^c2-qualenergia]: Articolo senza autore né data, non verificato su fonti primarie [O, F090].
 [^c2-qualenergia-fonti]: [S] L'articolo attribuisce la stima anche al Politecnico e ad «analisti», senza riferimenti [F090]: neppure questa stima è sicuramente indipendente da quelle del Politecnico.
 [^c2-terna-stampa]: Le cifre sono riferite dalla stampa a Terna [F006, F024, F035, F088]; la cifra esatta non ha una fonte primaria tra quelle lette (A007). L'etichetta [O] indica che sono riportate come affermazioni attribuite, non come dato verificato sul gestore. L'audizione di Terna non ha una data esplicita, probabilmente settembre 2026 [F105]. Altre cifre, di fonti e date diverse, sono dello stesso ordine di grandezza ma non formano una serie: 68,5 GW al 30/11/2025 [D via stampa, F156], 95,9 GW al 31/7/2026 [O, F079], 95,38 GW al 21/8/2026 [O via stampa, F006, F024].
 [^c2-ida-definizione]: IDA non dichiara la definizione della grandezza che stima [F009].
-[^c2-bcg-denominatore]: Da verificare sul rapporto BCG, letto finora solo nel comunicato [F079] (A019).
+[^c2-bcg-denominatore]: Anche il rapporto completo scrive «10 e 20 TWh, equivalenti al 5-10% della domanda nazionale», senza indicare il denominatore [F232].
 [^c2-masanet-sintesi]: Dell'articolo [F089] abbiamo letto solo la pagina di sintesi.
 [^c2-potenza-nominale]: Il comunicato [F018] chiama i 414 MW «potenza nominale», senza definirla.
 [^c2-mix]: Sono dati del gestore, non indipendenti [F085]; il picco di traffico si riferisce all'insieme dei punti MIX, non solo a Milano.
 [^c2-cbre]: Letta la pagina di sintesi di CBRE [F087]; la fonte non indica la grandezza a cui si riferiscono i 255 MW.
 [^c2-studio-usa]: Dello studio [F086] è stato letto il comunicato.
-[^c2-bcg-costo]: La nostra scheda del comunicato attribuisce a BCG anche un «vantaggio di costo energetico» [F079]: se la contraddizione con i prezzi riportati sia del comunicato o della scheda va verificato sul testo e sul rapporto (A019).
+[^c2-bcg-costo]: Prezzi day-ahead medi da AleaSoft e GME, secondo il rapporto completo, che indica il costo dell'energia come «il principale fattore di gap competitivo»; il «vantaggio» dell'Italia di cui parla BCG riguarda i tempi (12-24 mesi sul time-to-revenue), non il costo [F232]. La nostra prima scheda del comunicato era imprecisa su questo punto.
 [^c2-perimetro-milano]: Non è verificato che l'«area di Milano» di Terna [F002] abbia lo stesso perimetro della «Milano» delle cifre sulla potenza IT [F091, F018].
 [^c2-terna-lombardia]: Le cifre sono riferite dalla stampa a Terna, senza una fonte primaria di Terna tra quelle lette (A007) [F006, F024]; le due testate riportano valori diversi. L'etichetta [O] indica affermazioni attribuite, non un dato verificato sul gestore.
 [^c2-zibido]: La fonte [F025] non indica la definizione dei «circa 400 MW» dichiarati.
@@ -193,10 +193,10 @@ Che cosa le prove sostengono [S]:
 [^c2-colocation]: Se ciò valga per gli operatori di colocation, che affittano spazio e non gestiscono i dati dei clienti, non è verificato (A022).
 [^c2-cada-articoli]: Numerazione degli articoli da verificare sul testo della proposta [F094] (A020).
 [^c2-sintesi-perimetro]: I perimetri di «Milano» nelle due cifre non sono verificati come identici [F091, F002].
-[^c2-investimenti]: Le due cifre vengono da edizioni diverse dell'Osservatorio: i 10,5 mld dalla presentazione di ottobre 2026 [F091], i 7 mld da un articolo di gennaio 2026 sull'edizione precedente [F156]. Il perimetro dei 10,5 mld non è dichiarato nella presentazione. La differenza non è spiegata dalle fonti lette, e i valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
-[^c2-letture-parziali]: Lette in parte: F019, F063, F077, F079, F080, F086, F087, F089, F091, F092, F094; F074 è un dato Eurostat letto su un sito di notizie.
-[^c2-fig21]: Le previsioni non sono omogenee né indipendenti: il «best case» del Politecnico si riferisce al 2028 e la fonte non ne descrive il metodo [F091]; BCG, letta solo nel comunicato (A019), cita le proiezioni del Politecnico e non indica l'anno degli 0,6 GW IT [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090]. La figura non include la stima di circa 2 GW di IDA, che non dichiara la definizione della grandezza [O, F009].
-[^c2-fig22]: I due gruppi non formano una serie storica. Per il consumo attuale manca un dato primario; le cifre di BCG sono lette solo nel comunicato e il loro 5-10% al 2030 implica un denominatore diverso da quello di Terna, come discusso al punto 2 (A019) [O, F079]; l'articolo di QualEnergia non ha autore né data [O, F090].
+[^c2-investimenti]: Le due cifre vengono da edizioni diverse dell'Osservatorio: i 10,5 mld dalla presentazione di ottobre 2026 [F091], i 7 mld da un articolo di gennaio 2026 sull'edizione precedente [F156]. Il perimetro dei 10,5 mld non è dichiarato nella presentazione. Secondo il rapporto BCG di novembre 2026, che cita l'Osservatorio, i 7,1 mld sono gli investimenti del 2023-2025 e corrispondono al 68% dei 10,5 mld «inizialmente pianificati» [D via fonte secondaria, F232]: se è così, le due cifre misurano spesa realizzata e spesa pianificata, non due stime della stessa grandezza. I valori ricavati dai 7 mld (circa 2 mld nel 2025, circa 2,3 mld l'anno) non valgono con i 10,5.
+[^c2-letture-parziali]: Lette in parte: F019, F063, F077, F079, F080, F086, F087, F089, F091, F092, F094.
+[^c2-fig21]: Le previsioni non sono omogenee né indipendenti: il «best case» del Politecnico si riferisce al 2028 e la fonte non ne descrive il metodo [F091]; BCG cita le proiezioni del Politecnico e non indica l'anno degli 0,6 GW IT [O, F232]; l'articolo di QualEnergia non ha autore né data [O, F090]. La figura non include la stima di circa 2 GW di IDA, che non dichiara la definizione della grandezza [O, F009].
+[^c2-fig22]: I due gruppi non formano una serie storica. Per il consumo attuale manca un dato primario; il 5-10% al 2030 di BCG implica un denominatore diverso da quello di Terna, come discusso al punto 2 [O, F232]; l'articolo di QualEnergia non ha autore né data [O, F090].
 [^c2-previsione-terna]: È una previsione del gestore della rete pubblicata nel Piano di sviluppo 2025, con dati a marzo 2025: verificata come previsione, non come misura [F003].
 [^c2-consumo-dc]: Nessuna fonte primaria letta dà il consumo dei data center italiani; le statistiche Terna per categoria di utilizzazione non li distinguono [F223].
 [^c2-icom-perimetro]: Perimetro non chiaro: I-Com riporta la cifra citando un'altra fonte, e il testo non permette di capire se si riferisca a tutti i data center o alla sola intelligenza artificiale.
