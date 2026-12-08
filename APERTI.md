@@ -202,9 +202,10 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 2, 9
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano)
-- Stato: agente
+- Stato: umano
 - Serve: dati su latenza, prezzi zonali, nodi di rete, costo del suolo e confronto con gli altri poli europei (report CBRE completo, oggi solo pagina F087).
 - Assunzione provvisoria: descrivere concentrazione e interconnessione senza affermare nessi causali non documentati.
+- Esito (2026-12-08): non lavorata a fondo in questa esecuzione (tetto di fonti quasi raggiunto). Il rapporto CBRE completo (oggi solo la pagina F087) si scarica dopo registrazione con dati personali, che l'agente non fornisce. Richiesta all'utente: se vuoi, scarica il rapporto CBRE sui mercati europei dei data center (con Milano) e salvalo in fonti/forniti/. Le altre parti (prezzi zonali GME, latenza, costo del suolo) restano all'agente in una prossima esecuzione: per riprenderle riporta lo stato a «agente». Resta l'assunzione provvisoria.
 
 ### A023 · Articolo integrale di Masanet e coautori (F089)
 - Capitoli: 2, 11

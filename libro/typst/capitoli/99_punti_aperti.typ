@@ -128,35 +128,17 @@ Che cosa manca: testo della circolare 2/E del 2016 e trattamento degli impianti 
 
 Ipotesi usata nel testo: nessuna stima del gettito IMU; riportare solo la regola generale come da fonte secondaria.
 
-#strong[A049 · Metodo degli studi di impatto italiani (TEHA, IDA).] Capitoli 7, 12.
-
-Che cosa manca: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
-
-Ipotesi usata nel testo: presentare PIL e occupazione previsti come #chip("O"); dei proponenti degli studi.
-
 #strong[A051 · Ripartizione del costo per MW e spesa che resta in Italia.] Capitoli 7, 11, 12.
 
 Che cosa manca: fonte con le quote di edificio, impianti e apparati IT e con il contenuto locale o importato.
 
 Ipotesi usata nel testo: nessuna stima della quota che resta in Italia.
 
-#strong[A052 · Agevolazioni: applicabilità ai beni dei data center.] Capitolo 7.
-
-Che cosa manca: testo del DI 7/5/2026 e allegato dei beni #footnote[#"MIMIT, «Nuovo Piano Transizione 5.0 / iperammortamento», senza data."];\; regime di accise ed energivori per i data center.
-
-Ipotesi usata nel testo: descrivere la misura generale senza affermare che si applichi ai data center.
-
 #strong[A053 · Denominatori economici del capitolo 7.] Capitoli 7, 11, 12.
 
 Che cosa manca: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
 
 Ipotesi usata nel testo: scrivere "non verificato"\; mostrare le due letture sull'IMU come divergenti.
-
-#strong[A055 · Consumo di suolo dell'area milanese e dato sui data center.] Capitoli 5, 11, 12.
-
-Che cosa manca: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
-
-Ipotesi usata nel testo: usare Lombardia e Italia; dire che il dato milanese non è verificato.
 
 #strong[A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza).] Capitoli 5, 9, 11, 12.
 
@@ -170,22 +152,10 @@ Che cosa manca: data di adozione e approvazione della variante (F178), tavola «
 
 Ipotesi usata nel testo: descrivere la variante come adottata, approvazione non verificata.
 
-#strong[A058 · Rumore e calore locale: norme ed evidenze.] Capitoli 5, 11, 12.
-
-Che cosa manca: norma italiana sui limiti acustici citati in F183 (testo primario), un secondo caso di valutazione acustica, studi sul calore locale con misure dell'aria in climi temperati.
-
-Ipotesi usata nel testo: presentare F183 e F184 come casi singoli, non generalizzabili.
-
-#strong[A059 · Posizioni dirette su suolo e localizzazione.] Capitolo 5.
-
-Che cosa manca: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
-
-Ipotesi usata nel testo: attribuire le posizioni riportate dalla stampa come tali.
-
 #strong[A061 · Posizione del Comune di Milano sui data center.] Capitoli 9, 10, 12.
 
 Che cosa manca: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
 
 Ipotesi usata nel testo: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
 
-#fonti((("F135", "ISPRA, «Settore elettrico: emissioni di CO2 e altri impatti, edizione 2026 (Rapporti ISPRA 430/2026)», giugno 2026 [fonte primaria]", "https://www.isprambiente.gov.it/files2026/pubblicazioni/rapporti/r430-2026-2.pdf"),("F142", "Microsoft 4825 Italy / CH2M HILL, portale VIA MASE, «Studio preliminare ambientale vol. 2, data center MIL03 Settimo Milanese (bozza)», 20 febbraio 2023 [fonte primaria]", "https://va.mite.gov.it/File/Documento/787969"),("F144", "Commissione europea, DG CLIMA, «F-gas legislation: Regolamento (UE) 2024/573», senza data [fonte primaria]", "https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/f-gas-legislation_en"),("F155", "Politecnico di Milano, «Presentazione Osservatorio Data Center al convegno ANCI Lombardia», 9 giugno 2025 [fonte accademica]", "https://anci.lombardia.it/documenti/21880-Politecnico-OssDataCenter_ANCI_presentazione.pdf"),("F156", "AziendaBanca (da Osservatorio PoliMi), «Osservatorio Data Center: 7 miliardi di investimenti», 15 gennaio 2026 [stampa]", "https://www.aziendabanca.it/notizie/tecno/osservatorio-data-center-7-miliardi-investimenti"),("F170", "MIMIT, «Nuovo Piano Transizione 5.0 / iperammortamento», senza data [fonte primaria]", "https://www.mimit.gov.it/it/incentivi/nuovo-piano-transizione-5-0-iperammortamento"),))
+#fonti((("F135", "ISPRA, «Settore elettrico: emissioni di CO2 e altri impatti, edizione 2026 (Rapporti ISPRA 430/2026)», giugno 2026 [fonte primaria]", "https://www.isprambiente.gov.it/files2026/pubblicazioni/rapporti/r430-2026-2.pdf"),("F142", "Microsoft 4825 Italy / CH2M HILL, portale VIA MASE, «Studio preliminare ambientale vol. 2, data center MIL03 Settimo Milanese (bozza)», 20 febbraio 2023 [fonte primaria]", "https://va.mite.gov.it/File/Documento/787969"),("F144", "Commissione europea, DG CLIMA, «F-gas legislation: Regolamento (UE) 2024/573», senza data [fonte primaria]", "https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/f-gas-legislation_en"),("F155", "Politecnico di Milano, «Presentazione Osservatorio Data Center al convegno ANCI Lombardia», 9 giugno 2025 [fonte accademica]", "https://anci.lombardia.it/documenti/21880-Politecnico-OssDataCenter_ANCI_presentazione.pdf"),("F156", "AziendaBanca (da Osservatorio PoliMi), «Osservatorio Data Center: 7 miliardi di investimenti», 15 gennaio 2026 [stampa]", "https://www.aziendabanca.it/notizie/tecno/osservatorio-data-center-7-miliardi-investimenti"),))
