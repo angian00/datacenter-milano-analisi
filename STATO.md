@@ -20,7 +20,8 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 - [x] Capitolo 3 (sotto-agente `opus`, circa 2.850 parole con la tabella delle sigle; il sotto-agente si è fermato per limite d'uso dopo aver scritto il file, completo).
 - [x] Capitolo 4 (coordinatore, circa 2.200 parole, 3 note, 2 figure da produrre: `cap4_potenze.png`, `cap4_acqua.png`).
 - [x] Capitolo 5 (coordinatore, circa 1.800 parole, 3 note, figura da produrre: `cap5_connessioni.png`).
-- [ ] Capitoli 6-12, chiusura, approfondire (coordinatore, in sequenza).
+- [x] Capitolo 6 (coordinatore, circa 1.700 parole, 2 note, figure da produrre: `cap6_tecnologie.png`, `cap6_temperature.png`).
+- [ ] Capitoli 7-12, chiusura, approfondire (coordinatore, in sequenza).
 - [ ] Figure della guida.
 - Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
