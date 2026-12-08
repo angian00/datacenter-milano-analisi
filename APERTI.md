@@ -180,16 +180,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta (2026-12-05, utente, in chat): provare da qui (sessione interattiva) tutti i domini di `fonti/domini_da_approvare.md`: l'utente concede il permesso.
 - Esito (2026-12-05, sessione interattiva): consumi per regione Terna 2022-2023 letti nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]: Lombardia 63.123,9 GWh e Italia 287.372,0 GWh nel 2023 (conferma F147). Milano non disponibile (Istat capoluoghi 2024 solo in grafici, tep/100 ab.). Dati regionali 2024 non trovati (dati.terna.it solo grafici interattivi). Da applicare in assemblaggio (ASM-1): sostituire nei capitoli 3, 6, 11 il dato da stampa con F223 e togliere i marcatori A009 dove il denominatore è ora coperto; resta «non verificato» per Milano.
 
-### A010 · Flessibilità e atti ARERA/MASE
-- Capitoli: 3, 8
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: atti del regolatore e del ministero sulla flessibilità del carico e sulle connessioni.
-- Assunzione provvisoria: nel capitolo la flessibilità resta un'ipotesi [S] dichiarata.
-- Avanzamento (C8.1): nessun atto ARERA o Terna sulle connessioni dei data center identificato (F100 non pertinente); tentativo 1 di 3. Da cercare: DL 21/2026 oltre l'art. 8, proposta di modifica del Codice di Rete.
-- Avanzamento (C8.2): delibera ARERA 12/2026/R/eel sulla modulazione dei prelievi, non specifica per data center (F107); proposte di Terna (F105) e IDA (F106) sulle connessioni; DL 21/2026, solo metadati (F108). Non letti: decreto sulla saturazione virtuale annunciato dalla stampa a settembre 2026, articoli del DL 21/2026, delibere ARERA 2026 trovate in ricerca (300, 408, 434). Dossier Camera non accessibile (ROBOTS_UNREACHABLE, non aggirato). Tentativo 2 di 3.
-
 ### A011 · Documenti diretti dei comitati e delle associazioni
 - Capitoli: 9
 - Tipo: non bloccante
@@ -385,6 +375,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A010 · Flessibilità e atti ARERA/MASE
+- Capitoli: 3, 8
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: atti del regolatore e del ministero sulla flessibilità del carico e sulle connessioni.
+- Assunzione provvisoria: nel capitolo la flessibilità resta un'ipotesi [S] dichiarata.
+- Avanzamento (C8.1): nessun atto ARERA o Terna sulle connessioni dei data center identificato (F100 non pertinente); tentativo 1 di 3. Da cercare: DL 21/2026 oltre l'art. 8, proposta di modifica del Codice di Rete.
+- Avanzamento (C8.2): delibera ARERA 12/2026/R/eel sulla modulazione dei prelievi, non specifica per data center (F107); proposte di Terna (F105) e IDA (F106) sulle connessioni; DL 21/2026, solo metadati (F108). Non letti: decreto sulla saturazione virtuale annunciato dalla stampa a settembre 2026, articoli del DL 21/2026, delibere ARERA 2026 trovate in ricerca (300, 408, 434). Dossier Camera non accessibile (ROBOTS_UNREACHABLE, non aggirato). Tentativo 2 di 3.
+- Esito (2026-12-08): letti nel testo coordinato [F055] l'art. 7 (saturazione virtuale: capacità addizionale per porzione di rete pubblicata da Terna solo per rinnovabili e accumuli; art. 10-bis d.lgs. 190/2024 su allocazione e assegnazione della capacità) e l'art. 8. Terzo tentativo di ricerca: nessun atto ARERA o MASE su flessibilità o connessioni specifico per i data center; unico atto letto resta la delibera 12/2026/R/eel [F107]. Capitolo 8 integrato; nei capitoli 3, 11 e 12 i marcatori sono sostituiti da una nota che dichiara il dato per nodo sui prelievi non pubblicato. I provvedimenti ARERA attuativi dell'art. 7 non sono stati letti (non incidono sui data center).
 
 ### A025 · Recepimento, delega al Senato e testi ufficiali del quadro normativo
 - Capitoli: 8
