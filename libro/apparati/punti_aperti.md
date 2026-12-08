@@ -44,12 +44,6 @@ Che cosa manca: fonte primaria o accademica che confronti aria, evaporativo, liq
 
 Ipotesi usata nel testo: scenari [S] con intervalli ampi; nessun valore puntuale.
 
-**A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza).** Capitoli 4, 10, 11, 12.
-
-Che cosa manca: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
-
-Ipotesi usata nel testo: fabbisogno per progetto "non verificato".
-
 **A032 · Denominatore idrico di Lombardia e Milano.** Capitoli 4, 11, 12.
 
 Che cosa manca: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.

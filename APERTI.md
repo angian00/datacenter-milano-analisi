@@ -105,27 +105,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta (2026-12-05, utente, in chat): sì, generare il PDF di bozza con i marcatori aperti (scritta «BOZZA PER REVISIONE»).
 - Esito (2026-12-05, ASM-4): PDF di bozza `libro/libro_bozza.pdf` generato con i marcatori visibili, filigrana «BOZZA PER REVISIONE» e appendice dei punti aperti; l'edizione pulita resta vincolata a `controlla_aperti.py --blocca` (istruzioni in `libro/LEGGIMI.md`).
 
-## Chiudibili dall'agente
-
-### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
-- Capitoli: 9, 10, 11
-- Tipo: bloccante per il capitolo 10
-- Chi: agente
-- Stato: risolto
-- Serve: dataset `dati/progetti_data_center.csv` con una riga per progetto (Italia; priorità Lombardia e Milano; Cederna inclusa): proponente, località, potenza dichiarata con definizione (IT, prelievo o connessione) e unità, investimento dichiarato, stato (annuncio, istanza, autorizzato, in costruzione, operativo, sospeso, ritirato), data dello stato, posizioni di enti locali e comitati, fonte con ID e tipo (primaria o stampa). Fatti [D] solo da fonte primaria; il resto è [D via stampa] o [O].
-- Perché: sostituisce il caso singolo Cederna (A001, risolta). L'utente non può chiedere accessi agli atti; si usano elenchi pubblici dei procedimenti (per esempio F013), albi, comunicati e stampa.
-- Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
-
-- Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
-- Avanzamento (R3): 27 righe (F043-F052); prime potenze IT, solo dichiarate dai proponenti (P023, P024). Nessuna potenza di prelievo. Restano non verificati lo stato di P002-P005 e la relazione P001-P002; Adriatic DC non aggiornato.
-- Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
-- Avanzamento (R4): controllo cifre eseguito (sotto-agenti opus), correzioni applicate; sintesi in `report/capitolo_10/sintesi_progetti.md` con le lacune dichiarate. La rassegna resta aperta per aggiornamenti in sede di scrittura del capitolo 10.
-- Avanzamento (C10.1): aggiornate P001, P002 (stato «istanza» da stampa), P006, P007, P009 da schede esistenti; piano e lacune in `report/capitolo_10/piano.md`. Restano non verificati gli stati di P003-P005.
-- Avanzamento (C10.2): 33 righe (P028-P033 da schede esistenti, con possibili sovrapposizioni non provate); fonti F204, F205, F207, F208, F210-F212. Stato di P003-P005 non trovato (tentativo con fonti web: fascicoli sul portale MASE non letto); Casalpusterlengo senza esito VAS; Adriatic DC e Trino senza atti 2026.
-- Avanzamento (C10.3): bozza del capitolo 10 scritta; la voce si chiude in C10.4.
-- Chiusura (C10.4, 2026-12-05): dataset a 33 righe e capitolo 10 controllati e rivisti. La completezza non è garantita: criterio, data e lacune sono dichiarati in §10.1 e §10.10. Marcatori A012 tolti dai capitoli 9 e 10; i dati mancanti restano scritti come «non verificato».
-
-
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
 - Capitoli: 3, 8, 9
 - Tipo: non bloccante
@@ -151,19 +130,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Nota (C12.1): i capitoli 3 e 11 dicono «senza fonte primaria» senza richiamare F105 (circa 100 GW, usato nel capitolo 8): allineare (vedi A068).
 - Tentativi (2026-12-05, interattivo): la serie è sul cruscotto Terna Econnextion (dati.terna.it/econnextion, aggiornamento mensile), che si carica via JavaScript e non è leggibile da qui. La stampa riporta: 95,86 GW nazionali e 44,96 GW lombardi al 31/7/2026; 95,38 GW al 21/8; Lombardia da 49,32 a 47,25 GW tra settembre e ottobre; 48,6 GW e 316 pratiche al 3/11; 108,2 GW nazionali a fine novembre (MF, 26/11/2026); non schedate. Terna (Lightbox) riporta 69,05 GW a fine 2025 e 78,79 GW a fine gennaio 2026. Serve all'umano: aprire Econnextion in un browser e annotare in fonti/forniti/ il totale nazionale e lombardo dei data center con data di riferimento (e, se c'è, il dato delle richieste ritirate). Comprende ora anche i valori lombardi (ex A006).
 
-### A009 · Consumo reale italiano e denominatore elettrico Milano/Lombardia
-- Capitoli: 3, 6, 11
-- Tipo: non bloccante
-- Chi: umano (fornire le tavole regionali Terna in `fonti/forniti/` o approvare download.terna.it)
-- Stato: risolto
-- Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
-- Assunzione provvisoria: nessuna quota senza denominatore con fonte.
-- Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
-- Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
-- Avanzamento (C11.1): tentativo 3 di 3. Dato regionale non ottenuto (la ricerca porta a download.terna.it, da approvare; dati.terna.it dà solo il nazionale, F215). Resta il dato da stampa [F147].
-- Risposta (2026-12-05, utente, in chat): provare da qui (sessione interattiva) tutti i domini di `fonti/domini_da_approvare.md`: l'utente concede il permesso.
-- Esito (2026-12-05, sessione interattiva): consumi per regione Terna 2022-2023 letti nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]: Lombardia 63.123,9 GWh e Italia 287.372,0 GWh nel 2023 (conferma F147). Milano non disponibile (Istat capoluoghi 2024 solo in grafici, tep/100 ab.). Dati regionali 2024 non trovati (dati.terna.it solo grafici interattivi). Da applicare in assemblaggio (ASM-1): sostituire nei capitoli 3, 6, 11 il dato da stampa con F223 e togliere i marcatori A009 dove il denominatore è ora coperto; resta «non verificato» per Milano.
-
 ### A011 · Documenti diretti dei comitati e delle associazioni
 - Capitoli: 9
 - Tipo: non bloccante
@@ -177,17 +143,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 - Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
 - Esito (2026-12-08): terzo tentativo (ricerca su Rete Stop Data Center, CasaleRespira, moratoria): solo articoli di stampa (Domani, Il Giorno, Avvenire, L'Espresso), nessun sito o comunicato proprio dei comitati. Probabilmente i documenti stanno su pagine social o canali non leggibili da qui. Richiesta all'utente: se li trovi (sito o pagina della Rete Stop Data Center, di CasaleRespira, della rete del Pavese; testo della richiesta di moratoria inviata alle istituzioni), salva PDF o testo in fonti/forniti/. Fino ad allora vale l'assunzione provvisoria: posizioni [O via stampa], con la testata come fonte.
-
-### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
-- Capitoli: 1
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
-- Stato: risolto
-- Serve: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in `report/capitolo_1/controllo_cifre.md`.
-- Perché: in C1.4 le richieste WebFetch del sotto-agente sono state respinte («permission request not answered in time»), senza aggiramenti; `fonti/raw/` era vuota.
-- Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
-- Tentativi: 2 di 3. Secondo tentativo (C1.5, 2026-12-04): tre domini richiesti (F073, F067, F069), tutti respinti dal sistema di permessi (nessuno ha approvato la richiesta); fermato senza aggiramenti. Dettaglio in `report/capitolo_1/controllo_cifre.md`, §5. Per chiudere serve che l'utente approvi l'accesso web dell'attività o fornisca i PDF.
-- Esito (2026-12-05, sessione interattiva, terzo tentativo): documenti scaricati e confrontati in locale con uno script (testo estratto, ricerca normalizzata delle citazioni). Identiche all'originale tutte le citazioni di F073 (testo italiano del Reg. 2024/1364; F008 è la copia spagnola), F067, F068, F062, F043, F056, F019, F065, F069; F053 confermata sul testo spagnolo («actividades conexas»). F043: l'incoerenza «50 MW … 300 MWt» è nella pagina regionale. Non raggiungibili: F057 (timeout) e F061 (403, non aggirato): citazioni come da schede, dichiarato in nota. Marcatori A018 tolti dal capitolo 1; note c1-citazioni e c1-f043-mwt aggiornate.
 
 ### A019 · Dati primari su adozione del cloud e dell'IA, e previsioni italiane oltre il comunicato
 - Capitoli: 2, 11
@@ -280,27 +235,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta:
 - Esito (2026-12-08): la ricerca non trova notizie di un'approvazione definitiva; secondo il quadro normativo adottato (F186) l'approvazione avviene con decreto del Sindaco metropolitano, insieme alle controdeduzioni. Il decreto di adozione è pubblicato a https://opencms10.cittametropolitana.mi.it/export/sites/default/PTM/STTM/variante2025/DSM_adozione_variante_STTM3-QN_datacenter.pdf, ma il server rifiuta la connessione sia da qui sia dall'agente web (le pagine PTM rispondono 404). Richiesta all'utente: apri quel PDF e la sezione PTM/STTM del sito da browser; salva in fonti/forniti/ il decreto di adozione ed eventuale decreto di approvazione (numero, data, BURL). Resta l'assunzione provvisoria: variante adottata, approvazione non verificata.
 
-### A068 · Allineamento delle cifre e dei testi superati tra capitoli
-- Capitoli: 1, 2, 3, 5, 7, 8, 9, 11, 12
-- Tipo: non bloccante
-- Chi: agente (in assemblaggio)
-- Stato: risolto
-- Serve: risolvere le divergenze elencate in `report/capitolo_12/piano.md` §4 (serie delle richieste; potenza IT installata; etichetta delle previsioni Terna; L.R. 11/2026 e linee di indirizzo; cifra del comitato sul 10%; investimenti; differenze minori).
-- Assunzione provvisoria: il capitolo 12 usa la versione più recente e documentata e cita l'altra in nota; gli altri capitoli restano invariati fino all'assemblaggio.
-
-- Esito (2026-12-05, ASM-1): applicata la tabella `report/assemblaggio/allineamento.md` (R1-R7) a tutti i capitoli (il 10 non richiedeva modifiche); note A068 del capitolo 12 riscritte (13) o tolte (2). Restano all'utente due scelte, con assunzione provvisoria applicata: investimenti (10,5 mld nel corpo, 7 mld in nota) e riga 95,38 GW della Tabella 11.2 (resta, con nota su F105).
-- Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
-
 ### A030 · PUE e WUE per tecnologia di raffreddamento
 - Capitoli: 4, 11
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
 - Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
 - Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
 - Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
 - Avanzamento (2026-12-08): primo dato misurato in clima padano: sito Microsoft MILESG1 a Milano, 2025, PUE 1,17 e WUE 0,09 L/kWh IT sull'acqua in ingresso [S, C4-MILESG1-PUE-WUE; F256], tecnologia di raffreddamento non dichiarata. Aggiunto al cap. 4 §4.4. Mancano coppie PUE-WUE per tecnologia.
+- Esito (2026-12-08, quinta esecuzione): tentativo 3 senza coppie PUE-WUE per tecnologia in clima padano. Unico dato misurato: MILESG1 (F256), tecnologia non dichiarata; i progetti Microsoft (F142, F258, F259) dichiarano raffreddamento ad aria con acqua ma non la potenza IT. Ricerca sulle dichiarazioni EED italiane: nessun altro operatore pubblica dati per sito. Richiesta all'utente: se disponibili, dati PUE e WUE misurati per tecnologia di impianti in Nord Italia (rapporti di operatori, studi) in fonti/forniti/. Assunzione invariata.
 
 ### A032 · Denominatore idrico di Lombardia e Milano
 - Capitoli: 4, 11
@@ -351,13 +296,71 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 6
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
 - Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
 - Avanzamento (2026-12-08): tentativo 2 di 3. Trovata la dichiarazione EED 2025 di Microsoft per il sito MILESG1 a Milano (F256; comune verificato con F257): 62,1 GWh, 99,7% da PPA, garanzie d'origine 0; nessuna emissione Scope 2. Aggiunta al cap. 6 §6.4. Ricerche su Aruba ed Equinix senza dati per l'Italia (Equinix solo per regione EMEA). Mancano: Scope 2 in tCO2 di operatori in Lombardia; studi sulle garanzie d'origine italiane.
+- Esito (2026-12-08, quinta esecuzione): tentativo 3. Nessun rapporto di operatori attivi in Lombardia con Scope 2 nei due metodi trovato (Aruba, Retelit, Data4, Equinix Italia; Equinix pubblica solo l'aggregato EMEA); dati di gruppo di altre aziende non pertinenti. Unico dato di sito: MILESG1, 99,7% da PPA, senza emissioni (F256). Richiesta all'utente: rapporti di sostenibilità con Scope 2 location-based e market-based di operatori con siti in Lombardia e, se esistono, studi sull'effetto delle garanzie d'origine italiane, in fonti/forniti/.
+
+## Chiudibili dall'agente
+
+Nessuna voce aperta (2026-12-08).
 
 ## Risolti
+
+### A012 · Rassegna dei progetti di data center previsti e loro stato di avanzamento
+- Capitoli: 9, 10, 11
+- Tipo: bloccante per il capitolo 10
+- Chi: agente
+- Stato: risolto
+- Serve: dataset `dati/progetti_data_center.csv` con una riga per progetto (Italia; priorità Lombardia e Milano; Cederna inclusa): proponente, località, potenza dichiarata con definizione (IT, prelievo o connessione) e unità, investimento dichiarato, stato (annuncio, istanza, autorizzato, in costruzione, operativo, sospeso, ritirato), data dello stato, posizioni di enti locali e comitati, fonte con ID e tipo (primaria o stampa). Fatti [D] solo da fonte primaria; il resto è [D via stampa] o [O].
+- Perché: sostituisce il caso singolo Cederna (A001, risolta). L'utente non può chiedere accessi agli atti; si usano elenchi pubblici dei procedimenti (per esempio F013), albi, comunicati e stampa.
+- Assunzione provvisoria: nessuna cifra senza fonte; progetti con dati incompleti elencati con "non verificato"; la completezza della rassegna non è garantita e va dichiarata (criterio di ricerca e data).
+
+- Avanzamento (R1): 12 righe; la maggior parte dei campi di potenza resta "non verificato".
+- Avanzamento (R3): 27 righe (F043-F052); prime potenze IT, solo dichiarate dai proponenti (P023, P024). Nessuna potenza di prelievo. Restano non verificati lo stato di P002-P005 e la relazione P001-P002; Adriatic DC non aggiornato.
+- Avanzamento (R2): 23 righe (Lombardia, Piemonte, Puglia, Sardegna), di cui alcune di programma, sovrapposte a singoli siti. Nessuna fonte letta in R2 dà potenza IT o di prelievo per un progetto.
+- Avanzamento (R4): controllo cifre eseguito (sotto-agenti opus), correzioni applicate; sintesi in `report/capitolo_10/sintesi_progetti.md` con le lacune dichiarate. La rassegna resta aperta per aggiornamenti in sede di scrittura del capitolo 10.
+- Avanzamento (C10.1): aggiornate P001, P002 (stato «istanza» da stampa), P006, P007, P009 da schede esistenti; piano e lacune in `report/capitolo_10/piano.md`. Restano non verificati gli stati di P003-P005.
+- Avanzamento (C10.2): 33 righe (P028-P033 da schede esistenti, con possibili sovrapposizioni non provate); fonti F204, F205, F207, F208, F210-F212. Stato di P003-P005 non trovato (tentativo con fonti web: fascicoli sul portale MASE non letto); Casalpusterlengo senza esito VAS; Adriatic DC e Trino senza atti 2026.
+- Avanzamento (C10.3): bozza del capitolo 10 scritta; la voce si chiude in C10.4.
+- Chiusura (C10.4, 2026-12-05): dataset a 33 righe e capitolo 10 controllati e rivisti. La completezza non è garantita: criterio, data e lacune sono dichiarati in §10.1 e §10.10. Marcatori A012 tolti dai capitoli 9 e 10; i dati mancanti restano scritti come «non verificato».
+
+### A009 · Consumo reale italiano e denominatore elettrico Milano/Lombardia
+- Capitoli: 3, 6, 11
+- Tipo: non bloccante
+- Chi: umano (fornire le tavole regionali Terna in `fonti/forniti/` o approvare download.terna.it)
+- Stato: risolto
+- Serve: dati primari (gestori di rete, regolatore, statistiche) per il consumo elettrico complessivo di Italia, Lombardia e, se esiste, Milano. Alimenta A003.
+- Assunzione provvisoria: nessuna quota senza denominatore con fonte.
+- Avanzamento (C6.1): consumo Italia 2025 di 311,3 TWh solo da stampa (F137, dato Terna); Lombardia non trovato. Tentativo 1 di 3.
+- Avanzamento (C6.2): consumo Lombardia 2023 di 63.123,9 GWh, solo da stampa che cita Terna (F147). Tentativo 2 di 3.
+- Avanzamento (C11.1): tentativo 3 di 3. Dato regionale non ottenuto (la ricerca porta a download.terna.it, da approvare; dati.terna.it dà solo il nazionale, F215). Resta il dato da stampa [F147].
+- Risposta (2026-12-05, utente, in chat): provare da qui (sessione interattiva) tutti i domini di `fonti/domini_da_approvare.md`: l'utente concede il permesso.
+- Esito (2026-12-05, sessione interattiva): consumi per regione Terna 2022-2023 letti nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]: Lombardia 63.123,9 GWh e Italia 287.372,0 GWh nel 2023 (conferma F147). Milano non disponibile (Istat capoluoghi 2024 solo in grafici, tep/100 ab.). Dati regionali 2024 non trovati (dati.terna.it solo grafici interattivi). Da applicare in assemblaggio (ASM-1): sostituire nei capitoli 3, 6, 11 il dato da stampa con F223 e togliere i marcatori A009 dove il denominatore è ora coperto; resta «non verificato» per Milano.
+
+### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
+- Capitoli: 1
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
+- Stato: risolto
+- Serve: confronto letterale delle citazioni su F008/F073, F067, F069, F068, F062, F043, F057 e le altre elencate in `report/capitolo_1/controllo_cifre.md`.
+- Perché: in C1.4 le richieste WebFetch del sotto-agente sono state respinte («permission request not answered in time»), senza aggiramenti; `fonti/raw/` era vuota.
+- Assunzione provvisoria: citazioni come da schede, da estrazione automatica, dichiarate tali nel capitolo.
+- Tentativi: 2 di 3. Secondo tentativo (C1.5, 2026-12-04): tre domini richiesti (F073, F067, F069), tutti respinti dal sistema di permessi (nessuno ha approvato la richiesta); fermato senza aggiramenti. Dettaglio in `report/capitolo_1/controllo_cifre.md`, §5. Per chiudere serve che l'utente approvi l'accesso web dell'attività o fornisca i PDF.
+- Esito (2026-12-05, sessione interattiva, terzo tentativo): documenti scaricati e confrontati in locale con uno script (testo estratto, ricerca normalizzata delle citazioni). Identiche all'originale tutte le citazioni di F073 (testo italiano del Reg. 2024/1364; F008 è la copia spagnola), F067, F068, F062, F043, F056, F019, F065, F069; F053 confermata sul testo spagnolo («actividades conexas»). F043: l'incoerenza «50 MW … 300 MWt» è nella pagina regionale. Non raggiungibili: F057 (timeout) e F061 (403, non aggirato): citazioni come da schede, dichiarato in nota. Marcatori A018 tolti dal capitolo 1; note c1-citazioni e c1-f043-mwt aggiornate.
+
+### A068 · Allineamento delle cifre e dei testi superati tra capitoli
+- Capitoli: 1, 2, 3, 5, 7, 8, 9, 11, 12
+- Tipo: non bloccante
+- Chi: agente (in assemblaggio)
+- Stato: risolto
+- Serve: risolvere le divergenze elencate in `report/capitolo_12/piano.md` §4 (serie delle richieste; potenza IT installata; etichetta delle previsioni Terna; L.R. 11/2026 e linee di indirizzo; cifra del comitato sul 10%; investimenti; differenze minori).
+- Assunzione provvisoria: il capitolo 12 usa la versione più recente e documentata e cita l'altra in nota; gli altri capitoli restano invariati fino all'assemblaggio.
+
+- Esito (2026-12-05, ASM-1): applicata la tabella `report/assemblaggio/allineamento.md` (R1-R7) a tutti i capitoli (il 10 non richiedeva modifiche); note A068 del capitolo 12 riscritte (13) o tolte (2). Restano all'utente due scelte, con assunzione provvisoria applicata: investimenti (10,5 mld nel corpo, 7 mld in nota) e riga 95,38 GW della Tabella 11.2 (resta, con nota su F105).
+- Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
 - Capitoli: 4, 10
