@@ -247,22 +247,14 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C7.2): regola sugli imbullonati da fonte istituzionale secondaria [F172]; maggiorazioni della L.R. 11/2026 lette solo in copia non ufficiale [F173]; nessun atto comunale con importi (F174 non ne contiene). Tentativo 1 di 3.
 - Esito (2026-12-08): circolare 2/E letta per intero [F238] (impianti elettrici e di climatizzazione inclusi; condizionamento potenziato solo entro il valore ordinario; trasformatori esclusi per centrali e stazioni elettriche; data center non nominati); maggiorazioni del contributo di costruzione lette sul testo ufficiale della L.R. 11/2026 (art. 5, c. 4, F224). Cap. 7 riscritto, marcatore rimosso. Atti comunali con importi di IMU, oneri o compensazioni: non trovati in tre tentativi. Richiesta all'utente: se trovi una convenzione urbanistica o una delibera comunale con importi per un data center lombardo, salvala in fonti/forniti/.
 
-### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
-- Capitoli: 7
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
-- Assunzione provvisoria: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
-- Avanzamento (C7.2): nessun documento originale TEHA-A2A o metodo IDA letto. Tentativo 1 di 3.
-
 ### A051 · Ripartizione del costo per MW e spesa che resta in Italia
 - Capitoli: 7
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: fonte con le quote di edificio, impianti e apparati IT e con il contenuto locale o importato.
 - Assunzione provvisoria: nessuna stima della quota che resta in Italia.
+- Esito (2026-12-08): la ricerca IDA 2026 (F161, tab. 4-1-1) separa il costo dell'edificio e degli impianti (circa 9 mln EUR per MW IT, benchmark Turner & Townsend per Milano) dagli apparati IT esclusi, ma non dà quote per componente né la parte di spesa locale o importata. Nessun'altra fonte pubblica trovata. Richiesta all'utente: se disponi di uno studio input-output o di un rapporto di settore con il contenuto locale della spesa (per esempio il rapporto completo Turner & Townsend o studi di Banca d'Italia), salvalo in fonti/forniti/. Resta l'assunzione provvisoria: nessuna stima della quota che resta in Italia.
 
 ### A053 · Denominatori economici del capitolo 7
 - Capitoli: 7
@@ -320,6 +312,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
+- Assunzione provvisoria: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
+- Avanzamento (C7.2): nessun documento originale TEHA-A2A o metodo IDA letto. Tentativo 1 di 3.
+- Esito (2026-12-08): metodi letti sui documenti originali. TEHA-A2A (F244): circa 33 occupati per MW IT (diretti, indiretti, indotti) da letteratura, applicati alla capacità al 2035: 77.517 e 152.055 addetti; le percentuali sul PIL sono quote della crescita annua. IDA (F161, sezione 5): diretti 2,1-2,8 FTE/MW (EUDCA), indiretti e indotti da KPMG Irlanda 2026. Cap. 7 note riscritte, calcolo C7-TEHA-MW-impliciti; cap. 12 aggiornato.
 
 ### A055 · Consumo di suolo dell'area milanese e dato sui data center
 - Capitoli: 5
