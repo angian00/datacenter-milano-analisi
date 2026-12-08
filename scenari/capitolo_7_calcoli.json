@@ -363,6 +363,55 @@
         "valore": 4.9,
         "unita": "% del PIL lombardo 2024"
       }
+    },
+    {
+      "id": "C7-K2-addetti-su-occupati-MI",
+      "descrizione": "Addetti di esercizio dichiarati per K2 rispetto agli occupati della provincia di Milano 2025",
+      "formula": "q [%] = 100 * 200 / 1.568.960",
+      "fonti": [
+        "F025",
+        "F248"
+      ],
+      "avvertenze": "Numeratore dichiarato dal proponente; denominatore: media annua 2025 degli occupati 15-89 anni residenti (forze di lavoro), non posti di lavoro nel territorio.",
+      "risultati": {
+        "valore": 0.013,
+        "unita": "% degli occupati della provincia di Milano"
+      }
+    },
+    {
+      "id": "C7-K2-ULA-su-costruzioni",
+      "descrizione": "ULA di cantiere dichiarate per K2 rispetto agli occupati delle costruzioni 2025",
+      "formula": "q_MI [%] = 100 * 2.000 / 66.365; q_LO [%] = 100 * 2.000 / 293.103",
+      "fonti": [
+        "F025",
+        "F248"
+      ],
+      "avvertenze": "ULA e occupati sono unità diverse (le ULA misurano lavoro a tempo pieno, gli occupati persone); il cantiere può impiegare lavoratori residenti fuori provincia. Solo ordine di grandezza.",
+      "risultati": {
+        "valore": [
+          3.0,
+          0.68
+        ],
+        "unita": "% degli occupati delle costruzioni (provincia di Milano; Lombardia)"
+      }
+    },
+    {
+      "id": "C7-IFL-Lombardia",
+      "descrizione": "Quota lombarda degli investimenti fissi lordi interni italiani 2023 e confronto con 25 mld EUR",
+      "formula": "q [%] = 100 * 101.219,7 / 485.486; r [%] = 100 * 25.000 / 101.219,7",
+      "fonti": [
+        "F249",
+        "F025",
+        "F156"
+      ],
+      "avvertenze": "Unità dei valori Istat non indicata nell'API, coerente con milioni di euro; i 25 mld sono pluriennali e non tutti lombardi: r è un limite superiore della quota di un anno.",
+      "risultati": {
+        "valore": [
+          20.8,
+          24.7
+        ],
+        "unita": "% (quota lombarda; 25 mld su un anno di investimenti lombardi)"
+      }
     }
   ]
 }

@@ -257,18 +257,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna stima della quota che resta in Italia.
 - Esito (2026-12-08): la ricerca IDA 2026 (F161, tab. 4-1-1) separa il costo dell'edificio e degli impianti (circa 9 mln EUR per MW IT, benchmark Turner & Townsend per Milano) dagli apparati IT esclusi, ma non dà quote per componente né la parte di spesa locale o importata. Nessun'altra fonte pubblica trovata. Richiesta all'utente: se disponi di uno studio input-output o di un rapporto di settore con il contenuto locale della spesa (per esempio il rapporto completo Turner & Townsend o studi di Banca d'Italia), salvalo in fonti/forniti/. Resta l'assunzione provvisoria: nessuna stima della quota che resta in Italia.
 
-### A053 · Denominatori economici del capitolo 7
-- Capitoli: 7
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
-- Assunzione provvisoria: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
-- Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
-- Risposta:
-- Avanzamento (2026-12-08): divergenza sui trasformatori chiusa con la circolare 2/E [F238] (esclusi per centrali e stazioni elettriche; cap. 7 aggiornato). Denominatori: il report ISTAT «Conti economici territoriali 2022-2024» (22/12/2025) dà solo variazioni e valori per abitante, non i livelli; da cercare nella banca dati IstatData (PIL, investimenti fissi lordi e occupati per regione e provincia) e nei bilanci comunali (BDAP). Tentativo 1 di 3.
-- Avanzamento (2026-12-08, tentativo 2 di 3): PIL lombardo 2024, 505.153 mln EUR [F247], usato nel cap. 7 §7.2 come ordine di grandezza [S, C7-25mld-su-PIL-lombardo]. Mancano ancora: numero di occupati di Lombardia e Città metropolitana (in livelli), investimenti fissi lordi, bilanci comunali. Da provare: banca dati IstatData (forze di lavoro per provincia) e OpenBDAP o OpenCivitas per i bilanci di Rho, Opera, Zibido, Lacchiarella.
-
 ### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
 - Capitoli: 5
 - Tipo: non bloccante
@@ -304,6 +292,19 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A053 · Denominatori economici del capitolo 7
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
+- Assunzione provvisoria: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
+- Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
+- Risposta:
+- Avanzamento (2026-12-08): divergenza sui trasformatori chiusa con la circolare 2/E [F238] (esclusi per centrali e stazioni elettriche; cap. 7 aggiornato). Denominatori: il report ISTAT «Conti economici territoriali 2022-2024» (22/12/2025) dà solo variazioni e valori per abitante, non i livelli; da cercare nella banca dati IstatData (PIL, investimenti fissi lordi e occupati per regione e provincia) e nei bilanci comunali (BDAP). Tentativo 1 di 3.
+- Avanzamento (2026-12-08, tentativo 2 di 3): PIL lombardo 2024, 505.153 mln EUR [F247], usato nel cap. 7 §7.2 come ordine di grandezza [S, C7-25mld-su-PIL-lombardo]. Mancano ancora: numero di occupati di Lombardia e Città metropolitana (in livelli), investimenti fissi lordi, bilanci comunali. Da provare: banca dati IstatData (forze di lavoro per provincia) e OpenBDAP o OpenCivitas per i bilanci di Rho, Opera, Zibido, Lacchiarella.
+- Esito (2026-12-08, tentativo 3): occupati 2025 da Istat [F248] (provincia di Milano 1.569.000, Lombardia 4.567.000; costruzioni 66.000 e 293.000), investimenti fissi lordi 2023 [F249] (Lombardia 101,2 mld EUR, 20,8% dell'Italia), PIL lombardo [F247]. Calcoli C7-K2-addetti-su-occupati-MI, C7-K2-ULA-su-costruzioni, C7-IFL-Lombardia, C7-25mld-su-PIL-lombardo. Capitoli 7, 11, 12 aggiornati; didascalie delle figure 7.1 e 7.3 rinviano al testo. Bilanci comunali: non trovati nelle banche dati Istat, dichiarato «non verificato» in nota.
 
 ### A059 · Posizioni dirette su suolo e localizzazione
 - Capitoli: 5

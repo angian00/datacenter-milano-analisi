@@ -134,12 +134,6 @@ Che cosa manca: fonte con le quote di edificio, impianti e apparati IT e con il 
 
 Ipotesi usata nel testo: nessuna stima della quota che resta in Italia.
 
-**A053 · Denominatori economici del capitolo 7.** Capitoli 7, 11, 12.
-
-Che cosa manca: occupati di Milano e Lombardia, PIL, investimenti fissi lordi e bilanci comunali da fonte primaria, per dare un termine di confronto a investimenti, addetti e gettito. Nella stessa verifica: F162 e F172 divergono sull'inclusione dei grandi trasformatori nella rendita IMU.
-
-Ipotesi usata nel testo: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
-
 **A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza).** Capitoli 5, 9, 11, 12.
 
 Che cosa manca: per i progetti della rassegna, superficie di lotto, coperta e impermeabilizzata, MW IT o di prelievo, uso precedente dell'area (agricolo o dismesso), da studi ambientali, VIA o atti comunali.
