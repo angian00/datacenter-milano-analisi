@@ -14,7 +14,7 @@ VIETATI = {
     "codice calcolo": re.compile(r"\bC\d{1,2}-[A-Za-z]"),
     "marcatore": re.compile(r"⟦"),
 }
-RICHIAMO = re.compile(r"\[\^([^\]]+)\](?!:)")
+RICHIAMO = re.compile(r"(?<!^)\[\^([^\]]+)\]", re.M)  # richiamo: non a inizio riga
 DEFINIZIONE = re.compile(r"^\[\^([^\]]+)\]:", re.M)
 CIFRA = re.compile(r"\b\d[\d.,]*\b")
 

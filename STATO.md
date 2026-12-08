@@ -13,7 +13,15 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 ## Guida divulgativa (dal 2026-12-08)
 
 - [x] Indice ragionato (`guida/indice.md`) e introduzione (`guida/introduzione.md`, circa 1.500 parole), scritti dal coordinatore (Opus 5.5).
-- [ ] Capitoli 1-12 e chiusura, nell'ordine dell'indice. Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
+- Regole di stesura: `guida/LEGGIMI.md`; controllo formale: `python3 scripts/controlla_guida.py`.
+- Modo di lavoro (utente, 2026-12-08): capitoli 1-3 scritti da sotto-agenti `opus` in parallelo (già avviati); dal capitolo 4 in poi il coordinatore scrive in sequenza, senza sotto-agenti, per risparmiare token. Figure dopo i testi (passaggio unico, `guida/grafici/`).
+- [x] Capitolo 1 (sotto-agente `opus`, circa 2.050 parole; corretto «supera un terzo» in «supera il trenta per cento»).
+- [ ] Capitolo 2 (sotto-agente `opus`, in corso).
+- [ ] Capitolo 3 (sotto-agente `opus`, in corso).
+- [x] Capitolo 4 (coordinatore, circa 2.200 parole, 3 note, 2 figure da produrre: `cap4_potenze.png`, `cap4_acqua.png`).
+- [ ] Capitoli 5-12, chiusura, approfondire.
+- [ ] Figure della guida.
+- Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
 ## Cronologia dei blocchi (storica)
 
