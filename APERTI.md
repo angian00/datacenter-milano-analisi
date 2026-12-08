@@ -314,10 +314,11 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 4, 11
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.
 - Assunzione provvisoria: solo uso potabile (F125, 2024), sempre dichiarato.
 - Aggiornamento (C4.2): Il bilancio per tutti gli usi risulta nell'archivio "Elaborati PTUA 2025" (circa 342 MB) [F132], non letto: cercare una versione in PDF singolo dell'Elaborato 5; se non c'è, serve il file in `fonti/forniti/`. Milano: volume senza anno [F118]; livello della falda non trovato. Assunzione: solo uso potabile [F125], sempre dichiarato.
+- Esito (2026-12-08): tentativi 2 e 3. Estratto l'Elaborato 5 «Bilancio idrico e uso delle acque» dall'archivio Elaborati PTUA 2025 (richieste HTTP parziali, script nello scratchpad): descrive il modello di bilancio (taratura 2001-2015) e le strategie di adattamento, ma non riporta totali dei prelievi per uso; rimanda per i dati al portale SIDRO di ARPA Lombardia (https://idro.arpalombardia.it), che richiede JavaScript e non è leggibile dall'agente. Richiesta all'utente: scaricare da SIDRO i prelievi (o le portate concesse) per uso in Lombardia, con anno, e, se disponibile, il livello della falda a Milano, e metterli in fonti/forniti/. Assunzione invariata: solo uso potabile [F125].
 
 ### A033 · Regole su derivazioni, falda e restituzione del calore
 - Capitoli: 4, 8
@@ -348,6 +349,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
 - Nota (C6.3): manca anche il fattore di emissione dell'HVO.
 - Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
+- Avanzamento (2026-12-08): tentativo 2 di 3. Letti nelle linee di indirizzo approvate (DGR XII/6646, BURL 28/08/2026; F225 tramite la copia F103) soglie di 150 e 500 ore per sito, regimi AUA/AIA, prove indicative (brevi mensili 10-20 min, lunghe annuali 1-4 h), limiti di concentrazione per i gruppi nuovi (NOx 190 mg/Nm3): testo aggiunto al cap. 6 §6.5. Le linee non fissano ore annue per sito né t/anno. Mancano: atti autorizzativi con ore per sito, densità del gasolio, fattore dell'HVO.
 
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6

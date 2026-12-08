@@ -58,6 +58,8 @@ Il **mix residuo** è il fattore dell'energia che resta dopo aver tolto quella v
 
 I gruppi a gasolio entrano in funzione se manca la rete e vanno provati periodicamente. Le emissioni dipendono dalle ore di funzionamento, che nelle fonti lette sono dichiarate dai proponenti, non fissate da atti autorizzativi ⟦DA CONFERMARE: A039⟧.
 
+**Le regole regionali.** Le linee di indirizzo del 2026 non fissano ore annue per sito né emissioni in tonnellate. Contano insieme tutti i gruppi del sito per due soglie: 150 ore l'anno per l'autorizzazione di carattere generale e 500 ore per la classificazione come impianti «di emergenza». Sotto i 50 MW termici e le 150 ore basta l'autorizzazione generale; con 150 ore o più serve l'autorizzazione unica ambientale (AUA); da 50 MW termici si va in AIA, qualunque sia il numero di ore [D, F225]. Indicano, «a livello indicativo», prove brevi di 10-20 minuti a vuoto, di solito mensili, e prove lunghe di 1-4 ore, di solito annuali; l'emergenza ha durata non determinabile [D, F225]. Per i gruppi nuovi in AUA o AIA fissano limiti di concentrazione (ossidi di azoto 190 mg/Nm³, polveri 20, al 15% di ossigeno) e chiedono sistemi di abbattimento degli NOx come l'SCR [D, F225]: sono concentrazioni nei fumi, non quantità annue.[^c6-linee-gruppi]
+
 **Potenze.** I procedimenti di valutazione ambientale lombardi indicano i gruppi in potenza **termica**: 132 MWt a Segrate, 270 MWt a Rozzano, «superiore a 50» MWt a Bornasco [D, F026, F028, F029].[^c6-titoli-via] La potenza termica nominale è il potere calorifico del combustibile per la portata massima bruciata [D, F068]: misura il combustibile in ingresso, non l'elettricità prodotta. Nel progetto MIL03 di Microsoft a Settimo Milanese i 10 gruppi hanno circa 25,26 MW elettrici e 64 MW termici [O, F142]: il rapporto è circa 2,5 [S, C6-controlli].[^c6-mil03-bozza]
 
 **Che cosa dichiarano due progetti a Settimo Milanese:**
@@ -178,7 +180,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-mil03-bozza]: Il documento è una bozza del proponente, del 2023, con potenze termiche in parte incoerenti; la versione definitiva non è stata letta.
 [^c6-mil03-prove]: La bozza descrive le prove in due modi non coerenti: trimestrali da 60 minuti più una annuale da 90, oppure 5 ore annue per generatore [O, F142].
 [^c6-mil03-tassi]: I valori in g/s sono tassi istantanei di emissione, non quantità annue: non si confrontano con le t/anno di ML9.
-[^c6-ml9-limite]: Il limite è dichiarato dal proponente; nelle fonti lette non è fissato da un atto autorizzativo (A039).
+[^c6-ml9-limite]: Il limite è dichiarato dal proponente; coincide con la soglia di 500 ore che le linee di indirizzo regionali usano per classificare i gruppi come impianti di emergenza [D, F225]. Un atto autorizzativo del sito con questo limite non è stato letto.
 [^c6-gasolio]: Il fattore usa coefficienti 2013-2015; non è verificato che valga per il gasolio dei gruppi elettrogeni.
 [^c6-magenta]: Le cifre non sono verificate su altre fonti.
 [^c6-google-tpu]: Dati di prima parte dichiarati da Google, non verificati da terzi: per questo l'etichetta è [O]. La quota incorporata (24% o 11%) è un nostro calcolo [S] su queste cifre dichiarate.
@@ -215,3 +217,4 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-fig63]: Fattore medio, non marginale; il fattore al 2030 non è noto e nel calcolo resta invariato. Il denominatore esclude le importazioni, mentre il fattore sul consumato le include. Il carico del massimo deriva da potenze di prelievo lette come IT ed è sovrastimato.
 [^c6-previsione-terna]: È una previsione del gestore della rete pubblicata nel Piano di sviluppo 2025, con dati a marzo 2025: verificata come previsione, non come misura [F003].
 [^c6-marginale]: Letto il manoscritto accettato, non la versione pubblicata su Environmental and Resource Economics (2022) [F218]. In tCO2/MWh, che equivalgono a kgCO2/kWh: 0,392 tCO2/MWh sono 392 gCO2/kWh, da confrontare con i 192,6 gCO2/kWh del fattore medio dei consumi 2024 [F135], che però è di un altro anno e misura un'altra cosa.
+[^c6-linee-gruppi]: Testo letto nella copia del Bollettino ufficiale riprodotta dall'associazione dei costruttori [F103]. Per i gruppi esistenti restano i limiti delle autorizzazioni precedenti [D, F225].
