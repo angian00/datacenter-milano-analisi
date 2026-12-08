@@ -206,14 +206,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: dati su latenza, prezzi zonali, nodi di rete, costo del suolo e confronto con gli altri poli europei (report CBRE completo, oggi solo pagina F087).
 - Assunzione provvisoria: descrivere concentrazione e interconnessione senza affermare nessi causali non documentati.
 
-### A022 · Sovranità: dati della PA e CLOUD Act
-- Capitoli: 2, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano)
-- Stato: agente
-- Serve: capacità richiesta dai dati della PA (Polo Strategico Nazionale); applicabilità del CLOUD Act ai diversi tipi di operatore, compresa la colocation; testo integrale di GDPR artt. 44-49 e parti non lette della proposta CADA.
-- Assunzione provvisoria: limitarsi a F081, F082, F092-F094 con i limiti dichiarati nelle schede.
-
 ### A023 · Articolo integrale di Masanet e coautori (F089)
 - Capitoli: 2, 11
 - Tipo: non bloccante
@@ -352,6 +344,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A022 · Sovranità: dati della PA e CLOUD Act
+- Capitoli: 2, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: risolto
+- Serve: capacità richiesta dai dati della PA (Polo Strategico Nazionale); applicabilità del CLOUD Act ai diversi tipi di operatore, compresa la colocation; testo integrale di GDPR artt. 44-49 e parti non lette della proposta CADA.
+- Assunzione provvisoria: limitarsi a F081, F082, F092-F094 con i limiti dichiarati nelle schede.
+- Esito (2026-12-08): GDPR capo V e CADA chiusi con A020; norma vincolante letta (regolamento ACN, F235): dati della PA su infrastrutture nell'UE, non in Italia. Capacità del PSN: nessuna potenza in MW nei documenti pubblici trovati (relazione PEF dei proponenti, F236; brochure del PSN): dichiarato in nota. CLOUD Act e colocation: nessuna fonte giuridica trovata; in nota la lettura del testo (dati sotto disponibilità, custodia o controllo del fornitore, F093) come [S]. Marcatori rimossi dai capitoli 2 e 12.
 
 ### A020 · Testi su sovranità e localizzazione dei dati
 - Capitoli: 2, 8
