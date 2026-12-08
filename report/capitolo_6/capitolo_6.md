@@ -4,7 +4,7 @@
 
 Quali emissioni si attribuiscono a un data center; con quale fattore si calcolano quelle elettriche e con quale metodo di conto; che cosa si sa di gruppi elettrogeni ed emissioni incorporate; con quali denominatori si leggono i numeri; come si confrontano le posizioni.[^c6-letture]
 
-In sintesi: il sito ipotetico del capitolo 3 (75 MW IT, 427 GWh l'anno nel caso base) corrisponde, con il fattore medio italiano, a circa 82.000-85.000 t di CO2 l'anno (intervallo di calcolo 28.000-377.000 t), circa lo 0,15% delle emissioni dell'elettricità italiana del 2024 [S, C6-localizzazione, C6-quote; D, F135]. Il fattore medio non misura l'effetto di un carico in più. Il conto «di mercato» è un'altra grandezza, legata ai contratti del gestore. Nessuna fonte letta permette di stimare la CO2 dei gruppi elettrogeni, né riporta dati di emissione di operatori attivi in Lombardia.
+In sintesi: il sito ipotetico del capitolo 3 (75 MW IT, 427 GWh l'anno nel caso base) corrisponde, con il fattore medio italiano, a circa 82.000-85.000 t di CO2 l'anno (intervallo di calcolo 28.000-377.000 t), circa lo 0,15% delle emissioni dell'elettricità italiana del 2024 [S, C6-localizzazione, C6-quote; D, F135]. Il fattore medio non misura l'effetto di un carico in più. Il conto «di mercato» è un'altra grandezza, legata ai contratti del gestore. Per i gruppi elettrogeni le fonti lette permettono solo un limite superiore della CO2 delle prove di manutenzione, al più qualche centinaio di tonnellate l'anno per sito [S, C6-gruppi-CO2-limite]; nessuna riporta dati di emissione di operatori attivi in Lombardia.
 
 ## 6.2 Che cosa si conta
 
@@ -70,7 +70,7 @@ I gruppi a gasolio entrano in funzione se manca la rete e vanno provati periodic
 
 Un dato misurato viene da un sito in esercizio a Milano: nel 2025 i gruppi elettrogeni di MILESG1 (Microsoft) hanno prodotto 151.907 kWh, lo 0,25% dell'energia del sito; ore e numero dei gruppi non sono dichiarati [D, F256; S, C6-MILESG1-quote].
 
-**Perché non stimiamo la CO2.** Servono litri, densità e fattore di emissione: il fattore nazionale, 3,155 t CO2 per tonnellata [D, F152], è per il «gasolio riscaldamento»,[^c6-gasolio] e la densità non ha fonte tra quelle lette. La CO2 dei gruppi resta **non verificata**.
+**Un limite superiore per la CO2.** Servono litri, densità e fattore di emissione. Il fattore nazionale è 3,155 t CO2 per tonnellata di «gasolio riscaldamento» [D, F152];[^c6-gasolio] per la densità le fonti lette danno solo il massimo del diesel conforme alla norma europea, 845 kg/m³ [D, F261]. Con i litri dichiarati per la sola manutenzione, la CO2 dei gruppi è al più di circa 99 t l'anno per MIL03, 259 t per MIL04 e 315 t per ML9 [S, C6-gruppi-CO2-limite]. Anche il valore più alto è circa lo 0,4% delle 82.250 t del caso base del sito ipotetico [S, C6-gruppi-CO2-limite]: un ordine di grandezza, perché mette a confronto un sito reale e uno ipotetico. Restano escluse le emergenze, di durata non prevedibile, e l'HVO, il cui fattore non è nelle fonti lette.
 
 **Inquinanti locali** (capitolo 10). Per gli NOx manca un totale lombardo con cui confrontare le 7,25 t di ML9; le cifre di stampa su Magenta (141 generatori, 2.112 ore l'anno) sono attribuite a un esponente dei comitati [O via stampa, F017].[^c6-magenta]
 
@@ -170,7 +170,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 - Sito ipotetico del capitolo 3: circa 82.000-85.000 t CO2/anno per localizzazione nel caso base (28.000-377.000 nell'intervallo), lo 0,15% delle emissioni dell'elettricità italiana 2024 [S, C6-localizzazione, C6-quote; D, F135]. I consumi previsti da Terna per tutti i data center al 2030 varrebbero, a fattore costante, il 3,8-3,9% [S, C6-Terna-2030; D, proiezione della fonte, F003; D, F135].
 - Il conto di mercato è un'altra grandezza: al mix residuo, senza strumenti contrattuali, il caso base vale circa 179.000 t [S, C6-mercato-quota-non-coperta; D, F151]; la differenza tra i due conti non è CO2 evitata.
 - Sui certificati, la revisione letta trova effetti non significativi per quelli ad abbinamento annuale e riduzioni con contratti per impianti nuovi abbinati su base oraria [F149]; l'efficacia dipende dall'addizionalità, che nessuna fonte misura e nessuna studia per l'Italia [F140, F150].
-- La CO2 dei gruppi elettrogeni non è calcolabile con le fonti lette; le cifre sugli NOx sono dichiarazioni dei proponenti [O, F142, F153].
+- Per la CO2 dei gruppi elettrogeni c'è solo un limite superiore per la manutenzione, senza le emergenze [S, C6-gruppi-CO2-limite]; le cifre sugli NOx sono dichiarazioni dei proponenti [O, F142, F153].
 
 [^c6-letture]: Quasi tutte le schede vengono da letture parziali delle fonti.
 [^c6-ghg-scope]: Il testo del GHG Protocol sugli ambiti (*scope*) non è stato letto: lo schema in tre gruppi è una nostra ricostruzione.
@@ -184,7 +184,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-mil03-prove]: La bozza descrive le prove in due modi non coerenti: trimestrali da 60 minuti più una annuale da 90, oppure 5 ore annue per generatore [O, F142].
 [^c6-mil03-tassi]: I valori in g/s sono tassi istantanei di emissione, non quantità annue: non si confrontano con le t/anno di ML9.
 [^c6-ml9-limite]: Il limite è dichiarato dal proponente; coincide con la soglia di 500 ore che le linee di indirizzo regionali usano per classificare i gruppi come impianti di emergenza [D, F225]. Un atto autorizzativo del sito con questo limite non è stato letto.
-[^c6-gasolio]: Il fattore usa coefficienti 2013-2015; non è verificato che valga per il gasolio dei gruppi elettrogeni.
+[^c6-gasolio]: Il fattore usa coefficienti 2013-2015; non è verificato che valga per il gasolio dei gruppi elettrogeni. La densità massima viene dalla direttiva europea sulla qualità dei combustibili, letta in una copia non ufficiale [F261]: usarla dà un limite superiore, non una stima centrale. I litri sono dichiarazioni dei proponenti [O, F142, F259, F260].
 [^c6-magenta]: Le cifre non sono verificate su altre fonti.
 [^c6-google-tpu]: Dati di prima parte dichiarati da Google, non verificati da terzi: per questo l'etichetta è [O]. La quota incorporata (24% o 11%) è un nostro calcolo [S] su queste cifre dichiarate.
 [^c6-tpu-perimetro]: Il perimetro dello studio esclude rack, rete e ausiliari; i dati non sono estendibili a GPU o server generici. La quota incorporata riguarda una singola macchina, mentre le quote operative del §6.2 (circa 90% e 70%) si riferiscono alla flotta di TPU: i perimetri sono diversi.

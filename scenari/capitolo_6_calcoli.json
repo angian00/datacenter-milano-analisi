@@ -472,6 +472,27 @@
         "rinnovabile_pct": 99.76,
         "PPA_pct": 99.74
       }
+    },
+    {
+      "id": "C6-gruppi-CO2-limite",
+      "descrizione": "Limite superiore della CO2 annua dei gruppi elettrogeni per la sola manutenzione dichiarata dai proponenti",
+      "formula": "CO2 [t] <= litri / 1.000 x densita' massima 845 kg/m3 / 1.000 x 3,155 t CO2/t",
+      "fonti": [
+        "F142",
+        "F259",
+        "F260",
+        "F261",
+        "F152"
+      ],
+      "etichetta": "S",
+      "avvertenze": "Limite superiore: 845 kg/m3 e' la densita' massima del diesel conforme alla direttiva 98/70/CE (F261), il fattore 3,155 t CO2/t e' quello ISPRA del gasolio da riscaldamento (F152). Esclude le emergenze (durata non nota) e l'HVO. Litri dichiarati dai proponenti [O]. Il confronto con il caso base del capitolo (82.250 t, fattore 2024) mette in rapporto un sito reale con il sito ipotetico: solo ordine di grandezza.",
+      "risultati": {
+        "MIL03": 98.6,
+        "MIL04": 258.6,
+        "ML9": 314.9,
+        "unita": "t CO2/anno, limite superiore",
+        "rapporto_ML9_su_caso_base_localizzazione_pct": 0.38
+      }
     }
   ]
 }

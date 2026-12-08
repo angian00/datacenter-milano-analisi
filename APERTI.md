@@ -336,7 +336,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 6, 10
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
 - Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
 - Nota (C6.3): manca anche il fattore di emissione dell'HVO.
@@ -344,6 +344,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (2026-12-08): tentativo 2 di 3. Letti nelle linee di indirizzo approvate (DGR XII/6646, BURL 28/08/2026; F225 tramite la copia F103) soglie di 150 e 500 ore per sito, regimi AUA/AIA, prove indicative (brevi mensili 10-20 min, lunghe annuali 1-4 h), limiti di concentrazione per i gruppi nuovi (NOx 190 mg/Nm3): testo aggiunto al cap. 6 §6.5. Le linee non fissano ore annue per sito né t/anno. Mancano: atti autorizzativi con ore per sito, densità del gasolio, fattore dell'HVO.
 - Avanzamento (2026-12-08, bis): energia dai gruppi elettrogeni del sito MILESG1 nel 2025, 151.907 kWh (0,25% del totale; F256), senza ore né numero dei gruppi. Aggiunta al cap. 6 §6.5.
 - Avanzamento (2026-12-08, quinta esecuzione): tentativo 3. Gasolio dichiarato: MIL04 circa 97.000 l/anno (F259); ML9 118,1 m3/anno con 176 ore a pieno carico (F260, da riconciliare con le 226 ore di F153). Densità del gasolio non trovata nel NID 2026 (F252) né nel D.lgs. 152/2006 (F255): CO2 dei gruppi ancora non stimata.
+- Esito (2026-12-08, quinta esecuzione): dopo tre tentativi. Ottenuto un limite superiore della CO2 da manutenzione (99-315 t/anno per MIL03, MIL04, ML9) con densità massima del diesel 845 kg/m3 (F261) e fattore F152 [S, C6-gruppi-CO2-limite]; soglie regionali di ore (F225); gasolio dichiarato (F142, F259, F260); energia dei gruppi di MILESG1 (F256). Mancano e servono all'utente: atti autorizzativi (AIA/AUA) con ore autorizzate ed effettive per sito; fattore di emissione dell'HVO. Richiesta: se disponibili, decreti AIA dei siti lombardi in fonti/forniti/.
 
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6
