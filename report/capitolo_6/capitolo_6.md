@@ -20,7 +20,7 @@ L'unico studio letto sul ciclo di vita dei server è di autori di Google sui pro
 
 ![Figura 6.1. Quali emissioni di un data center le fonti lette permettono di quantificare, con quale unità e quale gas. Matrice qualitativa: nessuna grandezza è rappresentata. Calcoli [S] su dati [D] (F135, F151, F154), dichiarazioni [O] (F142, F143, F153), norma [D] (F144).](../grafici/cap6_conti.png)
 
-⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧ ⟦DA CONFERMARE: A042⟧ ⟦DA CONFERMARE: A044⟧[^c6-fig61]
+⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧ ⟦DA CONFERMARE: A042⟧[^c6-fig61]
 
 ## 6.3 Quanto emette un kWh in Italia
 
@@ -35,7 +35,7 @@ Fattori di emissione del settore elettrico secondo ISPRA [D, F135]:
 
 Per un consumatore allacciato alla rete usiamo l'energia consumata, con i valori 2024 e 2025 come estremi [S]; le altre righe hanno denominatori diversi e non si mescolano. Nel 2024 il settore elettrico ha emesso 67,8 Mt di CO2, di cui 56,4 per l'elettricità e 11,5 per il calore [D, F135]. Le rinnovabili erano il 49,9% della produzione nel 2024 e circa il 48% nel 2025 (preliminare) [D, F135].
 
-Due limiti.[^c6-ispra-lettura] Le importazioni sono attribuite al Paese che le produce [D, F135]. Soprattutto, **un fattore medio annuo non è un fattore marginale**: dice quanta CO2 il sistema ha emesso in media per kWh, non quali centrali si accendono o quali impianti si costruiscono per servire un carico nuovo di decine di MW. Le fonti lette non contengono un fattore marginale per l'Italia: l'effetto di un nuovo data center sulle emissioni del sistema resta **non verificato** ⟦DA CONFERMARE: A044⟧.
+Due limiti.[^c6-ispra-lettura] Le importazioni sono attribuite al Paese che le produce [D, F135]. Soprattutto, **un fattore medio annuo non è un fattore marginale**: dice quanta CO2 il sistema ha emesso in media per kWh, non quali centrali si accendono o quali impianti si costruiscono per servire un carico nuovo di decine di MW. L'unica stima del fattore marginale per l'Italia trovata è accademica e su dati del 2018: 0,392 tCO2/MWh per l'Italia e 0,202 per la zona di mercato Nord, che comprende la Lombardia, con valori trimestrali al Nord tra 0,274 e 0,394 [D, F218]; le stime che consideravano solo le centrali fossili davano 0,5-0,65 [D, F218].[^c6-marginale] È un solo anno e misura la risposta di breve periodo del mercato del giorno prima, non quali impianti si costruiscono per servire un carico nuovo: l'effetto di un nuovo data center sulle emissioni del sistema resta **non verificato** [S].
 
 ## 6.4 Due modi di contare l'elettricità
 
@@ -117,7 +117,7 @@ Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; D, F135, F145]. 
 
 ![Figura 6.3. Emissioni elettriche per localizzazione del sito ipotetico e dei consumi dei data center previsti da Terna al 2030, in percentuale delle emissioni dell'elettricità italiana 2024 (56,4 Mt CO2). Intervalli tra fattore 2024 e 2025 preliminare; minimo e massimo sono casi limite senza probabilità. [S] (C6-quote, C6-Terna-2030) su dati [D] (F135) e previsione del gestore [D, proiezione della fonte] (F003).](../grafici/cap6_quote.png)
 
-⟦DA CONFERMARE: A044⟧[^c6-fig63]
+[^c6-fig63]
 
 **La grandezza di mercato, a parte.** Se il gestore non acquistasse garanzie d'origine né contratti, nel conto di mercato tutta l'energia prenderebbe il mix residuo: circa 179.000 t nel caso base, 61.000-794.000 t nell'intervallo [S, C6-mercato-quota-non-coperta; D, F151]. Come ipotesi di scenario [S] usiamo una copertura del 60% dell'energia con garanzie d'origine o autoproduzione rinnovabile: è la soglia minima che compare nelle modifiche regionali del 30 novembre 2026 [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c6-soglia-60] Con questa ipotesi il restante 40% varrebbe circa 72.000 t nel caso base [S, C6-mercato-quota-non-coperta; D, F151], più la quota attribuita all'energia coperta, che dipende dallo strumento e non calcoliamo.[^c6-fattore-coperta] Queste cifre non vanno confrontate con la colonna per localizzazione come se la differenza fosse CO2 evitata: sono due modi di attribuire le stesse emissioni di sistema ⟦DA CONFERMARE: A040⟧.[^c6-mix-anno]
 
@@ -151,7 +151,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 
 ## 6.10 Che cosa non si sa
 
-- **Effetto marginale** di un nuovo carico sul sistema elettrico italiano: nessuna fonte (A044). È, a nostro giudizio, l'incertezza che pesa di più sulla lettura degli scenari.
+- **Effetto marginale** di un nuovo carico sul sistema elettrico italiano: una sola stima accademica, per zona di mercato e su dati del 2018 [F218]. È, a nostro giudizio, l'incertezza che pesa di più sulla lettura degli scenari.
 - **Consumi di progetti lombardi**: nessuno dichiarato tra le fonti lette; gli scenari usano un sito ipotetico.
 - **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]); metodo dell'obiettivo PNIEC (A043).
 - **Gruppi elettrogeni**: ore autorizzate ed effettive, t/anno per sito, densità e fattore vigente del gasolio (A039).
@@ -211,6 +211,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-carico-qualitativo]: L'argomento è qualitativo e la formulazione è una nostra ricostruzione: le fonti lette non lo quantificano.
 [^c6-serie-ispra]: La serie storica del rapporto ISPRA non è stata letta.
 [^c6-fig61]: La matrice riassume ciò che contengono le fonti lette, non ciò che esiste: «nessuna quantità» vuol dire non trovata. CO2 e CO2eq non sono sommabili tra le righe. Per il conto di mercato si calcola solo la quota non coperta da strumenti contrattuali, al mix residuo.
-[^c6-fig62]: Il fattore medio attribuisce al consumatore la media del sistema; il mix residuo vale solo per l'energia senza certificati nel conto di mercato. La distanza tra i punti non è una riduzione di emissioni. Il perimetro dei gas AIB non è verificato; nessuno dei due è un fattore marginale (A044).
+[^c6-fig62]: Il fattore medio attribuisce al consumatore la media del sistema; il mix residuo vale solo per l'energia senza certificati nel conto di mercato. La distanza tra i punti non è una riduzione di emissioni. Il perimetro dei gas AIB non è verificato; nessuno dei due è un fattore marginale (§6.3).
 [^c6-fig63]: Fattore medio, non marginale; il fattore al 2030 non è noto e nel calcolo resta invariato. Il denominatore esclude le importazioni, mentre il fattore sul consumato le include. Il carico del massimo deriva da potenze di prelievo lette come IT ed è sovrastimato.
 [^c6-previsione-terna]: È una previsione del gestore della rete pubblicata nel Piano di sviluppo 2025, con dati a marzo 2025: verificata come previsione, non come misura [F003].
+[^c6-marginale]: Letto il manoscritto accettato, non la versione pubblicata su Environmental and Resource Economics (2022) [F218]. In tCO2/MWh, che equivalgono a kgCO2/kWh: 0,392 tCO2/MWh sono 392 gCO2/kWh, da confrontare con i 192,6 gCO2/kWh del fattore medio dei consumi 2024 [F135], che però è di un altro anno e misura un'altra cosa.

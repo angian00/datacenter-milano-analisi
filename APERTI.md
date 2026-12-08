@@ -264,15 +264,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
 - Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
 
-### A044 · Fattore di emissione marginale per l'Italia
-- Capitoli: 6, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
-- Assunzione provvisoria: scenari solo con il fattore medio, dichiarato come non marginale.
-- Avanzamento (C11.1): trovato un fattore marginale zonale accademico (F218, dati 2018, manoscritto); F219 è attribuzionale. Usabile solo con questi limiti.
-
 ### A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni
 - Capitoli: 7, 10
 - Tipo: non bloccante
@@ -403,6 +394,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A044 · Fattore di emissione marginale per l'Italia
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
+- Assunzione provvisoria: scenari solo con il fattore medio, dichiarato come non marginale.
+- Avanzamento (C11.1): trovato un fattore marginale zonale accademico (F218, dati 2018, manoscritto); F219 è attribuzionale. Usabile solo con questi limiti.
+- Esito (2026-12-08, interattivo): la stima accademica F218 (Beltrami, Fontini, Giulietti, Grossi; manoscritto accettato, dati 2018) è ora riportata anche nel capitolo 6, che diceva ancora «nessuna fonte»: Italia 0,392 tCO2/MWh, zona Nord 0,202 (trimestri 0,274-0,394), stime solo fossili 0,5-0,65. Il capitolo dichiara che è un solo anno, di breve periodo, e che l'effetto di un nuovo carico resta non verificato. Una stima più recente o di lungo periodo non è stata trovata (una ricerca, 2026-12-08). Marcatori tolti nei capitoli 6, 11 e 12.
 
 ### A017 · Definizioni di potenza da fonte primaria
 - Capitoli: 1, 3, 10, 11
