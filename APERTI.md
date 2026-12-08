@@ -310,6 +310,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
 - Assunzione provvisoria: fabbisogno per progetto "non verificato".
 - Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
+- Avanzamento (2026-12-08): tentativo 2. Trovato sul portale ministeriale delle valutazioni ambientali il primo fabbisogno dichiarato: Microsoft, Bornasco (MIL05, MIL06), 46.083,8 m³/anno di falda da 5 pozzi (1,46 l/s medi; picco 22,5 l/s; concessione richiesta 2 l/s), raffreddamento ad aria con assistenza evaporativa giugno-settembre, scarico nel Cavo Marocco (F258). Testo aggiornato in cap. 4, 10, 11, 12. Documenti scaricati ma non schedati (limite di 10 fonti): SPA MIL04 Peschiera Borromeo (va.mite.gov.it/File/Documento/852315), SPA MIL03 vol. 2 (787969), SIA Amazon Rho/Pero (1170410), documento 1165807: da leggere nella prossima esecuzione.
 
 ### A032 · Denominatore idrico di Lombardia e Milano
 - Capitoli: 4, 11

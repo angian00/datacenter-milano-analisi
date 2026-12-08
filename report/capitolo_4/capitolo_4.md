@@ -4,7 +4,7 @@
 
 Che cosa si misura; come le tecnologie di raffreddamento scambiano elettricità con acqua; quanta acqua usa un impianto, rispetto a quale denominatore lombardo e milanese; quali regole valgono per derivazioni, falda e scarichi; che cosa si può fare con il calore di scarto; come si confrontano le posizioni.
 
-In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo d'acqua di un data center e di quanto può variare, non **quanto consuma** un impianto lombardo.[^c4-letture] Nessun progetto lombardo dichiara un fabbisogno idrico nelle fonti lette ⟦DA CONFERMARE: A031⟧ e i dati dei singoli centri comunicati all'Unione europea non sono pubblici [D, F008]. Il capitolo ragiona quindi per scenari su moduli ipotetici (§4.9).
+In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo d'acqua di un data center e di quanto può variare, non **quanto consuma** un impianto lombardo.[^c4-letture] Nelle fonti lette un solo progetto lombardo dichiara un fabbisogno idrico (§4.4) ⟦DA CONFERMARE: A031⟧ e i dati dei singoli centri comunicati all'Unione europea non sono pubblici [D, F008]. Il capitolo ragiona quindi per scenari su moduli ipotetici (§4.9).
 
 ## 4.2 Che cosa si misura
 
@@ -64,7 +64,7 @@ Altri riferimenti: stime per clima e tecnologia in 15 zone climatiche statuniten
 
 **Un sito milanese.** L'unico dato misurato in clima padano tra le fonti lette è una dichiarazione del gestore: nel 2025 il data center MILESG1 di Microsoft, a Milano, ha consumato 62,1 GWh, di cui 53,0 GWh per le apparecchiature IT, e ha ricevuto 4.840 m³ d'acqua, tutta potabile [D, F256].[^c4-milesg1] Ne risultano un PUE di 1,17 e un WUE di 0,09 litri d'acqua in ingresso per kWh IT [S, C4-MILESG1-PUE-WUE]: meno dei valori minimi delle classi ibrida ed evaporativa della tabella, che però misurano il consumo e non l'ingresso. La tecnologia di raffreddamento non è dichiarata.
 
-Per la Lombardia nessuna fonte letta riporta un fabbisogno dichiarato ⟦DA CONFERMARE: A031⟧: gli articoli su Lacchiarella-Zibido e Travagliato riportano solo che residenti e associazioni contestano il consumo d'acqua [O via stampa, F046, F048].
+Per la Lombardia una sola fonte letta riporta un fabbisogno dichiarato ⟦DA CONFERMARE: A031⟧. Per i due data center di Microsoft a Bornasco (MIL05 e MIL06), raffreddati ad aria con assistenza evaporativa solo da giugno a settembre, il proponente stima 46.084 m³ l'anno di acqua di falda da cinque pozzi, 1,46 l/s di media annua, con un picco di 22,5 l/s nelle giornate più calde; chiede una concessione per 2 l/s medi e scarica l'acqua trattata in un canale irriguo, il Cavo Marocco [O, F258].[^c4-bornasco] Sono previsioni, ben sotto la soglia di 100 l/s delle grandi derivazioni [D, F121]. Gli articoli su Lacchiarella-Zibido e Travagliato riportano solo che residenti e associazioni contestano il consumo d'acqua [O via stampa, F046, F048].
 
 ## 4.5 Il denominatore: Lombardia e Milano
 
@@ -166,7 +166,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 
 ## 4.10 Che cosa non si sa
 
-- Fabbisogni idrici dei progetti lombardi: prelievo, consumo, fonte e scarico (A031).
+- Fabbisogni idrici dei progetti lombardi oltre Bornasco: prelievo, consumo, fonte e scarico.
 - Testo normativo di EN 50600-4-9 o ISO/IEC 30134-9 e definizione di prelievo: norme a pagamento, non consultate (si usano le definizioni operative dichiarate).
 - WUE e PUE per tecnologia in clima padano; dati europei misurati (A030).
 - Prelievi lombardi per tutti gli usi; volume annuo di Milano con anno; livello della falda (A032).
@@ -227,3 +227,4 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-fig44]: Medie annue: nei periodi caldi la portata può essere più alta. Non è verificato se la soglia si riferisca alla portata media o massima [D, F121]; il confronto vale per una derivazione diretta da falda o acque superficiali, non per l'allacciamento all'acquedotto. Il prelievo è ricavato dal consumo con rapporti statunitensi assunti costanti [S, F129]; la torre a circuito chiuso manca perché il rapporto non è nelle fonti. Il modulo da 10 MW IT vale un decimo.
 [^c4-definizioni-acqua]: Si usano le definizioni operative dichiarate in un preprint accademico [F117] e nell'anteprima della norma [F115]: il testo di EN 50600-4-9 e ISO/IEC 30134-9 non è stato consultato perché disponibile solo a pagamento.
 [^c4-milesg1]: Dati autodichiarati nella comunicazione prevista dalla direttiva europea sull'efficienza energetica, senza verifica di terzi indicata. Il sito è identificato con il codice LAU 15146, che corrisponde al codice Istat del Comune di Milano [F257]. Il WUE è calcolato sull'acqua in ingresso, cioè sul prelievo, non sul consumo; nell'anno il sito ha registrato 422 gradi giorno di raffrescamento e un'aria in ingresso alle apparecchiature IT di 29,4 °C in media [D, F256]. È un solo sito, di tipo «enterprise», con 5.474 m² di sale IT: non rappresenta i campus da decine di MW.
+[^c4-bornasco]: Documento del proponente (relazione geologica firmata il 23 marzo 2023) pubblicato sul portale delle valutazioni ambientali del Ministero; non è verificato a quale procedimento appartenga né l'esito dell'istanza. La potenza IT non è indicata nelle parti lette, quindi il fabbisogno non si può tradurre in WUE né confrontare con gli scenari del §4.9.
