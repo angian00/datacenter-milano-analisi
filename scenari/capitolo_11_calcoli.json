@@ -7,10 +7,10 @@
     },
     "PUE_per_classe": {
       "secco": {
-        "min": 1.25,
-        "max": 1.4,
-        "fonte": "F129",
-        "marcatore": ""
+        "min": 1.375,
+        "max": 2.156,
+        "fonte": "intervallo del capitolo 3 x PUE relativo 1,25-1,40 (F129)",
+        "marcatore": "A030"
       },
       "liquido_torre_circuito_chiuso": {
         "min": 1.1,
@@ -70,7 +70,7 @@
         "F125"
       ],
       "etichetta": "S",
-      "avvertenze": "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo il secco ad aria (F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore 2024 e 2025. Il liquido con dry cooler [F128] ha consumo circa nullo ma nessun PUE nella scheda: non ha righe proprie. Il massimo della griglia non include gli esempi F117, che hanno PUE fuori intervallo.",
+      "avvertenze": "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Per il secco ad aria F129 da' un PUE relativo all'evaporativo (1,25-1,40), applicato all'intervallo del capitolo 3 (A037, 2026-12-08). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore 2024 e 2025. Il liquido con dry cooler [F128] ha consumo circa nullo ma nessun PUE nella scheda: non ha righe proprie. Il massimo della griglia non include gli esempi F117, che hanno PUE fuori intervallo.",
       "risultati": {
         "righe": 18,
         "file": "dati/cap11_tecnologie.csv"
@@ -691,7 +691,7 @@
             "frazione_realizzata": 0.026,
             "tipo_frazione": "osservata a fine 2024 [F012]",
             "potenza_richiesta_realizzata_GW": 2.48,
-            "etichetta_richieste": "O via stampa (A007)",
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 4.3
           },
           {
@@ -700,7 +700,7 @@
             "frazione_realizzata": 0.1,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 9.54,
-            "etichetta_richieste": "O via stampa (A007)",
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 16.5
           },
           {
@@ -709,7 +709,7 @@
             "frazione_realizzata": 0.25,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 23.84,
-            "etichetta_richieste": "O via stampa (A007)",
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 41.2
           },
           {
@@ -718,7 +718,7 @@
             "frazione_realizzata": 0.5,
             "tipo_frazione": "scelta [S]",
             "potenza_richiesta_realizzata_GW": 47.69,
-            "etichetta_richieste": "O via stampa (A007)",
+            "etichetta_richieste": "O via stampa (A006, A007)",
             "quota_punta_luglio_2026_pct": 82.3
           }
         ]

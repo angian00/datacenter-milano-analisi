@@ -30,7 +30,7 @@ La Tabella 11.1 elenca i parametri. Nessuno è nuovo: sono quelli dei capitoli 3
 | Carico IT | 50 / 75 / 140 | MW | [S; D, F002, F012] |
 | Utilizzo | 0,3 / 0,5 / 1,0; controllo 0,6 | frazione | [S; D, F019]; controllo [O, F090] |
 | PUE (intervallo generale) | 1,10 / 1,30 / 1,54 | adimensionale | [D via fonte secondaria, F010, F005]; base [S] |
-| PUE, aria a secco | 1,25-1,40 | adimensionale | [D, F129] |
+| PUE, aria a secco, relativo all'evaporativo | 1,25-1,40 | rapporto tra PUE | [D, F129] |
 | WUE, aria a secco | circa 0 | L/kWh IT | [D, F129] |
 | WUE, liquido con torre a circuito chiuso | 0,38-2,63 | L/kWh IT | [D, F128] |
 | WUE, ibrido | 0,30-1,50 | L/kWh IT | [D, F129] |
@@ -84,11 +84,11 @@ Con il rapporto osservato la potenza vale l'1,3-4,3% della punta; con metà dell
 
 ## 11.5 Acqua e tecnologia di raffreddamento
 
-Il capitolo 4 ha calcolato l'acqua senza il PUE, il capitolo 3 il PUE senza la tecnologia. Qui le due cose sono calcolate insieme, per classe di raffreddamento. Per tre classi su quattro, però, le fonti non danno coppie di PUE e WUE misurate sullo stesso impianto: il PUE è l'intervallo generale del capitolo 3 ⟦DA CONFERMARE: A030⟧. Solo l'aria a secco [F129] e i due esempi statunitensi [F117] hanno PUE e WUE dalla stessa fonte.
+Il capitolo 4 ha calcolato l'acqua senza il PUE, il capitolo 3 il PUE senza la tecnologia. Qui le due cose sono calcolate insieme, per classe di raffreddamento. Per tre classi su quattro, però, le fonti non danno coppie di PUE e WUE misurate sullo stesso impianto: il PUE è l'intervallo generale del capitolo 3 ⟦DA CONFERMARE: A030⟧. Per l'aria a secco la fonte dà solo un PUE relativo, 1,25-1,40 volte quello dell'evaporativo [D, F129], che applichiamo all'intervallo generale [S, C11-tecnologie]. Solo i due esempi statunitensi [F117] hanno PUE e WUE dalla stessa fonte.
 
 | Tecnologia | PUE | WUE (L/kWh IT) | Energia (GWh/anno) | Acqua consumata (m³/anno) | Portata media di prelievo (l/s) | CO2 per localizzazione (t/anno) |
 |---|---|---|---|---|---|---|
-| Aria a secco [F129] | 1,25-1,40 | circa 0 | 410,6-459,9 | circa 0 | — | 79.086-91.796 |
+| Aria a secco [F129] | 1,375-2,156 | circa 0 | 451,7-708,2 | circa 0 | — | 86.995-141.366 |
 | Liquido, torre a circuito chiuso [F128] | 1,10-1,54 | 0,38-2,63 | 361,4-505,9 | 124.830-863.955 | non calcolabile | 69.596-100.976 |
 | Ibrido [F129] | 1,10-1,54 | 0,30-1,50 | 361,4-505,9 | 98.550-492.750 | 4,5-39,1 | 69.596-100.976 |
 | Evaporativo a torre [F129] | 1,10-1,54 | 1,99-4,00 | 361,4-505,9 | 653.715-1.314.000 | 23,0-59,5 | 69.596-100.976 |
@@ -97,7 +97,7 @@ Il capitolo 4 ha calcolato l'acqua senza il PUE, il capitolo 3 il PUE senza la t
 
 *Tabella 11.3. Caso base (75 MW IT, utilizzo 0,5) per tecnologia di raffreddamento: energia, acqua diretta in sito, portata media annua di prelievo e CO2 con il fattore sull'energia consumata [S, C11-tecnologie; D, F128, F129, F117, F135]. «Da» e «a» combinano gli estremi, non sono coppie misurate.*[^c11-tab-tecnologie] ⟦DA CONFERMARE: A030⟧ ⟦DA CONFERMARE: A035⟧
 
-**Che cosa mostra la tabella.** L'energia cambia poco tra le classi, perché lo stesso intervallo di PUE è applicato a tre di esse; l'acqua cambia molto. Con l'aria a secco il consumo diretto in sito è circa zero in tutte le combinazioni [S, C11-tecnologie; D, F129], ma l'acqua consumata nella produzione dell'elettricità, che qui non è calcolata, cresce con il PUE più alto ⟦DA CONFERMARE: A035⟧.[^c11-secco-indiretta] Il raffreddamento a liquido con scambiatori a secco (dry cooler), che il capitolo 4 indica come via per un consumo contenuto, non ha una riga propria.[^c11-drycooler] L'esempio statunitense a liquido consuma 72.270 m³/anno nel caso base [S, C11-tecnologie; D, F117].
+**Che cosa mostra la tabella.** L'energia cambia poco tra le tre classi a cui è applicato lo stesso intervallo di PUE; con l'aria a secco è più alta del 25-40% a parità di estremi, per il PUE relativo [S, C11-tecnologie; D, F129]. L'acqua cambia molto. Con l'aria a secco il consumo diretto in sito è circa zero in tutte le combinazioni [S, C11-tecnologie; D, F129], ma l'acqua consumata nella produzione dell'elettricità, che qui non è calcolata, cresce con il PUE più alto ⟦DA CONFERMARE: A035⟧.[^c11-secco-indiretta] Il raffreddamento a liquido con scambiatori a secco (dry cooler), che il capitolo 4 indica come via per un consumo contenuto, non ha una riga propria.[^c11-drycooler] L'esempio statunitense a liquido consuma 72.270 m³/anno nel caso base [S, C11-tecnologie; D, F117].
 
 **Sul prelievo e sulla soglia.** Con torre evaporativa, nel caso base, la portata media di prelievo è di 23,0-59,5 l/s, sotto la soglia di grande derivazione di 100 l/s [S, C11-tecnologie; D, F121], e il prelievo annuo vale lo 0,051-0,132% dei prelievi potabili lombardi del 2024 [S, C11-tecnologie; D, F125] ⟦DA CONFERMARE: A032⟧.[^c11-potabili] Il quadro cambia con la taglia e l'utilizzo: nel caso massimo (140 MW IT, utilizzo 1,0) la portata evaporativa va da 86,0 a 222,2 l/s, quella ibrida da 16,7 a 145,8 l/s; nel caso minimo da 9,2 a 23,8 l/s e da 1,8 a 15,6 l/s [S, C11-tecnologie].[^c11-rapporto-consumo] Per la classe a liquido con torre a circuito chiuso le fonti non danno un rapporto tra consumo e prelievo, quindi la portata non si calcola.
 
@@ -113,7 +113,7 @@ Il capitolo 4 ha calcolato l'acqua senza il PUE, il capitolo 3 il PUE senza la t
 
 **L'insieme.** Le previsioni 2030, a fattore 2024-2025 invariato, darebbero 1,93-2,00 Mt di CO2 per 10 TWh, 2,12-2,20 Mt per 11 TWh, 2,70-2,79 Mt per 14 TWh e 3,85-3,99 Mt per 20 TWh [S, C11-siti-equivalenti]; le 11 TWh di Terna valgono il 3,8-3,9% della CO2 dell'elettricità italiana 2024 [S, C6-Terna-2030]: sono ordini di grandezza.[^c11-quote-previsioni] La Lombardia deve ancora ridurre circa 11,9 Mt CO2eq per l'obiettivo regionale al 2030 [S, C6-PREAC; D, F145].
 
-**Tecnologia.** Nel caso base, per la CO2 la tecnologia conta solo attraverso il PUE: 69.596-100.976 t per le tre classi con l'intervallo generale, 79.086-91.796 t per l'aria a secco [S, C11-tecnologie]. Le emissioni dei gruppi elettrogeni di emergenza non sono incluse ⟦DA CONFERMARE: A039⟧.
+**Tecnologia.** Nel caso base, per la CO2 la tecnologia conta solo attraverso il PUE: 69.596-100.976 t per le tre classi con l'intervallo generale, 86.995-141.366 t per l'aria a secco [S, C11-tecnologie]. Le emissioni dei gruppi elettrogeni di emergenza non sono incluse ⟦DA CONFERMARE: A039⟧.
 
 ## 11.7 Suolo ed economia, in breve
 
@@ -219,7 +219,7 @@ Con le fonti lette le dimensioni seguenti non hanno un calcolo, e il capitolo no
 [^c11-previsioni]: Le previsioni di BCG e QualEnergia sono [O], quella di Terna è una proiezione del gestore; tutte sono a valore singolo e con perimetri diversi; la previsione BCG è letta nel rapporto completo [F232]; l'articolo di QualEnergia è senza autore né data [F090]. Il «caso base» per i siti equivalenti ha PUE 1,30, il minimo e il massimo sono quelli della griglia.
 [^c11-95gw]: La cifra di 95,38 GW è riferita dalla stampa a Terna con dati al 21/8/2026 [F006, F024]; la cifra esatta non ha fonte primaria, ma Terna indica circa 100 GW in audizione presso ARERA [D, F105].
 [^c11-frazioni]: Il 2,6% è il rapporto tra potenza in realizzazione o in esercizio e potenza richiesta alla fine del 2024, su 30 GW [F012]; qui è applicato per confronto anche alle altre serie, che sono di date diverse. Non è un tasso di conversione. Il risultato è potenza richiesta realizzata, non prelievo alla punta: un sito connesso non preleva tutta la sua potenza nell'ora di punta.
-[^c11-tab-tecnologie]: In ogni riga «da» combina PUE e WUE bassi, «a» quelli alti; nella colonna CO2 «da» e «a» combinano anche il fattore 2024 (192,6 gCO2/kWh) e il 2025 preliminare (199,6) [F135]. La portata è la media annua; il WUE varia con le stagioni, anche tra 1,3 e 2,5 L/kWh nello stesso impianto [D, F129].
+[^c11-tab-tecnologie]: In ogni riga «da» combina PUE e WUE bassi, «a» quelli alti; nella colonna CO2 «da» e «a» combinano anche il fattore 2024 (192,6 gCO2/kWh) e il 2025 preliminare (199,6) [F135]. Per l'aria a secco il PUE è l'intervallo generale (1,10-1,54) moltiplicato per il PUE relativo all'evaporativo di F129 (1,25 per l'estremo basso, 1,40 per l'alto): il valore alto, 2,156, è un caso limite costruito combinando gli estremi; F129 è una sintesi di fonti prevalentemente statunitensi. La portata è la media annua; il WUE varia con le stagioni, anche tra 1,3 e 2,5 L/kWh nello stesso impianto [D, F129].
 [^c11-secco-indiretta]: La fonte segnala che con il raffreddamento a secco l'acqua indiretta aumenta, senza quantificarla per tipo di raffreddamento [F129].
 [^c11-drycooler]: Lo studio di simulazione che descrive il liquido con dry cooler [F128] dà un consumo in sito circa nullo, ma il suo PUE riguarda il solo raffreddamento e non è confrontabile con il PUE di sito: per questo la classe non ha una riga. L'esempio a liquido di F117 è l'unico sostituto.
 [^c11-potabili]: Il prelievo del sito e i prelievi per uso potabile [F125] non sono grandezze omogenee: il secondo comprende il solo uso potabile, e le definizioni di prelievo delle due fonti non coincidono (definizioni operative di F117 e F115; norma non consultata). Il confronto dà solo un ordine di grandezza.

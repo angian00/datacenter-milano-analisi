@@ -1,7 +1,7 @@
 tecnologia,caso,carico_IT_MW,utilizzo,PUE_da,PUE_a,WUE_da,WUE_a,energia_GWh_da,energia_GWh_a,quota_consumo_Lombardia_pct_da,quota_consumo_Lombardia_pct_a,quota_fabbisogno_Italia_pct_da,quota_fabbisogno_Italia_pct_a,acqua_consumo_m3_da,acqua_consumo_m3_a,prelievo_m3_da,prelievo_m3_a,portata_media_l_s_da,portata_media_l_s_a,quota_prelievi_potabili_Lombardia_pct_da,quota_prelievi_potabili_Lombardia_pct_a,CO2_localizzazione_t_da,CO2_localizzazione_t_a
-a secco,min,50,0.3,1.25,1.4,0.0,0.0,164.2,184.0,0.26,0.29,0.053,0.059,0,0,,,,,,,31635,36718
-a secco,base,75,0.5,1.25,1.4,0.0,0.0,410.6,459.9,0.65,0.73,0.132,0.147,0,0,,,,,,,79086,91796
-a secco,max,140,1.0,1.25,1.4,0.0,0.0,1533.0,1717.0,2.43,2.72,0.492,0.55,0,0,,,,,,,295256,342705
+a secco,min,50,0.3,1.375,2.156,0.0,0.0,180.7,283.3,0.29,0.45,0.058,0.091,0,0,,,,,,,34798,56546
+a secco,base,75,0.5,1.375,2.156,0.0,0.0,451.7,708.2,0.72,1.12,0.145,0.227,0,0,,,,,,,86995,141366
+a secco,max,140,1.0,1.375,2.156,0.0,0.0,1686.3,2644.1,2.67,4.19,0.541,0.848,0,0,,,,,,,324781,527766
 "liquido, torre a circuito chiuso",min,50,0.3,1.1,1.54,0.38,2.63,144.5,202.4,0.23,0.32,0.046,0.065,49932,345582,,,,,,,27838,40390
 "liquido, torre a circuito chiuso",base,75,0.5,1.1,1.54,0.38,2.63,361.4,505.9,0.57,0.8,0.116,0.162,124830,863955,,,,,,,69596,100976
 "liquido, torre a circuito chiuso",max,140,1.0,1.1,1.54,0.38,2.63,1349.0,1888.7,2.14,2.99,0.433,0.606,466032,3225432,,,,,,,259825,376976

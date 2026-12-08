@@ -44,11 +44,14 @@ CASI = ["min", "base", "max"]
 
 NOMI = {"secco": "a secco", "liquido_torre_circuito_chiuso": "liquido, torre a circuito chiuso",
         "ibrido": "ibrido", "evaporativo_torre": "evaporativo a torre"}
-# Intervallo PUE per classe. Solo il secco ha un PUE accoppiato nella stessa fonte (F129); per le altre
-# classi si usa l'intervallo del capitolo 3 (A030).
+# Intervallo PUE per classe: per tutte le classi si usa l'intervallo del capitolo 3 (A030). Per il secco
+# F129 (tabella 3) da' solo un PUE *relativo* all'evaporativo, 1,25-1,40 (riscontro sull'originale,
+# A037, 2026-12-08): si applica all'intervallo del capitolo 3 combinando gli estremi (basso x 1,25, alto x 1,40).
+PUE_REL_SECCO = (1.25, 1.40)
 PUE_CLASSE = {c: {"min": PUE["min"], "max": PUE["max"], "fonte": "intervallo del capitolo 3", "marcatore": "A030"}
               for c in NOMI}
-PUE_CLASSE["secco"] = {"min": 1.25, "max": 1.40, "fonte": "F129", "marcatore": ""}
+PUE_CLASSE["secco"] = {"min": round(PUE["min"] * PUE_REL_SECCO[0], 4), "max": round(PUE["max"] * PUE_REL_SECCO[1], 4),
+                       "fonte": "intervallo del capitolo 3 x PUE relativo 1,25-1,40 (F129)", "marcatore": "A030"}
 # Esempi accoppiati USA 2030 costruiti dagli autori di F117 (illustrativi, non misure).
 COPPIE_F117 = {"aria con rigetto evaporativo (esempio F117)": (1.75, P4["WUE_controllo_F117"]["alto"]),
                "rack a liquido (esempio F117)": (1.04, P4["WUE_controllo_F117"]["basso"])}
@@ -131,8 +134,9 @@ scrivi("tecnologie", tec)
 aggiungi("C11-tecnologie", "Energia, acqua diretta e CO2 per classe di raffreddamento sul sito unico",
          "E = P_IT x u x 8.760 x PUE / 1.000; A = P_IT x u x 8.760 x WUE; prelievo = A / rapporto consumo; CO2 = E x FE",
          ["F002", "F012", "F019", "F005", "F008", "F010", "F117", "F128", "F129", "F135", "F147", "F009", "F003", "F125"],
-         "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo il secco "
-         "ad aria (F129) e gli esempi F117 hanno PUE e WUE dalla stessa fonte (A030). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore "
+         "In ogni riga 'da' combina PUE e WUE bassi, 'a' quelli alti: non e' una coppia misurata. Solo gli esempi "
+         "F117 hanno PUE e WUE dalla stessa fonte (A030). Per il secco ad aria F129 da' un PUE relativo "
+         "all'evaporativo (1,25-1,40), applicato all'intervallo del capitolo 3 (A037, 2026-12-08). Acqua indiretta esclusa (A035). Le colonne CO2 'da/a' combinano anche il fattore "
          "2024 e 2025. Il liquido con dry cooler [F128] ha consumo circa nullo ma nessun PUE nella scheda: non ha righe "
          "proprie. Il massimo della griglia non include gli esempi F117, che hanno PUE fuori intervallo.",
          {"righe": len(tec), "file": "dati/cap11_tecnologie.csv"})

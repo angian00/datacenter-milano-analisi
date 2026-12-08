@@ -22,7 +22,7 @@ Le tre grandezze non si sommano né si confrontano senza dirlo: un impianto può
 
 [^c4-fig41]
 
-**Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica della generazione (EWIF, litri per kWh generato) [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
+**Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica dell'elettricità (EWIF): i litri prelevati o consumati nella produzione per ogni kWh usato dal centro [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
 
 **Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008].[^c4-aggregato] Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126].[^c4-coc-denominatore]
 
@@ -32,7 +32,7 @@ Il modo in cui si porta fuori il calore delle apparecchiature IT decide quanta a
 
 | Classe[^c4-economizzatore] | WUE diretto (L/kWh IT) | PUE o energia | Fonte e perimetro |
 |---|---|---|---|
-| Aria o liquido a secco (dry cooler) | circa 0 | aria a secco: PUE 1,25-1,40; liquido a secco: 1,07-1,08 (solo raffreddamento) | F129, sintesi USA; F128, simulazione |
+| Aria o liquido a secco (dry cooler) | circa 0 | aria a secco: PUE 1,25-1,40 volte quello evaporativo; liquido a secco: 1,07-1,08 (solo raffreddamento) | F129, sintesi USA; F128, simulazione |
 | Ibrido, assistito da evaporazione | 0,30-1,50 | non riportato | F129, sintesi USA |
 | Liquido con torre a circuito chiuso | 0,38-2,63 secondo il clima | 1,07-1,08 (solo raffreddamento) | F128, simulazione in 57 città |
 | Torre evaporativa | 1,99-4,00 | non riportato | F129, 15 zone climatiche USA |
@@ -60,7 +60,7 @@ Gli esempi più completi riguardano gli Stati Uniti al 2030 [D, F117]:[^c4-esemp
 
 Gli autori indicano che il risultato complessivo varia di oltre 20 volte tra le ipotesi [D, F117]. In entrambi gli esempi il prodotto PUE per EWIF (13,3 e 1,15) è circa cinque volte il WUE diretto [S, C4-F117-indiretta-su-diretta].[^c4-ewif] Il rapporto dipende dal mix statunitense: per l'Italia non si può ripetere ⟦DA CONFERMARE: A035⟧.
 
-Altri riferimenti: il WUE cumulativo dei grandi operatori (*hyperscale*) va da 0,09 a 1,80 L/kWh [D, F129];[^c4-hyperscale] il riempimento iniziale dei circuiti richiede da 468.000 a 1,5 milioni di litri per 100 MW IT [O, F117].[^c4-lbnl] Il rapporto WWF-Università di Padova non riporta valori idrici [D, F127].
+Altri riferimenti: stime per clima e tecnologia in 15 zone climatiche statunitensi danno ai grandi centri (*hyperscale*) un WUE di 0,09-1,80 L/kWh [D, F129];[^c4-hyperscale] il riempimento iniziale dei circuiti richiede da 468.000 a 1,5 milioni di litri per 100 MW IT [O, F117].[^c4-lbnl] Il rapporto WWF-Università di Padova non riporta valori idrici [D, F127].
 
 Per la Lombardia nessuna fonte letta riporta un fabbisogno dichiarato ⟦DA CONFERMARE: A031⟧: gli articoli su Lacchiarella-Zibido e Travagliato riportano solo che residenti e associazioni contestano il consumo d'acqua [O via stampa, F046, F048].
 
@@ -187,11 +187,11 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-coc-denominatore]: Il denominatore di questa tabella (su quanti siti si calcola lo 0,4%) non è indicato nella scheda.
 [^c4-tab-classi]: I valori della tabella vengono da sistemi, climi e perimetri diversi e non sono valori milanesi.
 [^c4-economizzatore]: La stessa sintesi di F129 riporta anche la classe «economizzatore lato aria», con WUE diretto di 0,50-1,80 L/kWh IT, dipendente da clima e umidità [D, F129]; come le altre classi di F129 è una sintesi di fonti diverse, con dati prevalentemente statunitensi. Non entra nella tabella né negli scenari del §4.9.
-[^c4-pue-f129]: Per i PUE di F129 il perimetro non è indicato.
-[^c4-756]: La scheda non dice quali combinazioni formino il denominatore del 75,6%, né il meccanismo. Un'ipotesi del modello sfavorisce l'evaporativo: la pompa a spruzzo della torre è sempre in funzione, scelta che gli autori dichiarano cautelativa [D, F128].
+[^c4-pue-f129]: I valori di F129 per l'aria a secco non sono PUE assoluti ma rapporti con il PUE della torre evaporativa, posta a 1,0, ripresi da Lei e Masanet e da Karimi e coautori; la stessa tabella indica una penalità di potenza del 25-35% [D, F129].
+[^c4-756]: Il denominatore sono 589 combinazioni di zona climatica e temperatura dell'acqua in ingresso ai rack; gli autori attribuiscono il risultato alla potenza dei ventilatori, che cresce con il cubo della velocità, e al consumo fisso delle pompe a spruzzo dell'evaporativo [D, F128]. Un'ipotesi del modello sfavorisce l'evaporativo: la pompa a spruzzo della torre è sempre in funzione, scelta che gli autori dichiarano cautelativa [D, F128].
 [^c4-clima-padano]: Nessuna fonte tratta il clima padano: F128 cita due stazioni italiane, a Roma e in Sicilia, senza analisi specifica.
-[^c4-ewif]: Due limiti. L'unità dell'EWIF non è esplicita nel testo letto (presumibilmente L/kWh generato) e non è noto se l'EWIF di F117 misuri consumo o prelievo; il valore alto, 7,6, supera l'intervallo di consumo che lo stesso preprint dà altrove (da 0 a meno di 5 L/kWh) [D, F117]. Il rapporto di circa cinque volte è omogeneo solo se l'EWIF è di consumo.
-[^c4-hyperscale]: F129 riprende il valore da Lei e Masanet; l'area geografica non è indicata nella scheda.
+[^c4-ewif]: I due EWIF dell'esempio, 7,6 e 1,11 L/kWh, sono medie nazionali statunitensi di consumo: il primo è una proiezione al 2030, il secondo un valore 2026 che esclude l'idroelettrico, esteso al 2030 [D, F117]. Il rapporto di circa cinque volte confronta quindi due consumi. L'intervallo «da 0 a meno di 5 L/kWh» che il preprint cita altrove riguarda combinazioni di tecnologie di generazione e raffreddamento, non medie nazionali [D, F117].
+[^c4-hyperscale]: F129 riprende il valore da Lei e Masanet, nello stesso insieme di stime che dà 1,99-4,00 L/kWh per i sistemi evaporativi tradizionali [D, F129].
 [^c4-lbnl]: La parte sull'acqua del rapporto del Lawrence Berkeley National Laboratory (F019) non è stata letta.
 [^c4-ptua]: L'Elaborato 5 è in un archivio di circa 342 MB, non letto: i suoi valori non sono riportati.
 [^c4-volume-milano]: La fonte riporta anche un volume d'acqua trattato, senza anno di riferimento né denominatore esplicito: non lo usiamo [D, F118].
@@ -210,7 +210,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-avalon-32]: Il comunicato non dice di quale potenza si tratti; solo la stampa la descrive come potenza elettrica assorbita [D via stampa, F134].
 [^c4-equinix-72]: Il comunicato non dice se i 72 MW siano termici o elettrici.
 [^c4-equinix-accumulo]: Non è chiarito se i 6.000 m³ siano di ciascun sistema o in totale.
-[^c4-ewif-tesi]: Il rapporto ha i limiti indicati al §4.4: in particolare non è noto se l'EWIF di F117 misuri consumo o prelievo.
+[^c4-ewif-tesi]: Il rapporto ha i limiti indicati al §4.4: vale per due esempi statunitensi costruiti dagli autori, con EWIF medi nazionali di consumo.
 [^c4-container]: Lo studio originale, citato dalla rassegna, non è stato letto.
 [^c4-equinix-72-tesi]: Il comunicato non dice se i 72 MW siano termici o elettrici.
 [^c4-utilizzo]: È un'ipotesi di scenario, non una misura né un dato italiano.

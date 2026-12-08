@@ -29,3 +29,19 @@
 **Non verificabile in questo controllo:** definizione e unità dell'EWIF di F117 e sua base; direzione del rapporto di consumo e area del dato hyperscale in F129; denominatore del 75,6% in F128; base della soglia di 100 l/s; periodo dei «+15 GWh» di Avalon 3. Fonti di parte: F127 (WWF) usata solo per escluderne la definizione, F009 (IDA) solo come [O]: corretto.
 
 **Nota non corretta:** la tabella del §4.3 omette la classe «economizzatore lato aria» (WUE 0,50-1,80, F129); scelta editoriale da valutare.
+
+## Riscontro sugli originali (2026-12-08, A037)
+
+PDF di F117, F128, F129 e F122 e pagina F121 scaricati e letti con ricerca mirata.
+
+| Punto | Esito sull'originale | Modifica |
+|---|---|---|
+| EWIF F117 (1, 1b) | Definito in litri per kWh usato dal centro, di prelievo o di consumo; 7,6 e 1,11 L/kWh sono medie nazionali USA **di consumo**; l'intervallo «<5 L/kWh» riguarda combinazioni di tecnologie | Rapporto «circa cinque volte» confermato come consumo su consumo; note c4-ewif e c4-ewif-tesi riscritte; definizione al §4.2 corretta («per kWh usato dal centro», non «generato») |
+| Rapporto di consumo F129 (2) | «evaporano il 70-90% dell'acqua prelevata»: consumo/prelievo, direzione confermata | Nessuna modifica ai calcoli |
+| Soglia 100 l/s F121 (3) | La pagina dice solo «100 l/s di portata» | Resta non verificato se media o massima |
+| 15 GWh Avalon 3 F122 (4) | Periodo non indicato nel comunicato | Resta condizionato |
+| 75,6% F128 (6) | Su 589 combinazioni di zona climatica e temperatura dell'acqua ai rack; meccanismo: ventilatori (legge cubica) e pompe a spruzzo | Nota c4-756 riscritta |
+| PUE F129 (8) | **Errore trovato**: 1,25-1,40 è un PUE relativo all'evaporativo (posto a 1,0), non assoluto | Tabella del §4.3 e nota c4-pue-f129 corrette; nel capitolo 11 la riga «aria a secco» è ricalcolata applicando il rapporto all'intervallo del capitolo 3 (1,375-2,156; caso base 451,7-708,2 GWh, 86.995-141.366 t CO2) |
+| Hyperscale F129 (10) | Stime per 15 zone climatiche USA (Lei e Masanet), non WUE «cumulativo dei grandi operatori» | Frase del §4.4 corretta |
+
+I documenti di lavoro `confronto.md` dei capitoli 4 e 11 riportano ancora «PUE 1,25-1,40» come assoluto: valgono le correzioni sopra.

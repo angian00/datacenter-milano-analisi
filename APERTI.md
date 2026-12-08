@@ -346,15 +346,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
 - Avanzamento (C11.1): nessun EWIF del mix italiano; F222 riguarda il prelievo di impianti termoelettrici, grandezza diversa.
 
-### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
-- Capitoli: 4
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
-- Stato: agente
-- Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
-- Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
-- Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
-
 ### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
 - Capitoli: 6, 10
 - Tipo: non bloccante
@@ -394,6 +385,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
+- Capitoli: 4
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
+- Stato: risolto
+- Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
+- Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
+- Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
+- Esito (2026-12-08): riscontro sugli originali di F117, F128, F129, F122 (PDF) e F121 (pagina). Confermati: EWIF di consumo per kWh usato dal centro; direzione consumo/prelievo F129; denominatore del 75,6% (589 combinazioni). Corretti: PUE di F129 per l'aria a secco, che è relativo all'evaporativo (cap. 4 e riga del cap. 11 ricalcolata, C11-tecnologie); dato hyperscale (15 zone climatiche USA). Non indicati nelle fonti: base media/massima della soglia di 100 l/s e periodo dei 15 GWh di Avalon 3 (restano in nota). Dettaglio in report/capitolo_4/controllo_cifre.md.
 
 ### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
 - Capitoli: 6, 11

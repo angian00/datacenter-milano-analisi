@@ -52,7 +52,7 @@
           "F129"
         ],
         "etichetta": "D",
-        "note": "F128: liquido con dry cooler, nessun consumo per evaporazione (simulazione, solo raffreddamento). F129: aria a secco, WUE diretto circa 0, con PUE 1,25-1,40 e piu' acqua indiretta. Esclusi servizi igienici e altri usi minori: 'circa 0', non zero."
+        "note": "F128: liquido con dry cooler, nessun consumo per evaporazione (simulazione, solo raffreddamento). F129: aria a secco, WUE diretto circa 0, con PUE 1,25-1,40 volte quello evaporativo (PUE relativo, riscontrato sull'originale, A037, 2026-12-08) e piu' acqua indiretta. Esclusi servizi igienici e altri usi minori: 'circa 0', non zero."
       },
       "ibrido": {
         "min": 0.3,
@@ -109,7 +109,7 @@
         ],
         "etichetta": "D"
       },
-      "note": "Consumo / prelievo (F129, 'consumption ratio', costante nella tabella, variabile nella realta'). Non disponibile per la classe a liquido con torre a circuito chiuso: per quella classe il prelievo non si calcola. Direzione consumo/prelievo dalla scheda F129; non riscontrata sull'originale (accesso non concesso, controllo cifre C4)."
+      "note": "Consumo / prelievo (F129, 'consumption ratio', costante nella tabella, variabile nella realta'). Non disponibile per la classe a liquido con torre a circuito chiuso: per quella classe il prelievo non si calcola. Direzione consumo/prelievo riscontrata sull'originale (A037, 2026-12-08): 'evaporate 70-90% of withdrawn water'; rapporti ripresi da Han et al."
     },
     "prelievi_potabili_Lombardia_2024_m3": {
       "valore": 1420000000,
@@ -491,7 +491,7 @@
       "fonti": [
         "F117"
       ],
-      "avvertenze": "Esempi illustrativi USA; unita' di EWIF presunta nella scheda; non trasferibile al mix italiano. Base dell'EWIF (consumo o prelievo della generazione) non verificata: l'EWIF alto (7,6) supera l'intervallo di consumo che F117 da' altrove (<5 L/kWh); il rapporto e' omogeneo solo se l'EWIF e' di consumo (controllo cifre C4, 2026-12-04).",
+      "avvertenze": "Esempi illustrativi USA; non trasferibili al mix italiano. Riscontro sull'originale (A037, 2026-12-08): EWIF 7,6 e 1,11 L/kWh sono medie nazionali USA di consumo (proiezione 2030; valore 2026 senza idroelettrico), in litri per kWh usato dal centro: il rapporto confronta due consumi. L'intervallo '<5 L/kWh' di F117 riguarda combinazioni di tecnologie, non medie nazionali.",
       "risultati": {
         "alto": 5.32,
         "basso": 5.23,
