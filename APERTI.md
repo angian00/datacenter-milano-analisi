@@ -291,6 +291,134 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Esito (2026-12-05, ASM-1): applicata la tabella `report/assemblaggio/allineamento.md` (R1-R7) a tutti i capitoli (il 10 non richiedeva modifiche); note A068 del capitolo 12 riscritte (13) o tolte (2). Restano all'utente due scelte, con assunzione provvisoria applicata: investimenti (10,5 mld nel corpo, 7 mld in nota) e riga 95,38 GW della Tabella 11.2 (resta, con nota su F105).
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
+### A030 · PUE e WUE per tecnologia di raffreddamento
+- Capitoli: 4, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
+- Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
+- Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
+- Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
+
+### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
+- Assunzione provvisoria: fabbisogno per progetto "non verificato".
+- Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
+
+### A032 · Denominatore idrico di Lombardia e Milano
+- Capitoli: 4, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.
+- Assunzione provvisoria: solo uso potabile (F125, 2024), sempre dichiarato.
+- Aggiornamento (C4.2): Il bilancio per tutti gli usi risulta nell'archivio "Elaborati PTUA 2025" (circa 342 MB) [F132], non letto: cercare una versione in PDF singolo dell'Elaborato 5; se non c'è, serve il file in `fonti/forniti/`. Milano: volume senza anno [F118]; livello della falda non trovato. Assunzione: solo uso potabile [F125], sempre dichiarato.
+
+### A033 · Regole su derivazioni, falda e restituzione del calore
+- Capitoli: 4, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
+- Assunzione provvisoria: descrivere solo competenze e soglie di F121.
+- Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
+
+### A034 · Recupero del calore: stato dei progetti milanesi
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
+- Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
+- Aggiornamento (C4.2): Trovato l'accordo A2A-Equinix del 2/7/2026 [F133]; 3,2 MW di Avalon 3 descritti come elettrici solo dalla stampa [F134]. Stato di Avalon 3 nel 2026: non verificato dopo due ricerche. Prossimo tentativo: rapporti di sostenibilità A2A o Retelit 2026; al terzo esito negativo, "non verificato" nel testo. Assunzione: cifre come previsioni dei proponenti [O]; nessun rapporto MWt/MW.
+
+### A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano
+- Capitoli: 4, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
+- Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
+- Avanzamento (C11.1): nessun EWIF del mix italiano; F222 riguarda il prelievo di impianti termoelettrici, grandezza diversa.
+
+### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
+- Capitoli: 4
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
+- Stato: agente
+- Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
+- Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
+- Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
+
+### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
+- Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
+- Nota (C6.3): serve anche il criterio con cui l'inventario lombardo attribuisce le emissioni dell'elettricità.
+- Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
+
+### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
+- Capitoli: 6, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
+- Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
+- Nota (C6.3): manca anche il fattore di emissione dell'HVO.
+- Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
+
+### A040 · Convenzione di contabilità delle emissioni elettriche
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
+- Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
+- Avanzamento (C6.2): revisione Scope 2 ancora aperta; consultazione prevista nel secondo trimestre 2027 (F148). Non letti gli esiti del workshop del 30/10/2026.
+
+### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
+- Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
+- Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
+
+### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
+- Capitoli: 6, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
+- Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].
+
+### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: agente
+- Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
+- Assunzione provvisoria: non confrontare le tre quote.
+
+### A061 · Posizione del Comune di Milano sui data center
+- Capitoli: 9, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: agente
+- Serve: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
+- Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
+- Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
+- Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
+
 ## Risolti
 
 ### A053 · Denominatori economici del capitolo 7
@@ -548,10 +676,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta (2026-12-03): non necessaria; consumo di quota molto basso finora. Si aumenta la frequenza dei lanci (ogni 30 minuti) e si usa il modello Opus 5.5 dove dà valore aggiunto (vedi CLAUDE.md). Continuare ad annotare il modello usato.
 - Stato: risolto
 
-## Verifiche di piattaforma (non sono punti del libro)
-
-Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a un Project, il massimo di esecuzioni del piano Pro e il modello effettivo dei sotto-agenti: vedi `report/rapporto_finale_pilota.md`.
-
 ### A029 · Definizioni di prelievo, consumo e WUE
 - Capitoli: 4, 10, 11
 - Tipo: non bloccante
@@ -561,134 +685,6 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Assunzione provvisoria: definizioni operative di F117 e F115, dichiarate; WIN del Reg. 2024/1364 (F008) tenuto distinto.
 - Aggiornamento (C4.2): Serve: PDF di EN 50600-4-9 o ISO/IEC 30134-9 in `fonti/forniti/`. Assunzione provvisoria: definizioni di F117; WUE di consumo [F115] e WUE in ingresso [F008] tenuti distinti; la definizione di F127 non si usa.
 - Risposta (2026-12-05, utente, in chat): le copie della norma sono a pagamento e non si acquistano. Restano le definizioni operative dichiarate (F117, F115) con nota.
-
-### A030 · PUE e WUE per tecnologia di raffreddamento
-- Capitoli: 4, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: fonte primaria o accademica che confronti aria, evaporativo, liquido, circuito chiuso e acqua di falda, possibilmente in clima simile a quello padano.
-- Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
-- Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
-- Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
-
-### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
-- Capitoli: 4, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
-- Assunzione provvisoria: fabbisogno per progetto "non verificato".
-- Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
-
-### A032 · Denominatore idrico di Lombardia e Milano
-- Capitoli: 4, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: prelievi per tutti gli usi in Lombardia (PTUA, Elaborato 5, F119); volume annuo con anno per Milano; livello della falda.
-- Assunzione provvisoria: solo uso potabile (F125, 2024), sempre dichiarato.
-- Aggiornamento (C4.2): Il bilancio per tutti gli usi risulta nell'archivio "Elaborati PTUA 2025" (circa 342 MB) [F132], non letto: cercare una versione in PDF singolo dell'Elaborato 5; se non c'è, serve il file in `fonti/forniti/`. Milano: volume senza anno [F118]; livello della falda non trovato. Assunzione: solo uso potabile [F125], sempre dichiarato.
-
-### A033 · Regole su derivazioni, falda e restituzione del calore
-- Capitoli: 4, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
-- Assunzione provvisoria: descrivere solo competenze e soglie di F121.
-- Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
-
-### A034 · Recupero del calore: stato dei progetti milanesi
-- Capitoli: 4, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
-- Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
-- Aggiornamento (C4.2): Trovato l'accordo A2A-Equinix del 2/7/2026 [F133]; 3,2 MW di Avalon 3 descritti come elettrici solo dalla stampa [F134]. Stato di Avalon 3 nel 2026: non verificato dopo due ricerche. Prossimo tentativo: rapporti di sostenibilità A2A o Retelit 2026; al terzo esito negativo, "non verificato" nel testo. Assunzione: cifre come previsioni dei proponenti [O]; nessun rapporto MWt/MW.
-
-### A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano
-- Capitoli: 4, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
-- Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
-- Avanzamento (C11.1): nessun EWIF del mix italiano; F222 riguarda il prelievo di impianti termoelettrici, grandezza diversa.
-
-### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
-- Capitoli: 4
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/` o concedere l'accesso web all'attività)
-- Stato: agente
-- Serve: unità e base dell'EWIF (F117); direzione del rapporto di consumo e area del dato hyperscale (F129); denominatore del 75,6% (F128); base della soglia di 100 l/s (F121); periodo dei 15 GWh di Avalon 3 (F122).
-- Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
-- Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
-
-### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
-- Capitoli: 6, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
-- Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
-- Nota (C6.3): serve anche il criterio con cui l'inventario lombardo attribuisce le emissioni dell'elettricità.
-- Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
-
-### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
-- Capitoli: 6, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (AIA, VIA); fattore di emissione del gasolio da fonte primaria.
-- Assunzione provvisoria: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
-- Nota (C6.3): manca anche il fattore di emissione dell'HVO.
-- Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
-
-### A040 · Convenzione di contabilità delle emissioni elettriche
-- Capitoli: 6, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
-- Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
-- Avanzamento (C6.2): revisione Scope 2 ancora aperta; consultazione prevista nel secondo trimestre 2027 (F148). Non letti gli esiti del workshop del 30/10/2026.
-
-### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
-- Capitoli: 6
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
-- Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
-- Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
-
-### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
-- Capitoli: 6, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
-- Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].
-
-### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
-- Capitoli: 6
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
-- Assunzione provvisoria: non confrontare le tre quote.
-
-### A061 · Posizione del Comune di Milano sui data center
-- Capitoli: 9, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano)
-- Stato: agente
-- Serve: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
-- Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
-- Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
-- Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ### A065 · Convenzione unica di sito e fattore di utilizzo per gli scenari
 - Capitoli: 3, 4, 11
@@ -729,3 +725,7 @@ Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a 
 - Invio (C12.4, 2026-12-05): domande portate nel riepilogo di chiusura insieme a A064 e A063; in attesa di risposta.
 - Risposta (2026-12-05, utente, in chat): (1) restano [S]; (2) «non so»: vale l'assunzione provvisoria (le note restano finché A068 è aperta; dopo l'allineamento l'agente valuta caso per caso e lo scrive nel rapporto); (3) decide l'agente; (4) sempre «via stampa» (e «via fonte secondaria»), espressione uniforme; (5) togliere da tutti i capitoli la riga «Bozza del...».
 - Esito (2026-12-05, ASM-1 e ASM-2): (1) condizioni ricavate restano [S]; (2) note A068 riscritte o tolte in ASM-1; (3) «pesa poco» del cap. 11 e «frazione piccola» del §12.4 riformulati con le quote; (4) vocabolario unico; (5) righe «Bozza del…» tolte.
+
+## Verifiche di piattaforma (non sono punti del libro)
+
+Cosa succede a un lancio a budget esaurito, se un'attività si può collegare a un Project, il massimo di esecuzioni del piano Pro e il modello effettivo dei sotto-agenti: vedi `report/rapporto_finale_pilota.md`.
