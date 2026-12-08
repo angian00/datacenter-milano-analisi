@@ -275,17 +275,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta:
 - Avanzamento (2026-12-08): divergenza sui trasformatori chiusa con la circolare 2/E [F238] (esclusi per centrali e stazioni elettriche; cap. 7 aggiornato). Denominatori: il report ISTAT «Conti economici territoriali 2022-2024» (22/12/2025) dà solo variazioni e valori per abitante, non i livelli; da cercare nella banca dati IstatData (PIL, investimenti fissi lordi e occupati per regione e provincia) e nei bilanci comunali (BDAP). Tentativo 1 di 3.
 
-### A055 · Consumo di suolo dell'area milanese e dato sui data center
-- Capitoli: 5
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
-- Assunzione provvisoria: usare Lombardia e Italia; dire che il dato milanese non è verificato.
-- Note: C5.2: dato di Città metropolitana e comune di Milano non trovato (F185 non lo contiene). La differenza «nel 2024» / «2023-2024» sembra di dicitura (F177 etichetta allo stesso modo il consumo lombardo): da confermare.
-- Tentativi (C5.4): per il dato milanese 1 tentativo (F185, pp. 44-45, esito negativo).
-- Risposta:
-
 ### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
 - Capitoli: 5
 - Tipo: non bloccante
@@ -301,11 +290,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 5
 - Tipo: non bloccante
 - Chi: agente
-- Stato: agente
+- Stato: umano
 - Serve: data di adozione e approvazione della variante (F178), tavola «aree idonee», coordinamento con la L.R. 11/2026 (F173, vedi A005), norme del Parco Agricolo Sud.
 - Assunzione provvisoria: descrivere la variante come adottata, approvazione non verificata.
 - Note: C5.2: F186 (album cartografico, tav. 16 solo legenda; decreto con numero e data in bianco). Approvazione non verificata. Da chiarire anche il dato sui parcheggi: 20% (F178) rispetto a riduzione 50-75% (F173).
 - Risposta:
+- Esito (2026-12-08): la ricerca non trova notizie di un'approvazione definitiva; secondo il quadro normativo adottato (F186) l'approvazione avviene con decreto del Sindaco metropolitano, insieme alle controdeduzioni. Il decreto di adozione è pubblicato a https://opencms10.cittametropolitana.mi.it/export/sites/default/PTM/STTM/variante2025/DSM_adozione_variante_STTM3-QN_datacenter.pdf, ma il server rifiuta la connessione sia da qui sia dall'agente web (le pagine PTM rispondono 404). Richiesta all'utente: apri quel PDF e la sezione PTM/STTM del sito da browser; salva in fonti/forniti/ il decreto di adozione ed eventuale decreto di approvazione (numero, data, BURL). Resta l'assunzione provvisoria: variante adottata, approvazione non verificata.
 
 ### A059 · Posizioni dirette su suolo e localizzazione
 - Capitoli: 5
@@ -330,6 +320,18 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A055 · Consumo di suolo dell'area milanese e dato sui data center
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: ettari e quota per Città metropolitana e comune di Milano (rapporto SNPA 2025 completo o dati provinciali ISPRA); periodo dei 37 ha dei data center (F175 «nel 2024», F177 «2023-2024»).
+- Assunzione provvisoria: usare Lombardia e Italia; dire che il dato milanese non è verificato.
+- Note: C5.2: dato di Città metropolitana e comune di Milano non trovato (F185 non lo contiene). La differenza «nel 2024» / «2023-2024» sembra di dicitura (F177 etichetta allo stesso modo il consumo lombardo): da confermare.
+- Tentativi (C5.4): per il dato milanese 1 tentativo (F185, pp. 44-45, esito negativo).
+- Risposta:
+- Esito (2026-12-08): foglio dati SNPA 2025 letto [F243]: Città metropolitana di Milano 50.345 ha consumati (32,0%), +161 ha lordi nel 2023-2024; comune di Milano 10.667 ha (58,7%), lordo 13,1, netto -7,8. Quota della CM sull'incremento lordo lombardo circa 19% [S, C5-CMMI-quota-lordo-lombardo]. Dicitura «nel 2024» / «2023-2024»: stesso periodo (il foglio etichetta 2023-2024 i valori che la sintesi chiama 2024). Capitoli 5, 11 e 12 aggiornati. Restano non indicati il metodo dei 37 ha e la quota dei data center nel consumo milanese.
 
 ### A058 · Rumore e calore locale: norme ed evidenze
 - Capitoli: 5

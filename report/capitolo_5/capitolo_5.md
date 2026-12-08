@@ -10,13 +10,13 @@ Quanto suolo occupano i data center rispetto al consumo di suolo totale; quanta 
 
 La Lombardia ha consumato 834 ettari lordi e 768 netti, con 66 ettari di ripristino [D, F175, F177], circa il 10% del consumo lordo nazionale [S, C5-lombardia-su-nazionale]. Il suolo consumato vi copre il 12,22% del territorio regionale, il valore più alto tra le regioni [D, F175, F177].
 
-**I data center.** La sintesi SNPA attribuisce ai data center oltre 37 ettari occupati nel 2024 negli interventi più significativi, soprattutto al Nord; il comunicato ISPRA parla di «oltre 37 ettari» [D, F175, F176].[^c5-37-anno] ⟦DA CONFERMARE: A055⟧ La presentazione ISPRA mostra due esempi: un cantiere di circa 14 ettari a Noviglio (MI) e circa 6 ettari a Vellezzo Bellini (PV) [D, F177].[^c5-vellezzo] Rapportati agli 8.370 ettari lordi nazionali, i 37 ettari valgono circa lo 0,44% [S, C5-dc-su-consumo-nazionale], un limite inferiore di una quota non nota.[^c5-37-minimo]
+**I data center.** La sintesi SNPA attribuisce ai data center oltre 37 ettari occupati nel 2024 negli interventi più significativi, soprattutto al Nord; il comunicato ISPRA parla di «oltre 37 ettari» [D, F175, F176].[^c5-37-anno] La presentazione ISPRA mostra due esempi: un cantiere di circa 14 ettari a Noviglio (MI) e circa 6 ettari a Vellezzo Bellini (PV) [D, F177].[^c5-vellezzo] Rapportati agli 8.370 ettari lordi nazionali, i 37 ettari valgono circa lo 0,44% [S, C5-dc-su-consumo-nazionale], un limite inferiore di una quota non nota.[^c5-37-minimo]
 
 ![Figura 5.1. Consumo di suolo lordo nel 2024 in Italia e in Lombardia e superficie minima dei data center negli interventi più significativi individuati da ISPRA, in ettari, con le quote sul consumo lordo nazionale. Ettari [D], quote [S] (C5-lombardia-su-nazionale, C5-dc-su-consumo-nazionale). La barra vuota con freccia è un limite inferiore. Fonti F175, F176, F177.](../grafici/cap5_suolo.png)
 
-⟦DA CONFERMARE: A055⟧[^c5-fig51]
+[^c5-fig51]
 
-**Che cosa non si può dire.** Dal dato nazionale non si ricava una quota lombarda o milanese dividendo per un denominatore regionale. Né si può confrontarlo con il consumo di suolo della logistica.[^c5-logistica] Il consumo di suolo della Città metropolitana e del comune di Milano non compare nelle fonti lette [F175, F176, F177, F185]: **non verificato**.[^c5-bes] ⟦DA CONFERMARE: A055⟧ Nessuna fonte ISPRA indica il suolo di origine (agricolo, naturale, già urbanizzato) dei 37 ettari.
+**Che cosa non si può dire.** Dal dato nazionale non si ricava una quota lombarda o milanese dividendo per un denominatore regionale. Né si può confrontarlo con il consumo di suolo della logistica.[^c5-logistica] Per avere un ordine di grandezza locale: nel 2024 la Città metropolitana di Milano ha 50.345 ettari di suolo consumato, il 32,0% del suo territorio, e nel 2023-2024 un incremento lordo di 161 ettari (netto 130,5); il comune di Milano ha 10.667 ettari consumati, il 58,7% del territorio, con un incremento lordo di 13,1 ettari e un saldo netto negativo di 7,8 ettari per i ripristini [D, F243]. La Città metropolitana fa circa il 19% dell'incremento lordo lombardo dello stesso periodo [S, C5-CMMI-quota-lordo-lombardo]. Quanta parte di questi ettari sia dovuta ai data center non è indicato.[^c5-bes] Nessuna fonte ISPRA indica il suolo di origine (agricolo, naturale, già urbanizzato) dei 37 ettari.
 
 ## 5.3 Superfici dei siti e suolo di origine
 
@@ -141,7 +141,7 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 
 ## 5.8 Che cosa non si sa
 
-- **Suolo:** consumo di suolo della Città metropolitana e del comune di Milano; metodo e periodo dei 37 ettari (A055).
+- **Suolo:** metodo con cui ISPRA individua i 37 ettari dei data center e quota dei data center nel consumo milanese (non indicati).
 - **Superfici:** superficie coperta e impermeabilizzata, potenza IT e uso precedente dei siti della rassegna, da atti (A056); a nostro giudizio la lacuna che pesa di più, perché senza di essa non si stimano né la superficie per MW né la quota agricola.
 - **Regole:** testo delle modifiche di novembre e base del «300%» (A005); approvazione della variante STTM 3, perimetri delle aree idonee e norme del Parco Agricolo Sud (A057).
 - **Prossimità:** un secondo caso acustico e studi sul calore con misure dell'aria in clima temperato, non trovati.
@@ -150,7 +150,7 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 
 ## 5.9 In breve
 
-- Almeno 37 ettari occupati dai data center negli interventi più significativi individuati da ISPRA: circa lo 0,44% del consumo lordo nazionale 2024 [D, F175; S, C5-dc-su-consumo-nazionale].[^c5-sintesi-minimo] ⟦DA CONFERMARE: A055⟧ La Lombardia fa circa il 10% del consumo lordo nazionale e ha la quota di suolo consumato più alta (12,22%) [D, F175; S, C5-lombardia-su-nazionale]. Il dato milanese non è verificato.
+- Almeno 37 ettari occupati dai data center negli interventi più significativi individuati da ISPRA: circa lo 0,44% del consumo lordo nazionale 2024 [D, F175; S, C5-dc-su-consumo-nazionale].[^c5-sintesi-minimo] La Lombardia fa circa il 10% del consumo lordo nazionale e ha la quota di suolo consumato più alta (12,22%) [D, F175; S, C5-lombardia-su-nazionale]. La Città metropolitana di Milano ha consumato il 32,0% del suo territorio e fa circa il 19% dell'incremento lordo lombardo 2023-2024 [D, F243; S, C5-CMMI-quota-lordo-lombardo].
 - Le superfici dei siti hanno definizioni diverse e vengono in gran parte da stampa o da parti: nessun valore medio per MW; il caso di Settimo Milanese non è un parametro (§ 5.3) ⟦DA CONFERMARE: A056⟧.
 - Il suolo di origine è documentato solo per K2 (destinazione agricola) [D, F047, F171];[^c5-sintesi-k2] l'80% su aree urbanizzate o dismesse è dichiarato da IDA [O, F194].[^c5-sintesi-ida]
 - La legge regionale di giugno non vieta il suolo agricolo: fuori dalle aree prioritarie aumenta il contributo di costruzione del 100%, del 200% nelle aree protette [D, F224].[^c5-sintesi-copia] Le modifiche di novembre sono in attesa del testo.[^c5-sintesi-novembre] ⟦DA CONFERMARE: A005⟧ La variante metropolitana ammette i data center in aree produttive [F178].[^c5-sintesi-sttm] ⟦DA CONFERMARE: A057⟧
@@ -160,11 +160,11 @@ Le richieste di connessione e la loro distribuzione sono nel capitolo 3.
 [^c5-letture]: Le schede vengono quasi tutte da letture parziali delle fonti.
 [^c5-ispra-16]: Il comunicato ISPRA arrotonda l'incremento al «16%» [F176]; qui si usa la sintesi.
 [^c5-ripristini]: La sintesi indica i ripristini come «circa 5 km²»; i 520 ettari sono la differenza tra lordo e netto, calcolata da noi.
-[^c5-37-anno]: La sintesi dice «nel 2024», la presentazione «2023-2024» [F175, F177]. Poiché la presentazione usa la stessa dicitura per gli 834 ettari lombardi che la sintesi attribuisce al 2024, le due diciture indicano probabilmente lo stesso anno; non è confermato (punto aperto A055).
+[^c5-37-anno]: La sintesi dice «nel 2024», la presentazione «2023-2024» [F175, F177]. Nel foglio dati SNPA dello stesso rapporto gli incrementi annuali sono etichettati «2023-2024» e corrispondono ai valori «2024» della sintesi (8.369,95 ettari lordi per l'Italia, 834,1 per la Lombardia) [F243]: le due diciture indicano lo stesso periodo. Il metodo con cui sono stati individuati i 37 ettari non è descritto nelle fonti lette.
 [^c5-vellezzo]: Le fonti non dicono se Vellezzo Bellini, con immagini dal 2021, rientri nei 37 ettari.
 [^c5-37-minimo]: Il numeratore è un minimo: «oltre» e «interventi più significativi» indicano una selezione, non un censimento, e il metodo di stima non è stato letto [F175, F176]. Per questo lo 0,44% è un limite inferiore e non una quota.
 [^c5-logistica]: La logistica ha consumato +69 ettari in Lombardia nel 2024 [D, F175, F176] e poco più di 6.000 ettari nazionali dal 2006 [D, F176]: aree e periodi diversi da quelli dei 37 ettari dei data center, quindi non confrontabili.
-[^c5-bes]: Tra le fonti lette ci sono due pagine del rapporto BES 2025 della Città metropolitana [F185]; il rapporto non è stato letto per intero.
+[^c5-bes]: Valori dal foglio dati del rapporto SNPA 2025 [F243], coerenti con i 12,22% lombardi della sintesi [F175]. Un'edizione 2026 con i dati 2025 è pubblicata e non è stata letta. Tra le fonti lette ci sono anche due pagine del rapporto BES 2025 della Città metropolitana [F185].
 [^c5-rozzano]: Il tipo di superficie non è specificato.
 [^c5-lacchiarella]: La potenza di 300 MW non è attribuita a un atto.
 [^c5-segrate-blog]: La superficie di Segrate viene invece da un blog di parte [F189]. Il procedimento compare anche nella rassegna dei progetti del capitolo 10 (P003).
