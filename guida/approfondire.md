@@ -1,8 +1,6 @@
 # Per saperne di più
 
-Questa guida è una versione breve del libro «Data center in Italia e a Milano. Che cosa dicono i dati», che raccoglie oltre duecento fonti. Nel libro ogni affermazione ha la sua fonte in nota, con l'indicazione se si tratta di un dato verificato, di una stima o dell'opinione di un attore; ci sono le cifre, gli scenari di calcolo e l'elenco dei punti ancora da verificare. Chi vuole controllare un passaggio della guida trova lì tutto il dettaglio, capitolo per capitolo.
-
-Qui sotto, una scelta di documenti pubblici e accessibili, tra quelli usati nel libro, da cui partire.
+Qui sotto, una scelta di documenti pubblici e accessibili, tra quelli su cui si basa questa guida, da cui partire per approfondire.
 
 ## Il quadro generale
 

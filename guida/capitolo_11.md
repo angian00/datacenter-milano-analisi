@@ -38,7 +38,7 @@ Il caso mostra che cosa si può sapere quando un gestore pubblica i dati previst
 
 ## Il calore di un data center esistente
 
-Un altro impianto già in funzione è al centro dell'unico progetto milanese di recupero del calore annunciato come avviato: il data center Avalon 3 di Retelit, nella zona sud-ovest della città. Secondo l'annuncio congiunto di Retelit e A2A del 2024, dal 2026 avrebbe ceduto parte del proprio calore alla rete di teleriscaldamento cittadina, abbastanza per scaldare circa un migliaio di famiglie in più[^c11-avalon]. Il libro non ha trovato una conferma dell'avvio. È comunque un esempio di come gli impianti esistenti, più vicini alle case e alle reti di teleriscaldamento dei grandi campus di campagna, possano essere i candidati più semplici al recupero del calore.
+Un altro impianto già in funzione è al centro dell'unico progetto milanese di recupero del calore annunciato come avviato: il data center Avalon 3 di Retelit, nella zona sud-ovest della città. Secondo l'annuncio congiunto di Retelit e A2A del 2024, dal 2026 avrebbe ceduto parte del proprio calore alla rete di teleriscaldamento cittadina, abbastanza per scaldare circa un migliaio di famiglie in più[^c11-avalon]. Una conferma dell'avvio non è stata trovata. È comunque un esempio di come gli impianti esistenti, più vicini alle case e alle reti di teleriscaldamento dei grandi campus di campagna, possano essere i candidati più semplici al recupero del calore.
 
 ## Che cosa non si sa
 

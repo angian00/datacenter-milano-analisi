@@ -40,7 +40,7 @@ La legge regionale sui data center del 2026 chiede di evitare l'acqua dell'acque
 
 **Chi lo ritiene contenibile** risponde che il consumo dipende dalla tecnologia scelta più che dalla presenza del data center: il raffreddamento a liquido o a secco elimina quasi del tutto l'evaporazione, e le norme europee obbligano ormai a comunicare i dati sull'acqua.
 
-Entrambe le posizioni si appoggiano a dati veri, ma di sistemi diversi. I valori più alti vengono da impianti e climi americani e non si trasferiscono alla Lombardia; quelli più bassi spostano una parte del problema sull'elettricità. I tre progetti lombardi documentati stanno nella parte bassa delle stime, ma sono previsioni di un solo operatore. Il punto più delicato, quanto si scalda la falda quando l'acqua viene restituita, è regolato da norme che il libro non è riuscito a leggere per intero.
+Entrambe le posizioni si appoggiano a dati veri, ma di sistemi diversi. I valori più alti vengono da impianti e climi americani e non si trasferiscono alla Lombardia; quelli più bassi spostano una parte del problema sull'elettricità. I tre progetti lombardi documentati stanno nella parte bassa delle stime, ma sono previsioni di un solo operatore. Il punto più delicato, quanto si scalda la falda quando l'acqua viene restituita, è regolato da norme i cui valori non sono facili da reperire.
 
 ## Il calore di scarto
 

@@ -2,7 +2,7 @@
 
 Nella discussione sui data center circolano molti numeri, e spesso sembrano contraddirsi. Un articolo parla di decine di gigawatt, un altro di qualche centinaio di megawatt; un comitato dice che un impianto «beve» quanto una cittadina, l'operatore risponde che l'acqua torna quasi tutta in falda; un'azienda dichiara emissioni pari a zero, un ricercatore calcola migliaia di tonnellate di anidride carbonica. Non sempre qualcuno sbaglia o mente. Molto più spesso si stanno misurando cose diverse con parole simili.
 
-Questo capitolo non contiene dati nuovi. Raccoglie gli equivoci più frequenti, quelli che il libro da cui nasce questa guida ha incontrato in quasi tutti i temi, e suggerisce che cosa chiedere a un numero prima di usarlo. Le parole tecniche sono spiegate nel capitolo 3; qui interessa come si combinano, e dove si inciampa.
+Questo capitolo non contiene dati nuovi. Raccoglie gli equivoci più frequenti, quelli che si incontrano in quasi tutti i temi, e suggerisce che cosa chiedere a un numero prima di usarlo. Le parole tecniche sono spiegate nel capitolo 3; qui interessa come si combinano, e dove si inciampa.
 
 ## Potenza ed energia
 
@@ -99,6 +99,6 @@ Non sempre si trovano tutte le risposte. Ma anche sapere che una cifra non dice 
 - Prelevare acqua non è consumarla, e le emissioni dell'elettricità si contano in due modi che rispondono a domande diverse.
 - Annunci e spesa realizzata, cantiere ed esercizio, confini e anni diversi: prima di usare un numero, chiedersi che cosa misura e rispetto a che cosa.
 
-[^c4-richieste]: Terna, intervento al convegno ANCI Lombardia del 9 giugno 2025; quota delle richieste in realizzazione o in esercizio a fine 2024 calcolata nel libro (capitolo 2) dai dati Terna.
+[^c4-richieste]: Terna, intervento al convegno ANCI Lombardia del 9 giugno 2025; quota delle richieste in realizzazione o in esercizio a fine 2024 calcolata dai dati Terna.
 [^c4-investimenti]: Osservatorio Data Center del Politecnico di Milano, edizione 2026, come riportata dalla stampa (gennaio 2026): circa 25 miliardi di euro previsti nel 2026-2028 da progetti annunciati, contro circa 7 miliardi realizzati nel 2023-2025.
 [^c4-k2]: Ministero delle Imprese e del made in Italy, comunicati di giugno e agosto 2026 sul campus K2 di Zibido San Giacomo e Lacchiarella, con cifre del proponente.

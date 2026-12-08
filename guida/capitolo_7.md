@@ -18,7 +18,7 @@ La risposta onesta è che un censimento non c'è. Nessun atto urbanistico letto 
 
 - Il campus K2, tra Zibido San Giacomo e Lacchiarella, è il caso meglio documentato: l'area ha destinazione agricola, e la Città metropolitana la colloca tra gli ambiti agricoli strategici. Il Comune di Zibido ha chiesto, come compensazione, di bonificare e rinaturalizzare alcuni ettari di aree dismesse.
 - Altri progetti nel Pavese e nella Bergamasca, secondo la stampa, sorgerebbero su terreni coltivati o su aree verdi.
-- All'opposto, l'ex raffineria di Bertonico e Turano Lodigiano, legata a un operatore internazionale, è un sito da bonificare, ed è l'unico progetto in costruzione tra quelli raccolti nel libro.
+- All'opposto, l'ex raffineria di Bertonico e Turano Lodigiano, legata a un operatore internazionale, è un sito da bonificare, ed è l'unico progetto della zona di cui la stampa riporta l'apertura del cantiere.
 - Su scala nazionale, l'associazione degli operatori sostiene che la grande maggioranza delle superfici dei progetti che ha analizzato riguarda aree già urbanizzate o dismesse, senza dire quali progetti abbia considerato.
 
 I due quadri non si contraddicono necessariamente: un insieme nazionale da un lato, pochi casi lombardi molto discussi dall'altro. Ma nessuno dei due dice quanta terra agricola i data center stiano occupando in Lombardia.

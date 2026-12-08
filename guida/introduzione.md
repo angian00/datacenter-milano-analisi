@@ -50,7 +50,7 @@ Questa guida non dice se i data center a Milano siano un bene o un male. È una 
 
 Prova invece a dare gli strumenti per orientarsi: le parole giuste, le misure da non confondere, i punti in cui le posizioni si scontrano e le ragioni di ciascuna, le regole che si applicano. Usa pochi numeri, solo quando aiutano a capire un ordine di grandezza. Racconta le posizioni dei diversi attori nella loro forma più convincente, prima di dire dove reggono e dove no.
 
-È nata da un lavoro più ampio, il libro «Data center in Italia e a Milano. Che cosa dicono i dati», che raccoglie oltre duecento fonti tra atti pubblici, documenti delle aziende, studi accademici e articoli di stampa, e che dà per ogni affermazione la fonte e il grado di certezza. Chi vuole verificare un passaggio o vedere i numeri trova lì tutto il dettaglio. Questa guida si basa sugli stessi materiali, senza aggiungere ricerche nuove.
+Si basa su oltre duecento fonti: atti pubblici, documenti delle aziende, studi accademici e articoli di stampa. Le più utili per approfondire sono elencate in fondo, nella pagina «Per saperne di più».
 
 ## Come è organizzata
 

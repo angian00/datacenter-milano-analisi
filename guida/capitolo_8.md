@@ -6,7 +6,7 @@ Un data center non ha ciminiere, ma contribuisce alle emissioni di gas serra in 
 
 In Italia circa metà dell'elettricità prodotta viene da fonti rinnovabili; il resto soprattutto da centrali a gas. ISPRA, l'istituto nazionale per l'ambiente, calcola ogni anno quanta anidride carbonica viene emessa in media per ogni kilowattora consumato. Moltiplicando questo valore per il consumo di un data center si ottiene una stima delle sue emissioni dovute all'elettricità.
 
-Per il grande sito ipotetico costruito nel libro, quello del capitolo 5, il risultato è di qualche decina di migliaia di tonnellate di anidride carbonica l'anno nel caso centrale, circa un millesimo e mezzo delle emissioni dell'elettricità italiana[^c8-sito]. Ma con le ipotesi più favorevoli e più pesanti il valore si divide o si moltiplica per alcune volte, come il consumo da cui deriva.
+Per il grande sito ipotetico del capitolo 5, il risultato è di qualche decina di migliaia di tonnellate di anidride carbonica l'anno nel caso centrale, circa un millesimo e mezzo delle emissioni dell'elettricità italiana[^c8-sito]. Ma con le ipotesi più favorevoli e più pesanti il valore si divide o si moltiplica per alcune volte, come il consumo da cui deriva.
 
 Questo calcolo ha un limite importante: usa la **media** delle emissioni della rete. Un carico nuovo, però, non si alimenta «in media»: la domanda è quali centrali si accendono o quali impianti si costruiscono per servirlo. Se la nuova produzione rinnovabile va a coprire il consumo dei data center invece di sostituire le centrali a gas, la riduzione delle emissioni del Paese rallenta. Questa grandezza, che gli esperti chiamano fattore «marginale», è la più adatta alla domanda, ma per l'Italia esiste una sola stima accademica, su dati di diversi anni fa.
 
@@ -61,6 +61,6 @@ Entrambe hanno ragione rispetto al proprio termine di confronto: un sito è picc
 - I motori di emergenza pesano poco sull'anidride carbonica ma contano per l'aria locale; i gas refrigeranti sono in via di eliminazione.
 - Un sito è piccolo rispetto al Paese, l'insieme dei progetti previsti no.
 
-[^c8-sito]: Calcolo del libro (capitolo 6) con il fattore medio ISPRA dell'elettricità consumata in Italia nel 2024 e 2025: circa 82.000-85.000 tonnellate l'anno nel caso centrale, su circa 56 milioni di tonnellate emesse per l'elettricità italiana nel 2024.
+[^c8-sito]: Calcolo con il fattore medio ISPRA dell'elettricità consumata in Italia nel 2024 e 2025: circa 82.000-85.000 tonnellate l'anno nel caso centrale, su circa 56 milioni di tonnellate emesse per l'elettricità italiana nel 2024.
 [^c8-rassegna]: Langer e coautori, «Does the purchase of voluntary renewable energy certificates lead to emission reductions?», Journal of Cleaner Production, vol. 478 (rassegna di otto studi modellistici).
-[^c8-gruppi]: Calcolo del libro (capitolo 6) dai litri di gasolio dichiarati negli studi preliminari dei progetti MIL03 e MIL04 di Microsoft e ML9 di Equinix, con la densità massima del gasolio fissata dalla direttiva 98/70/CE e il fattore di emissione nazionale: al più circa 100-315 tonnellate l'anno.
+[^c8-gruppi]: Calcolo dai litri di gasolio dichiarati negli studi preliminari dei progetti MIL03 e MIL04 di Microsoft e ML9 di Equinix, con la densità massima del gasolio fissata dalla direttiva 98/70/CE e il fattore di emissione nazionale: al più circa 100-315 tonnellate l'anno.
