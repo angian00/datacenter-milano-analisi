@@ -4,7 +4,7 @@
 
 Che cosa si misura; come le tecnologie di raffreddamento scambiano elettricità con acqua; quanta acqua usa un impianto, rispetto a quale denominatore lombardo e milanese; quali regole valgono per derivazioni, falda e scarichi; che cosa si può fare con il calore di scarto; come si confrontano le posizioni.
 
-In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo d'acqua di un data center e di quanto può variare, non **quanto consuma** un impianto lombardo.[^c4-letture] Nelle fonti lette tre progetti lombardi dichiarano un fabbisogno idrico (§4.4) ⟦DA CONFERMARE: A031⟧ e i dati dei singoli centri comunicati all'Unione europea non sono pubblici [D, F008]. Il capitolo ragiona quindi per scenari su moduli ipotetici (§4.9).
+In sintesi: le fonti lette permettono di dire **da che cosa dipende** il consumo d'acqua di un data center e di quanto può variare, non **quanto consuma** un impianto lombardo.[^c4-letture] Nelle fonti lette tre progetti lombardi dichiarano un fabbisogno idrico (§4.4) e i dati dei singoli centri comunicati all'Unione europea non sono pubblici [D, F008]. Il capitolo ragiona quindi per scenari su moduli ipotetici (§4.9).
 
 ## 4.2 Che cosa si misura
 
@@ -64,7 +64,7 @@ Altri riferimenti: stime per clima e tecnologia in 15 zone climatiche statuniten
 
 **Un sito milanese.** L'unico dato misurato in clima padano tra le fonti lette è una dichiarazione del gestore: nel 2025 il data center MILESG1 di Microsoft, a Milano, ha consumato 62,1 GWh, di cui 53,0 GWh per le apparecchiature IT, e ha ricevuto 4.840 m³ d'acqua, tutta potabile [D, F256].[^c4-milesg1] Ne risultano un PUE di 1,17 e un WUE di 0,09 litri d'acqua in ingresso per kWh IT [S, C4-MILESG1-PUE-WUE]: meno dei valori minimi delle classi ibrida ed evaporativa della tabella, che però misurano il consumo e non l'ingresso. La tecnologia di raffreddamento non è dichiarata.
 
-Per la Lombardia tre progetti, tutti di Microsoft, dichiarano un fabbisogno nei documenti presentati al Ministero ⟦DA CONFERMARE: A031⟧. Raffreddano l'aria con acqua che in parte evapora, prelevata soprattutto da pozzi:
+Per la Lombardia tre progetti, tutti di Microsoft, dichiarano un fabbisogno nei documenti presentati al Ministero. Raffreddano l'aria con acqua che in parte evapora, prelevata soprattutto da pozzi:
 
 | Progetto | Raffreddamento | Acqua per il raffreddamento (m³/anno) | Altri usi (m³/anno) | Fonte |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 ## 4.9 Scenari sull'acqua diretta [S]
 
-**Impostazione.** Lo scenario calcola il consumo d'acqua diretto in sito di due moduli **ipotetici** di 10 e 100 MW di potenza IT, non di progetti reali ⟦DA CONFERMARE: A031⟧.
+**Impostazione.** Lo scenario calcola il consumo d'acqua diretto in sito di due moduli **ipotetici** di 10 e 100 MW di potenza IT, non di progetti reali.
 
 > consumo diretto (m³/anno) = potenza IT (MW) × 8.760 h × utilizzo × WUE (L/kWh IT)
 
@@ -170,7 +170,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 
 ![Figura 4.4. Portata media annua del prelievo stimato per un modulo ipotetico da 100 MW IT, in litri al secondo [S], rispetto alla soglia di grande derivazione di 100 l/s [D]. Barra: utilizzo 50%; cerchio: estremo di calcolo. Fonti F129, F019, F121.](../grafici/cap4_portata.png)
 
-⟦DA CONFERMARE: A030⟧ ⟦DA CONFERMARE: A031⟧[^c4-fig44]
+⟦DA CONFERMARE: A030⟧[^c4-fig44]
 
 **Acqua indiretta: sospesa.** Lo scenario indiretto richiede un EWIF per il mix elettrico italiano, assente nelle fonti lette ⟦DA CONFERMARE: A035⟧; i valori statunitensi di F117 non hanno base italiana. Le tabelle non sono quindi il consumo idrico complessivo.
 

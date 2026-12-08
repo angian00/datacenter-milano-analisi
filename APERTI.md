@@ -302,17 +302,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
 - Avanzamento (2026-12-08): primo dato misurato in clima padano: sito Microsoft MILESG1 a Milano, 2025, PUE 1,17 e WUE 0,09 L/kWh IT sull'acqua in ingresso [S, C4-MILESG1-PUE-WUE; F256], tecnologia di raffreddamento non dichiarata. Aggiunto al cap. 4 §4.4. Mancano coppie PUE-WUE per tecnologia.
 
-### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
-- Capitoli: 4, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
-- Assunzione provvisoria: fabbisogno per progetto "non verificato".
-- Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
-- Avanzamento (2026-12-08): tentativo 2. Trovato sul portale ministeriale delle valutazioni ambientali il primo fabbisogno dichiarato: Microsoft, Bornasco (MIL05, MIL06), 46.083,8 m³/anno di falda da 5 pozzi (1,46 l/s medi; picco 22,5 l/s; concessione richiesta 2 l/s), raffreddamento ad aria con assistenza evaporativa giugno-settembre, scarico nel Cavo Marocco (F258). Testo aggiornato in cap. 4, 10, 11, 12. Documenti scaricati ma non schedati (limite di 10 fonti): SPA MIL04 Peschiera Borromeo (va.mite.gov.it/File/Documento/852315), SPA MIL03 vol. 2 (787969), SIA Amazon Rho/Pero (1170410), documento 1165807: da leggere nella prossima esecuzione.
-- Avanzamento (2026-12-08, quinta esecuzione): tentativo 3. Fabbisogni dichiarati anche per MIL04 Peschiera Borromeo (43.506 m3/anno per la climatizzazione da pozzi, F259) e MIL03 Settimo Milanese (14.720, F142); ML9 di Equinix solo primo riempimento e reintegri, senza volume (F260); il SIA Amazon Rho/Pero (allegato 2) non riporta volumi. Tabella dei fabbisogni nel cap. 4 §4.4; capp. 10, 11, 12 aggiornati.
-
 ### A032 · Denominatore idrico di Lombardia e Milano
 - Capitoli: 4, 11
 - Tipo: non bloccante
@@ -367,6 +356,18 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (2026-12-08): tentativo 2 di 3. Trovata la dichiarazione EED 2025 di Microsoft per il sito MILESG1 a Milano (F256; comune verificato con F257): 62,1 GWh, 99,7% da PPA, garanzie d'origine 0; nessuna emissione Scope 2. Aggiunta al cap. 6 §6.4. Ricerche su Aruba ed Equinix senza dati per l'Italia (Equinix solo per regione EMEA). Mancano: Scope 2 in tCO2 di operatori in Lombardia; studi sulle garanzie d'origine italiane.
 
 ## Risolti
+
+### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: documenti pubblici di valutazione o autorizzazione con prelievo, consumo, fonte dell'acqua e scarico per singolo progetto. Un allegato regionale individuato non era raggiungibile (403 del proxy, non aggirato).
+- Assunzione provvisoria: fabbisogno per progetto "non verificato".
+- Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
+- Avanzamento (2026-12-08): tentativo 2. Trovato sul portale ministeriale delle valutazioni ambientali il primo fabbisogno dichiarato: Microsoft, Bornasco (MIL05, MIL06), 46.083,8 m³/anno di falda da 5 pozzi (1,46 l/s medi; picco 22,5 l/s; concessione richiesta 2 l/s), raffreddamento ad aria con assistenza evaporativa giugno-settembre, scarico nel Cavo Marocco (F258). Testo aggiornato in cap. 4, 10, 11, 12. Documenti scaricati ma non schedati (limite di 10 fonti): SPA MIL04 Peschiera Borromeo (va.mite.gov.it/File/Documento/852315), SPA MIL03 vol. 2 (787969), SIA Amazon Rho/Pero (1170410), documento 1165807: da leggere nella prossima esecuzione.
+- Avanzamento (2026-12-08, quinta esecuzione): tentativo 3. Fabbisogni dichiarati anche per MIL04 Peschiera Borromeo (43.506 m3/anno per la climatizzazione da pozzi, F259) e MIL03 Settimo Milanese (14.720, F142); ML9 di Equinix solo primo riempimento e reintegri, senza volume (F260); il SIA Amazon Rho/Pero (allegato 2) non riporta volumi. Tabella dei fabbisogni nel cap. 4 §4.4; capp. 10, 11, 12 aggiornati.
+- Esito (2026-12-08): dopo tre tentativi, fabbisogni dichiarati trovati per tre progetti Microsoft (Bornasco F258, MIL04 F259, MIL03 F142) e assenza di volumi per ML9 (F260). Per gli altri progetti il testo dice «non trovato nelle fonti lette». Marcatori tolti in cap. 4, 10, 11, 12.
 
 ### A061 · Posizione del Comune di Milano sui data center
 - Capitoli: 9, 10
