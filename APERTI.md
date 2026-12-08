@@ -316,11 +316,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 4, 8
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
 - Assunzione provvisoria: descrivere solo competenze e soglie di F121.
 - Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
 - Avanzamento (2026-12-08): tentativo 2 di 3. Letti nel D.lgs. 152/2006 vigente (F255) art. 104 (divieto di scarico in falda, deroga per gli impianti di scambio termico, senza temperatura) e nota 1 della tabella 3 dell'allegato 5 (limiti termici per corsi d'acqua, laghi, canali, mare); testo aggiunto al cap. 4 §4.6. Mancano: delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026, eventuale limite termico per la restituzione in falda.
+- Esito (2026-12-08, quinta esecuzione): tentativo 3. Trovata la D.G.R. X/6203 dell'08/02/2017 (indagini preventive per lo scarico in falda delle acque di scambio termico: solo prima falda, differenza massima di temperatura) tramite una rassegna (F262); testo e valore non letti (BURL non trovato in copia leggibile; documenti della Città metropolitana non raggiungibili). Aggiunto al cap. 4 §4.6. Richiesta all'utente: fornire in fonti/forniti/ il testo della D.G.R. X/6203/2017 (con allegato) e, se esiste, la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006 e i criteri idrici della L.R. 11/2026.
 
 ### A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano
 - Capitoli: 4, 11
