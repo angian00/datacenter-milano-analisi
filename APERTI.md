@@ -266,17 +266,19 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
 - Risposta:
 - Avanzamento (2026-12-08): divergenza sui trasformatori chiusa con la circolare 2/E [F238] (esclusi per centrali e stazioni elettriche; cap. 7 aggiornato). Denominatori: il report ISTAT «Conti economici territoriali 2022-2024» (22/12/2025) dà solo variazioni e valori per abitante, non i livelli; da cercare nella banca dati IstatData (PIL, investimenti fissi lordi e occupati per regione e provincia) e nei bilanci comunali (BDAP). Tentativo 1 di 3.
+- Avanzamento (2026-12-08, tentativo 2 di 3): PIL lombardo 2024, 505.153 mln EUR [F247], usato nel cap. 7 §7.2 come ordine di grandezza [S, C7-25mld-su-PIL-lombardo]. Mancano ancora: numero di occupati di Lombardia e Città metropolitana (in livelli), investimenti fissi lordi, bilanci comunali. Da provare: banca dati IstatData (forze di lavoro per provincia) e OpenBDAP o OpenCivitas per i bilanci di Rho, Opera, Zibido, Lacchiarella.
 
 ### A056 · Superfici per sito e per MW, e suolo di origine (lunga latenza)
 - Capitoli: 5
 - Tipo: non bloccante
 - Chi: agente
-- Stato: agente
+- Stato: umano
 - Serve: per i progetti della rassegna, superficie di lotto, coperta e impermeabilizzata, MW IT o di prelievo, uso precedente dell'area (agricolo o dismesso), da studi ambientali, VIA o atti comunali.
 - Assunzione provvisoria: nessun valore medio di superficie per MW; solo casi singoli con definizioni.
 - Note: C5.2: casi parziali da stampa o fonti di parte (F188-F191); fascicoli VIA MASE 8791, 10977, 11503, 11715 in `client_error`. Nessuna superficie per MW utilizzabile.
 - Note (C5.4): il dato IDA dell'80% di superfici su aree urbanizzate o dismesse [F194] non ha campione né denominatore. F191 (stampa) collega il procedimento MASE 11503 al campus Apto di Lacchiarella, distinto da K2: indizio sulla relazione P001-P002 della rassegna, da confermare sul fascicolo. Il rapporto di F182 (circa 1.930 m² di lotto per MWe) resta caso singolo, fuori dalla sintesi.
 - Risposta:
+- Esito (2026-12-08): le superfici per sito stanno negli studi ambientali dei fascicoli VIA, che da qui non si aprono (schede MASE 8791, 10977, 11503 e 11715 in errore; solo singoli documenti raggiungibili come va.mite.gov.it/File/Documento/<numero>, F045). Richiesta all'utente: dal portale https://va.mite.gov.it apri le schede dei procedimenti 8791 (Bornasco), 10977 (Segrate), 11503 (Lacchiarella, Apto secondo F191) e 11715 (Rozzano) e salva in fonti/forniti/ lo studio preliminare ambientale o la relazione di progetto (superficie del lotto, coperta e impermeabilizzata; MW; uso precedente dell'area). Resta l'assunzione provvisoria: nessun valore medio per MW, solo casi singoli.
 
 ### A057 · Stato della variante STTM 3 e delle regole sulla localizzazione
 - Capitoli: 5

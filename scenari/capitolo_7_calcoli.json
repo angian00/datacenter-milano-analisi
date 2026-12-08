@@ -348,6 +348,21 @@
         ],
         "unita": "MW IT (scenario tendenziale e full potential)"
       }
+    },
+    {
+      "id": "C7-25mld-su-PIL-lombardo",
+      "descrizione": "Ordine di grandezza: 25 mld EUR di investimenti dichiarati rispetto al PIL lombardo di un anno",
+      "formula": "q [%] = 100 * 25 / 505,153",
+      "fonti": [
+        "F025",
+        "F156",
+        "F247"
+      ],
+      "avvertenze": "Limite superiore: gli investimenti sono distribuiti su più anni e non tutti in Lombardia; investimenti e PIL sono entrambi flussi annui a prezzi correnti solo se la spesa cade in un anno.",
+      "risultati": {
+        "valore": 4.9,
+        "unita": "% del PIL lombardo 2024"
+      }
     }
   ]
 }
