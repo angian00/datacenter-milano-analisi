@@ -90,7 +90,7 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Non si sa.* Le cause della concentrazione milanese ⟦DA CONFERMARE: A021⟧; per il Cederna proponente, potenza, atti e posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧.
 
 **Sovranità** (cap. 2 §2.8).
-- *Dato.* Il diritto europeo vieta i requisiti nazionali di localizzazione dei dati non personali, salvo pubblica sicurezza [D, F081]; il CLOUD Act obbliga i fornitori soggetti alla giurisdizione statunitense a consegnare i dati ovunque si trovino [D, F093]; la Strategia Cloud Italia indica soluzioni localizzate in Italia per i dati strategici della pubblica amministrazione, come criterio e non come obbligo [D, F082] ⟦DA CONFERMARE: A020⟧.
+- *Dato.* Il diritto europeo vieta i requisiti nazionali di localizzazione dei dati non personali, salvo pubblica sicurezza [D, F081]; il CLOUD Act obbliga i fornitori soggetti alla giurisdizione statunitense a consegnare i dati ovunque si trovino [D, F093]; la Strategia Cloud Italia indica soluzioni localizzate in Italia per i dati strategici della pubblica amministrazione, come criterio e non come obbligo [D, F082]; il regolamento vincolante dell'Agenzia per la cybersicurezza nazionale chiede che i dati della pubblica amministrazione stiano su infrastrutture nell'Unione europea, non in Italia [D, F235].
 - *Stima.* Con le prove disponibili la sovranità non spiega la scala delle richieste di connessione [S] ⟦DA CONFERMARE: A022⟧.
 - *Non si sa.* La capacità richiesta dai dati della pubblica amministrazione.
 

@@ -198,14 +198,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: citare F074 come dato riportato da terzi; presentare le cifre F079 come [O] di BCG.
 - Esito parziale (2026-12-08, interattivo): (1) tabella Eurostat sul cloud letta via API [F231]: 2025 Italia 75,6%, UE 52,74% (imprese con almeno 10 addetti), uguale a F074; valori IA coincidenti con F075/F084. (2) Rapporto BCG completo letto [F232]: cifre confermate; i 4 TWh sono attribuiti a uno studio UniPD-WWF; 116 EUR/MWh confermato; il «vantaggio» è di tempi, non di costo (errore della scheda del comunicato); BCG cita l'Osservatorio come input. Riporta anche che i 7,1 mld 2023-2025 dell'Osservatorio sono il 68% dei 10,5 mld «inizialmente pianificati» (vedi A046). Note dei capitoli 2, 11 e 12 aggiornate, marcatori BCG tolti. Resta: nota metodologica e proiezioni al 2030 dell'Osservatorio del Politecnico, non trovate pubblicamente (probabile registrazione su osservatori.net). Serve all'umano: se ha accesso, salvare il rapporto 2026 dell'Osservatorio in fonti/forniti/.
 
-### A020 · Testi su sovranità e localizzazione dei dati
-- Capitoli: 2, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano)
-- Stato: agente
-- Serve: testo della proposta COM(2026) 502 (F083, letta solo la pagina di sintesi), regolamento ACN sul cloud della PA (pagina AgID non leggibile, non aggirata), GDPR capo V, data della Strategia Cloud Italia (F082).
-- Assunzione provvisoria: non attribuire contenuti ai testi non letti; F081 vale solo per i dati non personali.
-
 ### A021 · Fattori di localizzazione a Milano e in Italia
 - Capitoli: 2, 9
 - Tipo: non bloccante
@@ -360,6 +352,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A020 · Testi su sovranità e localizzazione dei dati
+- Capitoli: 2, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano)
+- Stato: risolto
+- Serve: testo della proposta COM(2026) 502 (F083, letta solo la pagina di sintesi), regolamento ACN sul cloud della PA (pagina AgID non leggibile, non aggirata), GDPR capo V, data della Strategia Cloud Italia (F082).
+- Assunzione provvisoria: non attribuire contenuti ai testi non letti; F081 vale solo per i dati non personali.
+- Esito (2026-12-08): proposta CADA verificata sul PDF integrale [F094] (artt. 10 e 13 par. 5, considerando 64; «only partially» è nella scheda finanziaria §1.5.3, non nella valutazione d'impatto: testo corretto); capo V del GDPR letto per intero [F092]; data della Strategia Cloud Italia, 7 settembre 2021, dalla pagina del Dipartimento [F082]; regolamento ACN letto [F235]: dati della PA su infrastrutture nell'UE, non in Italia, per tutte le classi. Capitoli 2, 8 e 12 aggiornati. Restano non letti la valutazione d'impatto, gli allegati II-III della CADA e lo stato dell'iter (in nota).
 
 ### A013 · Coordinate della documentazione pubblica sul caso Cederna
 - Capitoli: 10

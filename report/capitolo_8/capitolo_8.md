@@ -79,7 +79,7 @@ Tre iniziative sono in corso; nessuna risulta in vigore dalle schede.
 
 **Standard minimi di prestazione (in preparazione).** Non sono ancora proposti. La consultazione pubblica è aperta fino al 14 dicembre 2026 e la proposta legislativa è prevista nel secondo trimestre 2027 [D, F095, F004]. Nessun valore è noto.
 
-**Cloud and AI Development Act (proposta).** La proposta COM(2026) 502 prevede almeno una «zona di accelerazione» per i data center in ogni Stato membro e un'autorizzazione entro 12 mesi all'interno delle zone [D, F094]. Triplicare la capacità europea dei data center e rilasciare permessi in meno di 18 mesi sono obiettivi politici della relazione, non norme; la stessa proposta indica due orizzonti diversi per la triplicazione [D, F094] ⟦DA CONFERMARE: A020⟧.[^c8-cada-letto]
+**Cloud and AI Development Act (proposta).** La proposta COM(2026) 502 prevede almeno una «zona di accelerazione» per i data center in ogni Stato membro e un'autorizzazione entro 12 mesi all'interno delle zone [D, F094]. Triplicare la capacità europea dei data center e rilasciare permessi in meno di 18 mesi sono obiettivi politici della relazione, non norme; la stessa proposta indica due orizzonti diversi per la triplicazione, «nei prossimi cinque-sette anni» nella relazione ed entro il 2030 nella scheda finanziaria [D, F094].[^c8-cada-letto]
 
 ## 8.5 Il procedimento unico nazionale e le valutazioni ambientali
 
@@ -157,7 +157,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 
 ## 8.10 Che cosa non è stato possibile verificare
 
-- **Testi ufficiali.** modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; eventuali provvedimenti dell'ARERA attuativi dell'art. 7 del DL 21/2026 (non letti); parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
+- **Testi ufficiali.** modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; eventuali provvedimenti dell'ARERA attuativi dell'art. 7 del DL 21/2026 (non letti); stato dell'iter della proposta CADA (non verificato).
 - **Documenti citati e non letti.** Nota MASE 155457 del 21 luglio 2026 sulle opere di rete [F014]; risposta MASE del 20 dicembre 2023 sul calcolo dei gruppi di riserva [F099]; DGR XII/6332 sullo sportello regionale [F103].
 - **Applicazione.** Durate effettive dei procedimenti unici; numero di gestori italiani che hanno comunicato i dati; esito del controllo sul rating europeo.
 - **Letture indirette**: F054, F071, F102, F103 (fonti secondarie); F016, F017, F021, F022, F052, F104 (stampa).
@@ -185,7 +185,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-dl131-soggetti]: Sui soggetti obbligati le fonti divergono: «titolari e gestori» nella direttiva e nella FAQ [F097, F109], solo «gestori» nella parte letta del decreto [F111].
 [^c8-scad-direttiva]: La data è da verificare sul testo della direttiva.
 [^c8-rating-esito]: Data di trasmissione ed esito del controllo non sono verificati: per questo lo schema è trattato come proposta.
-[^c8-cada-letto]: La numerazione degli articoli e lo stato dell'iter non sono verificati, e una parte del testo non è stata letta (A020).
+[^c8-cada-letto]: Testo della proposta letto nel documento del Consiglio 10104/26 del 4 giugno 2026 [F094]: artt. 10 e 13, par. 5, verificati; gli obiettivi di triplicazione e dei 18 mesi sono nella relazione e nella scheda finanziaria, non negli articoli. Lo stato dell'iter legislativo non è verificato. Traduzioni nostre.
 [^c8-comma8]: Estrazione frammentaria: il contenuto del comma 8 è da riscontrare sul testo.
 [^c8-dl21-rete]: Nel testo coordinato con la legge di conversione i due temi corrispondono all'art. 7 (connessione degli impianti a fonti rinnovabili e di accumulo) e all'art. 8 (procedimento unico per i centri dati) [F055]; l'art. 7 è descritto più avanti, nel paragrafo sugli atti in vigore sulla rete.
 [^c8-art8-gu]: Nel testo coordinato l'articolo ha la rubrica «Procedimento unico per il rilascio delle autorizzazioni ai progetti di centri dati» [F055]; la legge regionale lo richiama come «articolo 8 del decreto-legge 21/2026 convertito dalla legge 49/2026» (art. 5, c. 5) [F224].
