@@ -212,7 +212,7 @@ Sui progetti della rassegna si confrontano due letture opposte. Le presentiamo n
 
 ## 10.10 Dove controllare
 
-Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna diciamo se l'abbiamo verificata leggendo la pagina ⟦DA CONFERMARE: A013⟧.
+Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna diciamo se l'abbiamo verificata leggendo la pagina.
 
 - **Ministero dell'Ambiente, portale delle valutazioni ambientali** (va.mite.gov.it). Ha una scheda per ogni procedimento di VIA statale; i numeri dei procedimenti di Segrate, Lacchiarella, Rozzano e Bornasco sono 10977, 11503, 11715 e 8791 [F026-F029]. *Non verificato come modalità di consultazione*;[^c10-portale-mase] si sono letti invece singoli documenti allegati, raggiungibili come file (Rho e Pero [F045], MIL03 [F142, F182], ML9 [F153]).
 - **Regione Lombardia, procedimento unico centri dati** [F013, F043] e pagina sui procedimenti autorizzatori dei data center [F204]. *Verificato:* pagine lette, aggiornate al 24 novembre e al 2 settembre 2026; spiegano competenze e norme, ma non elencano i progetti.

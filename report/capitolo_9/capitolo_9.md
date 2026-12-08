@@ -111,7 +111,7 @@ Altre lacune: nessun atto del Comune di Milano ⟦DA CONFERMARE: A061⟧ né di 
 
 **Posizioni** [O]. Il presidente del Municipio 5 esprime preoccupazione per la collocazione tra le case e giudica il tema prematuro («siamo ancora alla trattativa») [F030]; il capogruppo del PD in Consiglio regionale definisce l'ipotesi una «follia» [F030]; la redazione de Il Sud Milano sostiene che impianti di questo tipo non debbano sorgere vicino alle case [F031]; secondo l'articolo del 10 novembre sono contrari anche il Municipio 5 e comitati di quartiere [F208].[^c9-f208-nomi]
 
-**Che cosa non si sa.** Proponente, potenza,[^c9-cederna-potenza] investimento, atti amministrativi, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧. Il paragone con i 60 MW di Opera e la definizione di progetto «di media grandezza» sono della redazione, senza una potenza [O, F031]. Secondo la stampa l'iter richiederebbe un parere di Terna sulla connessione [D via stampa, F030].[^c9-terna-p006] Dove consultare eventuali atti pubblici è indicato nel capitolo 10 ⟦DA CONFERMARE: A013⟧.
+**Che cosa non si sa.** Proponente, potenza,[^c9-cederna-potenza] investimento, atti amministrativi, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧. Il paragone con i 60 MW di Opera e la definizione di progetto «di media grandezza» sono della redazione, senza una potenza [O, F031]. Secondo la stampa l'iter richiederebbe un parere di Terna sulla connessione [D via stampa, F030].[^c9-terna-p006] Dove consultare eventuali atti pubblici è indicato nel capitolo 10 (§10.10).
 
 ## 9.9 In breve
 

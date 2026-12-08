@@ -87,7 +87,7 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Stima.* La rassegna conta 33 righe, 27 lombarde, una in costruzione [S, C10-stato-regione]; due righe su 33 hanno una potenza IT e nessuna la potenza in prelievo [S, C10-completezza]; 24 righe lombarde su 27 stanno nelle province di Milano, Lodi e Pavia [S, C10-province]. Tra richieste dell'area di Milano e potenza IT installata c'è un rapporto di circa 31 a 1 [S, C9-richieste-su-installato-Milano]: grandezze diverse, non un fattore di crescita.
 - *Dato via stampa.* Per il Cederna, area di circa 30.000 m² nel Municipio 5, la stampa riferisce una trattativa con un fondo straniero non nominato, senza istanze presentate [D via stampa, F031, F030, F208].
 - *Opinione.* Il presidente del Municipio 5 esprime preoccupazione per la collocazione tra le case [O via stampa, F030] e secondo un articolo successivo sono contrari anche il Municipio 5 e comitati di quartiere [O via stampa, F208].
-- *Non si sa.* Le cause della concentrazione milanese ⟦DA CONFERMARE: A021⟧; per il Cederna proponente, potenza, atti e posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧ ⟦DA CONFERMARE: A013⟧.
+- *Non si sa.* Le cause della concentrazione milanese ⟦DA CONFERMARE: A021⟧; per il Cederna proponente, potenza, atti e posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧.
 
 **Sovranità** (cap. 2 §2.8).
 - *Dato.* Il diritto europeo vieta i requisiti nazionali di localizzazione dei dati non personali, salvo pubblica sicurezza [D, F081]; il CLOUD Act obbliga i fornitori soggetti alla giurisdizione statunitense a consegnare i dati ovunque si trovino [D, F093]; la Strategia Cloud Italia indica soluzioni localizzate in Italia per i dati strategici della pubblica amministrazione, come criterio e non come obbligo [D, F082] ⟦DA CONFERMARE: A020⟧.
@@ -170,7 +170,7 @@ L'ordine è un giudizio nostro [S], con questo criterio: al punto 1 la lacuna da
 6. **Suolo di origine e superfici da atti** ⟦DA CONFERMARE: A056⟧, che il capitolo 5 (§5.8) indica come la lacuna che pesa di più sul suolo.
 7. **Contenuto locale della spesa e addetti per sito** ⟦DA CONFERMARE: A051⟧ ⟦DA CONFERMARE: A047⟧, che il capitolo 7 (§7.10) indica come la lacuna che pesa di più sugli investimenti.
 8. **Testi ufficiali e applicazione delle regole**: legge regionale e modifiche ⟦DA CONFERMARE: A005⟧, durate effettive dei procedimenti, ore autorizzate dei gruppi elettrogeni ⟦DA CONFERMARE: A039⟧.
-9. **Milano e il Cederna**: fattori di localizzazione misurati ⟦DA CONFERMARE: A021⟧, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧, eventuali atti sul Cederna ⟦DA CONFERMARE: A013⟧.
+9. **Milano e il Cederna**: fattori di localizzazione misurati ⟦DA CONFERMARE: A021⟧, posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧, eventuali atti sul Cederna (canali di consultazione nel cap. 10 §10.10).
 
 Alcune lacune si colmerebbero con documenti pubblici non ancora letti; altre richiedono dati che, per quanto risulta, non sono pubblicati (cap. 3 §3.9).
 

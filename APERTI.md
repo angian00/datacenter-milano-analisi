@@ -126,22 +126,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Chiusura (C10.4, 2026-12-05): dataset a 33 righe e capitolo 10 controllati e rivisti. La completezza non è garantita: criterio, data e lacune sono dichiarati in §10.1 e §10.10. Marcatori A012 tolti dai capitoli 9 e 10; i dati mancanti restano scritti come «non verificato».
 
 
-### A013 · Coordinate della documentazione pubblica sul caso Cederna
-- Capitoli: 10
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
-- Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico (vale per tutta la rassegna dei progetti, non solo per Cederna).
-- Assunzione provvisoria: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
-
-- Avanzamento (R1), coordinate:
-  - Regione Lombardia, procedimenti per data center e valutazione ambientale (pagina letta il 2026-12-03; rimanda a legge, DGR e guide, non elenca progetti): https://www.regione.lombardia.it/ambiente-e-territorio/red-procedimenti-autorizzatori-progetti-data-center
-  - Regione Lombardia, procedimento unico centri dati (F013).
-  - MASE, portale Valutazioni ambientali, https://va.mite.gov.it : una scheda per procedimento (F026-F029); non leggibile con WebFetch, "non verificato" come modalità di consultazione.
-
-- Avanzamento (R3): Regione Lombardia, pagina di presentazione del procedimento unico, con competenza regionale per 50-300 MWt (F043); decreti di nomina dei commissari su presidenza.governo.it, sezione Amministrazione trasparente (F044); documenti MASE raggiungibili come singolo file `va.mite.gov.it/File/Documento/<numero>` (F045) anche quando la scheda del procedimento non si legge; comunicati comunali (F047).
-
 ### A005 · Modifiche regionali del 30/11/2026 sul BURL
 - Capitoli: 3, 8, 9
 - Tipo: non bloccante
@@ -184,7 +168,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 9
 - Tipo: non bloccante
 - Chi: agente (se non pubblici: umano)
-- Stato: agente
+- Stato: umano
 - Serve: comunicati, osservazioni e petizioni dalle fonti dirette, non solo dalla stampa.
 - Perché: nel pilota le posizioni dei proponenti hanno fonti dirette, quelle dei comitati vengono da articoli: squilibrio da correggere.
 - Assunzione provvisoria: attribuire come [O] con la testata come fonte e dichiararlo.
@@ -192,6 +176,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C8.2): documenti diretti di Legambiente Lombardia (F113) e ANCI Lombardia (F114); comitati e Cgil ancora solo via stampa.
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 - Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
+- Esito (2026-12-08): terzo tentativo (ricerca su Rete Stop Data Center, CasaleRespira, moratoria): solo articoli di stampa (Domani, Il Giorno, Avvenire, L'Espresso), nessun sito o comunicato proprio dei comitati. Probabilmente i documenti stanno su pagine social o canali non leggibili da qui. Richiesta all'utente: se li trovi (sito o pagina della Rete Stop Data Center, di CasaleRespira, della rete del Pavese; testo della richiesta di moratoria inviata alle istituzioni), salva PDF o testo in fonti/forniti/. Fino ad allora vale l'assunzione provvisoria: posizioni [O via stampa], con la testata come fonte.
 
 ### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
 - Capitoli: 1
@@ -375,6 +360,23 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A013 · Coordinate della documentazione pubblica sul caso Cederna
+- Capitoli: 10
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
+- Perché: l'utente non può presentare istanze come portatore di interesse; deve poter consultare comunque ciò che è pubblico (vale per tutta la rassegna dei progetti, non solo per Cederna).
+- Assunzione provvisoria: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
+
+- Avanzamento (R1), coordinate:
+  - Regione Lombardia, procedimenti per data center e valutazione ambientale (pagina letta il 2026-12-03; rimanda a legge, DGR e guide, non elenca progetti): https://www.regione.lombardia.it/ambiente-e-territorio/red-procedimenti-autorizzatori-progetti-data-center
+  - Regione Lombardia, procedimento unico centri dati (F013).
+  - MASE, portale Valutazioni ambientali, https://va.mite.gov.it : una scheda per procedimento (F026-F029); non leggibile con WebFetch, "non verificato" come modalità di consultazione.
+
+- Avanzamento (R3): Regione Lombardia, pagina di presentazione del procedimento unico, con competenza regionale per 50-300 MWt (F043); decreti di nomina dei commissari su presidenza.governo.it, sezione Amministrazione trasparente (F044); documenti MASE raggiungibili come singolo file `va.mite.gov.it/File/Documento/<numero>` (F045) anche quando la scheda del procedimento non si legge; comunicati comunali (F047).
+- Esito (2026-12-08): l'elenco richiesto è nel capitolo 10 §10.10, con indirizzo e stato (verificato o non verificato) per ogni canale: portale VA del MASE (schede non leggibili, documenti singoli sì), pagine regionali (F013, F043, F204), Amministrazione trasparente della Presidenza del Consiglio (F044) e comunicati CdM (F225-F229), comunicati MIMIT, siti comunali verificati (Zibido, Rho, Brescia). L'albo pretorio del Comune di Milano resta da verificare sotto A061. Marcatori rimossi dai capitoli 9, 10 e 12.
 
 ### A010 · Flessibilità e atti ARERA/MASE
 - Capitoli: 3, 8
