@@ -355,16 +355,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: valori come da schede; limiti dichiarati in `report/capitolo_4/controllo_cifre.md`.
 - Tentativi: 1 di 3 (C4.4: WebFetch su arxiv.org per F117, F128, F129 respinto dal sistema di permessi, non aggirato).
 
-### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
-- Capitoli: 6, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
-- Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
-- Nota (C6.3): serve anche il criterio con cui l'inventario lombardo attribuisce le emissioni dell'elettricità.
-- Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
-
 ### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
 - Capitoli: 6, 10
 - Tipo: non bloccante
@@ -404,6 +394,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico)
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
+- Assunzione provvisoria: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
+- Nota (C6.3): serve anche il criterio con cui l'inventario lombardo attribuisce le emissioni dell'elettricità.
+- Avanzamento (C6.2): Lombardia 2023, 60,5 Mt CO2eq senza LULUCF (F145, report PREAC; INEMAR non letto); Italia 2024 solo arrotondato (F146). Manca il valore esatto nazionale (NID 2026). Tentativo 1 di 3.
+- Esito (2026-12-08): totale italiano 2024 dal NID 2026 ISPRA, 363.490 kt CO2eq escluso LULUCF (F252); criterio lombardo dalla tabella 1 del report PREAC (F145): elettricità attribuita ai consumi come emissioni indirette (14,4 Mt su 60,5 nel 2023), industria solo non-ETS. Non indicati il fattore per l'elettricità e il trattamento delle centrali ETS (in nota). Quote sul totale italiano ricalcolate (C6-quote: base 0,023%, massimo 0,10%). Marcatori tolti in cap. 6, 11, 12.
 
 ### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
 - Capitoli: 6

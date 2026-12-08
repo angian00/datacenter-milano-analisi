@@ -313,9 +313,10 @@
       "fonti": [
         "F135",
         "F145",
-        "F146"
+        "F146",
+        "F252"
       ],
-      "avvertenze": "Elettricita' Italia 2024 (CO2 su CO2, perimetri diversi per l'import); Lombardia 2023 (CO2 su CO2eq, anni diversi); Italia 2024 (limite superiore, denominatore approssimato).",
+      "avvertenze": "Elettricita' Italia 2024 (CO2 su CO2, perimetri diversi per l'import); Lombardia 2023 (CO2 su CO2eq, anni diversi; totale lombardo con l'elettricita' come emissioni indirette dei consumi e la sola industria non-ETS, F145); Italia 2024 (CO2 su CO2eq; denominatore esatto NID 2026, 363.490 kt CO2eq escluso LULUCF, con CO2 indiretta, F252; aggiornato il 2026-12-08, A038; il limite superiore precedente su 'poco piu' di 360' Mt, F146, e' sostituito).",
       "risultati": {
         "elettricita_Italia_2024": {
           "min": 0.049,
@@ -337,17 +338,17 @@
           "base_prelievo_da": 0.105,
           "base_prelievo_a": 0.108
         },
-        "gas_serra_Italia_2024_limite_superiore": {
-          "min": 0.008,
-          "min_a": 0.008,
-          "max_da": 0.101,
-          "base_da": 0.023,
-          "base_a": 0.024,
-          "max": 0.105,
-          "base_prelievo_da": 0.018,
+        "unita": "% del denominatore",
+        "gas_serra_Italia_2024_NID2026": {
+          "min_da": 0.0077,
+          "min_a": 0.0079,
+          "base_da": 0.0226,
+          "base_a": 0.0235,
+          "max_da": 0.1001,
+          "max_a": 0.1037,
+          "base_prelievo_da": 0.0174,
           "base_prelievo_a": 0.018
-        },
-        "unita": "% del denominatore"
+        }
       }
     },
     {
