@@ -53,7 +53,7 @@ typst compile --root . libro/libro.typ libro/libro_bozza.pdf
 1. **Correzioni di testo: nei markdown dei capitoli.** Poi si rilancia `costruisci_libro.py`. Così etichette, note, «ibid.» e fonti di fine capitolo restano coerenti. Sintassi da rispettare:
    - etichette: `[D, F091]`, `[D, proiezione della fonte, F003]`, `[D via stampa, F007]`, `[D via fonte secondaria, F102]`, `[O, F009]`, `[O via stampa, F016]`, `[S, C11-griglia]`; combinazioni con il punto e virgola: `[S, C11-griglia; D, F223]`;
    - note: richiamo `[^nome]` nel testo e definizione su una riga a fine capitolo `[^nome]: testo`; niente note dentro le note;
-   - punti aperti: `⟦DA CONFERMARE: A017⟧`;
+   - punti aperti: `⟦DA CONFERMARE: Axxx⟧` (con l'ID della voce di `APERTI.md`);
    - figure: `![Figura N.k. Didascalia, fonti F091](../grafici/capN_nome.png)`.
 2. **Ritocchi finali di impaginazione: nei `.typ`.** Lo stile si cambia in `typst/stile.typ`. Se ritocchi a mano un capitolo in `typst/capitoli/`, quel ritocco va perso alla prossima esecuzione dello script: conviene farlo solo alla fine, quando i testi non cambiano più.
 
