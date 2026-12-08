@@ -8,7 +8,7 @@ Le due attività pianificate («Data center Milano libro A» e «B») sono state
 
 ## Esecuzione in corso
 
-Nessuna
+dal 2026-12-08 (sessione interattiva, seconda esecuzione: voci A021 e seguenti)
 
 (Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
 

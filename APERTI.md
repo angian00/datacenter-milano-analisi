@@ -264,14 +264,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: fonte con le quote di edificio, impianti e apparati IT e con il contenuto locale o importato.
 - Assunzione provvisoria: nessuna stima della quota che resta in Italia.
 
-### A052 · Agevolazioni: applicabilità ai beni dei data center
-- Capitoli: 7
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: testo del DI 7/5/2026 e allegato dei beni [F170]; regime di accise ed energivori per i data center.
-- Assunzione provvisoria: descrivere la misura generale senza affermare che si applichi ai data center.
-
 ### A053 · Denominatori economici del capitolo 7
 - Capitoli: 7
 - Tipo: non bloccante
@@ -348,6 +340,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A052 · Agevolazioni: applicabilità ai beni dei data center
+- Capitoli: 7
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: testo del DI 7/5/2026 e allegato dei beni [F170]; regime di accise ed energivori per i data center.
+- Assunzione provvisoria: descrivere la misura generale senza affermare che si applichi ai data center.
+- Esito (2026-12-08): letti i commi 427-429 della L. 199/2025 [F239] e il gruppo IV dell'Allegato IV [F240]: server GPU, HPC, storage e continuità operativa ammessi se interconnessi e destinati a software o beni dell'elenco; beni prodotti in UE/SEE; tetto di 20 mln EUR di investimento; data center e impianti di raffreddamento non nominati. Cap. 7 riscritto con nota; nel cap. 12 il rinvio è sostituito. Non verificati in nota: uso effettivo da parte degli operatori di colocation, regime energivori e accise.
 
 ### A022 · Sovranità: dati della PA e CLOUD Act
 - Capitoli: 2, 8
