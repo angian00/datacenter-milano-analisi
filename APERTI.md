@@ -327,15 +327,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in falda e in acque superficiali, criteri idrici attuativi della L.R. 11/2026.
 - Assunzione provvisoria: descrivere solo competenze e soglie di F121.
 - Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
+- Avanzamento (2026-12-08): tentativo 2 di 3. Letti nel D.lgs. 152/2006 vigente (F255) art. 104 (divieto di scarico in falda, deroga per gli impianti di scambio termico, senza temperatura) e nota 1 della tabella 3 dell'allegato 5 (limiti termici per corsi d'acqua, laghi, canali, mare); testo aggiunto al cap. 4 §4.6. Mancano: delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026, eventuale limite termico per la restituzione in falda.
 
 ### A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano
 - Capitoli: 4, 11
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
 - Assunzione provvisoria: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
 - Avanzamento (C11.1): nessun EWIF del mix italiano; F222 riguarda il prelievo di impianti termoelettrici, grandezza diversa.
+- Esito (2026-12-08): tentativi 2 e 3 senza esito. Miglietta e coautori, Sustainability 2018 (Italia 2007-2016): usa intervalli globali per fonte (Mekonnen e coautori, m3/TJ) e dà i totali solo in grafico, senza EWIF per kWh. Mekonnen e coautori 2015 (PDF dell'autore, 8 pagine): nessun valore per paese nel testo, solo media globale; i valori per paese sono forse nei materiali supplementari (non trovati). Richiesta all'utente: fornire in fonti/forniti/ uno studio o un dataset con l'EWIF di consumo del mix italiano (per esempio i supplementari di Mekonnen 2015) e la convenzione sull'idroelettrico. Fino ad allora lo scenario sull'acqua indiretta resta sospeso.
 
 ### A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza)
 - Capitoli: 6, 10

@@ -77,7 +77,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Concessioni.** Le acque sotterranee sono pubbliche. In Lombardia la Regione rilascia le grandi derivazioni, la Città metropolitana le piccole per il territorio di Milano; per gli usi diversi da idroelettrico e irriguo la soglia di grande derivazione è 100 l/s; le grandi derivazioni industriali hanno concessioni di durata massima di 15 anni [D, F121].
 
-**Scambio termico con la falda.** Il regolamento regionale 2/2006 disciplina l'uso delle acque sotterranee «per scambio termico» e il recupero energetico con pompe di calore [D, F130]. Prevede la reimmissione in falda delle acque usate per lo scambio termico, con deroghe secondo criteri rinviati a una delibera di Giunta; chiede per le concessioni industriali una relazione sui possibili ricicli e nega la concessione se mancano impianti di riciclo quando la destinazione li consente; stabilisce che le acque restituite non modifichino i «parametri chimico-fisici» del corpo ricettore [D, F130]. Il testo letto non contiene un limite di temperatura per l'acqua restituita ⟦DA CONFERMARE: A033⟧.[^c4-rr2]
+**Scambio termico con la falda.** Il regolamento regionale 2/2006 disciplina l'uso delle acque sotterranee «per scambio termico» e il recupero energetico con pompe di calore [D, F130]. Prevede la reimmissione in falda delle acque usate per lo scambio termico, con deroghe secondo criteri rinviati a una delibera di Giunta; chiede per le concessioni industriali una relazione sui possibili ricicli e nega la concessione se mancano impianti di riciclo quando la destinazione li consente; stabilisce che le acque restituite non modifichino i «parametri chimico-fisici» del corpo ricettore [D, F130]. Il testo letto non contiene un limite di temperatura per l'acqua restituita ⟦DA CONFERMARE: A033⟧.[^c4-rr2] Il Codice dell'ambiente vieta lo scarico diretto nelle acque sotterranee, ma consente all'autorità competente, dopo indagine preventiva, di autorizzare la restituzione nella stessa falda delle acque degli impianti di scambio termico, senza fissare una temperatura [D, F255]. Per le acque superficiali i limiti termici ci sono: in un corso d'acqua la temperatura media a valle dello scarico non può superare di oltre 3 °C quella a monte, e di oltre 1 °C su almeno metà della sezione; nei laghi lo scarico non supera i 30 °C; nei canali artificiali la temperatura media non supera i 35 °C, con l'assenso del gestore [D, F255].
 
 **Deflusso ecologico.** La DGR XII/3768 del 13 gennaio 2025 impone di adeguare entro il 31 dicembre 2026 le derivazioni da acque **superficiali** al rilascio del deflusso ecologico [D, F131].[^c4-deflusso]
 
@@ -113,7 +113,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Versione migliore dell'uso della falda.** Le norme lombarde prevedono l'uso delle acque sotterranee per scambio termico e recupero energetico, con reimmissione, riciclo e restituzione senza alterare i parametri chimico-fisici [D, F130] (§4.6).
 
-**Versione migliore della cautela.** A Milano tutta l'acqua potabile viene dalla falda [D, F118]; nessuna fonte letta fissa un limite di temperatura per l'acqua restituita ⟦DA CONFERMARE: A033⟧ e il deflusso ecologico copre solo i prelievi superficiali [D, F131]. Alcuni comitati chiedono studi di dispersione termica per ogni insediamento [O via stampa, F017].
+**Versione migliore della cautela.** A Milano tutta l'acqua potabile viene dalla falda [D, F118]; nessuna fonte letta fissa un limite di temperatura per l'acqua restituita in falda ⟦DA CONFERMARE: A033⟧ e il deflusso ecologico copre solo i prelievi superficiali [D, F131]. Alcuni comitati chiedono studi di dispersione termica per ogni insediamento [O via stampa, F017].
 
 **Valutazione** [S]. Nessuna fonte riporta un data center lombardo raffreddato con acqua di falda né posizioni dirette di operatori o comitati: le due versioni sono ricostruite dalle norme, e il punto decisivo, i limiti termici allo scarico, non è verificato.
 
@@ -168,7 +168,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 - Testo normativo di EN 50600-4-9 o ISO/IEC 30134-9 e definizione di prelievo: norme a pagamento, non consultate (si usano le definizioni operative dichiarate).
 - WUE e PUE per tecnologia in clima padano; dati europei misurati (A030).
 - Prelievi lombardi per tutti gli usi; volume annuo di Milano con anno; livello della falda (A032).
-- Limiti termici allo scarico, delibera sulle deroghe, versione vigente del regolamento 2/2006 (A033); testo delle modifiche alla legge regionale (A005).
+- Limiti termici allo scarico in falda, delibera sulle deroghe, versione vigente del regolamento 2/2006 (A033); testo delle modifiche alla legge regionale (A005).
 - Stato di Avalon 3, quantità effettive, costi e distanza dalla rete: non trovati nelle fonti lette.
 - EWIF del mix italiano (A035); aggregato italiano dei dati idrici UE.
 - Documenti diretti di comitati e operatori sull'acqua (A011).
