@@ -8,29 +8,11 @@ Che cosa manca: il testo delle modifiche, non trovato nel pilota.
 
 Ipotesi usata nel testo: non citarle come fatto; riportarle solo se attribuite a una fonte.
 
-**A006 · Punta di carico 2026 e valori della Lombardia.** Capitoli 2, 3, 9, 11, 12.
-
-Che cosa manca: la punta annuale 2026 (usata quella di luglio) e la discordanza sulla Lombardia (46 o 49 GW ad agosto 2026) da fonte primaria.
-
-Ipotesi usata nel testo: indicare entrambi i valori con la fonte.
-
 **A007 · Cifra di 95 GW senza fonte primaria.** Capitoli 2, 3, 7, 8, 9, 11, 12.
 
 Che cosa manca: una fonte primaria; il valore viene da stampa (F006).
 
 Ipotesi usata nel testo: non usarla come dato; riportarla solo come [O] attribuita.
-
-**A008 · Approvazione delle linee di indirizzo regionali (F014).** Capitoli 3, 4, 8, 9, 12.
-
-Che cosa manca: verificare se e quando sono state approvate.
-
-Ipotesi usata nel testo: presentarle come "non verificate" finché manca la conferma.
-
-**A010 · Flessibilità e atti ARERA/MASE.** Capitoli 3, 8, 11, 12.
-
-Che cosa manca: atti del regolatore e del ministero sulla flessibilità del carico e sulle connessioni.
-
-Ipotesi usata nel testo: nel capitolo la flessibilità resta un'ipotesi [S] dichiarata.
 
 **A011 · Documenti diretti dei comitati e delle associazioni.** Capitoli 3, 4, 6, 7, 8, 9, 11, 12.
 
@@ -38,47 +20,11 @@ Che cosa manca: comunicati, osservazioni e petizioni dalle fonti dirette, non so
 
 Ipotesi usata nel testo: attribuire come [O] con la testata come fonte e dichiararlo.
 
-**A013 · Coordinate della documentazione pubblica sul caso Cederna.** Capitoli 9, 10, 12.
-
-Che cosa manca: elenco verificato di dove cercare atti pubblici consultabili da chiunque (albo pretorio, portali regionali e comunali di procedimenti e valutazioni ambientali, verbali di consiglio e commissioni, comunicati dei gestori), con indirizzo e come cercare. L'utente cercherà da sé, se vuole.
-
-Ipotesi usata nel testo: nessuna; ogni indicazione sarà marcata come verificata o "non verificato".
-
-**A014 · Atti sui programmi strategici (Vantage e altri).** Capitoli 2, 7, 9, 10, 12.
-
-Che cosa manca: data del decreto di nomina del commissario Vantage (F044); atto che include Tavazzano nel programma (F025 lo cita, F044 no); date delle delibere per Amazon, EdgeConneX ed Equinix.
-
-Ipotesi usata nel testo: citare comuni e importi come nel comunicato F025 e segnalare la differenza con F044.
-
-**A015 · Testi ufficiali di L.R. Lombardia 11/2026 e art. 8 del DL 21/2026.** Capitoli 1, 3, 4, 5, 7, 8, 9, 12.
-
-Che cosa manca: BURL n. 23 del 5/6/2026 (definizione e soglie 5/10/50/300 MW, oggi solo da F054) e conferma che l'art. 8 letto in F055 appartiene al DL 21/2026.
-
-Ipotesi usata nel testo: citare le soglie solo come riportate da un commento legale, non come testo di legge.
-
-**A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti.** Capitoli 1, 4, 8, 12.
-
-Che cosa manca: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
-
-Ipotesi usata nel testo: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
-
-**A017 · Definizioni di potenza da fonte primaria.** Capitoli 1, 7, 8, 9, 10, 11, 12.
-
-Che cosa manca: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
-
-Ipotesi usata nel testo: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
-
 **A019 · Dati primari su adozione del cloud e dell'IA, e previsioni italiane oltre il comunicato.** Capitoli 2, 12.
 
 Che cosa manca: tabella Eurostat sul cloud 2025 (oggi solo F074, secondaria; la pagina Eurostat rimanda a un indirizzo di cortesia, non seguito); valore italiano sull'IA nella base Eurostat; rapporto BCG completo (F079) e proiezioni dell'Osservatorio Data Center del Politecnico di Milano come fonte diretta.
 
 Ipotesi usata nel testo: citare F074 come dato riportato da terzi; presentare le cifre F079 come [O] di BCG.
-
-**A020 · Testi su sovranità e localizzazione dei dati.** Capitoli 2, 8, 12.
-
-Che cosa manca: testo della proposta COM(2026) 502 (F083, letta solo la pagina di sintesi), regolamento ACN sul cloud della PA (pagina AgID non leggibile, non aggirata), GDPR capo V, data della Strategia Cloud Italia (F082).
-
-Ipotesi usata nel testo: non attribuire contenuti ai testi non letti; F081 vale solo per i dati non personali.
 
 **A021 · Fattori di localizzazione a Milano e in Italia.** Capitoli 2, 9, 12.
 
@@ -86,35 +32,11 @@ Che cosa manca: dati su latenza, prezzi zonali, nodi di rete, costo del suolo e 
 
 Ipotesi usata nel testo: descrivere concentrazione e interconnessione senza affermare nessi causali non documentati.
 
-**A022 · Sovranità: dati della PA e CLOUD Act.** Capitoli 2, 12.
-
-Che cosa manca: capacità richiesta dai dati della PA (Polo Strategico Nazionale); applicabilità del CLOUD Act ai diversi tipi di operatore, compresa la colocation; testo integrale di GDPR artt. 44-49 e parti non lette della proposta CADA.
-
-Ipotesi usata nel testo: limitarsi a F081, F082, F092-F094 con i limiti dichiarati nelle schede.
-
 **A023 · Articolo integrale di Masanet e coautori (F089).** Capitoli 2, 12.
 
 Che cosa manca: testo dell'articolo su Science (oggi solo la pagina di sintesi LBNL).
 
 Ipotesi usata nel testo: riportare l'argomento qualitativo, senza cifre.
-
-**A025 · Recepimento, delega al Senato e testi ufficiali del quadro normativo.** Capitoli 8, 12.
-
-Che cosa manca: recepimento italiano dell'art. 12 della direttiva 2023/1791 (FAQ MASE individuata, non letta); stato al Senato e articolato della delega (F098); versione ufficiale e vigente delle linee guida MASE sulla valutazione ambientale (F099); posizioni dirette di operatori (IDA) e di ANCI sul quadro di regole.
-
-Ipotesi usata nel testo: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
-
-**A026 · VIA statale e procedimento unico regionale tra 150 e 300 MWt.** Capitoli 8, 12.
-
-Che cosa manca: come si coordinano la VIA statale (oltre 150 MWt, F099) e il procedimento unico con AIA regionale (50-300 MWt, F013, F043).
-
-Ipotesi usata nel testo: segnalare il punto come non chiarito dalle fonti lette.
-
-**A027 · Durate effettive dei procedimenti unici.** Capitoli 8, 10, 12.
-
-Che cosa manca: dati su tempi effettivi di autorizzazione, da confrontare con i termini di legge.
-
-Ipotesi usata nel testo: riportare solo i termini normativi, dichiarando che le durate effettive non sono note.
 
 **A030 · PUE e WUE per tecnologia di raffreddamento.** Capitoli 4, 11, 12.
 
@@ -188,12 +110,6 @@ Che cosa manca: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle
 
 Ipotesi usata nel testo: non confrontare le tre quote.
 
-**A044 · Fattore di emissione marginale per l'Italia.** Capitoli 6, 11, 12.
-
-Che cosa manca: stima dell'effetto marginale di un nuovo carico sulle emissioni del sistema elettrico italiano (fonte primaria o accademica).
-
-Ipotesi usata nel testo: scenari solo con il fattore medio, dichiarato come non marginale.
-
 **A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni.** Capitoli 7, 10, 12.
 
 Che cosa manca: rapporto dell'Osservatorio PoliMi (non slide o stampa) con definizione di investimento, perimetro e metodo; confronto con la potenza IT di IDA (F161).
@@ -206,7 +122,7 @@ Che cosa manca: addetti con denominatore per siti italiani o lombardi (relazioni
 
 Ipotesi usata nel testo: nessun parametro di addetti per MW; riportare i totali delle fonti con il loro perimetro.
 
-**A048 · Gettito locale: IMU, imbullonati, oneri.** Capitoli 7, 11, 12.
+**A048 · Gettito locale: IMU, imbullonati, oneri.** Capitoli 11, 12.
 
 Che cosa manca: testo della circolare 2/E del 2016 e trattamento degli impianti di un data center; atti comunali con oneri e compensazioni; testo delle maggiorazioni nella legge regionale.
 
@@ -217,12 +133,6 @@ Ipotesi usata nel testo: nessuna stima del gettito IMU; riportare solo la regola
 Che cosa manca: documenti originali TEHA-A2A e sezione metodologica della ricerca IDA.
 
 Ipotesi usata nel testo: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
-
-**A050 · Campus K2: cifre divergenti su potenza e addetti.** Capitoli 7, 9, 10, 11, 12.
-
-Che cosa manca: conciliare F169 (giugno 2026) e F025 (agosto 2026): potenza, definizione, addetti e durata del cantiere.
-
-Ipotesi usata nel testo: mostrare entrambe le versioni, datate e attribuite al proponente.
 
 **A051 · Ripartizione del costo per MW e spesa che resta in Italia.** Capitoli 7, 11, 12.
 

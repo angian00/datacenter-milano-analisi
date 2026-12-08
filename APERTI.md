@@ -281,6 +281,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: scrivere "non verificato"; mostrare le due letture sull'IMU come divergenti.
 - Nota (C7.4): secondo F172 i grandi trasformatori restano nella rendita; secondo F162 sono tra gli esclusi, mentre restano inclusi impianti elettrici e climatizzazione. Originali non riscontrati (biblus.acca.it e fondazioneifel.it respinti).
 - Risposta:
+- Avanzamento (2026-12-08): divergenza sui trasformatori chiusa con la circolare 2/E [F238] (esclusi per centrali e stazioni elettriche; cap. 7 aggiornato). Denominatori: il report ISTAT «Conti economici territoriali 2022-2024» (22/12/2025) dà solo variazioni e valori per abitante, non i livelli; da cercare nella banca dati IstatData (PIL, investimenti fissi lordi e occupati per regione e provincia) e nei bilanci comunali (BDAP). Tentativo 1 di 3.
 
 ### A055 · Consumo di suolo dell'area milanese e dato sui data center
 - Capitoli: 5
