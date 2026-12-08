@@ -300,6 +300,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: scenari [S] con intervalli ampi; nessun valore puntuale.
 - Aggiornamento (C4.2): Coperto in parte: PUE autodichiarati 2017 per tecnologia [F126]; WUE e PUE simulati [F128]; tabella WUE USA [F129]. Manca: clima padano (zona ASHRAE di Milano non verificata; F128 cita solo stazioni di Roma e Sicilia), dati idrici europei per tecnologia. Prossimo tentativo: tabelle per città di F128 e fonti europee recenti. Assunzione: quattro classi di WUE a intervallo (§ 5), nessun valore puntuale.
 - Avanzamento (C11.1): nessun PUE-WUE accoppiato per tecnologia (F220 solo medie UE; F221 senza valori numerici).
+- Avanzamento (2026-12-08): primo dato misurato in clima padano: sito Microsoft MILESG1 a Milano, 2025, PUE 1,17 e WUE 0,09 L/kWh IT sull'acqua in ingresso [S, C4-MILESG1-PUE-WUE; F256], tecnologia di raffreddamento non dichiarata. Aggiunto al cap. 4 §4.4. Mancano coppie PUE-WUE per tecnologia.
 
 ### A031 · Fabbisogno idrico dichiarato dei progetti in Lombardia (lunga latenza)
 - Capitoli: 4, 10
@@ -350,6 +351,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Nota (C6.3): manca anche il fattore di emissione dell'HVO.
 - Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
 - Avanzamento (2026-12-08): tentativo 2 di 3. Letti nelle linee di indirizzo approvate (DGR XII/6646, BURL 28/08/2026; F225 tramite la copia F103) soglie di 150 e 500 ore per sito, regimi AUA/AIA, prove indicative (brevi mensili 10-20 min, lunghe annuali 1-4 h), limiti di concentrazione per i gruppi nuovi (NOx 190 mg/Nm3): testo aggiunto al cap. 6 §6.5. Le linee non fissano ore annue per sito né t/anno. Mancano: atti autorizzativi con ore per sito, densità del gasolio, fattore dell'HVO.
+- Avanzamento (2026-12-08, bis): energia dai gruppi elettrogeni del sito MILESG1 nel 2025, 151.907 kWh (0,25% del totale; F256), senza ore né numero dei gruppi. Aggiunta al cap. 6 §6.5.
 
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6
@@ -359,6 +361,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
 - Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
+- Avanzamento (2026-12-08): tentativo 2 di 3. Trovata la dichiarazione EED 2025 di Microsoft per il sito MILESG1 a Milano (F256; comune verificato con F257): 62,1 GWh, 99,7% da PPA, garanzie d'origine 0; nessuna emissione Scope 2. Aggiunta al cap. 6 §6.4. Ricerche su Aruba ed Equinix senza dati per l'Italia (Equinix solo per regione EMEA). Mancano: Scope 2 in tCO2 di operatori in Lombardia; studi sulle garanzie d'origine italiane.
 
 ## Risolti
 

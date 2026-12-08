@@ -457,6 +457,21 @@
         "ML9_NOx_kg_per_ora_manutenzione_senza_SCR": 32.1,
         "ML9_riduzione_SCR_pct": 86.5
       }
+    },
+    {
+      "id": "C6-MILESG1-quote",
+      "descrizione": "Quote di energia dei gruppi elettrogeni e da PPA sul totale del sito MILESG1, anno 2025",
+      "formula": "quota [%] = voce [kWh] / energia totale [kWh] x 100",
+      "fonti": [
+        "F256"
+      ],
+      "etichetta": "S",
+      "avvertenze": "Dati autodichiarati; nessuna emissione Scope 2 nella fonte.",
+      "risultati": {
+        "gruppi_elettrogeni_pct": 0.245,
+        "rinnovabile_pct": 99.76,
+        "PPA_pct": 99.74
+      }
     }
   ]
 }

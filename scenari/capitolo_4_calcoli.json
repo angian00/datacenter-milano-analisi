@@ -522,6 +522,21 @@
       "risultati": {
         "percento": 16.0
       }
+    },
+    {
+      "id": "C4-MILESG1-PUE-WUE",
+      "descrizione": "PUE e WUE del sito Microsoft MILESG1 (Milano), anno 2025, dai valori dichiarati",
+      "formula": "PUE = energia totale / energia IT; WUE [L/kWh IT] = acqua in ingresso [m3] x 1.000 / energia IT [kWh]",
+      "fonti": [
+        "F256",
+        "F257"
+      ],
+      "etichetta": "S",
+      "avvertenze": "Dati autodichiarati del gestore (EED, anno 2025). Il WUE e' sull'acqua in ingresso (prelievo potabile), non sul consumo; tecnologia di raffreddamento non dichiarata. Un solo sito.",
+      "risultati": {
+        "PUE": 1.172,
+        "WUE_ingresso_L_per_kWh_IT": 0.0913
+      }
     }
   ]
 }
