@@ -393,14 +393,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
 - Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
 
-### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
-- Capitoli: 6, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
-- Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].
-
 ### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
 - Capitoli: 6
 - Tipo: non bloccante
@@ -420,6 +412,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
+- Capitoli: 6, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
+- Assunzione provvisoria: citare solo la pagina di sintesi della Commissione [F144].
+- Esito (2026-12-08): EUR-Lex risponde 202 senza contenuto sia da qui sia dall'agente web. Divieti per i refrigeratori fissi letti sulla pagina della Commissione [F250]: dal 2027 GWP < 750 oltre 12 kW e < 150 fino a 12 kW; dal 2032 niente gas fluorurati fino a 12 kW. Cap. 6 aggiornato; in nota: testo giuridico e soglie dei controlli delle perdite non verificati.
 
 ### A053 · Denominatori economici del capitolo 7
 - Capitoli: 7

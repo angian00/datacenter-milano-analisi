@@ -20,7 +20,7 @@ L'unico studio letto sul ciclo di vita dei server è di autori di Google sui pro
 
 ![Figura 6.1. Quali emissioni di un data center le fonti lette permettono di quantificare, con quale unità e quale gas. Matrice qualitativa: nessuna grandezza è rappresentata. Calcoli [S] su dati [D] (F135, F151, F154), dichiarazioni [O] (F142, F143, F153), norma [D] (F144).](../grafici/cap6_conti.png)
 
-⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧ ⟦DA CONFERMARE: A042⟧[^c6-fig61]
+⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧[^c6-fig61]
 
 ## 6.3 Quanto emette un kWh in Italia
 
@@ -75,7 +75,7 @@ I gruppi a gasolio entrano in funzione se manca la rete e vanno provati periodic
 
 **Edificio e raffreddamento.** Una tesi di laurea magistrale di Harvard stima per un caso statunitense di 50 MW, senza server, circa 154 t CO2eq per MW nelle fasi di produzione dei materiali (A1-A3) con raffreddamento evaporativo e circa 62 con immersione in liquido [D, F154].[^c6-tesi-harvard] Per il sito ipotetico sarebbero circa 4.650-11.550 t CO2eq, pari a 0,05-0,14 anni delle sue emissioni elettriche per localizzazione nel caso base [S, C6-incorporate-edificio; D, F154, F135], leggendo i MW «di capacità di calcolo» della tesi come MW IT.[^c6-tesi-mw] È un ordine di grandezza, non una stima per Milano.[^c6-tesi-unita]
 
-**Gas fluorurati.** Il Regolamento (UE) 2024/573, applicabile dall'11 marzo 2024, prevede l'eliminazione degli idrofluorocarburi (HFC) entro il 2050, con diritti di produzione dal 60% della media 2011-2013 nel 2025 al 15% entro il 2036, e regole più severe sulle perdite [D, F144]. Gli obblighi specifici per i refrigeratori dei data center restano da verificare ⟦DA CONFERMARE: A042⟧.[^c6-fgas] Nessuna fonte riporta quantità di refrigeranti o perdite di data center italiani.
+**Gas fluorurati.** Il Regolamento (UE) 2024/573, applicabile dall'11 marzo 2024, prevede l'eliminazione degli idrofluorocarburi (HFC) entro il 2050, con diritti di produzione dal 60% della media 2011-2013 nel 2025 al 15% entro il 2036, e regole più severe sulle perdite [D, F144]. Per i refrigeratori fissi («chiller»), la categoria che comprende quelli dei data center, dal 1° gennaio 2027 sono vietate le nuove immissioni sul mercato di apparecchi oltre 12 kW con gas fluorurati di GWP pari o superiore a 750, e di apparecchi fino a 12 kW con GWP pari o superiore a 150, salvo requisiti di sicurezza; dal 2032 i secondi non potranno più contenere gas fluorurati [D, F250].[^c6-fgas] Nessuna fonte riporta quantità di refrigeranti o perdite di data center italiani.
 
 ## 6.7 I denominatori
 
@@ -156,7 +156,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 - **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]); metodo dell'obiettivo PNIEC (A043).
 - **Gruppi elettrogeni**: ore autorizzate ed effettive, t/anno per sito, densità e fattore vigente del gasolio (A039).
 - **Conto di mercato**: esito della revisione Scope 2 (A040); dati di operatori in Lombardia ed efficacia delle garanzie d'origine italiane (A041); testo delle modifiche regionali (A005).
-- **Altre emissioni**: obblighi sui refrigeranti e perdite (A042); incorporate di server generici, GPU ed edifici italiani, con dati verificati da terzi.
+- **Altre emissioni**: controlli delle perdite dei refrigeranti (non verificati); incorporate di server generici, GPU ed edifici italiani, con dati verificati da terzi.
 - **Posizioni**: documenti diretti dei comitati (A011); nessuna posizione di operatori.
 
 ## 6.11 In breve
@@ -186,7 +186,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-tesi-harvard]: La tesi non è revisionata.
 [^c6-tesi-mw]: La lettura dei MW come MW IT è un'ipotesi nostra. Se fossero MW dell'intero sito, con i PUE della tesi (1,04-1,09), le cifre salirebbero del 4-9% [S].
 [^c6-tesi-unita]: Il confronto mette insieme CO2eq (tesi) e CO2 (emissioni elettriche); unità e perimetro della tesi sono in parte incoerenti.
-[^c6-fgas]: Il testo giuridico del regolamento non è stato letto.
+[^c6-fgas]: Sintesi della Commissione europea dei divieti dell'allegato IV, pagina aggiornata a luglio 2026 [F250]; il testo del regolamento su EUR-Lex non è stato leggibile. I divieti riguardano gli apparecchi nuovi, non quelli già installati. La pagina non nomina i data center; le soglie per i controlli delle perdite non sono state verificate.
 [^c6-tab-italia]: Il perimetro non è indicato nella fonte; la cifra è arrotondata.
 [^c6-tab-consumo]: Consumo per categoria di utilizzazione di Terna, nella tavola riprodotta dall'Annuario statistico della Valle d'Aosta [F223]; conferma la cifra riferita dalla stampa [F147]. Non comprende le perdite di rete e non è la domanda nazionale di 312 TWh [F003]: sullo stesso perimetro l'Italia vale 287.372,0 GWh nel 2023 [F223]. Il dato per Milano non è disponibile.
 [^c6-inemar]: L'inventario INEMAR non è stato letto.
