@@ -311,6 +311,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: fabbisogno per progetto "non verificato".
 - Aggiornamento (C4.2): Nessun fabbisogno dichiarato nelle fonti C4.2; F046 e F048 riportano solo contestazioni. Prossimo tentativo: documentazione di VIA o verifica dei progetti sui portali MASE e regionale (un allegato regionale ha dato 403). Assunzione: fabbisogno per progetto "non verificato"; scenari per moduli di potenza IT.
 - Avanzamento (2026-12-08): tentativo 2. Trovato sul portale ministeriale delle valutazioni ambientali il primo fabbisogno dichiarato: Microsoft, Bornasco (MIL05, MIL06), 46.083,8 m³/anno di falda da 5 pozzi (1,46 l/s medi; picco 22,5 l/s; concessione richiesta 2 l/s), raffreddamento ad aria con assistenza evaporativa giugno-settembre, scarico nel Cavo Marocco (F258). Testo aggiornato in cap. 4, 10, 11, 12. Documenti scaricati ma non schedati (limite di 10 fonti): SPA MIL04 Peschiera Borromeo (va.mite.gov.it/File/Documento/852315), SPA MIL03 vol. 2 (787969), SIA Amazon Rho/Pero (1170410), documento 1165807: da leggere nella prossima esecuzione.
+- Avanzamento (2026-12-08, quinta esecuzione): tentativo 3. Fabbisogni dichiarati anche per MIL04 Peschiera Borromeo (43.506 m3/anno per la climatizzazione da pozzi, F259) e MIL03 Settimo Milanese (14.720, F142); ML9 di Equinix solo primo riempimento e reintegri, senza volume (F260); il SIA Amazon Rho/Pero (allegato 2) non riporta volumi. Tabella dei fabbisogni nel cap. 4 §4.4; capp. 10, 11, 12 aggiornati.
 
 ### A032 · Denominatore idrico di Lombardia e Milano
 - Capitoli: 4, 11
@@ -353,6 +354,7 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
 - Avanzamento (2026-12-08): tentativo 2 di 3. Letti nelle linee di indirizzo approvate (DGR XII/6646, BURL 28/08/2026; F225 tramite la copia F103) soglie di 150 e 500 ore per sito, regimi AUA/AIA, prove indicative (brevi mensili 10-20 min, lunghe annuali 1-4 h), limiti di concentrazione per i gruppi nuovi (NOx 190 mg/Nm3): testo aggiunto al cap. 6 §6.5. Le linee non fissano ore annue per sito né t/anno. Mancano: atti autorizzativi con ore per sito, densità del gasolio, fattore dell'HVO.
 - Avanzamento (2026-12-08, bis): energia dai gruppi elettrogeni del sito MILESG1 nel 2025, 151.907 kWh (0,25% del totale; F256), senza ore né numero dei gruppi. Aggiunta al cap. 6 §6.5.
+- Avanzamento (2026-12-08, quinta esecuzione): tentativo 3. Gasolio dichiarato: MIL04 circa 97.000 l/anno (F259); ML9 118,1 m3/anno con 176 ore a pieno carico (F260, da riconciliare con le 226 ore di F153). Densità del gasolio non trovata nel NID 2026 (F252) né nel D.lgs. 152/2006 (F255): CO2 dei gruppi ancora non stimata.
 
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6
