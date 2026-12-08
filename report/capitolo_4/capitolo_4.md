@@ -89,7 +89,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 ![Figura 4.3. Temperature del calore in uscita dai data center e della mandata delle reti di teleriscaldamento (fascia), in gradi Celsius [D]. Fonti F123, F057.](../grafici/cap4_temperature.png)[^c4-fig43]
 
-**Avalon 3 (Milano, Municipio 6).** Secondo il comunicato congiunto A2A-Retelit dell'agosto 2024, il centro avrebbe reso disponibili alla rete di teleriscaldamento 2,5 MW termici, 15 GWh di energia recuperabile in più e il calore per 1.250 famiglie in più, con esercizio previsto nei primi mesi del 2026 [O, F122] ⟦DA CONFERMARE: A034⟧.[^c4-avalon-stato] Assumendo 15 GWh all'anno, a 2,5 MWt corrispondono circa 6.000 ore a piena potenza, il 68% dell'anno [S, C4-F122-ore-equivalenti]: compatibile con un'erogazione quasi continua.[^c4-avalon-ore] Il comunicato attribuisce al centro anche 3,2 MW, che non mettiamo in rapporto con i 2,5 MWt.[^c4-avalon-32]
+**Avalon 3 (Milano, Municipio 6).** Secondo il comunicato congiunto A2A-Retelit dell'agosto 2024, il centro avrebbe reso disponibili alla rete di teleriscaldamento 2,5 MW termici, 15 GWh di energia recuperabile in più e il calore per 1.250 famiglie in più, con esercizio previsto nei primi mesi del 2026 [O, F122].[^c4-avalon-stato] Assumendo 15 GWh all'anno, a 2,5 MWt corrispondono circa 6.000 ore a piena potenza, il 68% dell'anno [S, C4-F122-ore-equivalenti]: compatibile con un'erogazione quasi continua.[^c4-avalon-ore] Il comunicato attribuisce al centro anche 3,2 MW, che non mettiamo in rapporto con i 2,5 MWt.[^c4-avalon-32]
 
 **A2A-Equinix (Settimo Milanese).** Il 2 luglio 2026 A2A ed Equinix hanno firmato un *agreement on terms* per recuperare il calore del campus di Settimo Milanese: «fino a 225 GWh/anno» a regime, quattro pompe di calore per 72 MW complessivi,[^c4-equinix-72] due sistemi di accumulo termico da 6.000 m³,[^c4-equinix-accumulo] circa il 20% in più del calore distribuito dalla rete di Milano [O, F133]. Il comunicato avverte che i risultati possono differire in modo sostanziale e non dà una data di esercizio [D, F133].
 
@@ -123,7 +123,7 @@ Il denominatore disponibile è parziale ⟦DA CONFERMARE: A032⟧.
 
 **Versione migliore della tesi scettica.** Le temperature di uscita sono sotto quelle di rete [D, F123, F057]: servono pompe di calore che consumano elettricità (nel caso Equinix 72 MW [O, F133])[^c4-equinix-72-tesi]. Le quote di recupero della letteratura vanno dal 20% al 96% [D, F123] e le cifre milanesi sono previsioni con clausola di cautela [D, F133].
 
-**Valutazione** [S]. Il recupero è tecnicamente documentato e a Milano ha due iniziative con soggetti identificati [D, F122, F133], ma nessuna cifra misurata ⟦DA CONFERMARE: A034⟧; un bilancio netto (calore utile meno elettricità delle pompe di calore) non si può fare con le fonti lette.
+**Valutazione** [S]. Il recupero è tecnicamente documentato e a Milano ha due iniziative con soggetti identificati [D, F122, F133], ma nessuna cifra misurata; un bilancio netto (calore utile meno elettricità delle pompe di calore) non si può fare con le fonti lette.
 
 ## 4.9 Scenari sull'acqua diretta [S]
 
@@ -169,7 +169,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 - WUE e PUE per tecnologia in clima padano; dati europei misurati (A030).
 - Prelievi lombardi per tutti gli usi; volume annuo di Milano con anno; livello della falda (A032).
 - Limiti termici allo scarico, delibera sulle deroghe, versione vigente del regolamento 2/2006 (A033); testo delle modifiche alla legge regionale (A005).
-- Stato di Avalon 3, quantità effettive, costi e distanza dalla rete (A034).
+- Stato di Avalon 3, quantità effettive, costi e distanza dalla rete: non trovati nelle fonti lette.
 - EWIF del mix italiano (A035); aggregato italiano dei dati idrici UE.
 - Documenti diretti di comitati e operatori sull'acqua (A011).
 
@@ -205,7 +205,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-esempi]: Gli autori li presentano come esempi illustrativi [F117].
 [^c4-studi-originali]: La rassegna riprende i valori da studi originali, che non abbiamo letto [F123].
 [^c4-quote-recupero]: Le quote sono spesso riportate senza denominatore.
-[^c4-avalon-stato]: Lo stato dell'impianto nel 2026 non è verificato.
+[^c4-avalon-stato]: Lo stato dell'impianto nel 2026 non è verificato: tre ricerche, l'ultima l'8 dicembre 2026, hanno trovato solo gli annunci del 2024 e nessuna fonte che confermi l'avvio o il calore effettivamente ceduto.
 [^c4-avalon-ore]: Il calcolo assume che i 15 GWh siano annui: il comunicato non indica periodo né anno di riferimento. È un controllo di coerenza tra previsioni dei proponenti, non un dato di esercizio.
 [^c4-avalon-32]: Il comunicato non dice di quale potenza si tratti; solo la stampa la descrive come potenza elettrica assorbita [D via stampa, F134].
 [^c4-equinix-72]: Il comunicato non dice se i 72 MW siano termici o elettrici.

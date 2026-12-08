@@ -196,7 +196,7 @@ Messo accanto alle altre righe, il caso ha tre caratteristiche. È l'unica riga 
 
 ## 10.8 Che cosa la rassegna dice su acqua, calore e gruppi di emergenza
 
-Per singolo progetto le fonti lette dicono poco. Nessuna riga ha un fabbisogno idrico dichiarato in un atto ⟦DA CONFERMARE: A031⟧; le citazioni sull'acqua sono contestazioni di comitati e cittadini, per esempio a Travagliato [O via stampa, F048] e a Gonnesa [O via stampa, F038]. Sul recupero di calore ci sono dichiarazioni: Noovle presenta per Rozzano la cessione di calore al teleriscaldamento [O, F190], il ministero cita il recupero di calore per il programma Equinix [O via stampa, F039] ⟦DA CONFERMARE: A034⟧. Sui gruppi di emergenza la rassegna ha le potenze termiche di cinque procedimenti e, per Apto, il numero di 160 gruppi secondo la stampa [D via stampa, F191]; ore di funzionamento ed emissioni annue autorizzate non sono note per nessun sito ⟦DA CONFERMARE: A039⟧.
+Per singolo progetto le fonti lette dicono poco. Nessuna riga ha un fabbisogno idrico dichiarato in un atto ⟦DA CONFERMARE: A031⟧; le citazioni sull'acqua sono contestazioni di comitati e cittadini, per esempio a Travagliato [O via stampa, F048] e a Gonnesa [O via stampa, F038]. Sul recupero di calore ci sono dichiarazioni: Noovle presenta per Rozzano la cessione di calore al teleriscaldamento [O, F190], il ministero cita il recupero di calore per il programma Equinix [O via stampa, F039]; nessuna quantità misurata è stata trovata. Sui gruppi di emergenza la rassegna ha le potenze termiche di cinque procedimenti e, per Apto, il numero di 160 gruppi secondo la stampa [D via stampa, F191]; ore di funzionamento ed emissioni annue autorizzate non sono note per nessun sito ⟦DA CONFERMARE: A039⟧.
 
 Anche i tempi effettivi delle procedure non si ricavano: per MIL03 il documento più recente letto è del 2023, per Rho e Pero del 2024, e l'esito non è verificato in nessuno dei due casi.
 
@@ -230,7 +230,7 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 - I decreti di nomina dei commissari per i programmi diversi da Vantage, non trovati al 5 dicembre 2026, e il collegamento dei singoli siti ai programmi.
 - Quale cifra di potenza valga per il campus K2, e se i MW dichiarati siano di potenza IT o di prelievo: le due versioni del proponente sono riportate entrambe.
 - Che cosa comprendono gli investimenti dichiarati ⟦DA CONFERMARE: A046⟧.
-- Fabbisogno d'acqua, calore recuperato e ore dei gruppi di emergenza per singolo sito ⟦DA CONFERMARE: A031⟧ ⟦DA CONFERMARE: A034⟧ ⟦DA CONFERMARE: A039⟧.
+- Fabbisogno d'acqua, calore recuperato e ore dei gruppi di emergenza per singolo sito ⟦DA CONFERMARE: A031⟧ ⟦DA CONFERMARE: A039⟧.
 - Per il Cederna: chi sia il fondo, quale potenza, se e quando sarà presentata un'istanza, e la posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧.
 
 [^c10-criterio]: I criteri di ogni passaggio, con le fonti aperte, sono in `dati/LEGGIMI_progetti.md`. Nel passaggio C10.2 due pagine sono risultate duplicati di fonti già registrate e sono state eliminate.

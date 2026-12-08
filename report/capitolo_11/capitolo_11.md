@@ -203,7 +203,7 @@ Con le fonti lette le dimensioni seguenti non hanno un calcolo, e il capitolo no
 - **Superficie per MW.** I casi hanno definizioni non omogenee di superficie e di potenza ⟦DA CONFERMARE: A056⟧.
 - **Occupazione per MW e contenuto locale della spesa.** Le cifre vengono solo dai proponenti e manca una ripartizione dei costi ⟦DA CONFERMARE: A047⟧ ⟦DA CONFERMARE: A051⟧.
 - **Gettito locale.** Nessuna fonte letta dà rendita catastale o gettito di un data center ⟦DA CONFERMARE: A048⟧, e mancano i bilanci dei Comuni come denominatore; occupati, PIL e investimenti lombardi sono nel capitolo 7 [F247, F248, F249].
-- **Calore recuperabile.** Ci sono solo previsioni dei progetti, nessuna misura ⟦DA CONFERMARE: A034⟧.
+- **Calore recuperabile.** Ci sono solo previsioni dei progetti, nessuna misura.
 - **CO2 e ossidi di azoto dei gruppi elettrogeni di emergenza.** Le ore di funzionamento sono dichiarate dai proponenti e manca un parametro di conversione con fonte ⟦DA CONFERMARE: A039⟧.
 - **Rumore e calore locale.** Esiste un solo caso acustico e nessuna misura dell'aria sul calore disperso in clima temperato; c'è una stima mondiale sulla temperatura di superficie, in un preprint [O, F242].
 - **Utilizzo reale dei data center italiani.** La statistica ufficiale irlandese misura i consumi ma non la potenza installata, quindi non dà un utilizzo [F213]; per l'Italia nessuna misura è stata trovata.

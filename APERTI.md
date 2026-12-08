@@ -328,15 +328,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: descrivere solo competenze e soglie di F121.
 - Aggiornamento (C4.2): Letti R.R. 2/2006 [F130] e la pagina sulla DGR 3768/2025 [F131]. Manca: limiti di temperatura per lo scarico in falda e in acque superficiali (D.lgs. 152/2006), la delibera di Giunta prevista dall'art. 3, c. 6, del R.R. 2/2006, versione vigente del regolamento, criteri idrici della L.R. 11/2026. Assunzione: competenze e soglie [F121] e principi del R.R. 2/2006 [F130], senza limiti termici.
 
-### A034 · Recupero del calore: stato dei progetti milanesi
-- Capitoli: 4, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
-- Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
-- Aggiornamento (C4.2): Trovato l'accordo A2A-Equinix del 2/7/2026 [F133]; 3,2 MW di Avalon 3 descritti come elettrici solo dalla stampa [F134]. Stato di Avalon 3 nel 2026: non verificato dopo due ricerche. Prossimo tentativo: rapporti di sostenibilità A2A o Retelit 2026; al terzo esito negativo, "non verificato" nel testo. Assunzione: cifre come previsioni dei proponenti [O]; nessun rapporto MWt/MW.
-
 ### A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano
 - Capitoli: 4, 11
 - Tipo: non bloccante
@@ -376,6 +367,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A034 · Recupero del calore: stato dei progetti milanesi
+- Capitoli: 4, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
+- Assunzione provvisoria: presentare le cifre come previsioni dei proponenti [O].
+- Aggiornamento (C4.2): Trovato l'accordo A2A-Equinix del 2/7/2026 [F133]; 3,2 MW di Avalon 3 descritti come elettrici solo dalla stampa [F134]. Stato di Avalon 3 nel 2026: non verificato dopo due ricerche. Prossimo tentativo: rapporti di sostenibilità A2A o Retelit 2026; al terzo esito negativo, "non verificato" nel testo. Assunzione: cifre come previsioni dei proponenti [O]; nessun rapporto MWt/MW.
+- Esito (2026-12-08): terzo tentativo (ricerca web) senza fonti 2026 sullo stato di Avalon 3: solo annunci 2024 e una presentazione A2A 2025. Come previsto nella voce, nel testo «non verificato» (nota c4-avalon-stato) e cifre dei proponenti come [O]. Marcatori tolti in cap. 4, 10, 11, 12.
 
 ### A040 · Convenzione di contabilità delle emissioni elettriche
 - Capitoli: 6, 11
