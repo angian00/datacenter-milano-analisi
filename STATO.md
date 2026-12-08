@@ -10,6 +10,11 @@ Le attività pianificate a blocchi (disattivate il 2026-12-05) non servono più:
 
 LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PDF di bozza in `libro/libro_bozza.pdf` (rigenerato il 2026-12-08, 215 pagine, con le correzioni delle voci chiuse il 2026-12-08), istruzioni in `libro/LEGGIMI.md`. Fase successiva: revisione editoriale e fine-tuning dell'utente sul suo PC. (Pilota concluso il 2026-12-03: `report/rapporto_finale_pilota.md`.)
 
+## Guida divulgativa (dal 2026-12-08)
+
+- [x] Indice ragionato (`guida/indice.md`) e introduzione (`guida/introduzione.md`, circa 1.700 parole), scritti dal coordinatore (Opus 5.5).
+- [ ] Capitoli 1-12 e chiusura, nell'ordine dell'indice. Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
+
 ## Cronologia dei blocchi (storica)
 
 **Fase LIBRO, onda 0: rassegna dei progetti previsti (capitolo 10, voce A012), prima del capitolo 1.**

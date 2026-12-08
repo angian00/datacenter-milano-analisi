@@ -47,6 +47,13 @@ Lingua di tutti i testi: italiano. Lo stato del lavoro vive nei file (`STATO.md`
 - Note: quando un riferimento bibliografico in nota è uguale a quello della nota immediatamente precedente si scrive «ibid.» (decisione dell'utente, 2026-12-05).
 - Copertina e apparati iniziali (decisione dell'utente, 2026-12-05): in copertina il marchio di Claude (`libro/risorse/claude-logo.svg`) e un'avvertenza breve «realizzato con Claude», che chiarisce che Claude è lo strumento usato e che il libro non è materiale ufficiale Anthropic né approvato da Anthropic; l'avvertenza, in forma estesa, si ripete negli apparati iniziali. Scelta (2026-12-05): variante C1 (marchio piccolo sotto il sottotitolo, «Realizzato con Claude») con la riga «Pubblicazione indipendente, non affiliata ad Anthropic né da essa approvata.»; nota sulla realizzazione negli apparati come in prova. Sorgente `scripts/typst/prova_copertina.typ` (`--input scelta=1`).
 
+## Guida divulgativa (decisione dell'utente, 2026-12-08)
+
+- Oltre al libro si scrive una guida breve e discorsiva per non tecnici, in `guida/` (indice in `guida/indice.md`). Si basa sugli stessi materiali del libro (capitoli, schede, figure), senza ricerche nuove.
+- Nella guida: quasi nessun numero (solo ordini di grandezza che aiutano a capire), poche note, nessuna etichetta [D]/[S]/[O], nessun marcatore ⟦DA CONFERMARE⟧ e nessuna avvertenza sull'affidabilità dei dati. Qualche figura esplicativa sì, ricavata da quelle del libro.
+- Le note della guida citano la fonte in forma leggibile (ente, titolo o occasione, data), non con i codici Fxxx. Restano valide le regole sugli artifici retorici e sulla presentazione delle posizioni nella forma più solida.
+- Contenuti: contesto e storia, variabili in gioco, terminologia, tranelli delle misure, legislazione, data center esistenti, uno o due progetti con dati sufficienti.
+
 ## Note, avvertenze e chiarimenti (decisione dell'utente, 2026-12-04)
 
 - Tutte le avvertenze su dati imprecisi o incerti, i limiti di lettura delle fonti («letta solo nel comunicato», copia non ufficiale, articolo senza data) e i chiarimenti su ambiguità vanno in nota a piè pagina, non nel corpo del testo e non in riquadri. Il corpo dice ciò che la fonte sostiene, con l'etichetta [D]/[S]/[O].
