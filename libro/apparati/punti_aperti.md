@@ -62,23 +62,11 @@ Che cosa manca: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in
 
 Ipotesi usata nel testo: descrivere solo competenze e soglie di F121.
 
-**A034 · Recupero del calore: stato dei progetti milanesi.** Capitoli 4, 10, 11, 12.
-
-Che cosa manca: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
-
-Ipotesi usata nel testo: presentare le cifre come previsioni dei proponenti [O].
-
 **A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano.** Capitoli 4, 11, 12.
 
 Che cosa manca: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
 
 Ipotesi usata nel testo: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
-
-**A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico).** Capitoli 6, 11, 12.
-
-Che cosa manca: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
-
-Ipotesi usata nel testo: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale [F135].
 
 **A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza).** Capitoli 6, 10, 11, 12.
 
@@ -86,29 +74,11 @@ Che cosa manca: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (
 
 Ipotesi usata nel testo: riportare solo numero, potenza, prove e g/s del proponente [F142]; nessuna stima annua senza ore con fonte.
 
-**A040 · Convenzione di contabilità delle emissioni elettriche.** Capitoli 6, 11, 12.
-
-Che cosa manca: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
-
-Ipotesi usata nel testo: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
-
 **A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA.** Capitoli 6, 12.
 
 Che cosa manca: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
 
 Ipotesi usata nel testo: nessuna cifra di singoli operatori; F140 solo come [O].
-
-**A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati.** Capitolo 6.
-
-Che cosa manca: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
-
-Ipotesi usata nel testo: citare solo la pagina di sintesi della Commissione [F144].
-
-**A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche.** Capitolo 6.
-
-Che cosa manca: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
-
-Ipotesi usata nel testo: non confrontare le tre quote.
 
 **A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni.** Capitoli 7, 10, 12.
 
@@ -145,9 +115,3 @@ Ipotesi usata nel testo: nessun valore medio di superficie per MW; solo casi sin
 Che cosa manca: data di adozione e approvazione della variante (F178), tavola «aree idonee», coordinamento con la L.R. 11/2026 (F173, vedi A005), norme del Parco Agricolo Sud.
 
 Ipotesi usata nel testo: descrivere la variante come adottata, approvazione non verificata.
-
-**A061 · Posizione del Comune di Milano sui data center.** Capitoli 9, 10, 12.
-
-Che cosa manca: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
-
-Ipotesi usata nel testo: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.

@@ -62,23 +62,11 @@ Che cosa manca: R.R. 2/2006, DGR 3768/2025, disciplina degli scarichi termici in
 
 Ipotesi usata nel testo: descrivere solo competenze e soglie di F121.
 
-#strong[A034 · Recupero del calore: stato dei progetti milanesi.] Capitoli 4, 10, 11, 12.
-
-Che cosa manca: stato di Avalon 3 nel 2026 (F122 è del 2024), accordo A2A-Equinix, quantità effettive, temperature, costi, distanza dalla rete.
-
-Ipotesi usata nel testo: presentare le cifre come previsioni dei proponenti #chip("O");.
-
 #strong[A035 · Intensità idrica dell'elettricità (EWIF) per il mix italiano.] Capitoli 4, 11, 12.
 
 Che cosa manca: fonte primaria o accademica con l'EWIF del mix elettrico italiano e la convenzione sull'idroelettrico.
 
 Ipotesi usata nel testo: scenario sull'acqua indiretta sospeso; solo esempi USA di F117, dichiarati.
-
-#strong[A038 · Emissioni totali di gas serra di Lombardia e Italia (denominatore climatico).] Capitoli 6, 11, 12.
-
-Che cosa manca: totale CO2 equivalente con anno e perimetro (rapporto INEMAR 2023, inventario nazionale e regionale ISPRA).
-
-Ipotesi usata nel testo: nessuna quota sulle emissioni regionali finché manca il denominatore; confronto con le emissioni del solo settore elettrico nazionale #footnote[#"ISPRA, «Settore elettrico: emissioni di CO2 e altri impatti, edizione 2026 (Rapporti ISPRA 430/2026)», giugno 2026."];.
 
 #strong[A039 · Ore di funzionamento ed emissioni annue dei gruppi di emergenza (lunga latenza).] Capitoli 6, 10, 11, 12.
 
@@ -86,29 +74,11 @@ Che cosa manca: t/anno di NOx, PM e CO2, ore autorizzate ed effettive per sito (
 
 Ipotesi usata nel testo: riportare solo numero, potenza, prove e g/s del proponente #footnote[#"Microsoft 4825 Italy / CH2M HILL, portale VIA MASE, «Studio preliminare ambientale vol. 2, data center MIL03 Settimo Milanese (bozza)», 20 febbraio 2023."];\; nessuna stima annua senza ore con fonte.
 
-#strong[A040 · Convenzione di contabilità delle emissioni elettriche.] Capitoli 6, 11, 12.
-
-Che cosa manca: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
-
-Ipotesi usata nel testo: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato #footnote[#"ISPRA, «Settore elettrico: emissioni di CO2 e altri impatti, edizione 2026 (Rapporti ISPRA 430/2026)», giugno 2026."];.
-
 #strong[A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA.] Capitoli 6, 12.
 
 Che cosa manca: rapporti di sostenibilità con Scope 2 nei due metodi; residual mix italiano; studi accademici con posizioni diverse sull'efficacia di PPA e certificati.
 
 Ipotesi usata nel testo: nessuna cifra di singoli operatori; F140 solo come #chip("O");.
-
-#strong[A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati.] Capitolo 6.
-
-Che cosa manca: disposizioni applicabili ai refrigeratori dei data center (EUR-Lex non letto: permesso non concesso, non aggirato).
-
-Ipotesi usata nel testo: citare solo la pagina di sintesi della Commissione #footnote[#"Commissione europea, DG CLIMA, «F-gas legislation: Regolamento (UE) 2024/573», senza data."];.
-
-#strong[A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche.] Capitolo 6.
-
-Che cosa manca: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
-
-Ipotesi usata nel testo: non confrontare le tre quote.
 
 #strong[A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni.] Capitoli 7, 10, 12.
 
@@ -146,10 +116,4 @@ Che cosa manca: data di adozione e approvazione della variante (F178), tavola «
 
 Ipotesi usata nel testo: descrivere la variante come adottata, approvazione non verificata.
 
-#strong[A061 · Posizione del Comune di Milano sui data center.] Capitoli 9, 10, 12.
-
-Che cosa manca: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
-
-Ipotesi usata nel testo: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
-
-#fonti((("F135", "ISPRA, «Settore elettrico: emissioni di CO2 e altri impatti, edizione 2026 (Rapporti ISPRA 430/2026)», giugno 2026 [fonte primaria]", "https://www.isprambiente.gov.it/files2026/pubblicazioni/rapporti/r430-2026-2.pdf"),("F142", "Microsoft 4825 Italy / CH2M HILL, portale VIA MASE, «Studio preliminare ambientale vol. 2, data center MIL03 Settimo Milanese (bozza)», 20 febbraio 2023 [fonte primaria]", "https://va.mite.gov.it/File/Documento/787969"),("F144", "Commissione europea, DG CLIMA, «F-gas legislation: Regolamento (UE) 2024/573», senza data [fonte primaria]", "https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/f-gas-legislation_en"),("F155", "Politecnico di Milano, «Presentazione Osservatorio Data Center al convegno ANCI Lombardia», 9 giugno 2025 [fonte accademica]", "https://anci.lombardia.it/documenti/21880-Politecnico-OssDataCenter_ANCI_presentazione.pdf"),("F156", "AziendaBanca (da Osservatorio PoliMi), «Osservatorio Data Center: 7 miliardi di investimenti», 15 gennaio 2026 [stampa]", "https://www.aziendabanca.it/notizie/tecno/osservatorio-data-center-7-miliardi-investimenti"),))
+#fonti((("F142", "Microsoft 4825 Italy / CH2M HILL, portale VIA MASE, «Studio preliminare ambientale vol. 2, data center MIL03 Settimo Milanese (bozza)», 20 febbraio 2023 [fonte primaria]", "https://va.mite.gov.it/File/Documento/787969"),("F155", "Politecnico di Milano, «Presentazione Osservatorio Data Center al convegno ANCI Lombardia», 9 giugno 2025 [fonte accademica]", "https://anci.lombardia.it/documenti/21880-Politecnico-OssDataCenter_ANCI_presentazione.pdf"),("F156", "AziendaBanca (da Osservatorio PoliMi), «Osservatorio Data Center: 7 miliardi di investimenti», 15 gennaio 2026 [stampa]", "https://www.aziendabanca.it/notizie/tecno/osservatorio-data-center-7-miliardi-investimenti"),))
