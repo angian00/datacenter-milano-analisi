@@ -27,7 +27,7 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 - [x] Capitolo 10 (coordinatore, nessuna nota, figure da produrre: `cap10_atti.png`, `cap10_competenze.png`).
 - [x] Capitolo 11 (coordinatore, 3 note, nessuna figura; caso MILESG1 di Microsoft e Avalon 3).
 - [x] Capitolo 12 (coordinatore, MIL04 ed Equinix ML9, 3 note, tabella da produrre: `cap12_progetti.png`).
-- [ ] Chiusura e approfondire (coordinatore, in sequenza).
+- [x] Chiusura (`guida/chiusura.md`: disaccordi di fatto e di valore, 17 domande da fare) e «Per saperne di più» (`guida/approfondire.md`: 17 fonti pubbliche dal registro).
 - [ ] Figure della guida.
 - Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
