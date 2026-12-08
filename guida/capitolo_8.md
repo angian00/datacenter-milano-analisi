@@ -19,6 +19,8 @@ Molti operatori dichiarano che i loro data center funzionano con il cento per ce
 
 Come spiega il capitolo 4, lo standard internazionale per i bilanci delle aziende prevede due conti. Con il metodo di mercato, che tiene conto di certificati e contratti, le emissioni possono scendere quasi a zero; con quello per localizzazione restano quelle della rete. Le due cifre non si sottraggono.
 
+![Figura 8.1. I due modi di contare le emissioni dell'elettricità di un data center: per localizzazione e di mercato. Schema senza valori.](grafici/cap8_conti.png)
+
 **Chi difende i contratti** sostiene che rendono tracciabile l'origine dell'energia, permettono alle aziende di segnalare una domanda di energia pulita e, quando riguardano impianti nuovi, li fanno costruire: senza un acquirente sicuro molti impianti eolici e solari non troverebbero finanziamenti.
 
 **Chi li critica** cita una rassegna di studi pubblicata su una rivista scientifica: i certificati comprati su base annua non producono riduzioni significative, perché finanziano soprattutto impianti che sarebbero stati costruiti comunque. Riduzioni vere si ottengono, secondo la stessa rassegna, con contratti per impianti nuovi e con un abbinamento ora per ora tra consumo e produzione[^c8-rassegna].

@@ -28,7 +28,9 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 - [x] Capitolo 11 (coordinatore, 3 note, nessuna figura; caso MILESG1 di Microsoft e Avalon 3).
 - [x] Capitolo 12 (coordinatore, MIL04 ed Equinix ML9, 3 note, tabella da produrre: `cap12_progetti.png`).
 - [x] Chiusura (`guida/chiusura.md`: disaccordi di fatto e di valore, 17 domande da fare) e «Per saperne di più» (`guida/approfondire.md`: 17 fonti pubbliche dal registro).
-- [ ] Figure della guida.
+- [x] Riferimenti al libro di origine tolti dai testi della guida (richiesta dell'utente, 2026-12-08).
+- [x] Figure della guida: 12 figure in `guida/grafici/` da `scripts/figure_guida.py` (nuove: schema dell'interno di un data center nel cap. 1, PUE nel cap. 3, i due conti delle emissioni nel cap. 8); tabella del cap. 12 resa come tabella di testo.
+- [x] PDF della guida: `guida/guida.pdf` (69 pagine) con `scripts/costruisci_guida.py`, stesso stile e copertina del libro (stile reso parametrico per titolo di copertina e nota sulla realizzazione; il libro compila invariato, 215 pagine).
 - Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
 ## Cronologia dei blocchi (storica)

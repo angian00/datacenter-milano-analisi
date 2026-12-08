@@ -23,3 +23,8 @@ La guida «Data center a Milano. Una guida per orientarsi» è la versione breve
 - Rimandi interni: «vedi il capitolo 4».
 - Figure: al massimo 1-2 per capitolo, come nell'indice. Sintassi `![Figura N.k. Didascalia semplice](grafici/nome.png)`. Le figure della guida stanno in `guida/grafici/` e si derivano da quelle del libro, semplificate (senza etichette D/S/O e con pochi valori). Finché la figura non esiste, il riferimento resta e la figura si produce nel passaggio sulle figure.
 - Ogni capitolo chiude con un breve riquadro «In breve» (3-5 punti) in elenco puntato.
+
+## Figure e PDF
+
+- Figure: `python3 scripts/figure_guida.py` (richiede matplotlib e i font IBM Plex) scrive `guida/grafici/*.png`. Sono schemi e grafici semplificati, con valori presi dai dati e dalle schede del libro (fonti nei commenti dello script).
+- PDF: `python3 scripts/costruisci_guida.py` converte i markdown, scrive `guida/typst/capitoli/*.typ` e `guida/guida.typ` e compila `guida/guida.pdf`, con lo stesso stile e la stessa copertina del libro (`libro/typst/stile.typ`; titolo, nota sulla realizzazione e testi di copertina sono nei metadati in testa allo script). Requisiti come per il libro (vedi `libro/LEGGIMI.md`). Per ricompilare senza riconvertire: `typst compile --root . guida/guida.typ guida/guida.pdf`.

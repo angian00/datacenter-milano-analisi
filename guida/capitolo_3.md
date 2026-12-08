@@ -43,6 +43,8 @@ Il **PUE** (dall'inglese *Power Usage Effectiveness*) è il rapporto tra l'energ
 
 Il PUE dice come viene usata l'energia, non quanta: un impianto molto grande può avere un PUE basso e consumare comunque molto.
 
+![Figura 3.1. Che cosa dice il PUE: per ogni 100 kWh che arrivano ai computer, quanti se ne consumano in tutto, in tre casi di esempio.](grafici/cap3_pue.png)
+
 Il **WUE** (*Water Usage Effectiveness*) è il rapporto tra l'acqua e l'energia delle apparecchiature IT, in litri per kilowattora. Lo stesso nome indica però due cose diverse. Nella versione del regolamento europeo si conta l'**acqua in ingresso**, cioè tutta quella che entra nel sito; nella versione della norma tecnica si conta l'**acqua consumata**, cioè quella che non torna indietro. I due valori non si confrontano tra loro.
 
 Per l'acqua, quindi, tre parole vanno tenute distinte:

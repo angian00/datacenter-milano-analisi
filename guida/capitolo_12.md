@@ -28,7 +28,17 @@ Entrambi i documenti sono **studi preliminari ambientali**: li presenta chi vuol
 
 **Il calore.** Nel luglio 2026 A2A ed Equinix hanno firmato un accordo preliminare per portare il calore del campus di Settimo Milanese nella rete di teleriscaldamento di Milano. Se si realizzasse come annunciato, la rete milanese potrebbe distribuire circa un quinto di calore in più, grazie a grandi pompe di calore e serbatoi di accumulo (capitolo 6). L'accordo non indica una data di avvio[^c12-a2a].
 
-![Tabella 12.1. I due progetti a confronto: che cosa dichiarano i proponenti su elettricità, acqua, motori di emergenza e calore, e che cosa non dicono.](grafici/cap12_progetti.png)
+| | Microsoft MIL04, Peschiera Borromeo | Equinix ML9, Settimo Milanese |
+|---|---|---|
+| Documento | studio preliminare ambientale, maggio 2023 | studio preliminare ambientale, ottobre 2024 |
+| Elettricità | potenza dei computer non indicata | poco più di cento megawatt chiesti alla rete, con una nuova stazione elettrica |
+| Raffreddamento | aria, con evaporazione quando serve | non descritto in dettaglio |
+| Acqua | qualche decina di migliaia di metri cubi l'anno, soprattutto da pozzi | acquedotto solo per riempire i circuiti; nessun volume annuo |
+| Motori di emergenza | sedici gruppi per le sale, circa centomila litri di gasolio l'anno per le prove | sedici gruppi, un paio di centinaia di ore di prova l'anno, limite dichiarato di cinquecento ore |
+| Calore | recupero non indicato | accordo preliminare con A2A per il teleriscaldamento |
+| Emissioni e origine dell'energia | non indicate | non indicate |
+
+*Tabella 12.1. I due progetti a confronto: che cosa dichiarano i proponenti e che cosa non dicono.*
 
 ## Che cosa insegnano i due casi
 

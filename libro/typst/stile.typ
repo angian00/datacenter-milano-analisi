@@ -51,7 +51,7 @@
     #text(font: st.sans, size: 8.5pt, weight: "bold", tracking: 0.16em, fill: st.accento, upper(m.temi))
     #v(0.45cm)
     #set par(justify: false, leading: 0.16em)
-    #text(font: st.sans, size: 44pt, weight: "bold", fill: white, tracking: -0.02em, titolo-cop)
+    #text(font: st.sans, size: 44pt, weight: "bold", fill: white, tracking: -0.02em, m.at("titolo-cop", default: titolo-cop))
     #v(0.7cm)
     #rect(width: 2.4cm, height: 3pt, fill: st.accento)
     #v(0.4cm)
@@ -67,7 +67,7 @@
   ])
   #place(bottom + left, dx: 2cm, dy: -0.9cm, block(width: 15cm)[
     #set text(font: st.sans, size: 7pt, fill: white.darken(40%))
-    #m.nota · #m.filigrana
+    #(if m.nota != "" and m.filigrana != "" [#m.nota · #m.filigrana] else [#m.nota#m.filigrana])
   ])
 ]
 
@@ -80,11 +80,11 @@
     logo(arancio-claude, 0.9cm),
     block[
       #set text(size: 0.92em)
-      *Come è stato fatto questo libro.* Ricerca delle fonti, schede, calcoli, stesura dei capitoli, controllo delle cifre e impaginazione sono stati eseguiti con Claude, l'assistente di intelligenza artificiale di Anthropic, sotto la direzione e la revisione di chi cura il volume. Le scelte editoriali, le domande e la revisione finale sono umane.
+      #m.at("realizzazione", default: [*Come è stato fatto questo libro.* Ricerca delle fonti, schede, calcoli, stesura dei capitoli, controllo delle cifre e impaginazione sono stati eseguiti con Claude, l'assistente di intelligenza artificiale di Anthropic, sotto la direzione e la revisione di chi cura il volume. Le scelte editoriali, le domande e la revisione finale sono umane.])
 
-      *Che cosa non è.* Questo libro non è una pubblicazione di Anthropic, non è stato commissionato, rivisto o approvato da Anthropic e non esprime posizioni di Anthropic. Il nome Claude e il relativo marchio compaiono solo per dichiarare lo strumento usato; sono marchi di Anthropic.
+      #m.at("non-e", default: [*Che cosa non è.* Questo libro non è una pubblicazione di Anthropic, non è stato commissionato, rivisto o approvato da Anthropic e non esprime posizioni di Anthropic. Il nome Claude e il relativo marchio compaiono solo per dichiarare lo strumento usato; sono marchi di Anthropic.])
 
-      *Che cosa significa per chi legge.* Ogni affermazione quantitativa rimanda a una fonte in nota ed è etichettata come dato verificato [D], stima propria [S] od opinione di un attore [O]. Un modello di linguaggio può sbagliare: le cifre vanno lette con le loro fonti, non sulla fiducia.
+      #m.at("lettura", default: [*Che cosa significa per chi legge.* Ogni affermazione quantitativa rimanda a una fonte in nota ed è etichettata come dato verificato [D], stima propria [S] od opinione di un attore [O]. Un modello di linguaggio può sbagliare: le cifre vanno lette con le loro fonti, non sulla fiducia.])
     ])
   #v(1.2em)
   #line(length: 100%, stroke: 0.4pt + griglia)
