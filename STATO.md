@@ -12,7 +12,7 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 
 ## Guida divulgativa (dal 2026-12-08)
 
-- [x] Indice ragionato (`guida/indice.md`) e introduzione (`guida/introduzione.md`, circa 1.700 parole), scritti dal coordinatore (Opus 5.5).
+- [x] Indice ragionato (`guida/indice.md`) e introduzione (`guida/introduzione.md`, circa 1.500 parole), scritti dal coordinatore (Opus 5.5).
 - [ ] Capitoli 1-12 e chiusura, nell'ordine dell'indice. Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
 ## Cronologia dei blocchi (storica)
