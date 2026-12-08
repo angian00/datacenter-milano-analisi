@@ -1,15 +1,14 @@
 # Regole di lavoro del repository
 
 Progetto: analisi evidence-based sui data center in Italia e a Milano (vedi `PROGETTO.md`).
-Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive nei file, non nel contesto.
+Lingua di tutti i testi: italiano. Lo stato del lavoro vive nei file (`STATO.md`, `APERTI.md`), non nel contesto.
 
-## Protocollo di ogni esecuzione
+## Modo di lavorare
 
-1. Leggi `STATO.md` e `APERTI.md`: applica le voci con stato `risposto` (poi portale a `risolto`) e leggi i file nuovi in `fonti/forniti/`. Esegui **un solo blocco** di lavoro: quello indicato in "Prossimo blocco".
-2. Rispetta i tetti: al massimo 10 fonti nuove per esecuzione, al massimo 3 sotto-agenti in parallelo, nessuna rilettura di fonti già schedate.
-3. Prima di terminare (o se il budget sta finendo): aggiorna `STATO.md`, scrivi un rapporto breve in `report/avanzamento/AAAA-MM-GG-HHMM.md`, fai commit e push su `main`.
-4. Se un blocco resta a metà, salva un checkpoint esplicito in `STATO.md` (cosa è fatto, cosa manca). L'esecuzione successiva riparte da lì.
-5. Non cancellare né riscrivere lavoro già consolidato senza motivarlo nel rapporto.
+1. All'inizio di una sessione leggi `STATO.md` e `APERTI.md`: applica le voci con stato `risposto` (poi portale a `risolto`) e leggi i file nuovi in `fonti/forniti/`.
+2. Al massimo 3 sotto-agenti in parallelo; nessuna rilettura di fonti già schedate.
+3. A fine lavoro: aggiorna `STATO.md`, scrivi un rapporto breve in `report/avanzamento/AAAA-MM-GG-HHMM.md`, fai commit e push su `main`.
+4. Non cancellare né riscrivere lavoro già consolidato senza motivarlo nel rapporto.
 
 ## Economia di token
 
@@ -24,7 +23,7 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 - Estrazione, normalizzazione, schede di fonte: modello piccolo e veloce.
 - Sintesi di capitolo, confronto tra fonti, controllo delle cifre: modello intermedio.
 - Impostazione degli scenari quantitativi, bilanciamento delle tesi opposte, revisione finale: modello più forte, solo in questi punti.
-- Decisione dell'utente (2026-12-03): il budget non è un vincolo stretto; usare il modello Opus 5.5 (`opus`) dove dà valore aggiunto: sintesi di capitolo, confronto tra fonti con posizioni opposte, controllo delle cifre sui punti critici, scenari, revisione. Estrazione e schede restano sul modello piccolo. Il coordinatore dei lanci pianificati resta Sonnet 5.5.
+- Decisione dell'utente (2026-12-03): il budget non è un vincolo stretto; usare il modello Opus 5.5 (`opus`) dove dà valore aggiunto: sintesi di capitolo, confronto tra fonti con posizioni opposte, controllo delle cifre sui punti critici, scenari, revisione. Estrazione e schede restano sul modello piccolo.
 - Se un modello non è disponibile o rifiuta, scala al successivo disponibile e annotalo nel rapporto. Annota sempre il modello usato per ogni fase in `STATO.md`.
 
 ## Regole sulle prove
@@ -40,8 +39,8 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 ## Scelte editoriali del PDF (decise dall'utente, 2026-12-04)
 
 - Impaginazione V2 (caratteri con grazie, titoli senza grazie, accento arancio, formato 16,5 x 24 cm; note a piè pagina).
-- Strumento: Typst, scelta dell'utente (2026-12-04); base `scripts/prova_typst.py` e `scripts/typst/prova.typ` (varianti T1-T3, scritte dall'utente). Variante scelta dall'utente (2026-12-04): T3 (IBM Plex Serif per il testo e IBM Plex Sans per titoli ed etichette); per l'assemblaggio si usa T3. I font IBM Plex hanno licenza OFL e si installano con `--installa-font`. La pipeline LaTeX (`scripts/prova_impaginazione.py`) resta solo come prova. In questo ambiente `pip install typst` installa il compilatore (0.15.2 provato in chat, non ancora in un lancio pianificato); pandoc c'è già.
-- Dopo l'assemblaggio l'utente fa a mano, sul suo PC, la revisione editoriale e il fine-tuning: il blocco di assemblaggio deve lasciare nel repository tutto ciò che serve (capitoli in markdown, sorgenti `.typ`, script, elenco dei font e come installarli, istruzioni di compilazione in `libro/LEGGIMI.md`) e un PDF di bozza.
+- Strumento: Typst, scelta dell'utente (2026-12-04); base `scripts/prova_typst.py` e `scripts/typst/prova.typ` (varianti T1-T3, scritte dall'utente). Variante scelta dall'utente (2026-12-04): T3 (IBM Plex Serif per il testo e IBM Plex Sans per titoli ed etichette); per l'assemblaggio si usa T3. I font IBM Plex hanno licenza OFL e si installano con `--installa-font`. La pipeline LaTeX (`scripts/prova_impaginazione.py`) resta solo come prova. In questo ambiente `pip install typst` installa il compilatore (0.15.2 provato); pandoc c'è già.
+- Dopo l'assemblaggio l'utente fa a mano, sul suo PC, la revisione editoriale e il fine-tuning: l'assemblaggio deve lasciare nel repository tutto ciò che serve (capitoli in markdown, sorgenti `.typ`, script, elenco dei font e come installarli, istruzioni di compilazione in `libro/LEGGIMI.md`) e un PDF di bozza.
 - Le etichette [D], [S], [O] restano nel testo; le fonti vanno in nota a piè pagina e non come codici nel testo.
 - Nelle note i codici Fxxx sono espansi in riferimenti leggibili (ente, «titolo», data), costruiti dal registro con `scripts/riferimenti.py`; a fine capitolo c'è l'elenco completo (con indirizzo e tipo di fonte). Per questo `fonti/registro.csv` deve avere sempre ente, titolo e data corretti (A062). Nei capitoli (markdown) si continua a scrivere il codice `[D, F091]`.
 - Decisioni dell'utente (2026-12-05): nel PDF accanto al segno compare solo [D], [O] o [S], senza postille («via stampa», «via fonte secondaria», «proiezione della fonte»); il qualificatore apre la nota («Dato riferito dalla stampa: …»). Nei markdown si continua a scrivere l'etichetta completa (`[D via stampa, F007]`), che il build traduce. Richiami di nota consecutivi separati da una virgola in apice. Le tesi a confronto si presentano «nella formulazione più solida» (non «versione migliore»), spiegata nella legenda.
@@ -57,8 +56,8 @@ Lingua di tutti i testi: italiano. Ogni esecuzione parte da zero: lo stato vive 
 
 ## Visualizzazioni
 
-- Ogni capitolo ha almeno due elementi visuali (grafici, diagrammi o tabelle impaginate di sintesi). Non nascono dai blocchi di testo: li produce il blocco VIS di quel capitolo (vedi `STATO.md`).
-- Ogni grafico ha un dato in `dati/capN_*.csv`, uno script in `scripts/` e il file in `report/grafici/capN_*.png` (300 dpi, larghezza 11,7 cm). Nessun valore che non sia già nel capitolo, nei calcoli [S] (`scenari/`) o in una scheda: il blocco VIS non introduce numeri nuovi.
+- Ogni capitolo ha almeno due elementi visuali (grafici, diagrammi o tabelle impaginate di sintesi).
+- Ogni grafico ha un dato in `dati/capN_*.csv`, uno script in `scripts/` e il file in `report/grafici/capN_*.png` (300 dpi, larghezza 11,7 cm). Nessun valore che non sia già nel capitolo, nei calcoli [S] (`scenari/`) o in una scheda: le figure non introducono numeri nuovi.
 - Nel capitolo: `![Figura N.k. Che cosa mostra, unità, denominatore, etichetta [D]/[S]/[O], fonti Fxxx](../grafici/capN_nome.png)`.
 - Stile: palette V2 (inchiostro 1E2A38, accento C0561B; [D] 0F8A6A, [S] B05E00, [O] 7B3F8C), un solo asse, segni sottili, etichette dirette, niente 3D né decorazioni; il tipo dell'informazione si legge anche dalla forma del segno e dall'etichetta, non solo dal colore. Se disponibile, usare lo skill `dataviz` e validare la palette (`validate_palette.js`). Esempio: `scripts/figura_cap2_stime_consumi.py`.
 - Un grafico non sostituisce il testo e non deve suggerire più certezza dei dati: intervalli come intervalli, stime di parte con etichetta [O].
@@ -73,8 +72,8 @@ Aggettivi valutativi non supportati ("enorme", "devastante", "rivoluzionario"), 
 - Prima di passare una voce all'umano, prova a chiuderla da solo: altre fonti primarie, al massimo 3 tentativi. Solo ciò che richiede una persona (scelte editoriali, documenti non accessibili, misure sul suo account) va a stato `umano`. Il caso Cederna si tratta solo con fonti pubbliche e stampa: l'utente non può chiedere accessi agli atti.
 - Non fermare mai il lavoro per un punto aperto. Prosegui con l'assunzione provvisoria scritta nella voce e marca nel testo ogni affermazione che ne dipende con `⟦DA CONFERMARE: Axxx⟧` (un marcatore per ID). Una voce bloccante ferma solo il capitolo che ne dipende: passa a un altro capitolo.
 - Apri subito, non a fine capitolo, le voci a lunga latenza (ricerche lunghe di documenti pubblici) e quelle che fissano parametri o convenzioni centrali (definizione di potenza, denominatore).
-- Prima di generare PDF o Artifacts esegui `python3 scripts/controlla_aperti.py --blocca`: se fallisce, non generare. Il controllo segnala anche marcatori con ID sconosciuto o già risolto.
-- Notifiche all'utente (SendUserMessage): subito solo per voci bloccanti nuove; per il resto un riepilogo di una pagina a fine capitolo, con al massimo 5 domande in ordine di impatto.
+- Prima di generare l'edizione pulita del PDF o gli Artifacts esegui `python3 scripts/controlla_aperti.py --blocca`: se fallisce, non generarli. Il PDF di bozza (`scripts/costruisci_libro.py`, marcatori visibili e filigrana «BOZZA PER REVISIONE») si genera anche con marcatori aperti (A064). Il controllo segnala anche marcatori con ID sconosciuto o già risolto.
+- Quando passi voci all'utente, riepilogale in chat con al massimo 5 domande in ordine di impatto.
 - I documenti forniti dall'utente stanno in `fonti/forniti/` (vedi `fonti/forniti/LEGGIMI.md`).
 
 ## Git

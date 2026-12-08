@@ -50,10 +50,10 @@ Prodotti attesi:
 Il capitolo e i dati dei grafici sono scritti in formati strutturati (Markdown e CSV/JSON in `report/` e `dati/`)
 da cui si generano sia il PDF sia le pagine degli Artifacts, così il lavoro non si fa due volte.
 
-## Piano a ondate (2026-12-03)
+## Piano a ondate (2026-12-03, storico: concluso con l'assemblaggio del 2026-12-05)
 
 - Onda 1: capitoli 1, 2, 8. Onda 2: 4, 6, 7, 5. Onda 3: 9, 10, 11, 12. Onda 4: assemblaggio (accorciare il capitolo 3, revisione complessiva, PDF, Artifacts).
-- Ogni capitolo: 5-8 blocchi (ricerca e schede; confronto posizioni; bozza; controllo cifre e artifici; chiusura). Un blocco per lancio.
+- Ogni capitolo: 5-8 blocchi (ricerca e schede; confronto posizioni; bozza; controllo cifre e artifici; chiusura).
 
 - Modifica 2026-12-03: il capitolo 10 non è più un caso singolo ma una rassegna dei progetti previsti. La rassegna (dataset + schede) parte subito, in blocchi R1-R4 prima del capitolo 1, perché alimenta i capitoli 9, 10 e 11.
 

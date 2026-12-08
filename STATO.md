@@ -1,22 +1,16 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-05 (ASM-4, sessione interattiva: assemblaggio concluso)
+Ultimo aggiornamento: 2026-12-08 (sessione interattiva: istruzioni senza esecuzione a blocchi, PDF di bozza rigenerato)
 
-## Pianificazione sospesa (2026-12-05, utente)
+## Modo di lavoro (2026-12-08, utente)
 
-Le due attività pianificate («Data center Milano libro A» e «B») sono state disattivate dall'utente alle 15:06 (ora italiana). Il lavoro prosegue dal PC locale dell'utente. Nessun blocco era in corso. Ultimo blocco concluso: C12.4 (capitolo 12 chiuso). Il prossimo previsto era ASM-1 (vedi "Prossimo"), non avviato. Per riattivare i lanci: `update_trigger enabled true` sulle due attività (cron invariati) dopo aver letto questo stato.
-
-## Esecuzione in corso
-
-Nessuna
-
-(Blocco di sicurezza: ogni esecuzione scrive qui "dal AAAA-MM-GG HH:MM" appena parte e rimette "Nessuna" alla fine. Un'esecuzione che trova un'altra iniziata da meno di 45 minuti termina subito.)
+Le attività pianificate a blocchi (disattivate il 2026-12-05) non servono più: il lavoro procede in sessioni interattive dal PC dell'utente. La cronologia dei blocchi qui sotto resta come registro storico.
 
 ## Fase corrente
 
-LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PDF di bozza in `libro/libro_bozza.pdf`, istruzioni in `libro/LEGGIMI.md`. Fase successiva: revisione editoriale e fine-tuning dell'utente sul suo PC. (Pilota concluso il 2026-12-03: `report/rapporto_finale_pilota.md`.)
+LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PDF di bozza in `libro/libro_bozza.pdf` (rigenerato il 2026-12-08, 215 pagine, con le correzioni delle voci chiuse il 2026-12-08), istruzioni in `libro/LEGGIMI.md`. Fase successiva: revisione editoriale e fine-tuning dell'utente sul suo PC. (Pilota concluso il 2026-12-03: `report/rapporto_finale_pilota.md`.)
 
-## Prossimo blocco
+## Cronologia dei blocchi (storica)
 
 **Fase LIBRO, onda 0: rassegna dei progetti previsti (capitolo 10, voce A012), prima del capitolo 1.**
 - [x] R1 (2026-12-03): 12 righe in `dati/progetti_data_center.csv` (schema in `dati/LEGGIMI_progetti.md`), fonti F025-F033.

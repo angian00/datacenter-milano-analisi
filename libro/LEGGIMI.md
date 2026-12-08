@@ -1,6 +1,6 @@
 # Il libro: come si compila e come si ritocca
 
-Questa cartella contiene il libro «Data center in Italia e a Milano» in Typst, variante T3, e il PDF di bozza per la revisione editoriale. Stato: bozza del 5 dicembre 2026, con i punti ancora aperti visibili nel testo (segni gialli «da confermare») ed elencati in appendice.
+Questa cartella contiene il libro «Data center in Italia e a Milano» in Typst, variante T3, e il PDF di bozza per la revisione editoriale. Stato: bozza dell'8 dicembre 2026, con i punti ancora aperti visibili nel testo (segni gialli «da confermare») ed elencati in appendice.
 
 ## Che cosa c'è
 
