@@ -255,15 +255,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Serve: testo dell'articolo su Science (oggi solo la pagina di sintesi LBNL).
 - Assunzione provvisoria: riportare l'argomento qualitativo, senza cifre.
 
-### A025 · Recepimento, delega al Senato e testi ufficiali del quadro normativo
-- Capitoli: 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: recepimento italiano dell'art. 12 della direttiva 2023/1791 (FAQ MASE individuata, non letta); stato al Senato e articolato della delega (F098); versione ufficiale e vigente delle linee guida MASE sulla valutazione ambientale (F099); posizioni dirette di operatori (IDA) e di ANCI sul quadro di regole.
-- Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
-- Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
-
 ### A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni
 - Capitoli: 7, 10
 - Tipo: non bloccante
@@ -394,6 +385,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A025 · Recepimento, delega al Senato e testi ufficiali del quadro normativo
+- Capitoli: 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: recepimento italiano dell'art. 12 della direttiva 2023/1791 (FAQ MASE individuata, non letta); stato al Senato e articolato della delega (F098); versione ufficiale e vigente delle linee guida MASE sulla valutazione ambientale (F099); posizioni dirette di operatori (IDA) e di ANCI sul quadro di regole.
+- Assunzione provvisoria: dichiarare "non verificato" ciò che non è letto; la delega non è legge vigente.
+- Avanzamento (C8.2): recepimento dell'art. 12 individuato nell'art. 16 del DL 131/2024 (F111, lettura parziale; FAQ MASE F109), conversione non letta. Delega: S. 1821, stato noto solo al 26/02/2026 (F110, criteri di delega all'art. 3). Posizioni dirette: IDA (F112), ANCI Lombardia 2025 (F114).
+- Esito (2026-12-08, interattivo): (1) art. 16 del DL 131/2024 nel testo vigente dal 15/11/2024 letto su Normattiva [F234]: soglia di 500 kW di potenza IT confermata, rinvio alla definizione del Reg. 1099/2008 come modificato dal Reg. 2024/264. (2) Linee guida MASE: versione ufficiale (DD n. 257 del 2/8/2024) sul portale VA, ancora elencata; testo coincidente con la copia F099 sui punti usati (registro aggiornato). (3) S. 1821: in esame nell'8ª Commissione in sede referente, aggiornamento al 14/10/2026 [F233]. Le posizioni dirette di IDA e ANCI erano già acquisite (F112, F114). Capitoli 8 e 12 aggiornati; marcatori tolti.
 
 ### A044 · Fattore di emissione marginale per l'Italia
 - Capitoli: 6, 11

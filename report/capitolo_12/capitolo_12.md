@@ -27,7 +27,7 @@ Molte divergenze apparenti tra fonti nascono da grandezze diverse chiamate con l
 Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 
 **Definizioni e soglie** (cap. 1 §1.5-1.6; cap. 8 §8.2).
-- *Dato.* Sette grandezze di potenza sono definite da fonti primarie [D, F008, F067, F068, F069, F230]. L'obbligo di comunicare i dati riguarda i centri con almeno 500 kW di potenza IT installata [D, F008, F097, F111] ⟦DA CONFERMARE: A025⟧; il PUE è il rapporto EDC/EIT tra energia totale del centro ed energia IT [D, F008]. La legge regionale lombarda 11/2026 dà rilevanza sovracomunale agli interventi oltre 10 MW di potenza di connessione [D, F224].[^c12-lr11]
+- *Dato.* Sette grandezze di potenza sono definite da fonti primarie [D, F008, F067, F068, F069, F230]. L'obbligo di comunicare i dati riguarda i centri con almeno 500 kW di potenza IT installata [D, F008, F097, F111]; il PUE è il rapporto EDC/EIT tra energia totale del centro ed energia IT [D, F008]. La legge regionale lombarda 11/2026 dà rilevanza sovracomunale agli interventi oltre 10 MW di potenza di connessione [D, F224].[^c12-lr11]
 - *Stima.* La convenzione del libro riporta sempre separate potenza IT e potenza di prelievo [S] (cap. 1 §1.5).
 - *Opinione.* Due commenti legali riferiscono le soglie di 5, 10 e 50 MW a grandezze diverse [O, F054, F071].
 - *Non si sa.* La definizione di potenza totale della struttura; la grandezza della «potenza media standard» di oltre 100 MW indicata da Terna [D, F062].
@@ -77,7 +77,7 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Non si sa.* Contenuto locale della spesa ⟦DA CONFERMARE: A051⟧, addetti per sito da atti ⟦DA CONFERMARE: A047⟧, gettito locale ⟦DA CONFERMARE: A048⟧, denominatori economici ⟦DA CONFERMARE: A053⟧.
 
 **Regole** (cap. 8; cap. 5 §5.4; cap. 9 §9.4).
-- *Dato.* Il procedimento unico nazionale dura al massimo dieci mesi [D, F055]. AIA e VIA usano soglie in MWt dei gruppi elettrogeni: 50-150 MWt verifica di assoggettabilità, oltre 150 MWt VIA statale [D, F099] ⟦DA CONFERMARE: A025⟧; AIA regionale tra 50 e 300 MWt, statale oltre [D, F013, F043]. La delibera ARERA 12/2026 sulla modulazione dei prelievi è sperimentale e non nomina i data center [D, F107]. La Giunta lombarda ha approvato il 3 agosto 2026 le delibere XII/6645 e XII/6646, quest'ultima con le linee di indirizzo per i procedimenti unici [D, F013, F225].[^c12-linee]
+- *Dato.* Il procedimento unico nazionale dura al massimo dieci mesi [D, F055]. AIA e VIA usano soglie in MWt dei gruppi elettrogeni: 50-150 MWt verifica di assoggettabilità, oltre 150 MWt VIA statale [D, F099]; AIA regionale tra 50 e 300 MWt, statale oltre [D, F013, F043]. La delibera ARERA 12/2026 sulla modulazione dei prelievi è sperimentale e non nomina i data center [D, F107]. La Giunta lombarda ha approvato il 3 agosto 2026 le delibere XII/6645 e XII/6646, quest'ultima con le linee di indirizzo per i procedimenti unici [D, F013, F225].[^c12-linee]
 - *Dato via fonte secondaria o stampa.* Le modifiche alla legge regionale del 30 novembre 2026, con 41 voti favorevoli, 24 contrari e 2 astensioni [D via stampa, F104, F021] ⟦DA CONFERMARE: A005⟧.
 - *Opinione.* Terna propone connessioni «in overbooking» riservate ai progetti maturi [O, F105]; IDA corrispettivi e garanzie proporzionati ai MW [O, F106].
 - *Non si sa.* Durate effettive dei procedimenti; i testi ufficiali.

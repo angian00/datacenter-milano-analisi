@@ -26,12 +26,12 @@ Ogni regola citata porta uno di quattro stati:
 | Modifiche alla L.R. 11/2026 votate dal Consiglio regionale | Lombardia | approvate ma non riscontrate | F104, F021 |
 | ARERA, delibera 12/2026/R/eel (modulazione dei prelievi) | Italia | in vigore, sperimentale | F107 |
 | Proposte di Terna e IDA sulle regole di connessione | Italia | proposte di attori | F105, F106 |
-| Delega al Governo sui centri di elaborazione dati (S. 1821) | Italia | proposta (approvata dalla sola Camera) | F098, F110 |
+| Delega al Governo sui centri di elaborazione dati (S. 1821) | Italia | proposta (approvata dalla sola Camera; in commissione al Senato a ottobre 2026) | F098, F110, F233 |
 | Linee guida nazionali del MIMIT | Italia | annuncio di una proposta | F052 |
 
 ![Figura 8.1. Atti, termini e previsioni citati nel capitolo, 2024-2027, per livello (UE, Italia, Lombardia). La forma del segno indica lo stato a dicembre 2026; il trattino indica una scadenza o una previsione. Etichette [D]; il 17/9/2024, il 16/11/2024 e il 21/11/2026 sono calcoli [S]. Spaziatura non in scala. Fonti: F004, F008, F013, F021, F052, F055, F094, F095, F096, F097, F098, F099, F102, F103, F107, F110, F111.](../grafici/cap8_atti.png)
 
-La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA CONFERMARE: A025⟧ ⟦DA CONFERMARE: A005⟧.[^c8-fig81]
+La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA CONFERMARE: A005⟧.[^c8-fig81]
 
 ## 8.2 Grandezze e soglie: scale da non convertire
 
@@ -61,7 +61,7 @@ Le soglie di 5, 10 e 50 MW della legge lombarda sono tutte di potenza richiesta 
 
 **Il regolamento delegato.** Il Reg. delegato (UE) 2024/1364, in vigore dal 6 giugno 2024 [D, F004, F008], fissa la soglia («domanda di potenza delle tecnologie dell'informazione installate pari ad almeno 500 kW», art. 1), definisce tre tipologie di centro dati (aziendale, in coubicazione, in co-hosting: art. 2, punti 1-3) e non contiene, negli artt. 1-2, una definizione generale di centro dati [D, F008, F073].[^c8-reg-estrazione] Gli indicatori dell'allegato III comprendono PUE, WUE, FRE e REF (capitolo 1) [D, F008]. I dati dei singoli centri restano riservati; si pubblicano aggregati per Stato (art. 5) [D, F008].
 
-**Il recepimento italiano.** Secondo la FAQ del ministero dell'Ambiente e della sicurezza energetica (MASE), l'art. 12 è recepito dall'art. 16 del decreto-legge 131/2024, «obblighi di pubblicità dei centri dati» [D, F109]. Nel decreto l'obbligo riguarda i gestori di centri dati con domanda di potenza IT installata di almeno 500 kW e chiede dati identificativi, tecnici e di prestazione secondo il Reg. 2024/1364 [D, F111] ⟦DA CONFERMARE: A025⟧.[^c8-dl131-letto] La FAQ aggiunge la pubblicazione sul sito del gestore, il caricamento nella banca dati europea e il controllo del MASE [D, F109].[^c8-dl131-soggetti]
+**Il recepimento italiano.** Secondo la FAQ del ministero dell'Ambiente e della sicurezza energetica (MASE), l'art. 12 è recepito dall'art. 16 del decreto-legge 131/2024, «obblighi di pubblicità dei centri dati» [D, F109]. Nel decreto l'obbligo riguarda i gestori di centri dati con domanda di potenza IT installata di almeno 500 kW e chiede dati identificativi, tecnici e di prestazione secondo il Reg. 2024/1364 [D, F111].[^c8-dl131-letto] La FAQ aggiunge la pubblicazione sul sito del gestore, il caricamento nella banca dati europea e il controllo del MASE [D, F109].[^c8-dl131-soggetti]
 
 **Tre scadenze distinte.** Le fonti indicano tre termini che non vanno fusi:
 
@@ -87,7 +87,7 @@ Tre iniziative sono in corso; nessuna risulta in vigore dalle schede.
 
 **A chi si applica.** L'art. 8 non contiene una soglia di potenza propria né una definizione di centro dati [D, F055]. Rinvia alle tre tipologie dell'art. 2, punti 1-3, del Reg. 2024/1364 (aziendale, in coubicazione, in co-hosting) [D, F055]. Leggendo insieme i due testi, il rinvio non porta con sé la soglia di 500 kW, che sta nell'art. 1 del regolamento e riguarda l'obbligo di comunicazione [S; D, F055, F008]. Se questa lettura è corretta, il procedimento unico non ha una soglia d'ingresso in kW IT; la competenza dipende invece dalle soglie dell'AIA.
 
-**AIA e VIA.** Le linee guida del MASE sulla valutazione ambientale dei data center, dell'agosto 2024, usano come grandezza la potenza termica nominale dei gruppi elettrogeni di emergenza [D, F099] ⟦DA CONFERMARE: A025⟧:[^c8-mase-copia]
+**AIA e VIA.** Le linee guida del MASE sulla valutazione ambientale dei data center, dell'agosto 2024, usano come grandezza la potenza termica nominale dei gruppi elettrogeni di emergenza [D, F099]:[^c8-mase-copia]
 
 - oltre 50 MWt: attività soggetta ad AIA;
 - da 50 a 150 MWt: verifica di assoggettabilità a VIA (art. 19 del Codice dell'ambiente);
@@ -101,7 +101,7 @@ La stessa copia collega a 300 MW, riferiti agli impianti di combustione, una val
 
 ![Figura 8.2. Autorità per fascia di potenza termica nominale dei gruppi elettrogeni (MWt): AIA [D], verifica di assoggettabilità e VIA [D]; la colonna «livelli coinvolti» è una nostra lettura [S]. Fonti: F013, F043, F055, F099.](../grafici/cap8_competenze.png)
 
-Il procedimento unico è rilasciato dall'autorità competente per l'AIA [D, F055]; le potenze IT non sono convertibili in MWt (§8.2) ⟦DA CONFERMARE: A025⟧.[^c8-fig82]
+Il procedimento unico è rilasciato dall'autorità competente per l'AIA [D, F055]; le potenze IT non sono convertibili in MWt (§8.2).[^c8-fig82]
 
 **Che cosa misura il tetto dei dieci mesi.** Le linee di indirizzo lombarde approvate lo fanno decorrere dalla verifica di completezza della documentazione; l'istruttoria si conclude entro 60 giorni dalla presentazione dell'istanza [D, F225]. Nessuna fonte riporta durate effettive (§8.9): il procedimento unico esiste da febbraio 2026 e la pagina regionale dei procedimenti in corso non riporta date di conclusione [D, F013].[^c8-durate]
 
@@ -131,7 +131,7 @@ Le norme lette regolano chi autorizza l'impianto, non l'accesso alla rete.
 
 ## 8.8 Cantieri aperti in Italia
 
-**La delega al Governo (proposta).** Il testo unificato AC 1928-A/R, che riunisce cinque proposte, è stato approvato dalla Camera il 24 febbraio 2026 e trasmesso al Senato il 26 febbraio come S. 1821 [D, F098, F110] ⟦DA CONFERMARE: A025⟧.[^c8-senato] I criteri di delega dell'art. 3 comprendono procedure semplificate con termini massimi, qualificazione come opera di pubblica utilità, semplificazione di VIA e AIA, priorità di accesso alla rete, priorità alle aree industriali dismesse, backup e autoproduzione a basso impatto, disciplina uniforme dei gruppi elettrogeni a gasolio e priorità al pieno utilizzo dei centri esistenti più efficienti [D, F110]. La proposta iniziale C. 1928 del 2024 [F072] è superata dal testo unificato.
+**La delega al Governo (proposta).** Il testo unificato AC 1928-A/R, che riunisce cinque proposte, è stato approvato dalla Camera il 24 febbraio 2026 e trasmesso al Senato il 26 febbraio come S. 1821 [D, F098, F110]; a ottobre 2026 era ancora in esame nella commissione competente [D, F233].[^c8-senato] I criteri di delega dell'art. 3 comprendono procedure semplificate con termini massimi, qualificazione come opera di pubblica utilità, semplificazione di VIA e AIA, priorità di accesso alla rete, priorità alle aree industriali dismesse, backup e autoproduzione a basso impatto, disciplina uniforme dei gruppi elettrogeni a gasolio e priorità al pieno utilizzo dei centri esistenti più efficienti [D, F110]. La proposta iniziale C. 1928 del 2024 [F072] è superata dal testo unificato.
 
 **Le linee guida del MIMIT (annuncio).** Secondo un'agenzia di stampa, il 27 novembre 2026 il ministero delle Imprese ha inviato a Regioni, Comuni e all'associazione IDA una proposta di linee guida nazionali per pianificare, realizzare e gestire i data center, da valutare in conferenza dei servizi, con principi tra cui contenimento del consumo di suolo e trasparenza e un approccio proporzionato alla dimensione [D via stampa, F052].[^c8-mimit]
 
@@ -157,7 +157,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 
 ## 8.10 Che cosa non è stato possibile verificare
 
-- **Testi ufficiali.** modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; articoli del DL 21/2026 su connessione e saturazione virtuale ⟦DA CONFERMARE: A010⟧; testo coordinato del DL 131/2024, versione vigente delle linee guida MASE, stato al Senato della delega ⟦DA CONFERMARE: A025⟧; parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
+- **Testi ufficiali.** modifiche votate dal Consiglio regionale ⟦DA CONFERMARE: A005⟧; articoli del DL 21/2026 su connessione e saturazione virtuale ⟦DA CONFERMARE: A010⟧; parti non lette della proposta CADA ⟦DA CONFERMARE: A020⟧.
 - **Documenti citati e non letti.** Nota MASE 155457 del 21 luglio 2026 sulle opere di rete [F014]; risposta MASE del 20 dicembre 2023 sul calcolo dei gruppi di riserva [F099]; DGR XII/6332 sullo sportello regionale [F103].
 - **Applicazione.** Durate effettive dei procedimenti unici; numero di gestori italiani che hanno comunicato i dati; esito del controllo sul rating europeo.
 - **Letture indirette**: F054, F071, F102, F103 (fonti secondarie); F016, F017, F021, F022, F052, F104 (stampa).
@@ -170,9 +170,9 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 
 [^c8-letture]: Quasi tutti i testi normativi sono stati letti in parte, spesso con estrazione automatica e senza confronto visivo sull'originale; alcuni solo attraverso commenti di studi legali, associazioni o stampa. Il limite è indicato in nota dove pesa; l'elenco è al §8.10.
 [^c8-perimetro]: La tassonomia UE e la direttiva NIS2, indicate nel piano come temi del quadro europeo, sono fuori dal perimetro di questo capitolo per scelta editoriale (A028): non sono state cercate né trattate.
-[^c8-tab-dl131]: Il testo del decreto dopo la legge di conversione non è stato letto (A025).
+[^c8-tab-dl131]: Testo vigente dal 15/11/2024, dopo la legge di conversione [F234].
 [^c8-tab-rating]: L'esito del controllo di Parlamento europeo e Consiglio non è verificato (§8.4).
-[^c8-tab-mase]: La vigenza attuale delle linee guida non è verificata (A025); il testo è letto su una copia non ufficiale (§8.5).
+[^c8-tab-mase]: Linee guida adottate con Decreto Direttoriale n. 257 del 2/8/2024 e ancora pubblicate sul portale delle valutazioni ambientali del ministero a dicembre 2026 [F099].
 [^c8-tab-lr11]: Il testo ufficiale della legge non è stato letto: contenuti noti da fonti secondarie e stampa (§8.6).
 [^c8-500kw]: [S] L'atto UE scrive «pari ad almeno 500 kW» [D, F008], il comunicato sul rating «superiore a 500 kW» [D, F096]: qui si usa la formulazione dell'atto.
 [^c8-aia-50]: [S] La pagina regionale scrive «pari o superiore a 50 MW» [D, F043], la copia delle linee guida MASE «superiore a 50 MW» [D, F099]: la differenza non è verificata sui testi di legge.
@@ -181,7 +181,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-soglie-lr11]: Prima della lettura del testo ufficiale un commento legale le riferiva alla potenza termica dei gruppi elettrogeni [O, F054], un altro alla «potenza di connessione» [O, F071]; il testo conferma il secondo.
 [^c8-dir-art2]: È la definizione riportata nel capitolo 1 dal regolamento di esecuzione (UE) 2022/132 [F053].
 [^c8-reg-estrazione]: Gli artt. 1-2 sono gli unici letti per questo punto. Le citazioni vengono da estrazione automatica, in parte da un testo trasmesso al Consiglio [F073].
-[^c8-dl131-letto]: È stata letta solo una parte del decreto [F111]; il testo coordinato con la legge di conversione non è stato letto (A025). La scheda del decreto non trova nel testo letto i destinatari della pubblicazione indicati dalla FAQ [F111].
+[^c8-dl131-letto]: Il testo vigente, dopo la conversione, conferma la soglia di 500 kW e rinvia alla definizione statistica del Reg. 1099/2008 come modificato dal Reg. (UE) 2024/264 [F234].
 [^c8-dl131-soggetti]: Sui soggetti obbligati le fonti divergono: «titolari e gestori» nella direttiva e nella FAQ [F097, F109], solo «gestori» nella parte letta del decreto [F111].
 [^c8-scad-direttiva]: La data è da verificare sul testo della direttiva.
 [^c8-rating-esito]: Data di trasmissione ed esito del controllo non sono verificati: per questo lo schema è trattato come proposta.
@@ -189,7 +189,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-comma8]: Estrazione frammentaria: il contenuto del comma 8 è da riscontrare sul testo.
 [^c8-dl21-rete]: Gli articoli del decreto corrispondenti a questi temi non sono stati letti (A010).
 [^c8-art8-gu]: Nel testo coordinato l'articolo ha la rubrica «Procedimento unico per il rilascio delle autorizzazioni ai progetti di centri dati» [F055]; la legge regionale lo richiama come «articolo 8 del decreto-legge 21/2026 convertito dalla legge 49/2026» (art. 5, c. 5) [F224].
-[^c8-mase-copia]: Le linee guida sono lette su una copia ospitata da un sito terzo, non sulla versione ufficiale; non è verificato se siano state aggiornate né quale sia la versione vigente (A025).
+[^c8-mase-copia]: Lette prima su una copia ospitata da un sito terzo e poi riscontrate sulla versione ufficiale del portale del ministero, con lo stesso testo sui punti citati [F099].
 [^c8-risposta-2023]: La risposta ministeriale del dicembre 2023 non è stata letta: il dimezzamento è riferito dalla copia delle linee guida [F099].
 [^c8-vis-300]: L'unità è scritta «MW» senza indicare se termici; la soglia non va confusa con i 300 MWt della competenza AIA.
 [^c8-lr11-testo]: Fascicolo del Bollettino pubblicato sulla pagina regionale del procedimento unico [F013].
@@ -204,7 +204,7 @@ Nella figura 8.3 «non indicato» significa che le fonti lette non lo dicono ⟦
 [^c8-arera-letto]: La delibera è stata letta solo in parte: i data center non sono nominati nella parte letta [F107].
 [^c8-dl21-rete-2]: Le norme del DL 21/2026 sulla saturazione virtuale non sono state lette (A010).
 [^c8-volumi-serie]: [S] L'audizione non ha una data esplicita [F105]. Date e perimetri delle tre cifre (42, 44 e 100 GW) sono diversi: non formano una serie.
-[^c8-senato]: Lo stato al Senato è noto solo a febbraio 2026; l'esito a dicembre 2026 non è verificato (A025).
+[^c8-senato]: Scheda di iter del Senato aggiornata al 14 ottobre 2026: assegnato all'8ª Commissione in sede referente il 4 marzo 2026, «in corso di esame in commissione» [F233].
 [^c8-mimit]: Notizia di agenzia: il testo della proposta non è stato letto e nessuna soglia è nota.
 [^c8-modifiche-contatto]: Contenuto delle modifiche lombarde per quanto riferito dalla stampa [F104, F021].
 [^c8-squilibrio]: Comitati e Cgil sono noti solo dalla stampa (A011). La posizione di ANCI Lombardia viene da un documento del giugno 2025, precedente alla legge regionale e al DL 21/2026 [F114]. Mancano singoli operatori e la Regione come attore politico (solo una dichiarazione in F022).
