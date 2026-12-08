@@ -1,12 +1,14 @@
 # Stato del lavoro
 
-Ultimo aggiornamento: 2026-12-08 (sessione interattiva: istruzioni senza esecuzione a blocchi, PDF di bozza rigenerato)
+Ultimo aggiornamento: 2026-12-08 (progetto chiuso dall'utente)
 
 ## Modo di lavoro (2026-12-08, utente)
 
 Le attività pianificate a blocchi (disattivate il 2026-12-05) non servono più: il lavoro procede in sessioni interattive dal PC dell'utente. La cronologia dei blocchi qui sotto resta come registro storico.
 
 ## Fase corrente
+
+PROGETTO CHIUSO (2026-12-08, decisione dell'utente). Libro (bozza PDF) e guida divulgativa (`guida/guida.pdf`) completi; tutto il lavoro è committato e pubblicato su `main`. Le tre attività pianificate del Claude Project («Data center Milano libro A», «Data center Milano libro B», «Dopo pilota: implementa coda punti aperti») risultano tutte disattivate; l'eliminazione definitiva si fa a mano dalla pagina delle attività pianificate su claude.ai (lo strumento disponibile non permette di cancellarle). Nessun cron locale attivo. Restano all'utente la revisione editoriale e il fine-tuning sul suo PC.
 
 LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PDF di bozza in `libro/libro_bozza.pdf` (rigenerato il 2026-12-08, 215 pagine, con le correzioni delle voci chiuse il 2026-12-08), istruzioni in `libro/LEGGIMI.md`. Fase successiva: revisione editoriale e fine-tuning dell'utente sul suo PC. (Pilota concluso il 2026-12-03: `report/rapporto_finale_pilota.md`.)
 
