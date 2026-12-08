@@ -289,17 +289,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Risposta:
 - Esito (2026-12-08): la ricerca non trova notizie di un'approvazione definitiva; secondo il quadro normativo adottato (F186) l'approvazione avviene con decreto del Sindaco metropolitano, insieme alle controdeduzioni. Il decreto di adozione è pubblicato a https://opencms10.cittametropolitana.mi.it/export/sites/default/PTM/STTM/variante2025/DSM_adozione_variante_STTM3-QN_datacenter.pdf, ma il server rifiuta la connessione sia da qui sia dall'agente web (le pagine PTM rispondono 404). Richiesta all'utente: apri quel PDF e la sezione PTM/STTM del sito da browser; salva in fonti/forniti/ il decreto di adozione ed eventuale decreto di approvazione (numero, data, BURL). Resta l'assunzione provvisoria: variante adottata, approvazione non verificata.
 
-### A059 · Posizioni dirette su suolo e localizzazione
-- Capitoli: 5
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
-- Assunzione provvisoria: attribuire le posizioni riportate dalla stampa come tali.
-- Note: C5.2: trovati CIA Lombardia (F192), Legambiente (F193), IDA 2026 (F194), Parco Sud (F187), in parte via stampa. Coldiretti non trovato; originali di CIA e Legambiente non letti.
-- Note (C5.4): restano da leggere gli originali di Legambiente, CGIL (dichiarazione all'Ansa riportata da F104) e CIA.
-- Risposta:
-
 ### A068 · Allineamento delle cifre e dei testi superati tra capitoli
 - Capitoli: 1, 2, 3, 5, 7, 8, 9, 11, 12
 - Tipo: non bloccante
@@ -312,6 +301,18 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A059 · Posizioni dirette su suolo e localizzazione
+- Capitoli: 5
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: testi propri recenti di operatori, agricoltori (Coldiretti, CIA), comitati, Legambiente (originale dell'appello di F180) ed enti locali.
+- Assunzione provvisoria: attribuire le posizioni riportate dalla stampa come tali.
+- Note: C5.2: trovati CIA Lombardia (F192), Legambiente (F193), IDA 2026 (F194), Parco Sud (F187), in parte via stampa. Coldiretti non trovato; originali di CIA e Legambiente non letti.
+- Note (C5.4): restano da leggere gli originali di Legambiente, CGIL (dichiarazione all'Ansa riportata da F104) e CIA.
+- Risposta:
+- Esito (2026-12-08): letti i testi originali della CGIL Lombardia: comunicato congiunto con Legambiente e Ambiente e Lavoro dell'11 maggio [F245] e giudizio CGIL del 28 maggio [F246]; capitolo 5 aggiornato («risibili» resta attribuito alla stampa, F180, perché non compare nell'originale). Non trovati: originali di CIA e di Legambiente da sola (sito di Legambiente Lombardia non raggiungibile da qui), posizione di Coldiretti: dichiarato in nota.
 
 ### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
 - Capitoli: 7
