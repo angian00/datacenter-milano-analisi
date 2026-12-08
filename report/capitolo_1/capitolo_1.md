@@ -4,7 +4,7 @@
 
 Il capitolo fissa il vocabolario usato nel resto del libro. Le domande sono sei: come le norme definiscono un data center; quali tipologie esistono e se hanno soglie di dimensione; da quali parti è composto e quanto consuma ciascuna; che cosa misurano le diverse «potenze» che compaiono nei documenti; quali indicatori di prestazione sono previsti; come si classificano affidabilità e ridondanza.
 
-In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizione europea generale che abbiamo letto è statistica,[^c1-dir2023-sintesi] il regolamento europeo del 2024 classifica i centri per modello di gestione e non per dimensione.[^c1-lr-sintesi] Nelle fonti lette le etichette di mercato («hyperscale», «edge») non hanno soglie formali. ⟦DA CONFERMARE: A016⟧ Le quote di consumo per componente disponibili riguardano gli Stati Uniti; **per l'Italia e la Lombardia non ne abbiamo trovate**. Le fonti primarie lette definiscono sette grandezze di potenza diverse (§1.5), più altre usate senza definizione; misurano cose diverse e non si possono sostituire l'una all'altra. Per questo il libro ne adotta due, la potenza IT e la potenza di prelievo, sempre etichettate.
+In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizione europea generale è statistica, e anche la direttiva sull'efficienza energetica rinvia a quella,[^c1-dir2023-sintesi] il regolamento europeo del 2024 classifica i centri per modello di gestione e non per dimensione.[^c1-lr-sintesi] Nelle fonti lette le etichette di mercato («hyperscale», «edge») non hanno soglie formali. Le quote di consumo per componente disponibili riguardano gli Stati Uniti; **per l'Italia e la Lombardia non ne abbiamo trovate**. Le fonti primarie lette definiscono sette grandezze di potenza diverse (§1.5), più altre usate senza definizione; misurano cose diverse e non si possono sostituire l'una all'altra. Per questo il libro ne adotta due, la potenza IT e la potenza di prelievo, sempre etichettate.
 
 ## 1.2 Che cosa le norme chiamano «centro dati»
 
@@ -12,7 +12,7 @@ In sintesi. Nelle fonti lette non esiste una definizione unica: l'unica definizi
 |---|---|---|---|
 | Reg. di esecuzione (UE) 2022/132, All. A, p. 2.6.3.1.16 [F053] | pubblicato il 28/1/2022[^c1-reg2022-vigenza]; ai fini delle statistiche sull'energia | una struttura o un gruppo di strutture per ospitare, collegare e gestire server e apparecchiature associate, incluse le «attività connesse» [D][^c1-reg2022-traduzione][^c1-citazioni] | nessuna [D] |
 | Reg. delegato (UE) 2024/1364, artt. 1-2 [F008, letto su F073] | vigente | nessuna definizione generale; tre tipologie: centro dati aziendale, in coubicazione, in co-hosting [D] | 500 kW di potenza IT installata, solo per l'obbligo di comunicazione (art. 1) [D] |
-| Dir. (UE) 2023/1791, art. 2 e art. 12 [F070] | pubblicata nella GUUE il 20/9/2023[^c1-dir2023-vigore] | —[^c1-dir2023-tabella] ⟦DA CONFERMARE: A016⟧ | — |
+| Dir. (UE) 2023/1791, art. 2 e art. 12 [F097] | vigente dal 10/10/2023[^c1-dir2023-vigore] | nessuna definizione propria; rinvio alla definizione statistica del Reg. (CE) 1099/2008, all. A, punto 2.6.3.1.16 (art. 2, punto 49) [D][^c1-dir2023-tabella] | 500 kW di potenza IT installata per gli obblighi di comunicazione (art. 12) [D] |
 | DL 21/2026, art. 8 [F055] | vigente | nessuna definizione propria; rinvio all'art. 2, nn. 1-3, del Reg. 2024/1364, cioè alle tre tipologie [D] | nessuna soglia in MW; per le connessioni oltre 220 kV l'autorità competente è la regione (c. 8) [D] |
 | L.R. Lombardia 11/2026, art. 1 [F224] | vigente | «il complesso costituito dalla struttura fisica e dall'infrastruttura tecnologica per la progettazione, la produzione, lo sviluppo e l'implementazione di applicazioni e di servizi informatici, nonché per l'archiviazione, l'elaborazione, il trattamento e la gestione dei dati digitali associati a tali applicazioni e servizi» (c. 2) [D, F224]; rinvio alle definizioni del Reg. 2024/1364 (c. 3)[^c1-lr-rinvio] | vedi §1.5 |
 | Proposta di legge C. 1928, XIX legislatura [F072] | **non vigente**[^c1-c1928-iter] | «centri di elaborazione dati» come insieme di risorse umane, fisiche, architetturali, elettroniche e tecnologiche [D][^c1-c1928-parafrasi] | nessuna nel testo letto [D] |
@@ -166,7 +166,6 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 
 - **Citazioni.** Le citazioni tra virgolette sono state confrontate con i documenti originali, salvo quelle di due pagine web non raggiungibili (vedi la prima nota sulle citazioni).
 - **Testi ufficiali.** Il Reg. 2024/1364 è stato letto sul testo trasmesso al Consiglio, non sulla Gazzetta dell'UE [F073].
-- **Direttiva (UE) 2023/1791.** Abbiamo letto solo i considerando: la definizione di centro di dati (art. 2) e l'art. 12 non sono verificati, come le linee guida JRC del Codice di condotta europeo [F058] ⟦DA CONFERMARE: A016⟧.
 - **Definizioni di potenza.** Mancano la potenza totale della struttura, la «potenza richiesta» nel TICA e la revisione vigente del Codice di rete (letta la versione 2013) ⟦DA CONFERMARE: A017⟧. La «potenza media standard» di Terna resta non definita [F062].
 - **Componenti.** Funzionamento di UPS, trasformatori, gruppi elettrogeni e raffreddamento ad aria: nessuna fonte letta li descrive.
 - **Quote di consumo.** Nessuna quota per componente riferita all'Italia o alla Lombardia; nessuna quota recente per UPS, trasformatori e gruppi elettrogeni. Nessun PUE né fattore di utilizzo misurato in Italia.
@@ -175,12 +174,12 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 - **Letture parziali** dichiarate nelle schede o nel registro: F019, F053, F054, F055, F056, F060, F062, F063, F064, F065, F067, F069, F070, F072, F073.
 
 [^c1-citazioni]: Le citazioni tra virgolette sono state confrontate il 5 dicembre 2026 con i documenti originali e coincidono. Quelle del Regolamento delegato (UE) 2024/1364 sono confrontate con il testo italiano trasmesso al Consiglio [F073]; quelle dei regolamenti letti in spagnolo sono traduzioni nostre, confrontate con il testo spagnolo. Non è stato possibile confrontare le citazioni della pagina del NREL sul raffreddamento a liquido e dell'articolo di DatacenterDynamics sui Tier (pagine non raggiungibili): sono riportate come nelle schede.
-[^c1-dir2023-sintesi]: La definizione della direttiva (UE) 2023/1791 non l'abbiamo letta [F070].
+[^c1-dir2023-sintesi]: La direttiva (UE) 2023/1791 rinvia, all'art. 2, punto 49, alla definizione dell'allegato A, punto 2.6.3.1.16, del regolamento (CE) n. 1099/2008 sulle statistiche dell'energia [F097].
 [^c1-lr-sintesi]: La legge lombarda (L.R. 11/2026) è stata letta solo in riproduzioni parziali [F054, F071].
 [^c1-reg2022-vigenza]: Vigenza del testo consolidato non verificata.
 [^c1-reg2022-traduzione]: Traduzione nostra dal testo spagnolo.
-[^c1-dir2023-vigore]: Entrata in vigore non verificata.
-[^c1-dir2023-tabella]: Gli articoli 2 e 12 non sono stati letti [F070]: definizione e soglia non verificate.
+[^c1-dir2023-vigore]: Entra in vigore il ventesimo giorno successivo alla pubblicazione nella Gazzetta ufficiale dell'Unione del 20/9/2023 (art. 39) [F097].
+[^c1-dir2023-tabella]: Il punto richiamato ha lo stesso numero di quello del regolamento di esecuzione (UE) 2022/132, che modifica gli allegati del regolamento 1099/2008 [F053]: la definizione è quindi quella della prima riga [S].
 [^c1-c1928-iter]: Lo stato del suo iter non è verificato.
 [^c1-c1928-parafrasi]: Parafrasi da estrazione automatica, non verificata.
 [^c1-reg2024-testo]: Il testo letto è quello italiano trasmesso al Consiglio, non la Gazzetta ufficiale dell'UE [F073].

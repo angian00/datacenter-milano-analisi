@@ -203,16 +203,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 - Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
 
-### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
-- Capitoli: 1, 4, 8
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
-- Assunzione provvisoria: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
-- Avanzamento (C1.2): Direttiva 2023/1791: letti solo i considerando (F070); art. 2 e 12 non letti. Linee guida JRC ancora non lette. Il Reg. delegato 2024/1364, artt. 1-2, ora letto (F073).
-- Avanzamento (C8.1): art. 12 e allegato VII della direttiva 2023/1791 letti (F097); art. 2 e linee guida JRC ancora non letti.
-
 ### A017 · Definizioni di potenza da fonte primaria
 - Capitoli: 1, 3, 10, 11
 - Tipo: non bloccante
@@ -430,6 +420,17 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
+- Capitoli: 1, 4, 8
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: art. 12 della direttiva; PDF JRC "2025 Best Practice Guidelines" (F058, JRC141521). EUR-Lex ha restituito solo metadati; il PDF JRC 2024 è stato rifiutato.
+- Assunzione provvisoria: usare il Reg. delegato 2024/1364 (F008) e non attribuire contenuti ai testi non letti.
+- Avanzamento (C1.2): Direttiva 2023/1791: letti solo i considerando (F070); art. 2 e 12 non letti. Linee guida JRC ancora non lette. Il Reg. delegato 2024/1364, artt. 1-2, ora letto (F073).
+- Avanzamento (C8.1): art. 12 e allegato VII della direttiva 2023/1791 letti (F097); art. 2 e linee guida JRC ancora non letti.
+- Esito (2026-12-05, interattivo): art. 2 della direttiva letto su EUR-Lex [F097]: punto 49, «centro dati» come definito nell'allegato A, punto 2.6.3.1.16, del Reg. (CE) 1099/2008, cioè la definizione statistica già letta in F053; entrata in vigore il ventesimo giorno dalla pubblicazione (art. 39). Linee guida JRC 2025 lette [F058]: WUE da rendicontare secondo ISO/IEC 30134-9, nessun dato aggregato, nessuna soglia per «hyperscale». Capitoli 1, 4, 8 e 12 aggiornati; marcatori tolti.
 
 ### A027 · Durate effettive dei procedimenti unici
 - Capitoli: 8, 10

@@ -24,7 +24,7 @@ Le tre grandezze non si sommano né si confrontano senza dirlo: un impianto può
 
 **Acqua diretta e indiretta.** L'acqua **diretta** è usata nel sito, in cinque categorie: servizi per il personale, umidificazione, rigetto evaporativo del calore, riempimento iniziale dei circuiti, raffreddamento adiabatico [D, F117]. L'acqua **indiretta** è quella della produzione dell'elettricità usata dal centro, misurata con un fattore di intensità idrica della generazione (EWIF, litri per kWh generato) [D, F117]. Il fattore dipende dal mix e dalle convenzioni: per l'idroelettrico lo stesso preprint dà 84 oppure 4,32 L/kWh secondo come si attribuisce l'evaporazione dei bacini [D, F117]. Nelle fonti lette non c'è un EWIF per il mix italiano ⟦DA CONFERMARE: A035⟧.
 
-**Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008] ⟦DA CONFERMARE: A016⟧.[^c4-aggregato] Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126].[^c4-coc-denominatore]
+**Trasparenza.** La direttiva (UE) 2023/1791 obbliga i centri con almeno 500 kW di potenza IT installata a pubblicare ogni anno anche indicatori sull'acqua (allegato VII) [D, F097]; il regolamento 2024/1364 prevede una banca dati europea che pubblica i dati aggregati per Stato e tiene riservati quelli dei singoli centri [D, F008].[^c4-aggregato] Nel rapporto 2017 sui siti aderenti al codice di condotta europeo, la misura del consumo d'acqua risultava attuata dallo 0,4% dei siti [D, F126].[^c4-coc-denominatore]
 
 ## 4.3 Tecnologie di raffreddamento: lo scambio tra elettricità e acqua
 
@@ -170,7 +170,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 - Prelievi lombardi per tutti gli usi; volume annuo di Milano con anno; livello della falda (A032).
 - Limiti termici allo scarico, delibera sulle deroghe, versione vigente del regolamento 2/2006 (A033); testo delle modifiche alla legge regionale (A005).
 - Stato di Avalon 3, quantità effettive, costi e distanza dalla rete (A034).
-- EWIF del mix italiano (A035); aggregato italiano dei dati idrici UE e linee guida JRC (A016).
+- EWIF del mix italiano (A035); aggregato italiano dei dati idrici UE.
 - Documenti diretti di comitati e operatori sull'acqua (A011).
 
 ## 4.11 In breve
@@ -183,7 +183,7 @@ Il modulo da 10 MW vale un decimo. Una quota regionale piccola non dice nulla su
 [^c4-letture]: Quasi tutte le schede vengono da letture parziali; le norme tecniche sono state lette solo in anteprima.
 [^c4-en50600]: La definizione è letta solo da un'anteprima ospitata da un terzo; la definizione normativa di prelievo non è stata consultata, perché le norme sono a pagamento.
 [^c4-wwf]: Il rapporto non dice se il kWh sia di energia IT o totale: per questo la sua definizione non si usa.
-[^c4-aggregato]: Non è stato letto alcun aggregato italiano sull'acqua, né le linee guida tecniche del Centro comune di ricerca (JRC) collegate.
+[^c4-aggregato]: Non è stato letto alcun aggregato italiano sull'acqua. Le linee guida 2025 del Centro comune di ricerca (JRC) per il Codice di condotta europeo raccomandano di rendicontare l'efficacia d'uso dell'acqua (WUE) secondo la norma ISO/IEC 30134-9, richiesta anche per la rendicontazione della direttiva [F058]; non contengono dati aggregati.
 [^c4-coc-denominatore]: Il denominatore di questa tabella (su quanti siti si calcola lo 0,4%) non è indicato nella scheda.
 [^c4-tab-classi]: I valori della tabella vengono da sistemi, climi e perimetri diversi e non sono valori milanesi.
 [^c4-economizzatore]: La stessa sintesi di F129 riporta anche la classe «economizzatore lato aria», con WUE diretto di 0,50-1,80 L/kWh IT, dipendente da clima e umidità [D, F129]; come le altre classi di F129 è una sintesi di fonti diverse, con dati prevalentemente statunitensi. Non entra nella tabella né negli scenari del §4.9.

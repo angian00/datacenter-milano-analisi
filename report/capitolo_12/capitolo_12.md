@@ -30,7 +30,7 @@ Per ogni tema: che cosa è dato, stima, opinione, e che cosa non si sa.
 - *Dato.* Sette grandezze di potenza sono definite da fonti primarie [D, F008, F067, F068, F069] ⟦DA CONFERMARE: A017⟧. L'obbligo di comunicare i dati riguarda i centri con almeno 500 kW di potenza IT installata [D, F008, F097, F111] ⟦DA CONFERMARE: A025⟧; il PUE è il rapporto EDC/EIT tra energia totale del centro ed energia IT [D, F008]. La legge regionale lombarda 11/2026 dà rilevanza sovracomunale agli interventi oltre 10 MW di potenza di connessione [D, F224].[^c12-lr11]
 - *Stima.* La convenzione del libro riporta sempre separate potenza IT e potenza di prelievo [S] (cap. 1 §1.5).
 - *Opinione.* Due commenti legali riferiscono le soglie di 5, 10 e 50 MW a grandezze diverse [O, F054, F071].
-- *Non si sa.* La definizione di potenza totale della struttura; la grandezza della «potenza media standard» di oltre 100 MW indicata da Terna [D, F062] ⟦DA CONFERMARE: A017⟧; la definizione di centro dati della direttiva ⟦DA CONFERMARE: A016⟧.
+- *Non si sa.* La definizione di potenza totale della struttura; la grandezza della «potenza media standard» di oltre 100 MW indicata da Terna [D, F062] ⟦DA CONFERMARE: A017⟧.
 
 **Domanda e consumi** (cap. 2 §2.3, §2.6, §2.9; cap. 3 §3.3).
 - *Dato.* Nel mondo circa 415 TWh nel 2024, circa l'1,5% del consumo elettrico [D, F001]. In Italia 609 MW IT installati a fine 2025 [D, F091][^c12-potenza-it] e 312 TWh di domanda elettrica nel 2024 [D, F003]. Terna prevede 362 TWh di fabbisogno nel 2030 e 11 TWh di consumo dei data center, il 3% [D, proiezione della fonte, F003].[^c12-etichetta-terna] Nello scenario «best case» del Politecnico la potenza IT nazionale arriva a 1.483 MW nel 2028 [D, proiezione della fonte, F091] ⟦DA CONFERMARE: A019⟧.
