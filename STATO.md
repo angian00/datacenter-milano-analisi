@@ -25,7 +25,8 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 - [x] Capitolo 8 (coordinatore, 3 note, figura prevista nell'indice non inserita: i due conti sono spiegati nel testo e nel capitolo 4).
 - [x] Capitolo 9 (coordinatore, 2 note, figura da produrre: `cap9_lavoro.png`).
 - [x] Capitolo 10 (coordinatore, nessuna nota, figure da produrre: `cap10_atti.png`, `cap10_competenze.png`).
-- [ ] Capitoli 11-12, chiusura, approfondire (coordinatore, in sequenza).
+- [x] Capitolo 11 (coordinatore, 3 note, nessuna figura; caso MILESG1 di Microsoft e Avalon 3).
+- [ ] Capitolo 12, chiusura, approfondire (coordinatore, in sequenza).
 - [ ] Figure della guida.
 - Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
