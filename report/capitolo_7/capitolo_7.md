@@ -99,7 +99,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 **In Virginia.** L'esenzione su vendite e uso ha fatto risparmiare ai data center circa 928,6 mln USD nel FY23, di cui circa 683 mln (73,6%) di quota statale; per ogni dollaro di esenzione lo Stato recupera 0,48 USD di gettito statale [D, F164; S, C7-Virginia-costo-netto]. Il costo netto per lo Stato è circa 0,52 USD per dollaro se il denominatore è la sola quota statale, circa 0,26 se è l'esenzione totale [S, C7-Virginia-costo-netto].[^c7-virginia-denominatore] Il modello esclude i costi esterni, sanitari e ambientali [F164]. Il caso mostra che il bilancio fiscale di un incentivo si può misurare, in un sistema fiscale diverso da quello italiano.
 
-**Good Jobs First.** Secondo il suo fondatore, intervistato, in 11 grandi progetti analizzati nel 2016 i sussidi sarebbero stati pari a 1,95 mln USD per posto permanente [O, F160] ⟦DA CONFERMARE: A047⟧.[^c7-gjf]
+**Good Jobs First.** Secondo il suo fondatore, intervistato, in 11 grandi progetti analizzati nel 2016 i sussidi sarebbero stati pari a 1,95 mln USD per posto permanente [O, F160]; il comunicato dell'organizzazione sullo studio *Money Lost to the Cloud* riporta la stessa media, 1,95 mln USD per posto, su 11 «megadeals» di Google, Microsoft, Facebook, Apple e Amazon Web Services, e propone un tetto di 50.000 USD per posto [O, F237].[^c7-gjf]
 
 ## 7.8 Costi e usi alternativi
 
@@ -189,7 +189,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-opera-rapporto]: L'importo dell'investimento non viene dal proponente ma da un consigliere di opposizione: il rapporto è solo indicativo.
 [^c7-rho-convenzione]: Senza la convenzione, non letta, il disaccordo non si può valutare.
 [^c7-virginia-denominatore]: La scheda non chiarisce se il "dollaro di esenzione" sia la sola quota statale o l'esenzione totale (statale, locale e regionale): la tabella del rapporto JLARC non è stata controllata. Per questo diamo le due letture.
-[^c7-gjf]: La fonte originale dell'analisi del 2016 non è stata letta: la cifra è non verificata.
+[^c7-gjf]: Letto il comunicato dell'11 ottobre 2016, non il rapporto integrale [F237]. Il comunicato avverte che il costo reale di molti accordi è più alto ma non noto, perché alcuni Stati ed enti locali non pubblicano i costi complessivi. È una fonte di parte: la cifra è la stima dell'organizzazione, non un dato verificato su fonte pubblica.
 [^c7-sottostazione]: Il report non indica MW né posizione della sottostazione.
 [^c7-k2-capitale-tesi]: È un nostro calcolo [S] su cifre dichiarate dal proponente: circa 5,3 mld EUR di investimento complessivo diviso per circa 200 addetti diretti di esercizio. Il numeratore comprende l'intero investimento, non la sola quota di esercizio, e i MW del campus non sono definiti.
 [^c7-virginia-89]: È una nostra quota (35.000 su 39.400 posti diretti) su cifre JLARC la cui ripartizione non è chiarita: la stessa scheda riporta "oltre 8.000" posti di esercizio, non 4.400 (§ 7.4).

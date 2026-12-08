@@ -210,9 +210,10 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 2, 11
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano)
-- Stato: agente
+- Stato: umano
 - Serve: testo dell'articolo su Science (oggi solo la pagina di sintesi LBNL).
 - Assunzione provvisoria: riportare l'argomento qualitativo, senza cifre.
+- Esito (2026-12-08): l'articolo (Science 367, 984-986, febbraio 2020, DOI 10.1126/science.aba3758) è a pagamento; LBNL pubblica solo citazione e sintesi; l'unica copia integrale trovata è di terzi, non autorizzata, e non è stata usata. Richiesta all'utente: se hai accesso (biblioteca o abbonamento), salva il PDF in fonti/forniti/. Fino ad allora vale l'assunzione provvisoria (solo argomento qualitativo, senza cifre).
 
 ### A046 · Investimenti realizzati e annunciati: rapporto originale e definizioni
 - Capitoli: 7, 10
@@ -229,11 +230,12 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 7
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: addetti con denominatore per siti italiani o lombardi (relazioni dei proponenti, atti VIA, convenzioni) e fonte primaria sui sussidi per posto.
 - Assunzione provvisoria: nessun parametro di addetti per MW; riportare i totali delle fonti con il loro perimetro.
 - Avanzamento (C7.2): addetti dichiarati per il campus K2 [F169], in contrasto con F025 (vedi A050); nessun altro sito con fasi separate. Tentativo 1 di 3.
 - Nota (C7.4): denominatore della tabella 2-2 JLARC (F164) non chiarito dalla scheda.
+- Esito (2026-12-08): cifra di Good Jobs First confermata sul comunicato dell'organizzazione [F237] (marcatore rimosso nel cap. 7 §Good Jobs First). Addetti per sito italiano da atti: nessuno trovato in tre tentativi (C7.2, C7.4, questa sessione); gli atti VIA letti non danno addetti per fase. Richiesta all'utente: se trovi relazioni di progetto o convenzioni comunali con addetti per fase (cantiere, esercizio) di un sito lombardo, salvale in fonti/forniti/. Fino ad allora vale l'assunzione provvisoria.
 
 ### A048 · Gettito locale: IMU, imbullonati, oneri
 - Capitoli: 7, 5
