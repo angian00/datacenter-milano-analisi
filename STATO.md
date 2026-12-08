@@ -23,7 +23,8 @@ LIBRO ASSEMBLATO (2026-12-05): capitoli 1-12 scritti, allineati e uniformati; PD
 - [x] Capitolo 6 (coordinatore, circa 1.700 parole, 2 note, figure da produrre: `cap6_tecnologie.png`, `cap6_temperature.png`).
 - [x] Capitolo 7 (coordinatore, circa 1.400 parole, 1 nota, nessuna figura).
 - [x] Capitolo 8 (coordinatore, 3 note, figura prevista nell'indice non inserita: i due conti sono spiegati nel testo e nel capitolo 4).
-- [ ] Capitoli 9-12, chiusura, approfondire (coordinatore, in sequenza).
+- [x] Capitolo 9 (coordinatore, 2 note, figura da produrre: `cap9_lavoro.png`).
+- [ ] Capitoli 10-12, chiusura, approfondire (coordinatore, in sequenza).
 - [ ] Figure della guida.
 - Da decidere con l'utente: conferma dei due progetti del capitolo 12 (proposta: Microsoft MIL04 ed Equinix ML9).
 
