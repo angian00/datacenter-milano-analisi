@@ -356,15 +356,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Nota (C6.3): manca anche il fattore di emissione dell'HVO.
 - Avanzamento (C6.2): fattore del gasolio trovato per la voce da riscaldamento, media 2013-2015 (F152); mancano densità e versione vigente. Dati del proponente su un secondo sito (ML9, F153); nessun atto autorizzativo con ore. Tentativo 1 di 3.
 
-### A040 · Convenzione di contabilità delle emissioni elettriche
-- Capitoli: 6, 11
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
-- Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
-- Avanzamento (C6.2): revisione Scope 2 ancora aperta; consultazione prevista nel secondo trimestre 2027 (F148). Non letti gli esiti del workshop del 30/10/2026.
-
 ### A041 · Dati Scope 2 di operatori in Lombardia, residual mix e letteratura sui PPA
 - Capitoli: 6
 - Tipo: non bloccante
@@ -385,6 +376,16 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A040 · Convenzione di contabilità delle emissioni elettriche
+- Capitoli: 6, 11
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: confermare la convenzione con il testo della guida Scope 2 e lo stato 2026 della revisione.
+- Assunzione provvisoria: due grandezze etichettate (per localizzazione e di mercato); scenari per localizzazione con il fattore sul consumato [F135].
+- Avanzamento (C6.2): revisione Scope 2 ancora aperta; consultazione prevista nel secondo trimestre 2027 (F148). Non letti gli esiti del workshop del 30/10/2026.
+- Esito (2026-12-08): convenzione confermata sul testo della Scope 2 Guidance 2015 (F253): doppio rendiconto obbligatorio, per localizzazione e di mercato, con etichetta. Stato della revisione: nessun testo rivisto pubblicato al 2026-12-08 (pagina delle consultazioni, F253; calendario in F148). Esito del workshop di ottobre e della riunione ISB del 15/12/2026 non disponibili. Marcatori tolti in cap. 6, 11, 12.
 
 ### A037 · Riscontro dei punti critici del capitolo 4 sui documenti originali
 - Capitoli: 4

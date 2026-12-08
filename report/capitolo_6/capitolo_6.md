@@ -20,7 +20,7 @@ L'unico studio letto sul ciclo di vita dei server è di autori di Google sui pro
 
 ![Figura 6.1. Quali emissioni di un data center le fonti lette permettono di quantificare, con quale unità e quale gas. Matrice qualitativa: nessuna grandezza è rappresentata. Calcoli [S] su dati [D] (F135, F151, F154), dichiarazioni [O] (F142, F143, F153), norma [D] (F144).](../grafici/cap6_conti.png)
 
-⟦DA CONFERMARE: A039⟧ ⟦DA CONFERMARE: A040⟧[^c6-fig61]
+⟦DA CONFERMARE: A039⟧[^c6-fig61]
 
 ## 6.3 Quanto emette un kWh in Italia
 
@@ -48,11 +48,11 @@ Il **mix residuo** è il fattore dell'energia che resta dopo aver tolto quella v
 
 ![Figura 6.2. Fattore medio dell'energia elettrica consumata in Italia (ISPRA, 2024 e 2025 preliminare) e mix residuo dell'energia non coperta da garanzie d'origine (AIB, Italia e media europea 2025), in grammi di CO2 per kWh. Due grandezze diverse, non due stime della stessa. [D], fonti F135, F151.](../grafici/cap6_fattori.png)
 
-⟦DA CONFERMARE: A040⟧[^c6-fig62]
+[^c6-fig62]
 
-**Lo stato delle regole.** Nel luglio 2025 il consiglio indipendente del GHG Protocol ha avviato la consultazione su una revisione dei due metodi, con criteri di abbinamento regionale e orario (quello orario obbligatorio solo per le dichiarazioni volontarie di energia pulita); il testo era atteso «entro la metà del 2026» [D, F139]. Il 6 ottobre 2026 il consiglio non ha preso una decisione formale, ha espresso un orientamento favorevole (10 su 10) al cosiddetto «Metodo 1» e ha previsto la nuova consultazione nel secondo trimestre 2027 [D, F148]. Restano aperti il ruolo del metodo di mercato negli acquisti volontari e il requisito di addizionalità, cioè che il contratto finanzi impianti che altrimenti non sarebbero costruiti [D, F148].
+**Lo stato delle regole.** Nel luglio 2025 il consiglio indipendente del GHG Protocol ha avviato la consultazione su una revisione dei due metodi, con criteri di abbinamento regionale e orario (quello orario obbligatorio solo per le dichiarazioni volontarie di energia pulita); il testo era atteso «entro la metà del 2026» [D, F139]. Il 6 ottobre 2026 il consiglio non ha preso una decisione formale, ha espresso un orientamento favorevole (10 su 10) al cosiddetto «Metodo 1» e ha previsto la nuova consultazione nel secondo trimestre 2027 [D, F148]. Restano aperti il ruolo del metodo di mercato negli acquisti volontari e il requisito di addizionalità, cioè che il contratto finanzi impianti che altrimenti non sarebbero costruiti [D, F148]. A dicembre 2026 il GHG Protocol non ha pubblicato un testo rivisto: la revisione riguarda la guida del 2015 [D, F253].
 
-**La convenzione del capitolo.** Riportiamo le due grandezze separate, senza sottrarle ⟦DA CONFERMARE: A040⟧: la loro differenza è un'attribuzione contrattuale, non una riduzione delle emissioni del sistema, che dipende dall'addizionalità (§6.9). Le fonti lette non contengono dati Scope 2 di operatori attivi in Lombardia: la scheda di AWS sull'Italia non riporta valori in nessuno dei due metodi [F141][^c6-aws] ⟦DA CONFERMARE: A041⟧.
+**La convenzione del capitolo.** La guida del 2015 chiede alle aziende che operano in mercati con strumenti contrattuali di rendicontare le emissioni indirette dell'elettricità in due modi, per localizzazione e di mercato, etichettando ciascun risultato, e di dichiarare quale metodo usano per i propri obiettivi [D, F253]. Riportiamo quindi le due grandezze separate, senza sottrarle: la loro differenza è un'attribuzione contrattuale, non una riduzione delle emissioni del sistema, che dipende dall'addizionalità (§6.9). Le fonti lette non contengono dati Scope 2 di operatori attivi in Lombardia: la scheda di AWS sull'Italia non riporta valori in nessuno dei due metodi [F141][^c6-aws] ⟦DA CONFERMARE: A041⟧.
 
 ## 6.5 I gruppi elettrogeni di emergenza
 
@@ -119,7 +119,7 @@ Valori arrotondati [S, C6-energia, C6-localizzazione, C6-quote; D, F135, F145]. 
 
 [^c6-fig63]
 
-**La grandezza di mercato, a parte.** Se il gestore non acquistasse garanzie d'origine né contratti, nel conto di mercato tutta l'energia prenderebbe il mix residuo: circa 179.000 t nel caso base, 61.000-794.000 t nell'intervallo [S, C6-mercato-quota-non-coperta; D, F151]. Come ipotesi di scenario [S] usiamo una copertura del 60% dell'energia con garanzie d'origine o autoproduzione rinnovabile: è la soglia minima che compare nelle modifiche regionali del 30 novembre 2026 [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c6-soglia-60] Con questa ipotesi il restante 40% varrebbe circa 72.000 t nel caso base [S, C6-mercato-quota-non-coperta; D, F151], più la quota attribuita all'energia coperta, che dipende dallo strumento e non calcoliamo.[^c6-fattore-coperta] Queste cifre non vanno confrontate con la colonna per localizzazione come se la differenza fosse CO2 evitata: sono due modi di attribuire le stesse emissioni di sistema ⟦DA CONFERMARE: A040⟧.[^c6-mix-anno]
+**La grandezza di mercato, a parte.** Se il gestore non acquistasse garanzie d'origine né contratti, nel conto di mercato tutta l'energia prenderebbe il mix residuo: circa 179.000 t nel caso base, 61.000-794.000 t nell'intervallo [S, C6-mercato-quota-non-coperta; D, F151]. Come ipotesi di scenario [S] usiamo una copertura del 60% dell'energia con garanzie d'origine o autoproduzione rinnovabile: è la soglia minima che compare nelle modifiche regionali del 30 novembre 2026 [D via stampa, F021] ⟦DA CONFERMARE: A005⟧.[^c6-soglia-60] Con questa ipotesi il restante 40% varrebbe circa 72.000 t nel caso base [S, C6-mercato-quota-non-coperta; D, F151], più la quota attribuita all'energia coperta, che dipende dallo strumento e non calcoliamo.[^c6-fattore-coperta] Queste cifre non vanno confrontate con la colonna per localizzazione come se la differenza fosse CO2 evitata: sono due modi di attribuire le stesse emissioni di sistema.[^c6-mix-anno]
 
 ## 6.9 Le tesi a confronto
 
@@ -155,7 +155,7 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 - **Consumi di progetti lombardi**: nessuno dichiarato tra le fonti lette; gli scenari usano un sito ipotetico.
 - **Denominatori**: inventario INEMAR non letto direttamente e fattore con cui il totale lombardo converte i consumi elettrici in emissioni (non indicato nella fonte); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]).
 - **Gruppi elettrogeni**: ore autorizzate ed effettive, t/anno per sito, densità e fattore vigente del gasolio (A039).
-- **Conto di mercato**: esito della revisione Scope 2 (A040); dati di operatori in Lombardia ed efficacia delle garanzie d'origine italiane (A041); testo delle modifiche regionali (A005).
+- **Conto di mercato**: esito della revisione Scope 2, ancora senza testo rivisto a dicembre 2026 [F253]; dati di operatori in Lombardia ed efficacia delle garanzie d'origine italiane (A041); testo delle modifiche regionali (A005).
 - **Altre emissioni**: controlli delle perdite dei refrigeranti (non verificati); incorporate di server generici, GPU ed edifici italiani, con dati verificati da terzi.
 - **Posizioni**: documenti diretti dei comitati (A011); nessuna posizione di operatori.
 
