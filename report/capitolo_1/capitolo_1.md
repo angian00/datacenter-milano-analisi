@@ -96,22 +96,22 @@ Nei documenti sui data center la parola «potenza» indica cose diverse. La tabe
 | Potenza disponibile (kW) | «la massima potenza prelevabile in un punto di prelievo senza che il cliente finale sia disalimentato» [D, F067] | punto di prelievo di un cliente finale delle reti di distribuzione |
 | Potenza impegnata | se consentito, la potenza contrattualmente impegnata; altrimenti «il valore massimo della potenza prelevata nel mese» [D, F067] | idem |
 | Potenza prelevata | «il valore medio della potenza prelevata nel quarto d'ora fisso in cui tale valore è massimo» [D, F067] | idem; è un picco di 15 minuti, non una media annua (la delibera prevede in alternativa il 70% della potenza massima istantanea) |
-| Potenza di connessione (MW) | «Potenza dell'impianto per la quale è richiesto l'accesso alle infrastrutture della rete» [D, F069][^c1-codice2013] ⟦DA CONFERMARE: A017⟧ | rete di trasmissione; non è un prelievo effettivo |
+| Potenza di connessione (MW) | «Livello di potenza in immissione/prelievo indicato nel contratto di connessione» [D, F230]; nel 2013: «potenza dell'impianto per la quale è richiesto l'accesso alle infrastrutture della rete» [D, F069][^c1-codice2013] | rete di trasmissione; non è un prelievo effettivo |
 | Potenza termica nominale (MWt) | potere calorifico inferiore del combustibile per la portata massima dichiarata dal costruttore, «espressa in Watt termici o suoi multipli» (D.Lgs. 152/2006, art. 268, c. 1, lett. hh) [D, F068] | singolo impianto di combustione, per esempio un gruppo elettrogeno |
 | Energia (MWh, TWh) | energia totale del data center (EDC) ed energia IT (EIT), alla base del PUE, l'indicatore di efficienza spiegato nel §1.6 [D, F008] | un periodo, di solito l'anno |
 
-La Figura 1.3 colloca le grandezze di potenza dalla rete alla sala computer; la posizione di ciascuna è una nostra lettura [S].[^c1-fig13] ⟦DA CONFERMARE: A017⟧
+La Figura 1.3 colloca le grandezze di potenza dalla rete alla sala computer; la posizione di ciascuna è una nostra lettura [S].[^c1-fig13]
 
 ![Figura 1.3. Dove si applicano le grandezze di potenza, dalla rete alla sala computer; schema senza valori di scala, definizioni [D], collocazione [S], fonti F008, F062, F067, F068, F069.](../grafici/cap1_potenze.png)
 
-**Che cosa manca.** Nessuna fonte primaria letta definisce la *potenza totale della struttura* (IT più raffreddamento e perdite): il regolamento definisce solo l'energia totale del centro, usata nel PUE [D, F008]; l'equivalente in potenza non è definito [S] ⟦DA CONFERMARE: A017⟧. Non abbiamo letto la definizione di «potenza richiesta» nelle regole di connessione di ARERA (Testo integrato delle connessioni attive, TICA) né la revisione vigente del Codice di rete Terna ⟦DA CONFERMARE: A017⟧. Lo studio BEREC usa «contracted grid capacity» (capacità di rete contrattualizzata) senza definirla [D via fonte secondaria, F056].
+**Che cosa manca.** Nessuna fonte primaria letta definisce la *potenza totale della struttura* (IT più raffreddamento e perdite): il regolamento definisce solo l'energia totale del centro, usata nel PUE [D, F008]; l'equivalente in potenza non è definito [S]. Neppure le linee guida europee del Codice di condotta e il Codice di rete di Terna la definiscono [D, F058, F230]. Nel Codice di rete la «potenza in immissione richiesta» e la «potenza ai fini della connessione» del Testo integrato delle connessioni attive (TICA) riguardano le immissioni, cioè gli impianti di produzione, non i prelievi di un data center [D, F230]. Lo studio BEREC usa «contracted grid capacity» (capacità di rete contrattualizzata) senza definirla [D via fonte secondaria, F056].
 
 **Grandezze senza definizione.** Terna scrive che «la potenza media standard associata ai Data Center supera i 100 MW, anche a causa del forte sviluppo» delle applicazioni di intelligenza artificiale, e che «l'elevato fabbisogno di potenza elettrica, assorbita in modo costante», richiede una connessione diretta in alta tensione [D, F062, p. 48]. Il testo non dice se si tratti di potenza IT, di potenza richiesta in connessione o di potenza prelevata: la grandezza è **non dichiarata**, e la cifra non va confrontata né con le soglie in MWt né con la potenza IT [S].
 
 **La convenzione del libro** [S]:[^c1-convenzione]
 
 - **Potenza IT (P_IT, MW):** la domanda di potenza IT installata del Reg. 2024/1364 quando la fonte la usa; altrimenti «potenza IT dichiarata», con la definizione data dalla fonte o con la dicitura «non specificata».
-- **Potenza di prelievo (P_rete, MW):** la potenza per cui il data center chiede l'accesso alla rete (potenza di connessione) [F069].[^c1-codice2013] ⟦DA CONFERMARE: A017⟧ Se la fonte riporta invece la potenza disponibile o impegnata [F067], la indichiamo con il suo nome e non la sommiamo né la confrontiamo con la potenza di connessione.[^c1-arera-estensione] La P_rete è un tetto, non un consumo: il prelievo effettivo può essere più basso [S]. Da non confondere con la «potenza prelevata» di ARERA, che è il picco di un quarto d'ora.
+- **Potenza di prelievo (P_rete, MW):** la potenza per cui il data center chiede l'accesso alla rete (potenza di connessione), cioè il livello di potenza in prelievo indicato nel contratto di connessione [F230, F069].[^c1-codice2013] Se la fonte riporta invece la potenza disponibile o impegnata [F067], la indichiamo con il suo nome e non la sommiamo né la confrontiamo con la potenza di connessione.[^c1-arera-estensione] La P_rete è un tetto, non un consumo: il prelievo effettivo può essere più basso [S]. Da non confondere con la «potenza prelevata» di ARERA, che è il picco di un quarto d'ora.
 - **Energia (MWh/anno)** e **potenza media** (energia annua divisa per 8.760 ore), sempre separate dalle due precedenti.
 - **MWt:** solo per i gruppi elettrogeni e per le soglie ambientali; mai sommati o confrontati con MW elettrici. Il passaggio da MWt a MW elettrici richiede il rendimento dei gruppi.[^c1-rendimento]
 - Ogni cifra porta l'etichetta della grandezza; se la fonte non la dichiara, scriviamo «grandezza non dichiarata».
@@ -166,7 +166,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 
 - **Citazioni.** Le citazioni tra virgolette sono state confrontate con i documenti originali, salvo quelle di due pagine web non raggiungibili (vedi la prima nota sulle citazioni).
 - **Testi ufficiali.** Il Reg. 2024/1364 è stato letto sul testo trasmesso al Consiglio, non sulla Gazzetta dell'UE [F073].
-- **Definizioni di potenza.** Mancano la potenza totale della struttura, la «potenza richiesta» nel TICA e la revisione vigente del Codice di rete (letta la versione 2013) ⟦DA CONFERMARE: A017⟧. La «potenza media standard» di Terna resta non definita [F062].
+- **Definizioni di potenza.** Nessuna fonte primaria letta definisce la potenza totale della struttura; il Codice di rete è letto nell'edizione del 2021, la più recente trovata [F230]. La «potenza media standard» di Terna resta non definita [F062].
 - **Componenti.** Funzionamento di UPS, trasformatori, gruppi elettrogeni e raffreddamento ad aria: nessuna fonte letta li descrive.
 - **Quote di consumo.** Nessuna quota per componente riferita all'Italia o alla Lombardia; nessuna quota recente per UPS, trasformatori e gruppi elettrogeni. Nessun PUE né fattore di utilizzo misurato in Italia.
 - **Soglie di tipologia.** Nessuna soglia formale per enterprise, colocation e hyperscale nelle parti lette; lo studio BEREC è stato letto per circa un sesto [F056].
@@ -199,7 +199,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-aria]: Il raffreddamento ad aria non è descritto in nessuna scheda: non verificato.
 [^c1-infrastruttura]: F063: raffreddamento e distribuzione dell'energia; F065: alimentazione e raffreddamento.
 [^c1-base-f001]: Base non precisata dalla fonte.
-[^c1-codice2013]: Definizione letta nella versione 2013 del Codice di rete; la revisione vigente non è stata letta.
+[^c1-codice2013]: Il glossario del 2021 dichiara di non essere parte integrante del Codice di rete e la vigenza di quell'edizione al dicembre 2026 non è verificata; la formula è la stessa del glossario di marzo 2020 [F230]. La definizione del 2013 è nella tabella [F069].
 [^c1-arera-estensione]: Le definizioni ARERA lette riguardano i clienti allacciati alle reti di distribuzione, mentre i grandi data center si allacciano in alta tensione [F062]: la loro applicazione ai data center è una nostra estensione [S].
 [^c1-rendimento]: Nessuna fonte letta fornisce il rendimento dei gruppi elettrogeni.
 [^c1-utilizzo-misura]: Nessuna fonte letta misura il fattore di utilizzo.
@@ -212,7 +212,7 @@ Secondo lo stesso articolo, i requisiti si soddisfano solo con componenti instal
 [^c1-tier-limiti]: Le percentuali di disponibilità associate a ciascun livello non sono nella fonte letta. Le norme europee EN 50600 e ISO/IEC TS 22237 non sono state lette: il loro rapporto con i Tier non è verificato.
 [^c1-fig11]: Le frecce indicano solo la direzione, non la quantità, e lo schema non è uno schema elettrico di un impianto. Il funzionamento di UPS e gruppi elettrogeni non è verificato; il calore in uscita è descritto da una fonte per un solo sito, con torri evaporative [F057]. L'attribuzione di alimentazione, raffreddamento, illuminazione e sicurezza all'infrastruttura segue LBNL [F064].
 [^c1-fig12]: Dati del 2006, riferiti agli Stati Uniti: non sono quote attuali né trasferibili all'Italia, e non formano una serie con i valori 2018-2024 della tabella. La fonte non separa alimentazione e raffreddamento. Le quote diverse dal 50% sono calcolate da noi sui valori della Fig. 2-1 [F065].
-[^c1-fig13]: Le grandezze non sono annidate né sottraibili tra loro. La potenza di connessione è letta nella versione 2013 del Codice di rete [F069]; le definizioni ARERA riguardano i clienti delle reti di distribuzione e la loro applicazione ai data center è una nostra estensione [F067]. Il valore di Terna sulla «potenza media standard» è discusso nel testo [F062].
+[^c1-fig13]: Le grandezze non sono annidate né sottraibili tra loro. La potenza di connessione è letta nel Codice di rete del 2021 [F230]; le definizioni ARERA riguardano i clienti delle reti di distribuzione e la loro applicazione ai data center è una nostra estensione [F067]. Il valore di Terna sulla «potenza media standard» è discusso nel testo [F062].
 [^c1-quote2006]: Quote calcolate da noi sui valori della Fig. 2-1 di F065.
 [^c1-convenzione]: Definizione nostra, coerente con la decisione A002.
 [^c1-lr11-copia]: La copia non ufficiale della legge letta in precedenza [F173] coincide su questi punti con il testo ufficiale [F224]; il commento dello studio RPLT, che collocava le stesse norme negli artt. 2 e 4, non coincide.

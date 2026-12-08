@@ -203,16 +203,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.1): nessun documento diretto di comitati trovato; posizioni di CasaleRespira, CGIL e di un presidio solo via stampa (F195-F198). Tentativo non esaustivo; tracce da aprire in `report/capitolo_9/piano.md`.
 - Avanzamento (C9.2): petizione diretta (F201) e mozione di una lista civica a sostegno della moratoria della rete dei comitati (F202). Non trovati documenti propri della rete, di CasaleRespira, della rete del Pavese o di Coldiretti. Nessun atto diretto di Tavazzano, Borgarello, Bertonico, Turano.
 
-### A017 · Definizioni di potenza da fonte primaria
-- Capitoli: 1, 3, 10, 11
-- Tipo: non bloccante
-- Chi: agente
-- Stato: agente
-- Serve: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
-- Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
-- Avanzamento (C1.2): chiusa in parte: potenza IT installata (F008, F073), disponibile/impegnata/prelevata (F067), connessione (F069, versione 2013), MWt (F068). Restano il TICA, la revisione vigente del Codice di rete e la potenza totale della struttura.
-- Note (C9.3): il comunicato F018 appare incoerente (414 MW su 33 impianti attivi darebbero circa 12,5 MW ciascuno, ma riporta una media sotto 10 MW); da controllare in C9.4.
-
 ### A018 · Riscontro delle citazioni del capitolo 1 sui documenti originali
 - Capitoli: 1
 - Tipo: non bloccante
@@ -320,15 +310,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: presentare PIL e occupazione previsti come [O] dei proponenti degli studi.
 - Avanzamento (C7.2): nessun documento originale TEHA-A2A o metodo IDA letto. Tentativo 1 di 3.
 
-### A050 · Campus K2: cifre divergenti su potenza e addetti
-- Capitoli: 7, 10
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: conciliare F169 (giugno 2026) e F025 (agosto 2026): potenza, definizione, addetti e durata del cantiere.
-- Assunzione provvisoria: mostrare entrambe le versioni, datate e attribuite al proponente.
-- Nota (C7.4): le cifre di agosto sono da riscontrare sulla pagina di F025; gli addetti di agosto stanno nella scheda F169.
-
 ### A051 · Ripartizione del costo per MW e spesa che resta in Italia
 - Capitoli: 7
 - Tipo: non bloccante
@@ -420,6 +401,27 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Scelte dell'utente (2026-12-05): investimenti, «tieni entrambe le cifre» (applicato in ASM-2, `report/assemblaggio/asm2_compiti.md` §3); Tabella 11.2, «tieni così» (riga 95,38 GW con nota su F105).
 
 ## Risolti
+
+### A017 · Definizioni di potenza da fonte primaria
+- Capitoli: 1, 3, 10, 11
+- Tipo: non bloccante
+- Chi: agente
+- Stato: risolto
+- Serve: definizioni di potenza IT, potenza totale della struttura, potenza richiesta in connessione, potenza prelevata, potenza termica dei gruppi (MWt). Completa la convenzione A002.
+- Assunzione provvisoria: definizioni operative dichiarate come proprie, distinte da quelle delle fonti.
+- Avanzamento (C1.2): chiusa in parte: potenza IT installata (F008, F073), disponibile/impegnata/prelevata (F067), connessione (F069, versione 2013), MWt (F068). Restano il TICA, la revisione vigente del Codice di rete e la potenza totale della struttura.
+- Note (C9.3): il comunicato F018 appare incoerente (414 MW su 33 impianti attivi darebbero circa 12,5 MW ciascuno, ma riporta una media sotto 10 MW); da controllare in C9.4.
+- Esito (2026-12-08, interattivo): letto il Codice di rete completo del 19/10/2021 con glossario di maggio 2021 [F230], edizione più recente trovata (stessa voce nel glossario di marzo 2020): «Potenza di connessione/disponibile in immissione/prelievo: livello di potenza in immissione/prelievo indicato nel contratto di connessione». Le voci del TICA («potenza ai fini della connessione», «potenza in immissione richiesta») riguardano le immissioni, non i prelievi. Nessuna fonte primaria letta (Reg. 2024/1364, Dir. 2023/1791, linee JRC 2025, Codice di rete) definisce la potenza totale della struttura: il libro lo dichiara e usa la propria definizione operativa (A002). Vigenza dell'edizione 2021 dichiarata come non verificata in nota. Marcatori tolti (capitoli 1, 3, 7, 9, 10, 11, 12).
+
+### A050 · Campus K2: cifre divergenti su potenza e addetti
+- Capitoli: 7, 10
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: conciliare F169 (giugno 2026) e F025 (agosto 2026): potenza, definizione, addetti e durata del cantiere.
+- Assunzione provvisoria: mostrare entrambe le versioni, datate e attribuite al proponente.
+- Nota (C7.4): le cifre di agosto sono da riscontrare sulla pagina di F025; gli addetti di agosto stanno nella scheda F169.
+- Esito (2026-12-08, interattivo): le cifre di agosto (fino a circa 400 MW, circa 2.000 ULA medie per quattro anni, circa 200 diretti, circa 1.300 nell'indotto) sono riscontrate sulla pagina MIMIT F025, letta il 5/12. Una conciliazione da fonte non esiste: si tratta di due dichiarazioni del proponente a due date, senza definizione dei MW. Gli 8.000 occupati di giugno coincidono con 2.000 ULA × 4 anni [S, C7-K2-cantiere-ULA], indicato in nota come coincidenza compatibile, non come prova. Il libro riporta entrambe le versioni (assunzione resa definitiva); marcatori tolti nei capitoli 7, 9, 10, 11 e 12.
 
 ### A016 · Direttiva (UE) 2023/1791 e linee guida JRC: testi non letti
 - Capitoli: 1, 4, 8

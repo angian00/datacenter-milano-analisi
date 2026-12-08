@@ -30,18 +30,18 @@ I pochi valori unitari non sono confrontabili tra loro:
 
 - costo di costruzione a Milano 9,79 USD/W, cioè 9,79 mln USD per MW, l'11% sotto la media europea (circa 11,0 USD/W implicito) [D via stampa, F165; S, C7-TT-media-europea];[^c7-tt-perimetro]
 - costo medio di sviluppo greenfield negli Stati Uniti 17,6 mln USD/MW [D, F166];[^c7-greenfield]
-- campus K2: 5,3 mld EUR per circa 300 o 400 MW, cioè 13,3-17,7 mln EUR/MW [S, C7-K2-costo-MW; O, F025, F169] ⟦DA CONFERMARE: A017⟧;[^c7-k2-costo-mw]
+- campus K2: 5,3 mld EUR per circa 300 o 400 MW, cioè 13,3-17,7 mln EUR/MW [S, C7-K2-costo-MW; O, F025, F169];[^c7-k2-costo-mw]
 - BCG: 5-7 mld per 0,5-0,7 GW IT aggiuntivi, cioè 7,1-14 mln EUR/MW IT [S, C7-BCG-capex-MW; O, F079].[^c7-bcg-capex-mw]
 
 Valute diverse, perimetri diversi e MW non definiti impediscono il confronto, e le fonti non dicono dove siano prodotti gli apparati IT.[^c7-valute] L'unica indicazione sulla filiera viene dall'articolo su Turner & Townsend: il mercato locale fatica a fornire trasformatori e raffreddamento avanzato, e l'83% dei developer intervistati si dice preoccupato per la filiera locale [D via stampa, F165].[^c7-tt-indagine]
 
-![Figura 7.2. Valori di costo per MW disponibili, con valuta, perimetro del costo e definizione dei MW: le differenze impediscono il confronto; [D], [S] su [O] come indicato; fonti F165, F166, F025, F169, F079.](../grafici/cap7_costi_mw.png)[^c7-fig72] ⟦DA CONFERMARE: A017⟧ ⟦DA CONFERMARE: A051⟧
+![Figura 7.2. Valori di costo per MW disponibili, con valuta, perimetro del costo e definizione dei MW: le differenze impediscono il confronto; [D], [S] su [O] come indicato; fonti F165, F166, F025, F169, F079.](../grafici/cap7_costi_mw.png)[^c7-fig72] ⟦DA CONFERMARE: A051⟧
 
 ## 7.4 Posti di lavoro: fasi e perimetri
 
 Ogni cifra va letta secondo tre distinzioni: cantiere (temporaneo) o esercizio; diretti, indiretti (fornitori) o indotti (spesa dei redditi); posti di lavoro, unità di lavoro annue (ULA) o equivalenti a tempo pieno (FTE), che non si sommano senza conversione.
 
-**Il campus K2.** Due comunicati del MIMIT riportano cifre del proponente diverse ⟦DA CONFERMARE: A050⟧:[^c7-k2-schede]
+**Il campus K2.** Due comunicati del MIMIT riportano cifre del proponente diverse:[^c7-k2-schede]
 
 | | Giugno 2026 [F169] | Agosto 2026 [F025] |
 |---|---|---|
@@ -63,7 +63,7 @@ Orizzonti e perimetri diversi le rendono non confrontabili tra loro né con i da
 
 **Fuori dall'Italia.** In Virginia la commissione di audit legislativo (JLARC) stima per il FY23 circa 39.400 posti diretti, di cui 35.000 in costruzione e 4.400 in esercizio, e circa 74.000 con indiretti e indotti (modello input-output IMPLAN) [D, F164], cioè circa 8 diretti di costruzione per diretto di esercizio [S, C7-Virginia-costruzione-esercizio].[^c7-jlarc-ripartizione] Negli Stati Uniti PwC, per la Data Center Coalition, conta 1.005.080 posti diretti e 4.490.020 indiretti e indotti nel 2024 (posti, non FTE), cioè circa 4,5 per diretto [O, F159; S, C7-PwC-moltiplicatore].[^c7-pwc-dichiarate] Il settore è definito in modo funzionale e lo studio stesso avverte che descrive attività sostenuta, non nuova: un moltiplicatore input-output non misura l'effetto aggiuntivo di un sito [F159].
 
-![Figura 7.3. Cifre sull'occupazione per fase, componenti, unità (posti, ULA, FTE, addetti) e orizzonte: misurano oggetti diversi e non si sommano; denominatore occupazionale locale non disponibile; [D], [O] come indicato; fonti F025, F169, F041, F161, F157, F164, F159.](../grafici/cap7_lavoro.png)[^c7-fig73] ⟦DA CONFERMARE: A050⟧ ⟦DA CONFERMARE: A047⟧ ⟦DA CONFERMARE: A049⟧ ⟦DA CONFERMARE: A053⟧
+![Figura 7.3. Cifre sull'occupazione per fase, componenti, unità (posti, ULA, FTE, addetti) e orizzonte: misurano oggetti diversi e non si sommano; denominatore occupazionale locale non disponibile; [D], [O] come indicato; fonti F025, F169, F041, F161, F157, F164, F159.](../grafici/cap7_lavoro.png)[^c7-fig73] ⟦DA CONFERMARE: A047⟧ ⟦DA CONFERMARE: A049⟧ ⟦DA CONFERMARE: A053⟧
 
 **Denominatori mancanti.** Nessuna fonte letta riporta gli occupati della città metropolitana di Milano o della Lombardia, né gli addetti delle costruzioni: il peso di 200 addetti di esercizio o 2.000 ULA di cantiere sull'occupazione locale è **non verificato** ⟦DA CONFERMARE: A053⟧.
 
@@ -103,7 +103,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 ## 7.8 Costi e usi alternativi
 
-**Capacità di rete.** Al 30/11/2025 le richieste di connessione a Terna per data center erano 68,5 GW, di cui 31,1 GW nell'area milanese, circa il 45% [D via stampa, F156; S, C7-Terna-quote];[^c7-perimetri-milano] lo stesso articolo le definisce "ben distanti dai valori reali". BCG riporta 95,9 GW al 31/07/2026, circa 1,6 volte un picco nazionale di circa 60 GW [O, F079; S, C7-Terna-quote] ⟦DA CONFERMARE: A007⟧. Terna, in audizione presso ARERA, indica circa 100 GW [D, F105] (cap. 8 §8.7). Per K2 il report dell'incontro in Regione cita una sottostazione Terna al servizio di sei richieste di allacciamento di nuovi data center [D, F171].[^c7-sottostazione] Le richieste non sono progetti e misurano potenza richiesta in connessione, non potenza IT, che le fonti di § 7.2 stimano tra 513 e circa 760 MW installati: le due grandezze non sono omogenee ⟦DA CONFERMARE: A017⟧.
+**Capacità di rete.** Al 30/11/2025 le richieste di connessione a Terna per data center erano 68,5 GW, di cui 31,1 GW nell'area milanese, circa il 45% [D via stampa, F156; S, C7-Terna-quote];[^c7-perimetri-milano] lo stesso articolo le definisce "ben distanti dai valori reali". BCG riporta 95,9 GW al 31/07/2026, circa 1,6 volte un picco nazionale di circa 60 GW [O, F079; S, C7-Terna-quote] ⟦DA CONFERMARE: A007⟧. Terna, in audizione presso ARERA, indica circa 100 GW [D, F105] (cap. 8 §8.7). Per K2 il report dell'incontro in Regione cita una sottostazione Terna al servizio di sei richieste di allacciamento di nuovi data center [D, F171].[^c7-sottostazione] Le richieste non sono progetti e misurano potenza richiesta in connessione, non potenza IT, che le fonti di § 7.2 stimano tra 513 e circa 760 MW installati: le due grandezze non sono omogenee.
 
 **Suolo.** Le aree di K2 sono in ambito agricolo; la Regione chiede di restituire "per almeno la stessa superficie" il suolo sottratto [O, F171]. A Rho, secondo l'esposto, manca un impegno alla demolizione e al ripristino dopo tre anni di inutilizzo, e le garanzie finanziarie non sono quantificate [O, F163]. Nessuna fonte stima il valore del suolo agricolo o gli usi alternativi delle aree e della capacità di rete.
 
@@ -139,7 +139,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 
 - **Investimenti**: definizione e metodo dell'Osservatorio (A046); un denominatore macroeconomico (A053).
 - **Contenuto locale**: ripartizione del costo per MW e quota di spesa in Italia (A051). A nostro giudizio è la lacuna che pesa di più per valutare gli investimenti.
-- **Lavoro**: addetti per sito e per fase da atti (A047); cifre K2 (A050); metodo di IDA e TEHA (A049); tabelle JLARC; occupati locali (A053).
+- **Lavoro**: addetti per sito e per fase da atti (A047); metodo di IDA e TEHA (A049); tabelle JLARC; occupati locali (A053).
 - **Gettito**: circolare 2/E e classificazione degli impianti, atti comunali con importi (A048).
 - **Incentivi**: perimetro dell'iperammortamento rispetto ai beni dei data center (A052).
 - **Costi alternativi**: valore del suolo, usi alternativi della capacità di rete, garanzie di ripristino.
@@ -168,7 +168,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-bcg-capex-mw]: Il calcolo vale se il capex si riferisce alla sola differenza tra i due scenari, cosa che il comunicato non dice.
 [^c7-valute]: Il registro delle fonti non contiene un tasso di cambio tra USD ed EUR.
 [^c7-tt-indagine]: Il perimetro dell'indagine tra i developer non è stato letto.
-[^c7-k2-schede]: Gli addetti del comunicato di agosto sono registrati solo nella scheda F169, che confronta i due comunicati, non nella scheda F025.
+[^c7-k2-schede]: Le cifre di agosto sono state riscontrate sulla pagina del ministero [F025]. I due comunicati riportano le cifre del proponente a due date e non dicono se i MW siano di potenza IT o di prelievo; nessuna fonte letta spiega il passaggio da circa 300 a circa 400 MW. Gli 8.000 occupati di giugno coincidono con 2.000 unità lavorative annue per quattro anni (8.000 ULA-anno) [S, C7-K2-cantiere-ULA]: la coincidenza è compatibile, ma non dimostra che si tratti della stessa misura.
 [^c7-k2-dichiarate]: Sono cifre dichiarate dal proponente e non verificate altrove; il ministero le riporta senza indicarne il metodo.
 [^c7-k2-conciliazione]: La conciliazione è una nostra ipotesi, non verificata: i comunicati non spiegano la differenza.
 [^c7-k2-capitale-addetto]: È un nostro calcolo [S] su cifre dichiarate dal proponente: l'intero investimento indicato (circa 5,3 mld EUR) diviso per i circa 200 addetti diretti di esercizio (C7-K2-capitale-per-addetto). Il numeratore comprende tutto l'investimento, non solo la quota di esercizio, e non si sa se includa gli apparati IT.

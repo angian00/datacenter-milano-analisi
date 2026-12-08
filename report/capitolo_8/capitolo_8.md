@@ -35,7 +35,7 @@ La figura 8.1 ordina nel tempo gli atti della tabella e le loro scadenze ⟦DA C
 
 ## 8.2 Grandezze e soglie: scale da non convertire
 
-Le soglie che decidono quale regola si applica sono espresse in grandezze diverse. Il libro non le converte l'una nell'altra e non le mette in serie: un centro con 500 kW di potenza IT e uno con gruppi elettrogeni da 50 MWt non sono due punti della stessa scala [S]. Le definizioni di potenza del libro sono nel capitolo 1 ⟦DA CONFERMARE: A017⟧.
+Le soglie che decidono quale regola si applica sono espresse in grandezze diverse. Il libro non le converte l'una nell'altra e non le mette in serie: un centro con 500 kW di potenza IT e uno con gruppi elettrogeni da 50 MWt non sono due punti della stessa scala [S]. Le definizioni di potenza del libro sono nel capitolo 1.
 
 | Grandezza | Soglie trovate | Che cosa attivano | Fonti |
 |---|---|---|---|
