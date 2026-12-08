@@ -241,10 +241,11 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Capitoli: 7, 5
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
+- Stato: umano
 - Serve: testo della circolare 2/E del 2016 e trattamento degli impianti di un data center; atti comunali con oneri e compensazioni; testo delle maggiorazioni nella legge regionale.
 - Assunzione provvisoria: nessuna stima del gettito IMU; riportare solo la regola generale come da fonte secondaria.
 - Avanzamento (C7.2): regola sugli imbullonati da fonte istituzionale secondaria [F172]; maggiorazioni della L.R. 11/2026 lette solo in copia non ufficiale [F173]; nessun atto comunale con importi (F174 non ne contiene). Tentativo 1 di 3.
+- Esito (2026-12-08): circolare 2/E letta per intero [F238] (impianti elettrici e di climatizzazione inclusi; condizionamento potenziato solo entro il valore ordinario; trasformatori esclusi per centrali e stazioni elettriche; data center non nominati); maggiorazioni del contributo di costruzione lette sul testo ufficiale della L.R. 11/2026 (art. 5, c. 4, F224). Cap. 7 riscritto, marcatore rimosso. Atti comunali con importi di IMU, oneri o compensazioni: non trovati in tre tentativi. Richiesta all'utente: se trovi una convenzione urbanistica o una delibera comunale con importi per un data center lombardo, salvala in fonti/forniti/.
 
 ### A049 · Metodo degli studi di impatto italiani (TEHA, IDA)
 - Capitoli: 7

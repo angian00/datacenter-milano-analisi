@@ -79,7 +79,7 @@ Le tre fonti concordano sulla direzione. Nessuna misura l'effetto per MW o rigua
 
 ## 7.6 Gettito e contropartite locali
 
-**IMU.** Dal 2016 la rendita catastale dei fabbricati di categoria D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo" (i cosiddetti imbullonati); restano nella stima gli elementi che caratterizzano il fabbricato [D via fonte secondaria, F162, F172].[^c7-imu-secondarie] Sui grandi trasformatori le due fonti divergono ⟦DA CONFERMARE: A053⟧: la relazione IFEL li cita come esempio di elemento incluso [F172]; il riassunto BibLus della circolare 2/E li elenca tra le esclusioni, con turbine, aerogeneratori e linee produttive, e indica come inclusi gli impianti elettrici e di climatizzazione "strutturalmente connessi" alla costruzione [F162].[^c7-imu-datacenter] Nessuna fonte dà una rendita o un gettito per un data center: il gettito IMU è **non stimato** ⟦DA CONFERMARE: A048⟧.
+**IMU.** Dal 2016 la rendita catastale dei fabbricati di categoria D ed E esclude "macchinari, congegni, attrezzature e altri impianti funzionali allo specifico processo produttivo" (i cosiddetti imbullonati); restano nella stima gli elementi che caratterizzano il fabbricato [D via fonte secondaria, F162, F172].[^c7-imu-secondarie] La circolare dell'Agenzia delle Entrate 2/E del 2016 include nella stima gli elementi «strutturalmente connessi», tra cui «gli impianti elettrici, idrico-sanitari, di areazione, di climatizzazione e condizionamento, di antincendio»; un impianto di condizionamento «potenziato in relazione a uno specifico processo produttivo» si conta solo entro il valore di un impianto ordinario; per centrali e stazioni elettriche esclude dalla stima, tra l'altro, «i trasformatori e gli impianti di sezionamento» [D, F238].[^c7-imu-datacenter] Nessuna fonte dà una rendita o un gettito per un data center: il gettito IMU è **non stimato**.[^c7-imu-gettito]
 
 **Contributo di costruzione.** Secondo la L.R. Lombardia 11/2026, i centri dati sono assimilati agli insediamenti produttivi ai fini del contributo; fuori dalle aree prioritarie e con consumo di suolo agricolo il contributo aumenta del 100% (del 200% in aree della l.r. 86/1983); la componente rifiuti si riduce del 10-30% e i parcheggi pertinenziali del 50-75% [D, F224].[^c7-lr-copia] La legge non contiene importi in euro.
 
@@ -140,7 +140,7 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 - **Investimenti**: definizione e metodo dell'Osservatorio (A046); un denominatore macroeconomico (A053).
 - **Contenuto locale**: ripartizione del costo per MW e quota di spesa in Italia (A051). A nostro giudizio è la lacuna che pesa di più per valutare gli investimenti.
 - **Lavoro**: addetti per sito e per fase da atti (A047); metodo di IDA e TEHA (A049); tabelle JLARC; occupati locali (A053).
-- **Gettito**: circolare 2/E e classificazione degli impianti, atti comunali con importi (A048).
+- **Gettito**: classificazione catastale degli impianti di un data center, atti comunali con importi (A048).
 - **Incentivi**: perimetro dell'iperammortamento rispetto ai beni dei data center (A052).
 - **Costi alternativi**: valore del suolo, usi alternativi della capacità di rete, garanzie di ripristino.
 
@@ -183,7 +183,8 @@ Nessuna fonte letta confronta questi importi con i bilanci comunali: il loro pes
 [^c7-f168-contee]: Il numero di contee trattate non coincide tra due tabelle dello studio (301 e 447).
 [^c7-luiss]: Gli autori chiedono di non citare il lavoro, che è preliminare: lo usiamo solo come indicazione qualitativa e non ne riportiamo le cifre.
 [^c7-imu-secondarie]: Le fonti sono secondarie (riassunti e relazioni); la circolare 2/E non è stata letta.
-[^c7-imu-datacenter]: Nessuna delle due fonti secondarie tratta i data center: se gruppi di continuità, gruppi elettrogeni e raffreddamento siano impianti dell'edificio o di processo non è verificato.
+[^c7-imu-datacenter]: La circolare non nomina i data center: come vadano classificati gruppi di continuità, gruppi elettrogeni e raffreddamento di un data center non è verificato; il criterio del condizionamento «potenziato» suggerisce che la parte eccedente un impianto ordinario resti fuori dalla stima, ma è una lettura nostra [S]. Sui grandi trasformatori le fonti secondarie divergevano: la relazione IFEL li cita come elemento incluso [F172], il riassunto BibLus tra le esclusioni [F162]; la circolare li esclude nel caso di centrali e stazioni elettriche [F238]. Testo letto nella copia integrale pubblicata da ANCE.
+[^c7-imu-gettito]: Non sono stati trovati atti comunali con importi di IMU, oneri o compensazioni per un data center lombardo; il contributo previsto dalla legge regionale e le sue maggiorazioni sono descritti nel capitolo 9 [F173, F224].
 [^c7-lr-copia]: Artt. 3 e 5 della legge, testo del Bollettino ufficiale della Regione, Supplemento n. 23 del 5 giugno 2026 [F224].
 [^c7-rho-fonte]: Le cifre del Comune sono riportate in un articolo su un esposto alla Corte dei Conti, non lette negli atti.
 [^c7-opera-rapporto]: L'importo dell'investimento non viene dal proponente ma da un consigliere di opposizione: il rapporto è solo indicativo.
