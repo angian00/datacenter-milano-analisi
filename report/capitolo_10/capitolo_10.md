@@ -192,7 +192,7 @@ A Rho, un esposto alla Corte dei conti riguarda un data center nell'area ATU4 [D
 
 Nella rassegna l'ex cotonificio Cederna è la riga P006: stato «ipotesi», data 10 novembre 2026, prova «D via stampa». Tre articoli, del 29 settembre, del 1° novembre e del 10 novembre 2026, riferiscono una trattativa tra il gruppo proprietario e un fondo straniero non nominato, senza istanze presentate [D via stampa, F031, F030, F208]. Dettagli e posizioni sono nel capitolo 9 (§ 9.8).
 
-Messo accanto alle altre righe, il caso ha tre caratteristiche. È l'unica riga nel comune di Milano. È una delle tre ipotesi, insieme all'ex Polenghi di Lodi e a Montirone, cioè una delle righe allo stadio meno avanzato, senza atti. Ed è una delle quindici righe senza alcuna cifra di potenza [S, C10-grandezze-potenza]: l'ultimo articolo parla di «decine di megawatt», senza valore né atto [D via stampa, F208].[^c10-cederna-potenza] Secondo la stampa l'iter richiederebbe un parere di Terna sulla connessione [D via stampa, F030].[^c10-cederna-terna] Il Comune di Milano non ha espresso posizioni nelle fonti lette ⟦DA CONFERMARE: A061⟧.
+Messo accanto alle altre righe, il caso ha tre caratteristiche. È l'unica riga nel comune di Milano. È una delle tre ipotesi, insieme all'ex Polenghi di Lodi e a Montirone, cioè una delle righe allo stadio meno avanzato, senza atti. Ed è una delle quindici righe senza alcuna cifra di potenza [S, C10-grandezze-potenza]: l'ultimo articolo parla di «decine di megawatt», senza valore né atto [D via stampa, F208].[^c10-cederna-potenza] Secondo la stampa l'iter richiederebbe un parere di Terna sulla connessione [D via stampa, F030].[^c10-cederna-terna] Il Comune di Milano non ha espresso posizioni sul Cederna nelle fonti lette; l'unico suo atto trovato sui data center riguarda il Parco Nord (cap. 9 §9.5).
 
 ## 10.8 Che cosa la rassegna dice su acqua, calore e gruppi di emergenza
 
@@ -218,7 +218,7 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 - **Regione Lombardia, procedimento unico centri dati** [F013, F043] e pagina sui procedimenti autorizzatori dei data center [F204]. *Verificato:* pagine lette, aggiornate al 24 novembre e al 2 settembre 2026; spiegano competenze e norme, ma non elencano i progetti.
 - **Presidenza del Consiglio, Amministrazione trasparente, commissari straordinari.** *Verificato* per il decreto del programma Vantage [F044]; per gli altri programmi non sono stati trovati decreti di nomina (pagina consultata il 5 dicembre 2026). Le date delle delibere del Consiglio dei ministri risultano dai comunicati ufficiali: Amazon 29 novembre 2024 [D, F228]; Vantage 2 ottobre 2025 [D, F044], esteso a Tavazzano il 4 giugno 2026 [D, F226]; EdgeConneX 14 maggio 2026 [D, F227]; Equinix e Trino 24 luglio 2026 [D, F229]; K2 e Sulcis 4 agosto 2026 [D, F025].
 - **Ministero delle Imprese, comunicati stampa** [F025, F169]. *Verificato:* riportano le dichiarazioni di interesse strategico, senza numero della delibera.
-- **Siti dei Comuni.** *Verificato* per Zibido San Giacomo (comunicati e report dell'incontro in Regione [F047, F171]), Rho (risposta a un'interpellanza [F174]) e Brescia (allegati della variante al PGT [F183]). *Non verificato* per gli altri Comuni, compreso l'albo pretorio del Comune di Milano ⟦DA CONFERMARE: A061⟧.
+- **Siti dei Comuni.** *Verificato* per Zibido San Giacomo (comunicati e report dell'incontro in Regione [F047, F171]), Rho (risposta a un'interpellanza [F174]) e Brescia (allegati della variante al PGT [F183]). *Non verificato* per gli altri Comuni, compreso l'albo pretorio del Comune di Milano.
 - **Per il caso Cederna.** Nessun atto è stato trovato. Se un'istanza venisse presentata, dovrebbe comparire in uno dei canali sopra, a seconda della potenza termica dei gruppi di emergenza: Regione tra 50 e meno di 300 MWt, Stato da 300 MWt o per i siti di interesse strategico nazionale [D, F013, F043]. È una deduzione dalla norma regionale, non una verifica [S].
 
 ## 10.11 Cosa non si sa
@@ -231,7 +231,7 @@ Le indicazioni seguenti servono a chi vuole verificare da sé. Per ciascuna dici
 - Quale cifra di potenza valga per il campus K2, e se i MW dichiarati siano di potenza IT o di prelievo: le due versioni del proponente sono riportate entrambe.
 - Che cosa comprendono gli investimenti dichiarati ⟦DA CONFERMARE: A046⟧.
 - Fabbisogno d'acqua, calore recuperato e ore dei gruppi di emergenza per singolo sito ⟦DA CONFERMARE: A031⟧ ⟦DA CONFERMARE: A039⟧.
-- Per il Cederna: chi sia il fondo, quale potenza, se e quando sarà presentata un'istanza, e la posizione del Comune di Milano ⟦DA CONFERMARE: A061⟧.
+- Per il Cederna: chi sia il fondo, quale potenza, se e quando sarà presentata un'istanza, e la posizione del Comune di Milano.
 
 [^c10-criterio]: I criteri di ogni passaggio, con le fonti aperte, sono in `dati/LEGGIMI_progetti.md`. Nel passaggio C10.2 due pagine sono risultate duplicati di fonti già registrate e sono state eliminate.
 [^c10-assenze]: L'assenza di righe per un'area indica che la ricerca non le ha trovate o non le ha cercate, non che non esistano progetti.

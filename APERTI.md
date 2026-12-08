@@ -356,17 +356,18 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
 - Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
 
+## Risolti
+
 ### A061 · Posizione del Comune di Milano sui data center
 - Capitoli: 9, 10
 - Tipo: non bloccante
 - Chi: agente (se fallisce: umano)
-- Stato: agente
+- Stato: risolto
 - Serve: atti, dichiarazioni ufficiali o risposte in Consiglio del Comune di Milano (anche su PGT ed ex cotonificio Cederna).
 - Assunzione provvisoria: scrivere che nella ricerca non sono stati trovati atti del Comune; non dedurre che non esistano.
 - Avanzamento (C9.1): ricerca web senza esito. Tentativo 1 di 3.
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
-
-## Risolti
+- Esito (2026-12-08): tentativo 3 di 3. Trovato un solo atto del Comune: la variante parziale alle norme del PGT (avviata a fine 2025, verifica VAS 2026) che secondo Assolombarda esclude logistica, produttivo e data center nel Parco Nord (F254; documento comunale non letto; la stampa parla di Parco Agricolo Sud, perimetro in nota). Nessuna dichiarazione del Comune sui data center in generale o sul Cederna. Testo aggiornato in cap. 9 e 10; marcatori tolti in cap. 9, 10, 12 e introduzione.
 
 ### A034 · Recupero del calore: stato dei progetti milanesi
 - Capitoli: 4, 10
