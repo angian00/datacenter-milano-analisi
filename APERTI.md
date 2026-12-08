@@ -393,14 +393,6 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Assunzione provvisoria: nessuna cifra di singoli operatori; F140 solo come [O].
 - Avanzamento (C6.2): residual mix Italia 2025 (F151); studi sui certificati e PPA (F149, F150), nessuno sull'Italia. Mancano i dati Scope 2 di operatori in Lombardia. Tentativo 1 di 3.
 
-### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
-- Capitoli: 6
-- Tipo: non bloccante
-- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
-- Stato: agente
-- Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
-- Assunzione provvisoria: non confrontare le tre quote.
-
 ### A061 · Posizione del Comune di Milano sui data center
 - Capitoli: 9, 10
 - Tipo: non bloccante
@@ -412,6 +404,15 @@ Elenco unico di ciò che manca o non è confermato. Si aggiorna a ogni blocco. O
 - Avanzamento (C9.2): tentativo 2 di 3. Letti tre atti urbanistici del Comune senza riferimenti ai data center; nessuna dichiarazione in ambito trovata; due pagine non leggibili (`client_error`, vedi `fonti/domini_da_approvare.md`).
 
 ## Risolti
+
+### A043 · Metodo dell'obiettivo PNIEC sulle rinnovabili elettriche
+- Capitoli: 6
+- Tipo: non bloccante
+- Chi: agente (se fallisce: umano, fornire i PDF in `fonti/forniti/`)
+- Stato: risolto
+- Serve: verificare se il 63,4% al 2030 (F138) usa lo stesso metodo delle quote ISPRA 2024 (49,9% della produzione; 40,7% sul consumo finale lordo, F135).
+- Assunzione provvisoria: non confrontare le tre quote.
+- Esito (2026-12-08): PNIEC 2024 letto [F251]: il 63,4% è la quota FER-E con criteri RED (idro ed eolico normalizzati) sul consumo interno lordo di elettricità, 227,8/359,3 TWh; 37,1% nel 2022. Non confrontabile con il 49,9% ISPRA (quota della produzione); il 40,7% ISPRA è più vicino, normalizzazione non verificata. Capitolo 6 aggiornato.
 
 ### A042 · Testo del Regolamento (UE) 2024/573 sui gas fluorurati
 - Capitoli: 6, 8

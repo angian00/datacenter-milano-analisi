@@ -88,7 +88,7 @@ I gruppi a gasolio entrano in funzione se manca la rete e vanno provati periodic
 
 Il totale lombardo viene da un rapporto regionale su dati ARPA;[^c6-inemar] del totale italiano si conosce solo la cifra arrotondata ⟦DA CONFERMARE: A038⟧. Il consumo lombardo è il dato Terna per categoria di utilizzazione [D, F223]. Dal criterio con cui l'inventario lombardo attribuisce le emissioni elettriche, al luogo di produzione o di consumo, dipende quanto dell'elettricità di un data center lombardo entri nel denominatore regionale.[^c6-attribuzione]
 
-**Obiettivi.** Il programma regionale PREAC fissa al 2030 una riduzione del 43,8% rispetto alle 86,5 Mt CO2eq del 2005 [D, F145]. Nel 2023 la riduzione era circa del 30%; l'obiettivo corrisponde a circa 48,6 Mt, la distanza da colmare a circa 11,9 Mt [S, C6-PREAC; D, F145].[^c6-preac] Per l'Italia il dossier della Camera riporta per il PNIEC 2024 un obiettivo del 63,4% di consumi elettrici coperti da rinnovabili al 2030 [D, F138];[^c6-pniec] non lo confrontiamo con il 49,9% del 2024 [F135] ⟦DA CONFERMARE: A043⟧.[^c6-pniec-metodo]
+**Obiettivi.** Il programma regionale PREAC fissa al 2030 una riduzione del 43,8% rispetto alle 86,5 Mt CO2eq del 2005 [D, F145]. Nel 2023 la riduzione era circa del 30%; l'obiettivo corrisponde a circa 48,6 Mt, la distanza da colmare a circa 11,9 Mt [S, C6-PREAC; D, F145].[^c6-preac] Per l'Italia il dossier della Camera riporta per il PNIEC 2024 un obiettivo del 63,4% di consumi elettrici coperti da rinnovabili al 2030 [D, F138];[^c6-pniec] nel Piano la quota è calcolata con le regole europee, con produzione idroelettrica ed eolica normalizzate, sul consumo interno lordo di elettricità (227,8 TWh su 359,3 al 2030), e nel 2022 valeva il 37,1% [D, F251]. Per questo non la confrontiamo con il 49,9% del 2024, che è una quota della produzione [F135].[^c6-pniec-metodo]
 
 ## 6.8 Scenari di emissione [S]
 
@@ -147,13 +147,13 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 
 **La tesi del peso rilevante, nella formulazione più solida.** Non si tratta di un solo sito: la previsione di Terna al 2030 corrisponderebbe, a fattore costante, al 3,8-3,9% delle emissioni attuali dell'elettricità italiana [S, C6-Terna-2030; D, proiezione della fonte, F003; D, F135]. La Lombardia deve ancora ridurre di circa 11,9 Mt CO2eq per l'obiettivo 2030 [S, C6-PREAC; D, F145], e un nuovo carico può rallentare la riduzione delle emissioni del sistema se la nuova produzione rinnovabile va in parte a coprirlo invece di sostituire le fonti fossili.[^c6-carico-qualitativo]
 
-**Valutazione** [S]. Come per l'energia nel capitolo 3, entrambe sono corrette sui propri denominatori: un sito è piccolo rispetto al sistema, l'insieme previsto da Terna non lo è. Il punto più forte della seconda tesi, l'effetto del nuovo carico sulla decarbonizzazione, è proprio quello che il fattore medio non misura e che nessuna fonte letta quantifica. Il punto più forte della prima, la quota rinnovabile già raggiunta, non dice come evolverà il fattore: tra il 2024 e il 2025 è passato da 192,6 a 199,6 gCO2/kWh (+3,6%, 2025 preliminare) [D, F135], una sola variazione annua che non indica una tendenza;[^c6-serie-ispra] la traiettoria al 2030 dipende dal PNIEC, il cui obiettivo non è confrontabile con i dati ISPRA senza verifica ⟦DA CONFERMARE: A043⟧.
+**Valutazione** [S]. Come per l'energia nel capitolo 3, entrambe sono corrette sui propri denominatori: un sito è piccolo rispetto al sistema, l'insieme previsto da Terna non lo è. Il punto più forte della seconda tesi, l'effetto del nuovo carico sulla decarbonizzazione, è proprio quello che il fattore medio non misura e che nessuna fonte letta quantifica. Il punto più forte della prima, la quota rinnovabile già raggiunta, non dice come evolverà il fattore: tra il 2024 e il 2025 è passato da 192,6 a 199,6 gCO2/kWh (+3,6%, 2025 preliminare) [D, F135], una sola variazione annua che non indica una tendenza;[^c6-serie-ispra] la traiettoria al 2030 dipende dal PNIEC, il cui obiettivo usa un metodo diverso dalla quota di produzione dei dati ISPRA [F251].
 
 ## 6.10 Che cosa non si sa
 
 - **Effetto marginale** di un nuovo carico sul sistema elettrico italiano: una sola stima accademica, per zona di mercato e su dati del 2018 [F218]. È, a nostro giudizio, l'incertezza che pesa di più sulla lettura degli scenari.
 - **Consumi di progetti lombardi**: nessuno dichiarato tra le fonti lette; gli scenari usano un sito ipotetico.
-- **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]); metodo dell'obiettivo PNIEC (A043).
+- **Denominatori**: totale italiano esatto e perimetro, inventario INEMAR, criterio di attribuzione delle emissioni elettriche in Lombardia (A038); consumo lombardo dopo il 2023 (l'ultimo anno letto su fonte primaria è il 2023 [F223]).
 - **Gruppi elettrogeni**: ore autorizzate ed effettive, t/anno per sito, densità e fattore vigente del gasolio (A039).
 - **Conto di mercato**: esito della revisione Scope 2 (A040); dati di operatori in Lombardia ed efficacia delle garanzie d'origine italiane (A041); testo delle modifiche regionali (A005).
 - **Altre emissioni**: controlli delle perdite dei refrigeranti (non verificati); incorporate di server generici, GPU ed edifici italiani, con dati verificati da terzi.
@@ -192,8 +192,8 @@ Per ogni tema, prima la versione più solida di ciascuna tesi (ricostruzione nos
 [^c6-inemar]: L'inventario INEMAR non è stato letto.
 [^c6-attribuzione]: Non è verificato quale criterio usi l'inventario lombardo. La Lombardia produce parte dell'elettricità che consuma: 34.458 GWh termoelettrici nella stessa fonte di stampa, con anno non esplicito [D via stampa, F147].
 [^c6-preac]: Il calcolo è un'approssimazione: valgono le avvertenze sul totale lombardo (criterio di attribuzione delle emissioni elettriche non verificato, inventario INEMAR non letto; A038).
-[^c6-pniec]: Fonte secondaria: il dossier della Camera, non il testo del PNIEC.
-[^c6-pniec-metodo]: Non è verificato che l'obiettivo PNIEC e il dato ISPRA usino lo stesso metodo.
+[^c6-pniec]: Cifra riportata dal dossier della Camera [F138] e confermata sul testo del Piano [F251].
+[^c6-pniec-metodo]: Il dato ISPRA del 40,7% sul consumo finale lordo [F135] è più vicino al metodo del Piano, ma non è verificato che usi la normalizzazione di idroelettrico ed eolico; la traiettoria intermedia del Piano non è un dato osservato.
 [^c6-carico]: Il carico deriva da potenze di prelievo richieste alla rete lette come potenza IT: l'estremo alto è quindi sovrastimato.
 [^c6-col-lombardia]: L'ultima colonna rapporta t di CO2 (scenari) a un totale in CO2eq (gas serra lombardi), con anni diversi: 2024-2025 per il fattore, 2023 per il denominatore. Restano aperti il perimetro e il criterio di attribuzione del totale lombardo (A038).
 [^c6-quota-italia]: Anche questo è un rapporto tra CO2 e CO2eq, su un totale nazionale noto solo come cifra arrotondata (A038).
